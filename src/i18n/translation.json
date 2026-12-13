@@ -453,7 +453,7 @@
     "tr": "Kullanılamayan profil ({{id}})",
     "uk": "Недоступний профіль ({{id}})",
     "id": "Profil tidak tersedia ({{id}})",
-    "th": "Unavailable profile ({{id}})"
+    "th": "โปรไฟล์ที่ใช้ไม่ได้ ({{id}})"
   },
   "COMMON$PATTERN": {
     "ar": "النمط:",
@@ -10542,7 +10542,7 @@
     "uk": "Додати автоматизацію",
     "ca": "Afegeix automatització",
     "id": "Tambah Otomatisasi",
-    "th": "Add Automation"
+    "th": "เพิ่มระบบอัตโนมัติ"
   },
   "AUTOMATIONS$IMPORT": {
     "en": "Import automation",
@@ -10561,7 +10561,7 @@
     "uk": "Імпортувати автоматизацію",
     "ca": "Importa l'automatització",
     "id": "Impor otomatisasi",
-    "th": "Import automation"
+    "th": "นำเข้าระบบอัตโนมัติ"
   },
   "AUTOMATIONS$EXPORT": {
     "en": "Export",
@@ -10580,7 +10580,7 @@
     "uk": "Експортувати",
     "ca": "Exporta",
     "id": "Ekspor",
-    "th": "Export"
+    "th": "ส่งออก"
   },
   "AUTOMATIONS$IMPORT_EXPLAIN": {
     "en": "Import a JSON file exported from novaagent. We'll add it as a disabled automation so you can review it before turning it on.",
@@ -10618,7 +10618,7 @@
     "uk": "Перетягніть сюди файл .json",
     "ca": "Deixeu un fitxer .json aquí",
     "id": "Letakkan file .json di sini",
-    "th": "Drop a .json file here"
+    "th": "วางไฟล์ .json ที่นี่"
   },
   "AUTOMATIONS$IMPORT_OR": {
     "en": "or",
@@ -10637,7 +10637,7 @@
     "uk": "або",
     "ca": "o",
     "id": "atau",
-    "th": "or"
+    "th": "หรือ"
   },
   "AUTOMATIONS$IMPORT_CHOOSE_FILE": {
     "en": "Choose file",
@@ -10656,7 +10656,7 @@
     "uk": "Вибрати файл",
     "ca": "Tria un fitxer",
     "id": "Pilih file",
-    "th": "Choose file"
+    "th": "เลือกไฟล์"
   },
   "AUTOMATIONS$IMPORT_FORMAT_DOCS": {
     "en": "File format documentation",
@@ -10675,7 +10675,7 @@
     "uk": "Документація про формат файлу",
     "ca": "Documentació del format de fitxer",
     "id": "Dokumentasi format file",
-    "th": "File format documentation"
+    "th": "เอกสารรูปแบบไฟล์"
   },
   "AUTOMATIONS$IMPORT_PREVIEW_DESCRIPTION": {
     "en": "Review the automation details before importing.",
@@ -10694,7 +10694,7 @@
     "uk": "Перевірте деталі автоматизації перед імпортом.",
     "ca": "Reviseu els detalls de l'automatització abans d'importar-la.",
     "id": "Tinjau detail otomatisasi sebelum mengimpor.",
-    "th": "Review the automation details before importing."
+    "th": "ตรวจสอบรายละเอียดก่อนนำเข้า"
   },
   "AUTOMATIONS$IMPORT_DISABLED_NOTICE": {
     "en": "The imported automation will be disabled until you review and enable it.",
@@ -10713,7 +10713,7 @@
     "uk": "Імпортована автоматизація буде вимкнена, доки ви не перевірите та не ввімкнете її.",
     "ca": "L'automatització importada quedarà desactivada fins que la reviseu i l'activeu.",
     "id": "Otomatisasi yang diimpor akan dinonaktifkan hingga Anda meninjau dan mengaktifkannya.",
-    "th": "The imported automation will be disabled until you review and enable it."
+    "th": "ระบบอัตโนมัติที่นำเข้าจะถูกปิดไว้จนกว่าคุณจะตรวจสอบและเปิดใช้งาน"
   },
   "AUTOMATIONS$IMPORTING": {
     "en": "Importing...",
@@ -10732,7 +10732,7 @@
     "uk": "Імпортування...",
     "ca": "S'està important...",
     "id": "Mengimpor...",
-    "th": "Importing..."
+    "th": "กำลังนำเข้า..."
   },
   "AUTOMATIONS$IMPORT_SUCCESS": {
     "en": "Imported \"{{name}}\" as disabled.",
@@ -10751,7 +10751,7 @@
     "uk": "«{{name}}» імпортовано у вимкненому стані.",
     "ca": "S'ha importat «{{name}}» com a desactivada.",
     "id": "Mengimpor \"{{name}}\" sebagai dinonaktifkan.",
-    "th": "Imported \"{{name}}\" as disabled."
+    "th": "นำเข้า \"{{name}}\" แล้ว (ปิดใช้งานอยู่)"
   },
   "AUTOMATIONS$IMPORT_VIEW": {
     "en": "View automation",
@@ -10770,7 +10770,7 @@
     "uk": "Переглянути автоматизацію",
     "ca": "Mostra l'automatització",
     "id": "Lihat otomatisasi",
-    "th": "View automation"
+    "th": "ดูระบบอัตโนมัติ"
   },
   "AUTOMATIONS$IMPORT_INVALID_JSON": {
     "en": "The selected file is not valid JSON.",
@@ -10789,7 +10789,7 @@
     "uk": "Вибраний файл не є коректним JSON.",
     "ca": "El fitxer seleccionat no és un JSON vàlid.",
     "id": "File yang dipilih bukan JSON yang valid.",
-    "th": "The selected file is not valid JSON."
+    "th": "ไฟล์ที่เลือกไม่ใช่ JSON ที่ถูกต้อง"
   },
   "AUTOMATIONS$EMPTY": {
     "en": "No automations configured",
@@ -10808,7 +10808,7 @@
     "uk": "Автоматизації не налаштовано",
     "ca": "No hi ha automatitzacions configurades",
     "id": "Tidak ada otomatisasi yang dikonfigurasi",
-    "th": "No automations configured"
+    "th": "ยังไม่มีระบบอัตโนมัติ"
   },
   "AUTOMATIONS$EMPTY_HOW_TO_CREATE_TITLE": {
     "en": "How to create an automation",
@@ -10827,7 +10827,7 @@
     "uk": "Як створити автоматизацію",
     "ca": "Com crear una automatització",
     "id": "Cara membuat otomatisasi",
-    "th": "How to create an automation"
+    "th": "วิธีสร้างระบบอัตโนมัติ"
   },
   "AUTOMATIONS$EMPTY_OPTION_CONVERSATION_DESC": {
     "en": "Start a new conversation and tell novaagent to <example><cmd>Create an automation</cmd><purpose>that reviews pull requests every morning</purpose></example>.",
@@ -10865,7 +10865,7 @@
     "uk": "Вкажіть, що має робити автоматизація, коли вона має запускатися та куди надсилати результати. Будьте такими ж конкретними, як давши інструкції здібному асистенту — агент сам налаштує розклад і конфігурацію.",
     "ca": "Indiqueu què ha de fer l'automatització, quan s'ha d'executar i on enviar els resultats. Sigueu tan específics com quan doneu instruccions a un assistent competent: l'agent s'encarrega de la planificació i la configuració.",
     "id": "Sertakan apa yang harus dilakukan otomatisasi, kapan harus berjalan, dan ke mana hasilnya dikirim. Bersikaplah sespesifik saat memberi instruksi kepada asisten yang cakap—agen menangani jadwal dan penyiapannya.",
-    "th": "Include what the automation should do, when it should run, and where to send the results. Be as specific as you would when giving instructions to a capable assistant—the agent handles the schedule and setup."
+    "th": "ระบุว่าระบบอัตโนมัติควรทำอะไร ทำงานเมื่อไร และทำงานที่ไหน"
   },
   "AUTOMATIONS$CREATE_AUTOMATION_BUTTON": {
     "en": "Create Automation",
@@ -10884,7 +10884,7 @@
     "uk": "Створити автоматизацію",
     "ca": "Crea una automatització",
     "id": "Buat Otomatisasi",
-    "th": "Create Automation"
+    "th": "สร้างระบบอัตโนมัติ"
   },
   "AUTOMATIONS$EMPTY_LEARN_MORE": {
     "en": "Learn more in the documentation",
@@ -10903,7 +10903,7 @@
     "uk": "Дізнайтеся більше в документації",
     "ca": "Més informació a la documentació",
     "id": "Pelajari lebih lanjut di dokumentasi",
-    "th": "Learn more in the documentation"
+    "th": "อ่านเพิ่มเติมในเอกสาร"
   },
   "AUTOMATIONS$SEARCH_PLACEHOLDER": {
     "en": "Search automations...",
@@ -10922,7 +10922,7 @@
     "uk": "Пошук автоматизацій...",
     "ca": "Cerca automatitzacions...",
     "id": "Cari otomatisasi...",
-    "th": "Search automations..."
+    "th": "ค้นหาระบบอัตโนมัติ..."
   },
   "AUTOMATIONS$NO_FILTER_MATCHES": {
     "en": "No automations match these filters",
@@ -10941,7 +10941,7 @@
     "uk": "Жодна автоматизація не відповідає цим фільтрам",
     "ca": "Cap automatització coincideix amb aquests filtres",
     "id": "Tidak ada otomatisasi yang cocok dengan filter ini",
-    "th": "No automations match these filters"
+    "th": "ไม่มีระบบอัตโนมัติที่ตรงกับตัวกรอง"
   },
   "AUTOMATIONS$CLEAR_FILTERS": {
     "en": "Clear filters",
@@ -10960,7 +10960,7 @@
     "uk": "Очистити фільтри",
     "ca": "Esborra els filtres",
     "id": "Hapus filter",
-    "th": "Clear filters"
+    "th": "ล้างตัวกรอง"
   },
   "AUTOMATIONS$FILTERS": {
     "en": "Filters",
@@ -10979,7 +10979,7 @@
     "uk": "Фільтри",
     "ca": "Filtres",
     "id": "Filter",
-    "th": "Filters"
+    "th": "ตัวกรอง"
   },
   "AUTOMATIONS$EDIT_TAGS": {
     "en": "Edit tags",
@@ -10998,7 +10998,7 @@
     "uk": "Редагувати теги",
     "ca": "Edita les etiquetes",
     "id": "Edit tag",
-    "th": "Edit tags"
+    "th": "แก้ไขแท็ก"
   },
   "AUTOMATIONS$REMOVE_TAG": {
     "en": "Remove tag {{tag}}",
@@ -11017,7 +11017,7 @@
     "uk": "Видалити тег {{tag}}",
     "ca": "Elimina l'etiqueta {{tag}}",
     "id": "Hapus tag {{tag}}",
-    "th": "Remove tag {{tag}}"
+    "th": "ลบแท็ก {{tag}}"
   },
   "AUTOMATIONS$ADD_TAG_PLACEHOLDER": {
     "en": "Add a tag and press Enter",
@@ -11036,7 +11036,7 @@
     "uk": "Додайте тег і натисніть Enter",
     "ca": "Afegeix una etiqueta i prem Retorn",
     "id": "Tambahkan tag lalu tekan Enter",
-    "th": "Add a tag and press Enter"
+    "th": "เพิ่มแท็กแล้วกด Enter"
   },
   "AUTOMATIONS$TAG_ERROR_INVALID": {
     "en": "Use lowercase letters, numbers, and single hyphens.",
@@ -11055,7 +11055,7 @@
     "uk": "Використовуйте малі літери, цифри та одинарні дефіси.",
     "ca": "Fes servir minúscules, números i guionets simples.",
     "id": "Gunakan huruf kecil, angka, dan tanda hubung tunggal.",
-    "th": "Use lowercase letters, numbers, and single hyphens."
+    "th": "ใช้ตัวพิมพ์เล็ก ตัวเลข และขีดกลางเดี่ยวเท่านั้น"
   },
   "AUTOMATIONS$TAG_ERROR_TOO_LONG": {
     "en": "A tag can be at most {{max}} characters.",
@@ -11074,7 +11074,7 @@
     "uk": "Тег може містити щонайбільше {{max}} символів.",
     "ca": "Una etiqueta pot tenir com a màxim {{max}} caràcters.",
     "id": "Tag maksimal {{max}} karakter.",
-    "th": "A tag can be at most {{max}} characters."
+    "th": "แท็กยาวได้ไม่เกิน {{max}} ตัวอักษร"
   },
   "AUTOMATIONS$TAG_ERROR_TOO_MANY": {
     "en": "An automation can have at most {{max}} tags.",
@@ -11093,7 +11093,7 @@
     "uk": "Автоматизація може мати щонайбільше {{max}} тегів.",
     "ca": "Una automatització pot tenir com a màxim {{max}} etiquetes.",
     "id": "Otomatisasi dapat memiliki maksimal {{max}} tag.",
-    "th": "An automation can have at most {{max}} tags."
+    "th": "หนึ่งระบบอัตโนมัติมีแท็กได้ไม่เกิน {{max}} แท็ก"
   },
   "AUTOMATIONS$RESET_ALL": {
     "en": "Reset all",
@@ -11112,7 +11112,7 @@
     "uk": "Скинути все",
     "ca": "Restableix-ho tot",
     "id": "Atur ulang semua",
-    "th": "Reset all"
+    "th": "รีเซ็ตทั้งหมด"
   },
   "AUTOMATIONS$VIEW_MODE": {
     "en": "View mode",
@@ -11131,7 +11131,7 @@
     "uk": "Режим перегляду",
     "ca": "Mode de visualització",
     "id": "Mode tampilan",
-    "th": "View mode"
+    "th": "รูปแบบการแสดงผล"
   },
   "AUTOMATIONS$VIEW_GRID": {
     "en": "Grid view",
@@ -11150,7 +11150,7 @@
     "uk": "Подання сіткою",
     "ca": "Vista de graella",
     "id": "Tampilan kisi",
-    "th": "Grid view"
+    "th": "แบบตาราง"
   },
   "AUTOMATIONS$VIEW_LIST": {
     "en": "List view",
@@ -11169,7 +11169,7 @@
     "uk": "Подання списком",
     "ca": "Vista de llista",
     "id": "Tampilan daftar",
-    "th": "List view"
+    "th": "แบบรายการ"
   },
   "AUTOMATIONS$GROUP_BY": {
     "en": "Group automations",
@@ -11188,7 +11188,7 @@
     "uk": "Групувати автоматизації",
     "ca": "Agrupa les automatitzacions",
     "id": "Kelompokkan otomatisasi",
-    "th": "Group automations"
+    "th": "จัดกลุ่มระบบอัตโนมัติ"
   },
   "AUTOMATIONS$GROUP_BY_STATUS": {
     "en": "Group by status",
@@ -11207,7 +11207,7 @@
     "uk": "Групувати за статусом",
     "ca": "Agrupa per estat",
     "id": "Kelompokkan menurut status",
-    "th": "Group by status"
+    "th": "จัดกลุ่มตามสถานะ"
   },
   "AUTOMATIONS$GROUP_BY_TAG": {
     "en": "Group by tag",
@@ -11226,7 +11226,7 @@
     "uk": "Групувати за тегом",
     "ca": "Agrupa per etiqueta",
     "id": "Kelompokkan menurut tag",
-    "th": "Group by tag"
+    "th": "จัดกลุ่มตามแท็ก"
   },
   "AUTOMATIONS$ACTIVE": {
     "en": "Active",
@@ -11245,7 +11245,7 @@
     "uk": "Активний",
     "ca": "Actiu",
     "id": "Aktif",
-    "th": "Active"
+    "th": "เปิดใช้งาน"
   },
   "AUTOMATIONS$INACTIVE": {
     "en": "Inactive",
@@ -11264,7 +11264,7 @@
     "uk": "Неактивний",
     "ca": "Inactiu",
     "id": "Tidak aktif",
-    "th": "Inactive"
+    "th": "ปิดใช้งาน"
   },
   "AUTOMATIONS$NO_TAGS": {
     "en": "No tags",
@@ -11283,7 +11283,7 @@
     "uk": "Без тегів",
     "ca": "Sense etiquetes",
     "id": "Tanpa tag",
-    "th": "No tags"
+    "th": "ไม่มีแท็ก"
   },
   "AUTOMATIONS$RUN_NOW": {
     "en": "Run now",
@@ -11302,7 +11302,7 @@
     "uk": "Запустити зараз",
     "ca": "Executa ara",
     "id": "Jalankan sekarang",
-    "th": "Run now"
+    "th": "รันทันที"
   },
   "AUTOMATIONS$ACTIONS_MENU": {
     "en": "Automation actions",
@@ -11321,7 +11321,7 @@
     "uk": "Дії автоматизації",
     "ca": "Accions d'automatització",
     "id": "Tindakan otomatisasi",
-    "th": "Automation actions"
+    "th": "การกระทำกับระบบอัตโนมัติ"
   },
   "AUTOMATIONS$TURN_ON": {
     "en": "Turn on",
@@ -11340,7 +11340,7 @@
     "uk": "Увімкнути",
     "ca": "Activa",
     "id": "Nyalakan",
-    "th": "Turn on"
+    "th": "เปิด"
   },
   "AUTOMATIONS$TURN_OFF": {
     "en": "Turn off",
@@ -11359,7 +11359,7 @@
     "uk": "Вимкнути",
     "ca": "Desactiva",
     "id": "Matikan",
-    "th": "Turn off"
+    "th": "ปิด"
   },
   "AUTOMATIONS$DOWNLOAD_TARBALL": {
     "en": "Tarball",
@@ -11397,7 +11397,7 @@
     "uk": "Видалити",
     "ca": "Suprimeix",
     "id": "Hapus",
-    "th": "Delete"
+    "th": "ลบ"
   },
   "AUTOMATIONS$DELETE_CONFIRM_TITLE": {
     "en": "Delete automation",
@@ -11416,7 +11416,7 @@
     "uk": "Видалити автоматизацію",
     "ca": "Suprimeix l'automatització",
     "id": "Hapus otomatisasi",
-    "th": "Delete automation"
+    "th": "ลบระบบอัตโนมัติ"
   },
   "AUTOMATIONS$DELETE_CONFIRM_MESSAGE": {
     "en": "Delete \"{{name}}\"? This cannot be undone.",
@@ -11435,7 +11435,7 @@
     "uk": "Видалити \"{{name}}\"? Цю дію неможливо скасувати.",
     "ca": "Voleu suprimir \"{{name}}\"? Aquesta acció no es pot desfer.",
     "id": "Hapus \"{{name}}\"? Ini tidak dapat dibatalkan.",
-    "th": "Delete \"{{name}}\"? This cannot be undone."
+    "th": "ลบ \"{{name}}\" หรือไม่? การลบไม่สามารถย้อนกลับได้"
   },
   "AUTOMATIONS$CANCEL": {
     "en": "Cancel",
@@ -11454,7 +11454,7 @@
     "uk": "Скасувати",
     "ca": "Cancel·la",
     "id": "Batal",
-    "th": "Cancel"
+    "th": "ยกเลิก"
   },
   "AUTOMATIONS$EDIT": {
     "en": "Edit",
@@ -11473,7 +11473,7 @@
     "uk": "Редагувати",
     "ca": "Edita",
     "id": "Edit",
-    "th": "Edit"
+    "th": "แก้ไข"
   },
   "AUTOMATIONS$NAME": {
     "en": "Name",
@@ -11492,7 +11492,7 @@
     "uk": "Назва",
     "ca": "Nom",
     "id": "Nama",
-    "th": "Name"
+    "th": "ชื่อ"
   },
   "AUTOMATIONS$PROMPT": {
     "en": "Prompt",
@@ -11511,7 +11511,7 @@
     "uk": "Запит",
     "ca": "Indicació",
     "id": "Prompt",
-    "th": "Prompt"
+    "th": "พรอมต์"
   },
   "AUTOMATIONS$FREQUENCY_DAILY": {
     "en": "Daily",
@@ -11530,7 +11530,7 @@
     "uk": "Щодня",
     "ca": "Diari",
     "id": "Harian",
-    "th": "Daily"
+    "th": "ทุกวัน"
   },
   "AUTOMATIONS$WEEKDAY": {
     "en": "Day of week",
@@ -11549,7 +11549,7 @@
     "uk": "День тижня",
     "ca": "Dia de la setmana",
     "id": "Hari dalam seminggu",
-    "th": "Day of week"
+    "th": "วันในสัปดาห์"
   },
   "AUTOMATIONS$TIMEZONE": {
     "en": "Timezone",
@@ -11568,7 +11568,7 @@
     "uk": "Часовий пояс",
     "ca": "Fus horari",
     "id": "Zona waktu",
-    "th": "Timezone"
+    "th": "เขตเวลา"
   },
   "AUTOMATIONS$WEEKDAY_SUN": {
     "en": "Sunday",
@@ -11587,7 +11587,7 @@
     "uk": "Неділя",
     "ca": "Diumenge",
     "id": "Minggu",
-    "th": "Sunday"
+    "th": "วันอาทิตย์"
   },
   "AUTOMATIONS$WEEKDAY_MON": {
     "en": "Monday",
@@ -11606,7 +11606,7 @@
     "uk": "Понеділок",
     "ca": "Dilluns",
     "id": "Senin",
-    "th": "Monday"
+    "th": "วันจันทร์"
   },
   "AUTOMATIONS$WEEKDAY_TUE": {
     "en": "Tuesday",
@@ -11625,7 +11625,7 @@
     "uk": "Вівторок",
     "ca": "Dimarts",
     "id": "Selasa",
-    "th": "Tuesday"
+    "th": "วันอังคาร"
   },
   "AUTOMATIONS$WEEKDAY_WED": {
     "en": "Wednesday",
@@ -11644,7 +11644,7 @@
     "uk": "Середа",
     "ca": "Dimecres",
     "id": "Rabu",
-    "th": "Wednesday"
+    "th": "วันพุธ"
   },
   "AUTOMATIONS$WEEKDAY_THU": {
     "en": "Thursday",
@@ -11663,7 +11663,7 @@
     "uk": "Четвер",
     "ca": "Dijous",
     "id": "Kamis",
-    "th": "Thursday"
+    "th": "วันพฤหัสบดี"
   },
   "AUTOMATIONS$WEEKDAY_FRI": {
     "en": "Friday",
@@ -11682,7 +11682,7 @@
     "uk": "П’ятниця",
     "ca": "Divendres",
     "id": "Jumat",
-    "th": "Friday"
+    "th": "วันศุกร์"
   },
   "AUTOMATIONS$WEEKDAY_SAT": {
     "en": "Saturday",
@@ -11701,7 +11701,7 @@
     "uk": "Субота",
     "ca": "Dissabte",
     "id": "Sabtu",
-    "th": "Saturday"
+    "th": "วันเสาร์"
   },
   "AUTOMATIONS$EDIT_SUCCESS": {
     "en": "Automation updated",
@@ -11720,7 +11720,7 @@
     "uk": "Автоматизацію оновлено",
     "ca": "S'ha actualitzat l'automatització",
     "id": "Otomatisasi diperbarui",
-    "th": "Automation updated"
+    "th": "อัปเดตระบบอัตโนมัติแล้ว"
   },
   "AUTOMATIONS$EDIT_ERROR": {
     "en": "Could not update automation",
@@ -11739,7 +11739,7 @@
     "uk": "Не вдалося оновити автоматизацію",
     "ca": "No s'ha pogut actualitzar l'automatització",
     "id": "Tidak dapat memperbarui otomatisasi",
-    "th": "Could not update automation"
+    "th": "อัปเดตระบบอัตโนมัติไม่สำเร็จ"
   },
   "AUTOMATIONS$RUN_NOW_SUCCESS": {
     "en": "Automation dispatched",
@@ -11758,7 +11758,7 @@
     "uk": "Автоматизацію запущено",
     "ca": "S'ha executat l'automatització",
     "id": "Otomatisasi dikirim",
-    "th": "Automation dispatched"
+    "th": "สั่งรันระบบอัตโนมัติแล้ว"
   },
   "AUTOMATIONS$RUN_NOW_ERROR": {
     "en": "Could not dispatch automation",
@@ -11777,7 +11777,7 @@
     "uk": "Не вдалося запустити автоматизацію",
     "ca": "No s'ha pogut executar l'automatització",
     "id": "Tidak dapat mengirim otomatisasi",
-    "th": "Could not dispatch automation"
+    "th": "สั่งรันระบบอัตโนมัติไม่สำเร็จ"
   },
   "AUTOMATIONS$LOAD_MORE": {
     "en": "Load more",
@@ -11796,7 +11796,7 @@
     "uk": "Завантажити більше",
     "ca": "Carrega'n més",
     "id": "Muat lebih banyak",
-    "th": "Load more"
+    "th": "โหลดเพิ่มเติม"
   },
   "AUTOMATIONS$ERROR_TITLE": {
     "en": "Failed to load automations",
@@ -11815,7 +11815,7 @@
     "uk": "Не вдалося завантажити автоматизації",
     "ca": "No s'han pogut carregar les automatitzacions",
     "id": "Gagal memuat otomatisasi",
-    "th": "Failed to load automations"
+    "th": "โหลดระบบอัตโนมัติไม่สำเร็จ"
   },
   "AUTOMATIONS$ERROR_RETRY": {
     "en": "Retry",
@@ -11834,7 +11834,7 @@
     "uk": "Повторити",
     "ca": "Torna-ho a provar",
     "id": "Coba lagi",
-    "th": "Retry"
+    "th": "ลองใหม่"
   },
   "AUTOMATIONS$DETAIL$ACTIVE": {
     "en": "Active",
@@ -11853,7 +11853,7 @@
     "uk": "Активний",
     "ca": "Actiu",
     "id": "Aktif",
-    "th": "Active"
+    "th": "เปิดใช้งาน"
   },
   "AUTOMATIONS$DETAIL$RUN_COST": {
     "en": "Cost",
@@ -11872,7 +11872,7 @@
     "uk": "Вартість",
     "ca": "Cost",
     "id": "Biaya",
-    "th": "Cost"
+    "th": "ค่าใช้จ่าย"
   },
   "AUTOMATIONS$DETAIL$CREATED": {
     "en": "Created",
@@ -11891,7 +11891,7 @@
     "uk": "Створено",
     "ca": "Creat",
     "id": "Dibuat",
-    "th": "Created"
+    "th": "สร้างเมื่อ"
   },
   "AUTOMATIONS$DETAIL$FAILED": {
     "en": "Failed",
@@ -11910,7 +11910,7 @@
     "uk": "Не вдалося",
     "ca": "Ha fallat",
     "id": "Gagal",
-    "th": "Failed"
+    "th": "ล้มเหลว"
   },
   "AUTOMATIONS$DETAIL$PENDING": {
     "en": "Pending",
@@ -11929,7 +11929,7 @@
     "uk": "Очікує",
     "ca": "Pendent",
     "id": "Tertunda",
-    "th": "Pending"
+    "th": "รอดำเนินการ"
   },
   "AUTOMATIONS$DETAIL$RUNNING": {
     "en": "Running",
@@ -11948,7 +11948,7 @@
     "uk": "Виконується",
     "ca": "En execució",
     "id": "Berjalan",
-    "th": "Running"
+    "th": "กำลังทำงาน"
   },
   "AUTOMATIONS$DETAIL$CANCELLED": {
     "en": "Cancelled",
@@ -11967,7 +11967,7 @@
     "uk": "Скасовано",
     "ca": "Cancel·lat",
     "id": "Dibatalkan",
-    "th": "Cancelled"
+    "th": "ยกเลิกแล้ว"
   },
   "AUTOMATIONS$DETAIL$SKIPPED": {
     "en": "Skipped",
@@ -11986,7 +11986,7 @@
     "uk": "Пропущено",
     "ca": "Omès",
     "id": "Dilewati",
-    "th": "Skipped"
+    "th": "ข้าม"
   },
   "AUTOMATIONS$DETAIL$BLOCKED": {
     "en": "Blocked",
@@ -12005,7 +12005,7 @@
     "uk": "Заблоковано",
     "ca": "Bloquejat",
     "id": "Diblokir",
-    "th": "Blocked"
+    "th": "ถูกบล็อก"
   },
   "AUTOMATIONS$DETAIL$PARTIAL": {
     "en": "Partial",
@@ -12024,7 +12024,7 @@
     "uk": "Частково",
     "ca": "Parcial",
     "id": "Sebagian",
-    "th": "Partial"
+    "th": "สำเร็จบางส่วน"
   },
   "AUTOMATIONS$DETAIL$NEEDS_REVIEW": {
     "en": "Needs review",
@@ -12043,7 +12043,7 @@
     "uk": "Потребує перевірки",
     "ca": "Cal revisar",
     "id": "Perlu tinjauan",
-    "th": "Needs review"
+    "th": "ต้องตรวจสอบ"
   },
   "AUTOMATIONS$DETAIL$RUN_LABEL": {
     "en": "Run",
@@ -12062,7 +12062,7 @@
     "uk": "Запуск",
     "ca": "Execució",
     "id": "Jalankan",
-    "th": "Run"
+    "th": "การทำงาน"
   },
   "AUTOMATIONS$DETAIL$TASK_LABEL": {
     "en": "Task",
@@ -12081,7 +12081,7 @@
     "uk": "Завдання",
     "ca": "Tasca",
     "id": "Tugas",
-    "th": "Task"
+    "th": "งาน"
   },
   "AUTOMATIONS$DETAIL$SYSTEM_LABEL": {
     "en": "System",
@@ -12100,7 +12100,7 @@
     "uk": "Система",
     "ca": "Sistema",
     "id": "Sistem",
-    "th": "System"
+    "th": "ระบบ"
   },
   "AUTOMATIONS$DETAIL$CONVERSATION_STARTED": {
     "en": "Conversation started",
@@ -12119,7 +12119,7 @@
     "uk": "Розмову розпочато",
     "ca": "Conversa iniciada",
     "id": "Percakapan dimulai",
-    "th": "Conversation started"
+    "th": "เริ่มบทสนทนาแล้ว"
   },
   "AUTOMATIONS$DETAIL$NO_TASK_OUTCOME": {
     "en": "No task outcome reported.",
@@ -12138,7 +12138,7 @@
     "uk": "Результат завдання не повідомлено.",
     "ca": "No s'ha informat de cap resultat de la tasca.",
     "id": "Tidak ada hasil tugas yang dilaporkan.",
-    "th": "No task outcome reported."
+    "th": "ไม่มีผลลัพธ์ของงาน"
   },
   "AUTOMATIONS$DETAIL$NO_SYSTEM_ISSUES": {
     "en": "No system issues reported.",
@@ -12157,7 +12157,7 @@
     "uk": "Системних проблем не повідомлено.",
     "ca": "No s'ha informat de cap problema del sistema.",
     "id": "Tidak ada masalah sistem yang dilaporkan.",
-    "th": "No system issues reported."
+    "th": "ไม่มีปัญหาของระบบ"
   },
   "AUTOMATIONS$DETAIL$STATUS_DETAIL": {
     "en": "Status detail",
@@ -12176,7 +12176,7 @@
     "uk": "Деталі статусу",
     "ca": "Detall de l'estat",
     "id": "Detail status",
-    "th": "Status detail"
+    "th": "รายละเอียดสถานะ"
   },
   "AUTOMATIONS$DETAIL$TASK_METADATA": {
     "en": "Task metadata",
@@ -12195,7 +12195,7 @@
     "uk": "Метадані завдання",
     "ca": "Metadades de la tasca",
     "id": "Metadata tugas",
-    "th": "Task metadata"
+    "th": "ข้อมูลเมตาของงาน"
   },
   "AUTOMATIONS$DETAIL$CUSTOM_TASK_METADATA": {
     "en": "Custom task metadata was reported.",
@@ -12214,7 +12214,7 @@
     "uk": "Повідомлено користувацькі метадані завдання.",
     "ca": "S'han informat metadades personalitzades de la tasca.",
     "id": "Metadata tugas khusus dilaporkan.",
-    "th": "Custom task metadata was reported."
+    "th": "มีข้อมูลเมตาของงานที่กำหนดเอง"
   },
   "AUTOMATIONS$DETAIL$VIEW_CONVERSATION_FOR_RUN": {
     "en": "View conversation for run at {{timestamp}}",
@@ -12233,7 +12233,7 @@
     "uk": "Переглянути розмову для запуску о {{timestamp}}",
     "ca": "Mostra la conversa de l'execució a {{timestamp}}",
     "id": "Lihat percakapan untuk jalannya pada {{timestamp}}",
-    "th": "View conversation for run at {{timestamp}}"
+    "th": "ดูบทสนทนาของการทำงานเมื่อ {{timestamp}}"
   },
   "AUTOMATIONS$DETAIL$PHASE": {
     "ar": "المرحلة",
@@ -12252,7 +12252,7 @@
     "zh-CN": "阶段",
     "zh-TW": "階段",
     "id": "Fase",
-    "th": "Phase"
+    "th": "ช่วงการทำงาน"
   },
   "AUTOMATIONS$DETAIL$INACTIVE": {
     "en": "Inactive",
@@ -12271,7 +12271,7 @@
     "uk": "Неактивний",
     "ca": "Inactiu",
     "id": "Tidak aktif",
-    "th": "Inactive"
+    "th": "ปิดใช้งาน"
   },
   "AUTOMATIONS$DETAIL$DISABLED_MANUAL": {
     "en": "Turned off manually",
@@ -12290,7 +12290,7 @@
     "uk": "Вимкнено вручну",
     "ca": "Desactivada manualment",
     "id": "Dimatikan secara manual",
-    "th": "Turned off manually"
+    "th": "ปิดด้วยตนเอง"
   },
   "AUTOMATIONS$DETAIL$DISABLED_REASON_HEADING": {
     "en": "Why this is paused",
@@ -12309,7 +12309,7 @@
     "uk": "Чому призупинено",
     "ca": "Per què està en pausa",
     "id": "Mengapa ini dijeda",
-    "th": "Why this is paused"
+    "th": "เหตุที่หยุดชั่วคราว"
   },
   "AUTOMATIONS$DETAIL$DISABLED_AT": {
     "en": "Paused {{time}}",
@@ -12328,7 +12328,7 @@
     "uk": "Призупинено {{time}}",
     "ca": "En pausa {{time}}",
     "id": "Dijeda {{time}}",
-    "th": "Paused {{time}}"
+    "th": "หยุดชั่วคราวเมื่อ {{time}}"
   },
   "AUTOMATIONS$DETAIL$LAST_RUN": {
     "en": "Last run",
@@ -12347,7 +12347,7 @@
     "uk": "Останнє виконання",
     "ca": "Última execució",
     "id": "Jalannya terakhir",
-    "th": "Last run"
+    "th": "ทำงานล่าสุด"
   },
   "AUTOMATIONS$DETAIL$LOAD_MORE_RUNS": {
     "en": "Load more",
@@ -12366,7 +12366,7 @@
     "uk": "Завантажити більше",
     "ca": "Carrega'n més",
     "id": "Muat lebih banyak",
-    "th": "Load more"
+    "th": "โหลดเพิ่มเติม"
   },
   "AUTOMATIONS$DETAIL$EXPORT_JSON": {
     "en": "Export JSON",
@@ -12385,7 +12385,7 @@
     "uk": "Експортувати JSON",
     "ca": "Exporta JSON",
     "id": "Ekspor JSON",
-    "th": "Export JSON"
+    "th": "ส่งออก JSON"
   },
   "AUTOMATIONS$DETAIL$EXPORT_CSV": {
     "en": "Export CSV",
@@ -12404,7 +12404,7 @@
     "uk": "Експортувати CSV",
     "ca": "Exporta CSV",
     "id": "Ekspor CSV",
-    "th": "Export CSV"
+    "th": "ส่งออก CSV"
   },
   "AUTOMATIONS$DETAIL$EXPORT_ACTIVITY_LOG_ERROR": {
     "en": "Failed to export activity log",
@@ -12423,7 +12423,7 @@
     "uk": "Не вдалося експортувати журнал активності",
     "ca": "No s'ha pogut exportar el registre d'activitat",
     "id": "Gagal mengekspor log aktivitas",
-    "th": "Failed to export activity log"
+    "th": "ส่งออกบันทึกกิจกรรมไม่สำเร็จ"
   },
   "AUTOMATIONS$DETAIL$MODEL": {
     "en": "LLM profile",
@@ -12442,7 +12442,7 @@
     "uk": "Модель",
     "ca": "Model",
     "id": "Profil LLM",
-    "th": "LLM profile"
+    "th": "โปรไฟล์ LLM"
   },
   "AUTOMATIONS$DETAIL$NO_RUNS": {
     "en": "No activity yet",
@@ -12461,7 +12461,7 @@
     "uk": "Активності ще немає",
     "ca": "Encara no hi ha activitat",
     "id": "Belum ada aktivitas",
-    "th": "No activity yet"
+    "th": "ยังไม่มีกิจกรรม"
   },
   "AUTOMATIONS$DETAIL$NO_CONVERSATION": {
     "en": "No Conversation",
@@ -12480,7 +12480,7 @@
     "uk": "Немає розмови",
     "ca": "Sense conversa",
     "id": "Tidak Ada Percakapan",
-    "th": "No Conversation"
+    "th": "ไม่มีบทสนทนา"
   },
   "AUTOMATIONS$DETAIL$LOGS_VIEW": {
     "en": "View logs for run on {{timestamp}}",
@@ -12499,7 +12499,7 @@
     "uk": "Переглянути журнали запуску від {{timestamp}}",
     "ca": "Mostra els registres de l'execució de {{timestamp}}",
     "id": "Lihat log untuk jalannya pada {{timestamp}}",
-    "th": "View logs for run on {{timestamp}}"
+    "th": "ดูบันทึกของการทำงานเมื่อ {{timestamp}}"
   },
   "AUTOMATIONS$DETAIL$LOGS_VIEW_SHORT": {
     "en": "View logs",
@@ -12518,7 +12518,7 @@
     "uk": "Переглянути журнали",
     "ca": "Mostra els registres",
     "id": "Lihat log",
-    "th": "View logs"
+    "th": "ดูบันทึก"
   },
   "AUTOMATIONS$DETAIL$DEBUG_WITH_OPENHANDS": {
     "en": "Debug with novaagent",
@@ -12556,7 +12556,7 @@
     "uk": "Журнали",
     "ca": "Registres",
     "id": "Log",
-    "th": "Logs"
+    "th": "บันทึก"
   },
   "AUTOMATIONS$DETAIL$LOGS_TAB_OUTPUT": {
     "en": "Output",
@@ -12575,7 +12575,7 @@
     "uk": "Вивід",
     "ca": "Sortida",
     "id": "Keluaran",
-    "th": "Output"
+    "th": "เอาต์พุต"
   },
   "AUTOMATIONS$DETAIL$LOGS_TAB_ERROR": {
     "en": "Error",
@@ -12594,7 +12594,7 @@
     "uk": "Помилка",
     "ca": "Error",
     "id": "Kesalahan",
-    "th": "Error"
+    "th": "ข้อผิดพลาด"
   },
   "AUTOMATIONS$DETAIL$LOGS_EMPTY": {
     "en": "(no output)",
@@ -12613,7 +12613,7 @@
     "uk": "(немає виводу)",
     "ca": "(sense sortida)",
     "id": "(tidak ada keluaran)",
-    "th": "(no output)"
+    "th": "(ไม่มีเอาต์พุต)"
   },
   "AUTOMATIONS$DETAIL$LOGS_LOADING": {
     "en": "Loading logs…",
@@ -12632,7 +12632,7 @@
     "uk": "Завантаження журналів…",
     "ca": "S'estan carregant els registres…",
     "id": "Memuat log…",
-    "th": "Loading logs…"
+    "th": "กำลังโหลดบันทึก…"
   },
   "AUTOMATIONS$DETAIL$LOGS_ERROR": {
     "en": "Failed to load logs",
@@ -12651,7 +12651,7 @@
     "uk": "Не вдалося завантажити журнали",
     "ca": "No s'han pogut carregar els registres",
     "id": "Gagal memuat log",
-    "th": "Failed to load logs"
+    "th": "โหลดบันทึกไม่สำเร็จ"
   },
   "AUTOMATIONS$DETAIL$LOGS_NO_COMMAND": {
     "en": "No bash command was recorded for this run.",
@@ -12670,7 +12670,7 @@
     "uk": "Для цього запуску не зафіксовано команд bash.",
     "ca": "No s'ha registrat cap ordre bash per a aquesta execució.",
     "id": "Tidak ada perintah bash yang tercatat untuk jalannya ini.",
-    "th": "No bash command was recorded for this run."
+    "th": "ไม่มีการบันทึกคำสั่ง bash สำหรับการทำงานนี้"
   },
   "AUTOMATIONS$DETAIL$LOGS_CONVERSATION_MISSING": {
     "en": "The conversation for this run is unavailable, so its logs cannot be loaded.",
@@ -12689,7 +12689,7 @@
     "uk": "Розмова цього запуску недоступна, тому журнали неможливо завантажити.",
     "ca": "La conversa d'aquesta execució no està disponible, de manera que no es poden carregar els registres.",
     "id": "Percakapan untuk jalannya ini tidak tersedia, sehingga log-nya tidak dapat dimuat.",
-    "th": "The conversation for this run is unavailable, so its logs cannot be loaded."
+    "th": "บทสนทนาของการทำงานนี้ใช้งานไม่ได้ จึงโหลดบันทึกไม่ได้"
   },
   "AUTOMATIONS$DETAIL$LOGS_SANDBOX_MISSING": {
     "en": "Sandbox has been deleted — logs are no longer available.",
@@ -12708,7 +12708,7 @@
     "uk": "Пісочницю видалено — журнали більше недоступні.",
     "ca": "El sandbox s'ha eliminat — els registres ja no estan disponibles.",
     "id": "Sandbox telah dihapus — log tidak lagi tersedia.",
-    "th": "Sandbox has been deleted — logs are no longer available."
+    "th": "แซนด์บ็อกซ์ถูกลบแล้ว บันทึกจึงไม่พร้อมใช้งาน"
   },
   "AUTOMATIONS$DETAIL$LOGS_SANDBOX_PAUSED": {
     "en": "Sandbox is paused — resume the conversation to view logs.",
@@ -12727,7 +12727,7 @@
     "uk": "Пісочницю призупинено — поновіть розмову, щоб переглянути журнали.",
     "ca": "El sandbox està en pausa — reprèn la conversa per veure els registres.",
     "id": "Sandbox dijeda — lanjutkan percakapan untuk melihat log.",
-    "th": "Sandbox is paused — resume the conversation to view logs."
+    "th": "แซนด์บ็อกซ์หยุดชั่วคราว เปิดบทสนทนาต่อเพื่อดูบันทึก"
   },
   "AUTOMATIONS$DETAIL$LOGS_SANDBOX_STARTING": {
     "en": "Sandbox is starting — try again in a moment.",
@@ -12746,7 +12746,7 @@
     "uk": "Пісочниця запускається — спробуйте знову за хвилину.",
     "ca": "El sandbox s'està iniciant — torna-ho a provar d'aquí a un moment.",
     "id": "Sandbox sedang dimulai — coba lagi sebentar lagi.",
-    "th": "Sandbox is starting — try again in a moment."
+    "th": "แซนด์บ็อกซ์กำลังเริ่มทำงาน ลองอีกครั้งในอีกสักครู่"
   },
   "AUTOMATIONS$DETAIL$LOGS_SANDBOX_ERROR": {
     "en": "Sandbox is in an error state — logs cannot be retrieved.",
@@ -12765,7 +12765,7 @@
     "uk": "Пісочниця в стані помилки — журнали неможливо отримати.",
     "ca": "El sandbox està en estat d'error — no es poden recuperar els registres.",
     "id": "Sandbox dalam status kesalahan — log tidak dapat diambil.",
-    "th": "Sandbox is in an error state — logs cannot be retrieved."
+    "th": "แซนด์บ็อกซ์อยู่ในสถานะผิดพลาด จึงดึงบันทึกไม่ได้"
   },
   "AUTOMATIONS$DETAIL$LOGS_SANDBOX_UNREACHABLE": {
     "en": "Sandbox is unreachable — it may have been stopped or scaled down.",
@@ -12784,7 +12784,7 @@
     "uk": "Пісочниця недоступна — її могли зупинити або зменшити масштаб.",
     "ca": "El sandbox no és accessible — pot haver-se aturat o reduït.",
     "id": "Sandbox tidak dapat dijangkau — mungkin telah dihentikan atau diperkecil.",
-    "th": "Sandbox is unreachable — it may have been stopped or scaled down."
+    "th": "ติดต่อแซนด์บ็อกซ์ไม่ได้ อาจถูกหยุดหรือลดขนาดลง"
   },
   "AUTOMATIONS$DETAIL$TIME_JUST_NOW": {
     "en": "Just now",
@@ -12803,7 +12803,7 @@
     "uk": "Щойно",
     "ca": "Ara mateix",
     "id": "Baru saja",
-    "th": "Just now"
+    "th": "เมื่อสักครู่"
   },
   "AUTOMATIONS$DETAIL$TIME_MINUTES_AGO": {
     "en": "{{count}}m ago",
@@ -12822,7 +12822,7 @@
     "uk": "{{count}}хв тому",
     "ca": "fa {{count}}min",
     "id": "{{count}}mnt lalu",
-    "th": "{{count}}m ago"
+    "th": "{{count}} นาทีที่แล้ว"
   },
   "AUTOMATIONS$DETAIL$TIME_HOURS_AGO": {
     "en": "{{count}}h ago",
@@ -12841,7 +12841,7 @@
     "uk": "{{count}}год тому",
     "ca": "fa {{count}}h",
     "id": "{{count}}jm lalu",
-    "th": "{{count}}h ago"
+    "th": "{{count}} ชั่วโมงที่แล้ว"
   },
   "AUTOMATIONS$DETAIL$TIME_YESTERDAY": {
     "en": "Yesterday",
@@ -12860,7 +12860,7 @@
     "uk": "Вчора",
     "ca": "Ahir",
     "id": "Kemarin",
-    "th": "Yesterday"
+    "th": "เมื่อวาน"
   },
   "AUTOMATIONS$DETAIL$TIME_DAYS_AGO": {
     "en": "{{count}}d ago",
@@ -12879,7 +12879,7 @@
     "uk": "{{count}}д тому",
     "ca": "fa {{count}}d",
     "id": "{{count}}hr lalu",
-    "th": "{{count}}d ago"
+    "th": "{{count}} วันที่แล้ว"
   },
   "AUTOMATIONS$DETAIL$TIME_NEVER": {
     "en": "Never",
@@ -12898,7 +12898,7 @@
     "uk": "Ніколи",
     "ca": "Mai",
     "id": "Tidak pernah",
-    "th": "Never"
+    "th": "ไม่เคย"
   },
   "AUTOMATIONS$DETAIL$NOT_FOUND_MESSAGE": {
     "en": "The automation you're looking for doesn't exist or has been deleted.",
@@ -12917,7 +12917,7 @@
     "uk": "Автоматизація, яку ви шукаєте, не існує або була видалена.",
     "ca": "L'automatització que cerqueu no existeix o ha estat suprimida.",
     "id": "Otomatisasi yang Anda cari tidak ada atau telah dihapus.",
-    "th": "The automation you're looking for doesn't exist or has been deleted."
+    "th": "ไม่พบระบบอัตโนมัติที่คุณกำลังมองหา หรือถูกลบไปแล้ว"
   },
   "AUTOMATIONS$DETAIL$NOT_FOUND_TITLE": {
     "en": "Automation not found",
@@ -12936,7 +12936,7 @@
     "uk": "Автоматизацію не знайдено",
     "ca": "No s'ha trobat l'automatització",
     "id": "Otomatisasi tidak ditemukan",
-    "th": "Automation not found"
+    "th": "ไม่พบระบบอัตโนมัติ"
   },
   "AUTOMATIONS$DETAIL$NOTIFICATION": {
     "en": "Notification",
@@ -12955,7 +12955,7 @@
     "uk": "Сповіщення",
     "ca": "Notificació",
     "id": "Notifikasi",
-    "th": "Notification"
+    "th": "การแจ้งเตือน"
   },
   "AUTOMATIONS$DETAIL$PLUGINS": {
     "en": "Plugins",
@@ -12993,7 +12993,7 @@
     "uk": "Опис",
     "ca": "Descripció",
     "id": "Deskripsi",
-    "th": "Description"
+    "th": "คำอธิบาย"
   },
   "AUTOMATIONS$DETAIL$HOW_IT_RUNS": {
     "en": "How it runs",
@@ -13012,7 +13012,7 @@
     "uk": "Як це працює",
     "ca": "Com s'executa",
     "id": "Cara kerjanya",
-    "th": "How it runs"
+    "th": "วิธีการทำงาน"
   },
   "AUTOMATIONS$FLOW$EVENT": {
     "en": "Event from {{source}}",
@@ -13031,7 +13031,7 @@
     "uk": "Подія з {{source}}",
     "ca": "Esdeveniment de {{source}}",
     "id": "Peristiwa dari {{source}}",
-    "th": "Event from {{source}}"
+    "th": "เหตุการณ์จาก {{source}}"
   },
   "AUTOMATIONS$FLOW$SCHEDULE": {
     "en": "Schedule {{schedule}}",
@@ -13050,7 +13050,7 @@
     "uk": "Розклад {{schedule}}",
     "ca": "Programació {{schedule}}",
     "id": "Jadwal {{schedule}}",
-    "th": "Schedule {{schedule}}"
+    "th": "ตั้งเวลา {{schedule}}"
   },
   "AUTOMATIONS$FLOW$MATCHES_FILTER": {
     "en": "Matches the filter?",
@@ -13069,7 +13069,7 @@
     "uk": "Відповідає фільтру?",
     "ca": "Coincideix amb el filtre?",
     "id": "Cocok dengan filter?",
-    "th": "Matches the filter?"
+    "th": "ตรงกับตัวกรองหรือไม่"
   },
   "AUTOMATIONS$FLOW$NO": {
     "en": "no",
@@ -13088,7 +13088,7 @@
     "uk": "ні",
     "ca": "no",
     "id": "tidak",
-    "th": "no"
+    "th": "ไม่"
   },
   "AUTOMATIONS$FLOW$IGNORED": {
     "en": "Ignored",
@@ -13107,7 +13107,7 @@
     "uk": "Ігнорується",
     "ca": "Ignorat",
     "id": "Diabaikan",
-    "th": "Ignored"
+    "th": "ข้าม"
   },
   "AUTOMATIONS$FLOW$RUN_PROMPT": {
     "en": "Agent runs the prompt",
@@ -13126,7 +13126,7 @@
     "uk": "Агент виконує запит",
     "ca": "L'agent executa la indicació",
     "id": "Agen menjalankan prompt",
-    "th": "Agent runs the prompt"
+    "th": "เอเจนต์รันพรอมต์"
   },
   "AUTOMATIONS$FLOW$RUN_COMMAND": {
     "en": "Runs {{command}}",
@@ -13145,7 +13145,7 @@
     "uk": "Виконує {{command}}",
     "ca": "Executa {{command}}",
     "id": "Menjalankan {{command}}",
-    "th": "Runs {{command}}"
+    "th": "รัน {{command}}"
   },
   "AUTOMATIONS$FLOW$CONTINUE": {
     "en": "Continues the earlier conversation",
@@ -13164,7 +13164,7 @@
     "uk": "Продовжує попередню розмову",
     "ca": "Continua la conversa anterior",
     "id": "Melanjutkan percakapan sebelumnya",
-    "th": "Continues the earlier conversation"
+    "th": "ทำบทสนทนาก่อนหน้าต่อ"
   },
   "AUTOMATIONS$FLOW$RESULT": {
     "en": "Result in the activity log",
@@ -13183,7 +13183,7 @@
     "uk": "Результат у журналі активності",
     "ca": "Resultat al registre d'activitat",
     "id": "Hasil di log aktivitas",
-    "th": "Result in the activity log"
+    "th": "ผลลัพธ์ในบันทึกกิจกรรม"
   },
   "AUTOMATIONS$DETAIL$PROMPT": {
     "en": "Prompt",
@@ -13202,7 +13202,7 @@
     "uk": "Запит",
     "ca": "Indicació",
     "id": "Prompt",
-    "th": "Prompt"
+    "th": "พรอมต์"
   },
   "AUTOMATIONS$DETAIL$SCRIPT": {
     "en": "Script",
@@ -13221,7 +13221,7 @@
     "uk": "Скрипт",
     "ca": "Script",
     "id": "Skrip",
-    "th": "Script"
+    "th": "สคริปต์"
   },
   "AUTOMATIONS$DETAIL$SCRIPT_ENTRYPOINT": {
     "en": "Entrypoint",
@@ -13240,7 +13240,7 @@
     "uk": "Точка входу",
     "ca": "Punt d'entrada",
     "id": "Titik Masuk",
-    "th": "Entrypoint"
+    "th": "จุดเริ่มทำงาน"
   },
   "AUTOMATIONS$DETAIL$SCRIPT_LOADING": {
     "en": "Loading script…",
@@ -13259,7 +13259,7 @@
     "uk": "Завантаження скрипту…",
     "ca": "S'està carregant l'script…",
     "id": "Memuat skrip…",
-    "th": "Loading script…"
+    "th": "กำลังโหลดสคริปต์…"
   },
   "AUTOMATIONS$DETAIL$SCRIPT_UNAVAILABLE": {
     "en": "The script bundle can't be shown here. Use Tarball in the menu to download it.",
@@ -13278,7 +13278,7 @@
     "uk": "Пакет скрипту неможливо показати тут. Скористайтеся Tarball у меню, щоб завантажити його.",
     "ca": "El paquet de l'script no es pot mostrar aquí. Utilitza Tarball al menú per descarregar-lo.",
     "id": "Bundel skrip tidak dapat ditampilkan di sini. Gunakan Tarball di menu untuk mengunduhnya.",
-    "th": "The script bundle can't be shown here. Use Tarball in the menu to download it."
+    "th": "ไม่สามารถแสดงชุดสคริปต์ที่นี่ได้ ใช้ Tarball ในเมนูเพื่อดาวน์โหลด"
   },
   "AUTOMATIONS$DETAIL$SCRIPT_BINARY_FILE": {
     "en": "Binary file",
@@ -13297,7 +13297,7 @@
     "uk": "Двійковий файл",
     "ca": "Fitxer binari",
     "id": "File biner",
-    "th": "Binary file"
+    "th": "ไฟล์ไบนารี"
   },
   "AUTOMATIONS$DETAIL$REPOSITORIES": {
     "en": "Repositories",
@@ -13316,7 +13316,7 @@
     "uk": "Репозиторії",
     "ca": "Repositoris",
     "id": "Repositori",
-    "th": "Repositories"
+    "th": "ที่เก็บโค้ด"
   },
   "AUTOMATIONS$DETAIL$RUNS_AS": {
     "en": "Automation Runs As",
@@ -13335,7 +13335,7 @@
     "uk": "Автоматизація виконується від імені",
     "ca": "L'automatització s'executa com a",
     "id": "Otomatisasi Berjalan Sebagai",
-    "th": "Automation Runs As"
+    "th": "ระบบอัตโนมัติทำงานในนาม"
   },
   "AUTOMATIONS$KEEP_SANDBOX_ALIVE": {
     "en": "Keep sandbox alive",
@@ -13354,7 +13354,7 @@
     "uk": "Залишати пісочницю активною",
     "ca": "Mantén el sandbox actiu",
     "id": "Biarkan sandbox tetap aktif",
-    "th": "Keep sandbox alive"
+    "th": "เก็บแซนด์บ็อกซ์ไว้"
   },
   "AUTOMATIONS$STOP_KEEPING_SANDBOX_ALIVE": {
     "en": "Don't keep sandbox alive",
@@ -13373,7 +13373,7 @@
     "uk": "Не залишати пісочницю активною",
     "ca": "No mantinguis el sandbox actiu",
     "id": "Jangan biarkan sandbox tetap aktif",
-    "th": "Don't keep sandbox alive"
+    "th": "ไม่เก็บแซนด์บ็อกซ์ไว้"
   },
   "AUTOMATIONS$KEEP_SANDBOX_ALIVE_ON_SUCCESS": {
     "en": "The sandbox will stay up after each run until runtime cleanup removes it. This costs more.",
@@ -13392,7 +13392,7 @@
     "uk": "Пісочниця залишатиметься активною після кожного запуску, доки її не видалить очищення середовища виконання. Це коштує більше.",
     "ca": "El sandbox es mantindrà actiu després de cada execució fins que la neteja de l'entorn d'execució l'elimini. Això costa més.",
     "id": "Sandbox akan tetap aktif setelah setiap eksekusi hingga pembersihan runtime menghapusnya. Ini lebih mahal.",
-    "th": "The sandbox will stay up after each run until runtime cleanup removes it. This costs more."
+    "th": "แซนด์บ็อกซ์จะยังอยู่หลังการทำงานแต่ละครั้ง จนกว่าการล้างข้อมูลรันไทม์จะลบออก"
   },
   "AUTOMATIONS$KEEP_SANDBOX_ALIVE_OFF_SUCCESS": {
     "en": "The sandbox will be deleted when each run finishes.",
@@ -13411,7 +13411,7 @@
     "uk": "Пісочницю буде видалено після завершення кожного запуску.",
     "ca": "El sandbox s'eliminarà quan acabi cada execució.",
     "id": "Sandbox akan dihapus saat setiap eksekusi selesai.",
-    "th": "The sandbox will be deleted when each run finishes."
+    "th": "แซนด์บ็อกซ์จะถูกลบเมื่อการทำงานแต่ละครั้งเสร็จสิ้น"
   },
   "AUTOMATIONS$DETAIL$SUCCESSFUL": {
     "en": "Successful",
@@ -13430,7 +13430,7 @@
     "uk": "Успішно",
     "ca": "Correcte",
     "id": "Berhasil",
-    "th": "Successful"
+    "th": "สำเร็จ"
   },
   "AUTOMATIONS$DETAIL$TRIGGER": {
     "en": "Trigger",
