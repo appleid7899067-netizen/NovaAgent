@@ -269,3 +269,95 @@ html[data-nova-wallpaper] [data-agent-server-ui] aside {
     transparent
   );
 }
+
+/* ── novaagent: calm, modern interaction states ───────────────────────── */
+[data-agent-server-ui] aside a[href] {
+  border-radius: 10px;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+[data-agent-server-ui] aside a[href]:hover {
+  background-color: color-mix(in srgb, var(--oh-color-content) 6%, transparent);
+}
+
+[data-agent-server-ui] aside a[href][aria-current="page"],
+[data-agent-server-ui] aside a[href][data-active="true"] {
+  background-color: color-mix(
+    in srgb,
+    var(--oh-color-content) 10%,
+    transparent
+  );
+}
+
+[data-agent-server-ui] [data-testid^="recommended-automation-rail-card-"] {
+  border: 1px solid var(--nova-hairline);
+  border-radius: 16px;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease;
+}
+
+[data-agent-server-ui]
+  [data-testid^="recommended-automation-rail-card-"]:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--oh-color-content) 22%, transparent);
+}
+
+[data-agent-server-ui]
+  :is(
+    button,
+    a,
+    [role="button"],
+    input,
+    textarea,
+    [role="combobox"]
+  ):focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--nova-accent) 65%, transparent);
+  outline-offset: 2px;
+}
+
+/* The composer is the one control everyone uses; give it a clear edge and a
+   calm focus glow instead of blending into the canvas. */
+[data-agent-server-ui] .rounded-composer {
+  border: 1px solid var(--nova-hairline);
+  box-shadow:
+    inset 0 1px 0 0 color-mix(in srgb, #ffffff 6%, transparent),
+    0 18px 40px -28px rgba(0, 0, 0, 0.9);
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+[data-agent-server-ui] .rounded-composer:focus-within {
+  border-color: color-mix(in srgb, var(--nova-accent) 45%, transparent);
+  box-shadow:
+    0 0 0 3px color-mix(in srgb, var(--nova-accent) 16%, transparent),
+    0 18px 40px -28px rgba(0, 0, 0, 0.9);
+}
+
+/* Section headings stay small and evenly spaced so long settings pages scan
+   as a list of groups instead of a wall of large titles. */
+[data-agent-server-ui] h3.text-lg {
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+[data-agent-server-ui] h3.text-lg:first-child {
+  margin-top: 0;
+}
+
+/* A rail that keeps scrolling off-screen reads as broken without a hint; the
+   mask fades the cut edge so it is obvious there is more to the right. */
+[data-agent-server-ui] [data-testid="recommended-automations-rail-scroll"] {
+  mask-image: linear-gradient(
+    to right,
+    #000 0,
+    #000 calc(100% - 64px),
+    transparent 100%
+  );
+}

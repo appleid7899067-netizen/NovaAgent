@@ -1,7 +1,7 @@
 {
     "name": "novaagent",
     "short_name": "novaagent",
-    "description": "novaagent AI-powered development workspace.",
+    "description": "novaagent — พื้นที่ทำงาน AI ที่เรียบง่าย เริ่มสร้างได้ทันที",
     "start_url": "./",
     "scope": "./",
     "categories": [
@@ -19,7 +19,7 @@
             "type": "image/png"
         }
     ],
-    "theme_color": "#181818",
-    "background_color": "#181818",
+    "theme_color": "#08090d",
+    "background_color": "#08090d",
     "display": "standalone"
 }

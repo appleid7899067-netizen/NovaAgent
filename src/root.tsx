@@ -333,7 +333,11 @@ export const links: LinksFunction = () => [
 
 export const meta: MetaFunction = () => [
   { title: "novaagent" },
-  { name: "description", content: "Let's Start Building!" },
+  { name: "theme-color", content: "#08090d" },
+  {
+    name: "description",
+    content: "novaagent — พื้นที่ทำงาน AI ที่เรียบง่าย เริ่มสร้างได้ทันที",
+  },
 ];
 
 export default function App() {

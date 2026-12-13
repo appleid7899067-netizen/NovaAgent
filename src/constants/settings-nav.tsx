@@ -19,16 +19,18 @@ export interface SettingsNavItem {
 
 export const OSS_NAV_ITEMS: SettingsNavItem[] = [
   {
+    // Everyday preferences (language, theme, font, wallpaper) come first; the
+    // rest are advanced knobs most users never need to touch.
+    icon: <AppWindow className="size-4" strokeWidth={2} aria-hidden />,
+    to: "/settings/app",
+    text: "SETTINGS$NAV_APPLICATION",
+    subtitle: "SETTINGS$PAGE_APPLICATION_SUBLINE",
+  },
+  {
     icon: <RouteIcon className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/meta-llm",
     text: "SETTINGS$NAV_META_LLM",
     subtitle: "SETTINGS$PAGE_META_LLM_SUBLINE",
-  },
-  {
-    icon: <MemoryIcon width={16} height={16} />,
-    to: "/settings/condenser",
-    text: "SETTINGS$NAV_CONDENSER",
-    subtitle: "SETTINGS$PAGE_CONDENSER_SUBLINE",
   },
   {
     // The agent's ``agent_context`` section, whatever the schema exposes in it
@@ -41,10 +43,10 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     subtitle: "SETTINGS$PAGE_AGENT_CONTEXT_SUBLINE",
   },
   {
-    icon: <Shield className="size-4" strokeWidth={2} aria-hidden />,
-    to: "/settings/verification",
-    text: "SETTINGS$NAV_VERIFICATION",
-    subtitle: "SETTINGS$PAGE_VERIFICATION_SUBLINE",
+    icon: <MemoryIcon width={16} height={16} />,
+    to: "/settings/condenser",
+    text: "SETTINGS$NAV_CONDENSER",
+    subtitle: "SETTINGS$PAGE_CONDENSER_SUBLINE",
   },
   {
     icon: <Gauge className="size-4" strokeWidth={2} aria-hidden />,
@@ -59,10 +61,10 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     subtitle: "SETTINGS$PAGE_RUNTIME_SUBLINE",
   },
   {
-    icon: <AppWindow className="size-4" strokeWidth={2} aria-hidden />,
-    to: "/settings/app",
-    text: "SETTINGS$NAV_APPLICATION",
-    subtitle: "SETTINGS$PAGE_APPLICATION_SUBLINE",
+    icon: <Shield className="size-4" strokeWidth={2} aria-hidden />,
+    to: "/settings/verification",
+    text: "SETTINGS$NAV_VERIFICATION",
+    subtitle: "SETTINGS$PAGE_VERIFICATION_SUBLINE",
   },
   {
     // Experimental features the user turns on or off, listed by the agent server.

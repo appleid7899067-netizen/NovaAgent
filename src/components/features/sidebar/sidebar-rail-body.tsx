@@ -181,9 +181,10 @@ export function SidebarRailBody({
         >
           <div
             className={cn(
+              "flex items-center",
               collapsed &&
                 showCollapseToggle &&
-                "flex h-full w-full items-center justify-start pl-2.5 transition-opacity duration-150",
+                "h-full w-full justify-start pl-2.5 transition-opacity duration-150",
               collapsed && showCollapsedExpandButton && "opacity-0",
             )}
           >
@@ -193,6 +194,11 @@ export function SidebarRailBody({
               logoClassName="max-w-none"
               className={cn(SIDEBAR_ICON_SLOT_CLASS, "overflow-visible")}
             />
+            {!collapsed ? (
+              <span className="ml-2.5 select-none truncate text-[15px] font-semibold tracking-tight text-contrast">
+                novaagent
+              </span>
+            ) : null}
           </div>
           {collapsed && showCollapseToggle ? (
             <button
