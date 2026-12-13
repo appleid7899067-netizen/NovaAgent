@@ -5,6 +5,7 @@
 - This repository is the OpenHands Agent Canvas React/TypeScript frontend.
 
 ## i18n workflow
+
 - After editing `src/i18n/translation.json`, run `npm run make-i18n` to
   regenerate `src/i18n/declaration.ts` (gitignored, auto-generated) and
   `scripts/check-translation-completeness.cjs` to confirm full locale coverage.
@@ -13,6 +14,7 @@
   `translations` map in the `useTranslation` vi.mock).
 
 ## Commit messages
+
 - The persistent shell can garble long multi-line `commit -m` bodies (echo
   loop corrupts the stored message). Use `git commit -F <file>` with a
   written temp file instead of `-m` for any non-trivial message.
@@ -27,12 +29,12 @@
 
 Before adding code, confirm that the change belongs in this repository.
 
-| Repository | Owns | Add code there when… |
-|---|---|---|
-| [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands) | Agent Canvas UI, frontend state, backend selection, frontend service integration, and local-stack orchestration. | Changing UI, frontend state, or how Canvas consumes an existing API. |
+| Repository                                                                        | Owns                                                                                                                    | Add code there when…                                                                    |
+| --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands)                   | Agent Canvas UI, frontend state, backend selection, frontend service integration, and local-stack orchestration.        | Changing UI, frontend state, or how Canvas consumes an existing API.                    |
 | [`OpenHands/software-agent-sdk`](https://github.com/OpenHands/software-agent-sdk) | Python SDK, Agent Server, agents/tools, conversations, events, canonical REST/WebSocket API, and `clients/typescript/`. | Adding or changing backend behavior, endpoints, wire contracts, or typed client access. |
-| [`OpenHands/extensions`](https://github.com/OpenHands/extensions) | Reusable public skills, automations, plugins, and integrations. | Adding or editing reusable extension content rather than Canvas behavior. |
-| [`OpenHands/automation`](https://github.com/OpenHands/automation) | Automation definitions, scheduling, webhooks, run history, and dispatch. | Changing when automations run or their scheduling/webhook lifecycle. |
+| [`OpenHands/extensions`](https://github.com/OpenHands/extensions)                 | Reusable public skills, automations, plugins, and integrations.                                                         | Adding or editing reusable extension content rather than Canvas behavior.               |
+| [`OpenHands/automation`](https://github.com/OpenHands/automation)                 | Automation definitions, scheduling, webhooks, run history, and dispatch.                                                | Changing when automations run or their scheduling/webhook lifecycle.                    |
 
 The normal dependency direction is Agent Server contract → TypeScript client → Agent Canvas. Do not reimplement Agent Server endpoints or contracts in Canvas.
 
@@ -52,17 +54,17 @@ The `HUMAN:` section in PR descriptions is reserved for human contributors only.
 
 Detailed contributor knowledge is split into skills so it loads only for relevant work. Invoke every applicable skill before changing that area; cross-cutting changes may require several skills.
 
-| Skill | Use for |
-|---|---|
-| [`telemetry-analytics`](.agents/skills/telemetry-analytics/SKILL.md) | PostHog, telemetry consent/identity, typed tracking events, Cloud funnel observability, and onboarding instrumentation. |
-| [`e2e-testing`](.agents/skills/e2e-testing/SKILL.md) | Live or mock-LLM Playwright suites, Docker E2E, E2E CI/reporting, artifacts, and failure diagnosis. |
+| Skill                                                                      | Use for                                                                                                                                     |
+| -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`telemetry-analytics`](.agents/skills/telemetry-analytics/SKILL.md)       | PostHog, telemetry consent/identity, typed tracking events, Cloud funnel observability, and onboarding instrumentation.                     |
+| [`e2e-testing`](.agents/skills/e2e-testing/SKILL.md)                       | Live or mock-LLM Playwright suites, Docker E2E, E2E CI/reporting, artifacts, and failure diagnosis.                                         |
 | [`frontend-api-contracts`](.agents/skills/frontend-api-contracts/SKILL.md) | `src/api`, typed Agent Server calls, Cloud/runtime transport, compatibility, backends, settings, secrets, auth, and conversation contracts. |
-| [`local-stack-runtime`](.agents/skills/local-stack-runtime/SKILL.md) | Dev launchers, runtime-services metadata, ingress, automation startup, process shutdown, centralized versions, and Docker. |
-| [`desktop-electron`](.agents/skills/desktop-electron/SKILL.md) | Electron startup, branding, packaging, bundled Node/uv, universal macOS builds, and desktop CI. |
-| [`frontend-development`](.agents/skills/frontend-development/SKILL.md) | React/UI work, i18n, named identifiers, MSW mock mode, lazy loading, bundle performance, and feature-specific UI invariants. |
-| [`pr-design-doc`](.agents/skills/pr-design-doc/SKILL.md) | Writing the PR design document stored in the PR body. |
-| [`release`](.agents/skills/release.md) | Cutting and verifying an `@openhands/agent-canvas` release. |
-| [`verify-openhands`](.agents/skills/verify-openhands/SKILL.md) | Driving the real app like a user with `control-openhands` and checking behavior against the existing feature map. |
+| [`local-stack-runtime`](.agents/skills/local-stack-runtime/SKILL.md)       | Dev launchers, runtime-services metadata, ingress, automation startup, process shutdown, centralized versions, and Docker.                  |
+| [`desktop-electron`](.agents/skills/desktop-electron/SKILL.md)             | Electron startup, branding, packaging, bundled Node/uv, universal macOS builds, and desktop CI.                                             |
+| [`frontend-development`](.agents/skills/frontend-development/SKILL.md)     | React/UI work, i18n, named identifiers, MSW mock mode, lazy loading, bundle performance, and feature-specific UI invariants.                |
+| [`pr-design-doc`](.agents/skills/pr-design-doc/SKILL.md)                   | Writing the PR design document stored in the PR body.                                                                                       |
+| [`release`](.agents/skills/release.md)                                     | Cutting and verifying an `@openhands/agent-canvas` release.                                                                                 |
+| [`verify-openhands`](.agents/skills/verify-openhands/SKILL.md)             | Driving the real app like a user with `control-openhands` and checking behavior against the existing feature map.                           |
 
 The detailed rules live in each skill's `references/guide.md`; do not copy them back into this file. Update the owning contributor skill when its invariant changes, except for the independent verification skills described below.
 
@@ -142,6 +144,7 @@ This checkout is the `novaagent` rebrand of Agent Canvas, published at
 upstream ships them; branding, copy, and appearance are ours.
 
 ### Running locally
+
 - `VITE_FRONTEND_PORT=12000 VITE_MOCK_API=true npm run dev:mock`. The dev
   server reads `VITE_FRONTEND_PORT`; a plain `PORT` is ignored and Vite falls
   back to 3001.
@@ -150,6 +153,7 @@ upstream ships them; branding, copy, and appearance are ours.
   `openhands-active-backend`, and `agent-canvas-consent` to skip onboarding.
 
 ### Appearance system
+
 - `src/utils/appearance.ts` owns `FontKey` and `WallpaperKey`. A wallpaper
   splits `background` (image layers only) from `color`, so a bare hex never
   ends up inside `background-image` and invalidates the declaration.
@@ -160,6 +164,7 @@ upstream ships them; branding, copy, and appearance are ours.
   light-surface button text unreadable.
 
 ### Thai locale
+
 - Edit `src/i18n/translation.json` (`th` key), then run `npm run make-i18n`.
   Editing the JSON alone changes nothing in the UI.
 - Roughly 2,300 keys still fall back to English; AUTOMATIONS, SETTINGS, and
