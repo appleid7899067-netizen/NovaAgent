@@ -134,3 +134,36 @@ When reproducing release E2E locally, unset `OH_AGENT_SERVER_LOCAL_PATH` and
 versions rather than developer checkouts. Confirm the package versions in the
 runtime log. On a running Canvas host, use isolated backend/automation/ingress
 ports and a dedicated state directory; never stop the host stack to free ports.
+
+## novaagent fork specifics
+
+This checkout is the `novaagent` rebrand of Agent Canvas, published at
+`appleid7899067-netizen/NovaAgent`. The login/auth and backend layers stay as
+upstream ships them; branding, copy, and appearance are ours.
+
+### Running locally
+- `VITE_FRONTEND_PORT=12000 VITE_MOCK_API=true npm run dev:mock`. The dev
+  server reads `VITE_FRONTEND_PORT`; a plain `PORT` is ignored and Vite falls
+  back to 3001.
+- For visual checks, drive Playwright (`chromium-headless-shell`) and seed
+  `localStorage` with `openhands-onboarded`, `openhands-backends`,
+  `openhands-active-backend`, and `agent-canvas-consent` to skip onboarding.
+
+### Appearance system
+- `src/utils/appearance.ts` owns `FontKey` and `WallpaperKey`. A wallpaper
+  splits `background` (image layers only) from `color`, so a bare hex never
+  ends up inside `background-image` and invalidates the declaration.
+- `src/index.css` carries the novaagent polish layer: app-wide font override,
+  wallpaper backdrop, glass sidebar, composer focus glow, radii, scrollbars.
+  New UI uses `--nova-accent` (#8b7cf6). Do not override `--oh-accent`
+  globally: it is the theme's gold brand colour and swapping it makes
+  light-surface button text unreadable.
+
+### Thai locale
+- Edit `src/i18n/translation.json` (`th` key), then run `npm run make-i18n`.
+  Editing the JSON alone changes nothing in the UI.
+- Roughly 2,300 keys still fall back to English; AUTOMATIONS, SETTINGS, and
+  SCHEMA are the largest gaps.
+- Product-name copy says novaagent. Keep external names as-is: OpenHands
+  Cloud, OpenHands Router/Pro/Flash, OpenHands Enterprise, and
+  `OpenHands/extensions/...` registry paths.

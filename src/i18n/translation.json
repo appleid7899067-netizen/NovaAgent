@@ -2109,7 +2109,7 @@
     "th": "Select an LLM profile for this agent."
   },
   "SETTINGS$AGENT_PROFILE_NO_LLM": {
-    "en": "Create an LLM profile first to define an OpenHands agent.",
+    "en": "Create an LLM profile first to define a novaagent agent.",
     "ja": "OpenHandsエージェントを定義するには、まずLLMプロファイルを作成してください。",
     "zh-CN": "请先创建一个LLM配置文件以定义OpenHands代理。",
     "zh-TW": "請先建立一個LLM設定檔以定義OpenHands代理。",
@@ -2125,7 +2125,7 @@
     "uk": "Спочатку створіть профіль LLM, щоб визначити агента OpenHands.",
     "ca": "Crea primer un perfil LLM per definir un agent OpenHands.",
     "id": "Buat profil LLM terlebih dahulu untuk mendefinisikan agen OpenHands.",
-    "th": "Create an LLM profile first to define an OpenHands agent."
+    "th": "สร้างโปรไฟล์ LLM ก่อนเพื่อกำหนดเอเจนต์ novaagent"
   },
   "CHAT$AGENT_PROFILE_PLACEHOLDER": {
     "en": "Agent profile",
@@ -10583,7 +10583,7 @@
     "th": "Export"
   },
   "AUTOMATIONS$IMPORT_EXPLAIN": {
-    "en": "Import a JSON file exported from OpenHands. We'll add it as a disabled automation so you can review the trigger, prompt, and plugins before turning it on.",
+    "en": "Import a JSON file exported from novaagent. We'll add it as a disabled automation so you can review it before turning it on.",
     "ja": "OpenHands からエクスポートした JSON ファイルをインポートします。トリガー、プロンプト、プラグインを確認して有効化するまで、無効な状態で追加されます。",
     "zh-CN": "导入从 OpenHands 导出的 JSON 文件。我们会以禁用状态添加该自动化，便于你在启用前检查触发器、提示词和插件。",
     "zh-TW": "匯入從 OpenHands 匯出的 JSON 檔案。我們會以停用狀態新增該自動化，方便你在啟用前檢查觸發條件、提示詞與外掛。",
@@ -10599,7 +10599,7 @@
     "uk": "Імпортуйте JSON-файл, експортований з OpenHands. Ми додамо його як вимкнену автоматизацію, щоб ви могли перевірити тригер, підказку та плагіни перед увімкненням.",
     "ca": "Importeu un fitxer JSON exportat d'OpenHands. L'afegirem com a automatització desactivada perquè en reviseu el disparador, el prompt i els connectors abans d'activar-la.",
     "id": "Impor file JSON yang diekspor dari OpenHands. Kami akan menambahkannya sebagai otomatisasi yang dinonaktifkan agar Anda dapat meninjau pemicu, prompt, dan plugin sebelum menyalakannya.",
-    "th": "Import a JSON file exported from OpenHands. We'll add it as a disabled automation so you can review the trigger, prompt, and plugins before turning it on."
+    "th": "นำเข้าไฟล์ JSON ที่ส่งออกจาก novaagent ระบบจะเพิ่มเป็นระบบอัตโนมัติที่ยังปิดอยู่ เพื่อให้คุณตรวจสอบก่อนเปิดใช้งาน"
   },
   "AUTOMATIONS$IMPORT_DROPZONE": {
     "en": "Drop a .json file here",
@@ -10830,7 +10830,7 @@
     "th": "How to create an automation"
   },
   "AUTOMATIONS$EMPTY_OPTION_CONVERSATION_DESC": {
-    "en": "Start a new conversation and tell OpenHands to <example><cmd>Create an automation</cmd><punct>.</punct></example>",
+    "en": "Start a new conversation and tell novaagent to <example><cmd>Create an automation</cmd><purpose>that reviews pull requests every morning</purpose></example>.",
     "ja": "新しい会話を開始し、OpenHands に <example><cmd>オートメーションを作成してください</cmd></example> と伝えてください。",
     "zh-CN": "开始新对话，告诉 OpenHands <example><cmd>创建一个自动化</cmd><punct>。</punct></example>",
     "zh-TW": "開始新對話，告訴 OpenHands <example><cmd>建立一個自動化</cmd><punct>。</punct></example>",
@@ -10846,7 +10846,7 @@
     "uk": "Розпочніть нову розмову та попросіть OpenHands <example><cmd>Створіть автоматизацію</cmd><punct>.</punct></example>",
     "ca": "Inicieu una nova conversa i digueu a OpenHands <example><cmd>Crea una automatització</cmd><punct>.</punct></example>",
     "id": "Mulai percakapan baru dan minta OpenHands untuk <example><cmd>Membuat otomatisasi</cmd><punct>.</punct></example>",
-    "th": "Start a new conversation and tell OpenHands to <example><cmd>Create an automation</cmd><punct>.</punct></example>"
+    "th": "เริ่มบทสนทนาใหม่แล้วสั่ง novaagent ว่า <example><cmd>สร้างระบบอัตโนมัติ</cmd><purpose>ที่ตรวจพูลรีเควสทุกเช้า</purpose></example>"
   },
   "AUTOMATIONS$CREATE_INSTRUCTIONS_GUIDANCE": {
     "en": "Include what the automation should do, when it should run, and where to send the results. Be as specific as you would when giving instructions to a capable assistant—the agent handles the schedule and setup.",
@@ -12521,7 +12521,7 @@
     "th": "View logs"
   },
   "AUTOMATIONS$DETAIL$DEBUG_WITH_OPENHANDS": {
-    "en": "Debug with OpenHands",
+    "en": "Debug with novaagent",
     "ja": "OpenHandsでデバッグ",
     "zh-CN": "使用 OpenHands 调试",
     "zh-TW": "使用 OpenHands 偵錯",
@@ -12537,7 +12537,7 @@
     "uk": "Налагодити за допомогою OpenHands",
     "ca": "Depura amb OpenHands",
     "id": "Debug dengan OpenHands",
-    "th": "Debug with OpenHands"
+    "th": "ดีบักด้วย novaagent"
   },
   "AUTOMATIONS$DETAIL$LOGS_TITLE": {
     "en": "Logs",
@@ -15713,7 +15713,7 @@
     "th": "No URL loaded"
   },
   "BROWSER$NO_PAGE_LOADED": {
-    "en": "No page loaded yet. Ask OpenHands to open a URL. Example: \"Open https://example.com\"",
+    "en": "No page loaded yet. Ask novaagent to open a URL. Example: \"Open https://example.com\"",
     "ja": "まだページは読み込まれていません。OpenHandsにURLを開くよう指示してください。例: \"Open https://example.com\"",
     "zh-CN": "尚未加载页面。请使用OpenHands打开网址。示例：\"Open https://example.com\"",
     "zh-TW": "尚未載入頁面。請指示 OpenHands 開啟網址。範例：\"Open https://example.com\"",
@@ -15729,7 +15729,7 @@
     "uk": "Сторінка ще не завантажена. Попросіть OpenHands відкрити URL-адресу. Приклад: \"Open https://example.com\"",
     "ca": "Encara no s'ha carregat cap pàgina. Demaneu a OpenHands que obri una URL. Exemple: \"Obre https://example.com\"",
     "id": "Belum ada halaman yang dimuat. Minta OpenHands membuka URL. Contoh: \"Buka https://example.com\"",
-    "th": "No page loaded yet. Ask OpenHands to open a URL. Example: \"Open https://example.com\""
+    "th": "ยังไม่มีหน้าเว็บที่โหลด สั่ง novaagent ให้เปิด URL ตัวอย่าง: \"เปิด https://example.com\""
   },
   "USER$AVATAR_PLACEHOLDER": {
     "en": "user avatar placeholder",
@@ -18012,7 +18012,7 @@
     "th": "Agent Class:"
   },
   "SYSTEM_MESSAGE_MODAL$OPENHANDS_VERSION": {
-    "en": "OpenHands Version:",
+    "en": "novaagent Version:",
     "zh-CN": "OpenHands 版本：",
     "zh-TW": "OpenHands 版本：",
     "ko-KR": "OpenHands 버전:",
@@ -18028,7 +18028,7 @@
     "uk": "OpenHands версія:",
     "ca": "Versió d'OpenHands:",
     "id": "Versi OpenHands:",
-    "th": "OpenHands Version:"
+    "th": "เวอร์ชัน novaagent:"
   },
   "SYSTEM_MESSAGE_MODAL$SYSTEM_MESSAGE_TAB": {
     "en": "System Message",
@@ -25764,7 +25764,7 @@
     "th": "Try again"
   },
   "TELEMETRY$CONSENT_TITLE": {
-    "en": "Help improve OpenHands",
+    "en": "Help improve novaagent",
     "ja": "OpenHandsの改善にご協力ください",
     "zh-CN": "帮助改进 OpenHands",
     "zh-TW": "幫助改進 OpenHands",
@@ -27474,7 +27474,7 @@
     "th": "Pick the agent that will drive your conversations. You can change this later."
   },
   "ONBOARDING$AGENT_OPENHANDS_DESCRIPTION": {
-    "en": "The default OpenHands agent. Best for general-purpose coding and exploration.",
+    "en": "The default novaagent agent. Best for general-purpose coding and exploration.",
     "ja": "デフォルトの OpenHands エージェント。汎用的なコーディングや探索に最適です。",
     "zh-CN": "默认的 OpenHands 智能体。最适合通用的编码和探索。",
     "zh-TW": "預設的 OpenHands 代理。最適合通用程式設計與探索。",
@@ -27490,7 +27490,7 @@
     "tr": "Varsayılan OpenHands aracı. Genel amaçlı kodlama ve keşif için idealdir.",
     "uk": "Стандартний агент OpenHands. Найкраще підходить для універсального програмування та дослідження.",
     "id": "Agen OpenHands default. Terbaik untuk coding dan penjelajahan serbaguna.",
-    "th": "The default OpenHands agent. Best for general-purpose coding and exploration."
+    "th": "เอเจนต์เริ่มต้นของ novaagent เหมาะกับงานเขียนโค้ดและสำรวจทั่วไป"
   },
   "ONBOARDING$AGENT_CLAUDE_CODE_DESCRIPTION": {
     "en": "Anthropic's Claude Code agent.",
@@ -27626,7 +27626,7 @@
     "th": "Login to cloud"
   },
   "ONBOARDING$BACKEND_SUBTITLE": {
-    "en": "OpenHands talks to an agent server. Make sure the default backend is reachable.",
+    "en": "novaagent talks to an agent server. Make sure the default backend is reachable.",
     "ja": "OpenHands はエージェントサーバーと通信します。デフォルトのバックエンドに接続できることを確認してください。",
     "zh-CN": "OpenHands 通过智能体服务器进行通信。请确认默认后端可访问。",
     "zh-TW": "OpenHands 透過代理伺服器溝通。請確認預設後端可連線。",
@@ -27642,7 +27642,7 @@
     "tr": "OpenHands bir aracı sunucusuyla iletişim kurar. Varsayılan sunucuya erişilebildiğinden emin olun.",
     "uk": "OpenHands взаємодіє з агент-сервером. Переконайтеся, що типовий бекенд доступний.",
     "id": "OpenHands berkomunikasi dengan server agen. Pastikan backend default dapat dijangkau.",
-    "th": "OpenHands talks to an agent server. Make sure the default backend is reachable."
+    "th": "novaagent เชื่อมต่อกับเอเจนต์เซิร์ฟเวอร์ ตรวจสอบว่าแบ็กเอนด์เริ่มต้นใช้งานได้"
   },
   "ONBOARDING$BACKEND_CONNECTED_TITLE": {
     "en": "You're connected! 🎉",
@@ -27892,7 +27892,7 @@
     "th": "Say hello 👋"
   },
   "ONBOARDING$HELLO_SUBTITLE": {
-    "en": "Send your first message to OpenHands. We'll start a fresh conversation with no workspace.",
+    "en": "Send your first message to novaagent. We'll start a fresh conversation with no workspace.",
     "ja": "OpenHands に最初のメッセージを送信しましょう。ワークスペースなしの新しい会話を開始します。",
     "zh-CN": "向 OpenHands 发送你的第一条消息。我们将启动一个无工作区的新对话。",
     "zh-TW": "向 OpenHands 傳送第一則訊息。我們會開始一個沒有工作區的新對話。",
@@ -27908,10 +27908,10 @@
     "tr": "OpenHands'e ilk mesajınızı gönderin. Çalışma alanı olmadan yeni bir sohbet başlatacağız.",
     "uk": "Надішліть перше повідомлення до OpenHands. Почнемо нову розмову без робочого простору.",
     "id": "Kirim pesan pertama Anda ke OpenHands. Kami akan memulai percakapan baru tanpa ruang kerja.",
-    "th": "Send your first message to OpenHands. We'll start a fresh conversation with no workspace."
+    "th": "ส่งข้อความแรกถึง novaagent ระบบจะเริ่มบทสนทนาใหม่โดยไม่ผูกกับเวิร์กสเปซ"
   },
   "ONBOARDING$HELLO_DEFAULT_MESSAGE": {
-    "en": "Create a basic webpage explaining what OpenHands can do.",
+    "en": "Create a basic webpage explaining what novaagent can do.",
     "ja": "OpenHands でできることを説明する簡単な Web ページを作成して。",
     "zh-CN": "创建一个简单的网页，说明 OpenHands 能做什么。",
     "zh-TW": "建立一個簡單的網頁，說明 OpenHands 能做什麼。",
@@ -27927,7 +27927,7 @@
     "tr": "OpenHands'in neler yapabileceğini anlatan basit bir web sayfası oluştur.",
     "uk": "Створи просту вебсторінку, що пояснює, на що здатний OpenHands.",
     "id": "Buat halaman web dasar yang menjelaskan apa yang bisa dilakukan OpenHands.",
-    "th": "Create a basic webpage explaining what OpenHands can do."
+    "th": "สร้างหน้าเว็บง่าย ๆ อธิบายว่า novaagent ทำอะไรได้บ้าง"
   },
   "ONBOARDING$HELLO_LAUNCHING": {
     "en": "Starting conversation…",
@@ -32379,7 +32379,7 @@
     "ar": "Start a fresh OpenHands conversation.",
     "ca": "Start a fresh OpenHands conversation.",
     "de": "Start a fresh OpenHands conversation.",
-    "en": "Start a fresh OpenHands conversation.",
+    "en": "Start a fresh novaagent conversation.",
     "es": "Start a fresh OpenHands conversation.",
     "fr": "Start a fresh OpenHands conversation.",
     "it": "Start a fresh OpenHands conversation.",
@@ -32392,7 +32392,7 @@
     "zh-CN": "Start a fresh OpenHands conversation.",
     "zh-TW": "Start a fresh OpenHands conversation.",
     "id": "Mulai percakapan OpenHands yang baru.",
-    "th": "Start a fresh OpenHands conversation."
+    "th": "เริ่มบทสนทนาใหม่ใน novaagent"
   },
   "COMMAND_MENU$NEW_CHAT_KEYWORDS": {
     "ar": "home conversation task prompt launch",
