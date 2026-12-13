@@ -46,11 +46,11 @@ describe("appearance", () => {
     expect(root().style.getPropertyValue("--nova-font-ui")).toBe(option.stack);
   });
 
-  it("defaults the wallpaper to none and ignores unknown presets", () => {
-    expect(readPersistedWallpaper()).toBe("none");
+  it("defaults the wallpaper to the Nova preset and ignores unknown presets", () => {
+    expect(readPersistedWallpaper()).toBe("nova");
 
     window.localStorage.setItem(WALLPAPER_STORAGE_KEY, "tropical");
-    expect(readPersistedWallpaper()).toBe("none");
+    expect(readPersistedWallpaper()).toBe("nova");
   });
 
   it("applies a preset wallpaper and clears it when set back to none", () => {

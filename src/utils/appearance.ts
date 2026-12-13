@@ -7,7 +7,7 @@ export type FontKey =
   | "jetbrains-mono";
 
 export type WallpaperKey =
-  "none" | "aurora" | "nebula" | "grid" | "glow" | "custom";
+  "none" | "nova" | "aurora" | "nebula" | "grid" | "glow" | "custom";
 
 export interface FontOption {
   key: FontKey;
@@ -67,6 +67,13 @@ export const AVAILABLE_FONTS: readonly FontOption[] = [
 
 export const AVAILABLE_WALLPAPERS: readonly WallpaperOption[] = [
   { key: "none", label: "None", background: "none" },
+  {
+    key: "nova",
+    label: "Nova (default)",
+    background:
+      "radial-gradient(900px 560px at 12% -10%, rgba(139, 92, 246, 0.22), transparent 62%), radial-gradient(820px 520px at 88% 4%, rgba(34, 211, 238, 0.16), transparent 64%)",
+    color: "#08090d",
+  },
   {
     key: "aurora",
     label: "Aurora",
@@ -138,7 +145,7 @@ export function readPersistedWallpaper(): WallpaperKey {
   const stored = readStorage(WALLPAPER_STORAGE_KEY);
   return AVAILABLE_WALLPAPERS.some((wallpaper) => wallpaper.key === stored)
     ? (stored as WallpaperKey)
-    : "none";
+    : "nova";
 }
 
 export function readPersistedWallpaperUrl(): string {

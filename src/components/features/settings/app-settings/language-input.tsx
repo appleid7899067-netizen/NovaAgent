@@ -14,7 +14,14 @@ export function LanguageInput({
   onChange,
   name,
 }: LanguageInputProps) {
-  const { t } = useTranslation("openhands");
+  const { t, i18n } = useTranslation("openhands");
+
+  // Settings can be null before the user picks a language; fall back to the
+  // language the UI is actually rendered in so the field is never blank.
+  const selectedKey = AvailableLanguages.some((l) => l.value === defaultKey)
+    ? defaultKey
+    : (AvailableLanguages.find((l) => l.value === i18n.language)?.value ??
+      "en");
 
   return (
     <SettingsDropdownInput
@@ -26,7 +33,7 @@ export function LanguageInput({
         key: l.value,
         label: l.label,
       }))}
-      defaultSelectedKey={defaultKey}
+      defaultSelectedKey={selectedKey}
       isClearable={false}
       wrapperClassName="w-full min-w-0"
     />

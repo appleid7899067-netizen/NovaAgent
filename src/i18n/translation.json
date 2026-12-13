@@ -1802,7 +1802,7 @@
     "uk": "Агент",
     "ca": "Agent",
     "id": "Agen",
-    "th": "Agent"
+    "th": "เอเจนต์"
   },
   "SETTINGS$AGENT_PROFILE_BEHAVIOR": {
     "en": "Agent behavior",
@@ -1973,7 +1973,7 @@
     "uk": "Виберіть, на які профілі LLM можуть перемикатися розмови, що використовують цього агента. Типовий LLM завжди включено.",
     "ca": "Tria a quins perfils LLM poden canviar les converses que fan servir aquest agent. El LLM per defecte sempre s’inclou.",
     "id": "Pilih profil LLM yang dapat digunakan percakapan dengan agen ini untuk beralih. LLM default selalu disertakan.",
-    "th": "Choose which LLM profiles conversations using this agent can switch to. The default LLM is always included."
+    "th": "เลือกโปรไฟล์ LLM ที่บทสนทนาของเอเจนต์นี้สามารถสลับไปใช้ได้ โปรไฟล์ LLM เริ่มต้นจะถูกใส่ไว้เสมอ"
   },
   "SETTINGS$AGENT_PROFILE_AVAILABLE_LLM_ALL": {
     "en": "All LLM profiles",
@@ -2011,7 +2011,7 @@
     "uk": "Надайте розмовам, що використовують цього агента, доступ до кожного збереженого профілю LLM.",
     "ca": "Exposa tots els perfils LLM desats a les converses que fan servir aquest agent.",
     "id": "Tampilkan setiap profil LLM tersimpan ke percakapan yang menggunakan agen ini.",
-    "th": "Expose every saved LLM profile to conversations using this agent."
+    "th": "เปิดเผยโปรไฟล์ LLM ที่บันทึกไว้ทั้งหมดให้บทสนทนาของเอเจนต์นี้"
   },
   "SETTINGS$AGENT_PROFILE_DEFAULT_LLM_NOTE": {
     "en": "The default profile uses the active LLM profile. Picking another one here makes it active.",
@@ -2315,7 +2315,7 @@
     "uk": "Схема налаштувань SDK недоступна.",
     "ca": "L'esquema de configuració de l'SDK no està disponible.",
     "id": "Skema pengaturan SDK tidak tersedia.",
-    "th": "SDK settings schema unavailable."
+    "th": "ไม่พบสคีมาการตั้งค่า SDK"
   },
   "SCHEMA$AGENT$DESCRIPTION": {
     "en": "Agent class to use.",
@@ -5754,7 +5754,7 @@
     "uk": "Секрети",
     "ca": "Secrets",
     "id": "Rahasia",
-    "th": "Secrets"
+    "th": "ความลับ"
   },
   "SETTINGS$GITHUB": {
     "en": "GitHub",
@@ -5868,7 +5868,7 @@
     "uk": "Конденсатор",
     "ca": "Condensador",
     "id": "Condenser",
-    "th": "Condenser"
+    "th": "ตัวย่อบริบท"
   },
   "SETTINGS$NAV_AGENT_CONTEXT": {
     "en": "Agent Context",
@@ -5887,7 +5887,7 @@
     "uk": "Контекст агента",
     "ca": "Context de l'agent",
     "id": "Konteks Agen",
-    "th": "Agent Context"
+    "th": "บริบทเอเจนต์"
   },
   "SETTINGS$NAV_LLM": {
     "en": "LLM",
@@ -5925,7 +5925,7 @@
     "uk": "Маршрутизатор моделей",
     "ca": "Encaminador de models",
     "id": "Model Router",
-    "th": "Model Router"
+    "th": "เราเตอร์โมเดล"
   },
   "SETTINGS$PAGE_META_LLM_SUBLINE": {
     "en": "Meta-profiles that route each task to the right LLM profile.",
@@ -7160,7 +7160,7 @@
     "uk": "Зберігаються як секрети та вводяться в агент під час виконання. Залиште поле порожнім, щоб зберегти наявне значення.",
     "ca": "Desades com a secrets i injectades a l'agent en temps d'execució. Deixa un camp en blanc per conservar el valor existent.",
     "id": "Disimpan sebagai rahasia dan disuntikkan ke agen saat runtime. Biarkan kolom kosong untuk mempertahankan nilai yang ada.",
-    "th": "Saved as secrets and injected into the agent at runtime. Leave a field blank to keep the existing value."
+    "th": "บันทึกเป็นความลับและใส่ให้เอเจนต์ขณะทำงาน เว้นช่องว่างไว้เพื่อคงค่าเดิม"
   },
   "SETTINGS$NAV_VERIFICATION": {
     "en": "Verification",
@@ -7179,7 +7179,7 @@
     "uk": "Верифікація",
     "ca": "Verificació",
     "id": "Verifikasi",
-    "th": "Verification"
+    "th": "การตรวจสอบ"
   },
   "SETTINGS$PAGE_LLM_SUBLINE": {
     "en": "Model, API key, and options for the agent.",
@@ -7312,7 +7312,7 @@
     "uk": "Мова, тема, сповіщення та особистість Git.",
     "ca": "Idioma, tema, notificacions i identitat de Git.",
     "id": "Bahasa, tema, notifikasi, dan identitas Git.",
-    "th": "Language, theme, notifications, and Git identity."
+    "th": "ภาษา ธีม การแจ้งเตือน และข้อมูล Git"
   },
   "SETTINGS$PAGE_SECRETS_SUBLINE": {
     "en": "Named values the agent can use during conversations.",
@@ -7578,7 +7578,7 @@
     "uk": "Назви розмов",
     "ca": "Títols de les converses",
     "id": "Judul percakapan",
-    "th": "Conversation titles"
+    "th": "ชื่อบทสนทนา"
   },
   "SETTINGS$TITLE_GENERATION_MODEL": {
     "en": "Title generation model",
@@ -7597,7 +7597,7 @@
     "uk": "Модель створення назв",
     "ca": "Model de generació de títols",
     "id": "Model pembuat judul",
-    "th": "Title generation model"
+    "th": "โมเดลที่ใช้ตั้งชื่อ"
   },
   "SETTINGS$TITLE_GENERATION_DESCRIPTION": {
     "en": "Choose which LLM profile creates conversation titles. Automatic uses your default LLM profile.",
@@ -7616,7 +7616,7 @@
     "uk": "Виберіть профіль LLM для створення назв розмов. Автоматичний режим використовує профіль LLM за замовчуванням.",
     "ca": "Trieu el perfil LLM que crea els títols de les converses. Automàtic utilitza el perfil LLM predeterminat.",
     "id": "Pilih profil LLM mana yang membuat judul percakapan. Otomatis menggunakan profil LLM default Anda.",
-    "th": "Choose which LLM profile creates conversation titles. Automatic uses your default LLM profile."
+    "th": "เลือกโปรไฟล์ LLM ที่ใช้ตั้งชื่อบทสนทนา โหมดอัตโนมัติจะใช้โปรไฟล์ LLM เริ่มต้นของคุณ"
   },
   "SETTINGS$TITLE_GENERATION_AUTOMATIC": {
     "en": "Automatic (recommended)",
@@ -7635,7 +7635,7 @@
     "uk": "Автоматично (рекомендовано)",
     "ca": "Automàtic (recomanat)",
     "id": "Otomatis (disarankan)",
-    "th": "Automatic (recommended)"
+    "th": "อัตโนมัติ (แนะนำ)"
   },
   "SETTINGS$TITLE_GENERATION_PROFILE_OPTION": {
     "en": "{{name}} · {{model}}",
@@ -7673,7 +7673,7 @@
     "uk": "Керувати профілями LLM",
     "ca": "Gestiona els perfils LLM",
     "id": "Kelola profil LLM",
-    "th": "Manage LLM profiles"
+    "th": "จัดการโปรไฟล์ LLM"
   },
   "SETTINGS$GIT_SETTINGS": {
     "en": "Git Settings",
@@ -7711,7 +7711,7 @@
     "uk": "Налаштуйте ім'я користувача та електронну пошту, які OpenHands використовує для фіксації змін.",
     "ca": "Configura el nom d'usuari i el correu electrònic que OpenHands utilitza per confirmar els canvis.",
     "id": "Konfigurasikan nama pengguna dan email yang digunakan OpenHands untuk melakukan commit perubahan.",
-    "th": "Configure the username and email that OpenHands uses to commit changes."
+    "th": "กำหนดชื่อผู้ใช้และอีเมลที่ novaagent ใช้ในการคอมมิตการเปลี่ยนแปลง"
   },
   "SETTINGS$AGENT_SERVER_URL_PLACEHOLDER": {
     "en": "https://agent.example.com",
@@ -25286,7 +25286,7 @@
     "uk": "Ці налаштування синхронізовано з бекендом {{name}} ({{host}})",
     "ca": "Aquesta configuració està sincronitzada amb el backend {{name}} ({{host}})",
     "id": "Pengaturan ini disinkronkan dari backend {{name}} ({{host}})",
-    "th": "These settings are synced from {{name}} backend ({{host}})"
+    "th": "การตั้งค่าเหล่านี้ซิงก์จากแบ็กเอนด์ {{name}} ({{host}})"
   },
   "SETTINGS$INTEGRATIONS_SETTINGS_LINK": {
     "en": "Integrations",
@@ -29067,7 +29067,7 @@
     "uk": "Використовуйте підключену підписку ChatGPT Plus або Pro, щоб запускати підтримувані моделі Codex без ключа API OpenAI.",
     "ca": "Fes servir una subscripció de ChatGPT Plus o Pro connectada per executar models Codex compatibles sense una clau API d’OpenAI.",
     "id": "Gunakan langganan ChatGPT Plus atau Pro yang terhubung untuk menjalankan model Codex yang didukung tanpa kunci API OpenAI.",
-    "th": "Use a connected ChatGPT Plus or Pro subscription to run supported Codex models without an OpenAI API key."
+    "th": "ใช้บัญชี ChatGPT Plus หรือ Pro ที่เชื่อมต่อไว้เพื่อรันโมเดล Codex ที่รองรับโดยไม่ต้องใช้คีย์ API ของ OpenAI"
   },
   "SETTINGS$SUBSCRIPTION_STATUS_CHECKING": {
     "en": "Checking subscription connection…",
@@ -29143,7 +29143,7 @@
     "uk": "Стан підписки недоступний. Оновіть agent server до версії з кінцевими точками автентифікації підписки.",
     "ca": "L’estat de la subscripció no està disponible. Actualitza l’agent server a una versió amb punts finals d’autenticació de subscripció.",
     "id": "Status langganan tidak tersedia. Tingkatkan server agen ke versi dengan endpoint autentikasi langganan.",
-    "th": "Subscription status is unavailable. Upgrade the agent server to a version with subscription auth endpoints."
+    "th": "ไม่สามารถดูสถานะการสมัครสมาชิกได้ กรุณาอัปเกรดเอเจนต์เซิร์ฟเวอร์เป็นเวอร์ชันที่มีปลายทางการยืนยันการสมัครสมาชิก"
   },
   "SETTINGS$SUBSCRIPTION_ACCOUNT": {
     "en": "Account: {{account}}",
@@ -29542,7 +29542,7 @@
     "tr": "Eklentileri görüntüleyin, kurun, etkinleştirin ve kaldırın. Etkin eklentiler yeni konuşmalara otomatik olarak yüklenir.",
     "uk": "Переглядайте, встановлюйте, вмикайте та видаляйте плагіни. Увімкнені плагіни автоматично завантажуються в нові розмови.",
     "id": "Jelajahi, instal, aktifkan, dan hapus plugin. Plugin yang aktif dimuat otomatis ke percakapan baru.",
-    "th": "Browse, install, enable, and uninstall plugins. Enabled plugins load automatically into new conversations."
+    "th": "เรียกดู ติดตั้ง เปิดใช้งาน และถอนการติดตั้งปลั๊กอิน ปลั๊กอินที่เปิดใช้งานจะถูกโหลดเข้าบทสนทนาใหม่อัตโนมัติ"
   },
   "SETTINGS$PLUGINS_ADD_BUTTON": {
     "en": "Add plugin",
@@ -30036,7 +30036,7 @@
     "uk": "Застосунки створюються за допомогою Canvas Extensions API",
     "ca": "Les aplicacions es creen amb l’API Canvas Extensions",
     "id": "Aplikasi dibangun dengan API Canvas Extensions",
-    "th": "Apps are built with the Canvas Extensions API"
+    "th": "แอปเหล่านี้สร้างด้วย Canvas Extensions API"
   },
   "SETTINGS$APPS_BUILD_LINK": {
     "en": "Build an app",
@@ -30340,7 +30340,7 @@
     "uk": "Цей застосунок вимкнено, він відсутній або не надає цю сторінку.",
     "ca": "Aquesta aplicació està desactivada, no hi és o no proporciona aquesta pàgina.",
     "id": "Aplikasi ini dinonaktifkan, hilang, atau tidak menyediakan halaman ini.",
-    "th": "This app is disabled, missing, or does not provide this page."
+    "th": "แอปนี้ถูกปิดใช้งาน ไม่พบ หรือไม่มีหน้านี้"
   },
   "SETTINGS$SKILLS_PAGE_DESCRIPTION": {
     "en": "Discover skills to add to your workspace. Search above the cards or filter by state, recommendation, and category, then open a card to see its details and use the skill. Enable or disable default skills. Disabled skills will not be loaded into agent context.",
@@ -34539,7 +34539,7 @@
     "uk": "Актуальна версія",
     "ca": "Actualitzat",
     "id": "Terbaru",
-    "th": "Up to date"
+    "th": "เป็นเวอร์ชันล่าสุด"
   },
   "SETTINGS$APP_UPDATE_BADGE_UPDATE_AVAILABLE": {
     "en": "Update",
@@ -34558,7 +34558,7 @@
     "uk": "Оновлення",
     "ca": "Actualització",
     "id": "Perbarui",
-    "th": "Update"
+    "th": "อัปเดต"
   },
   "SETTINGS$APP_UPDATE_LATEST_MESSAGE": {
     "en": "You're running the latest version.",
@@ -34577,7 +34577,7 @@
     "uk": "Ви використовуєте найновішу версію.",
     "ca": "Esteu executant la versió més recent.",
     "id": "Anda menjalankan versi terbaru.",
-    "th": "You're running the latest version."
+    "th": "คุณกำลังใช้งานเวอร์ชันล่าสุด"
   },
   "SETTINGS$APP_UPDATE_AVAILABLE_MESSAGE": {
     "en": "Version {{version}} is available.",
@@ -34596,7 +34596,7 @@
     "uk": "Доступна версія {{version}}.",
     "ca": "La versió {{version}} està disponible.",
     "id": "Versi {{version}} tersedia.",
-    "th": "Version {{version}} is available."
+    "th": "มีเวอร์ชัน {{version}} ให้ใช้งาน"
   },
   "SETTINGS$APP_UPDATE_CHECKING": {
     "en": "Checking for updates…",
@@ -34615,7 +34615,7 @@
     "uk": "Перевірка оновлень…",
     "ca": "S'estan cercant actualitzacions…",
     "id": "Memeriksa pembaruan…",
-    "th": "Checking for updates…"
+    "th": "กำลังตรวจหาการอัปเดต…"
   },
   "SETTINGS$APP_UPDATE_CHECK_FAILED": {
     "en": "Couldn't check for updates. Try again later.",
@@ -34634,7 +34634,7 @@
     "uk": "Не вдалося перевірити оновлення. Спробуйте пізніше.",
     "ca": "No s'han pogut cercar actualitzacions. Torneu-ho a provar més tard.",
     "id": "Tidak dapat memeriksa pembaruan. Coba lagi nanti.",
-    "th": "Couldn't check for updates. Try again later."
+    "th": "ตรวจหาการอัปเดตไม่สำเร็จ กรุณาลองใหม่ภายหลัง"
   },
   "SETTINGS$APP_UPDATE_CHECK_BUTTON": {
     "en": "Check for updates",
@@ -34653,7 +34653,7 @@
     "uk": "Перевірити оновлення",
     "ca": "Cerca actualitzacions",
     "id": "Periksa pembaruan",
-    "th": "Check for updates"
+    "th": "ตรวจหาการอัปเดต"
   },
   "SETTINGS$APP_UPDATE_HOW_TO_UPDATE": {
     "en": "How to update",
@@ -34672,7 +34672,7 @@
     "uk": "Як оновити",
     "ca": "Com actualitzar",
     "id": "Cara memperbarui",
-    "th": "How to update"
+    "th": "วิธีอัปเดต"
   },
   "SETTINGS$APP_UPDATE_RUN_COMMANDS": {
     "en": "Run one of the commands below:",
@@ -34691,7 +34691,7 @@
     "uk": "Виконайте одну з наведених нижче команд:",
     "ca": "Executeu una de les ordres següents:",
     "id": "Jalankan salah satu perintah di bawah:",
-    "th": "Run one of the commands below:"
+    "th": "รันคำสั่งใดคำสั่งหนึ่งต่อไปนี้:"
   },
   "CONVERSATION$CONFIRM_ARCHIVE": {
     "en": "Archive conversation",
@@ -36648,7 +36648,7 @@
     "uk": "Версії, про які повідомляють цей novaagent і підключені служби OpenHands.",
     "ca": "Versions comunicades per aquest novaagent i pels serveis d’OpenHands connectats.",
     "id": "Versi yang dilaporkan oleh novaagent ini dan layanan OpenHands yang terhubung.",
-    "th": "Versions reported by this novaagent and its connected OpenHands services."
+    "th": "เวอร์ชันที่รายงานโดย novaagent นี้และบริการ OpenHands ที่เชื่อมต่ออยู่"
   },
   "SETTINGS$RUNNING_VERSIONS_CLOUD_SERVICE": {
     "en": "OpenHands Cloud service",
@@ -36971,7 +36971,7 @@
     "uk": "Не вдалося перевірити наявність оновлень.",
     "ca": "No es poden comprovar les actualitzacions.",
     "id": "Tidak dapat memeriksa pembaruan.",
-    "th": "Unable to check for updates."
+    "th": "ไม่สามารถตรวจหาการอัปเดตได้"
   },
   "SETTINGS$VERSION_CHECK_FOR_UPDATES": {
     "en": "Check for updates",
@@ -40258,7 +40258,7 @@
     "tr": "Bu uygulama görünümü henüz kullanılamıyor. Arka ucun hazır olduğunu kontrol edip yeniden deneyin.",
     "uk": "Це подання застосунку ще недоступне. Перевірте, чи готовий його бекенд, і повторіть спробу.",
     "id": "Tampilan aplikasi ini belum tersedia. Periksa apakah backend-nya sudah siap, lalu coba lagi.",
-    "th": "This app view is not available yet. Check that its backend is ready, then try again."
+    "th": "ยังไม่มีมุมมองแอปนี้ ตรวจสอบว่าแบ็กเอนด์พร้อมแล้วลองอีกครั้ง"
   },
   "SETTINGS$PROVIDER_CONNECTION_BULK_ADD": {
     "ar": "إضافة جماعية",
@@ -40391,7 +40391,7 @@
     "uk": "Кнопка мікрофона в полі чату використовує розпізнавання мовлення вашого браузера. Щоб натомість використовувати власний сервіс транскрибування, наприклад локальний сервер Whisper, введіть OpenAI-сумісну кінцеву точку. Ці налаштування зберігаються лише в цьому браузері.",
     "ca": "El botó del micròfon de l'entrada del xat utilitza el reconeixement de veu del navegador. Per utilitzar el teu propi servei de transcripció, com ara un servidor Whisper local, introdueix un endpoint compatible amb OpenAI. Aquesta configuració només es desa en aquest navegador.",
     "id": "Tombol mikrofon di input chat menggunakan pengenalan suara peramban Anda. Untuk menggunakan layanan transkripsi Anda sendiri, seperti server Whisper lokal, masukkan endpoint yang kompatibel dengan OpenAI. Pengaturan ini hanya disimpan di peramban ini.",
-    "th": "The microphone button in the chat input uses your browser's speech recognition. To use your own transcription service instead, such as a local Whisper server, enter an OpenAI-compatible endpoint. These settings are stored in this browser only."
+    "th": "ปุ่มไมโครโฟนในช่องแชทใช้ระบบรู้จำเสียงของเบราว์เซอร์ หากต้องการใช้บริการถอดเสียงของคุณเอง เช่น เซิร์ฟเวอร์ Whisper ภายในเครื่อง ให้กรอกปลายทางที่รองรับ OpenAI การตั้งค่านี้เก็บไว้ในเบราว์เซอร์นี้เท่านั้น"
   },
   "SETTINGS$VOICE_INPUT_AUTOSAVE_NOTICE": {
     "en": "Auto-saved locally as you type. Save Changes only applies to the other application settings.",
@@ -44286,7 +44286,7 @@
     "uk": "Обмеження розмови",
     "ca": "Límits de la conversa",
     "id": "Batas percakapan",
-    "th": "Conversation limits"
+    "th": "ขีดจำกัดบทสนทนา"
   },
   "SETTINGS$NAV_RUNTIME": {
     "en": "Runtime",
@@ -44305,7 +44305,7 @@
     "uk": "Середовище виконання",
     "ca": "Entorn d'execució",
     "id": "Runtime",
-    "th": "Runtime"
+    "th": "รันไทม์"
   },
   "SETTINGS$PAGE_CONVERSATION_LIMITS_SUBLINE": {
     "en": "Default limits copied into each new conversation: maximum iterations and cost budget.",
@@ -45008,7 +45008,7 @@
     "uk": "Цей сервер не може запускати розмови в Docker, тому нові розмови починаються локально. Виберіть інше середовище виконання за замовчуванням.",
     "ca": "Aquest servidor no pot executar converses de Docker, així que les converses noves comencen en local. Tria un altre entorn d'execució per defecte.",
     "id": "Server ini tidak dapat menjalankan percakapan Docker, jadi percakapan baru dimulai secara lokal. Pilih runtime default lain.",
-    "th": "This server cannot run Docker conversations, so new conversations start locally. Pick another default runtime."
+    "th": "เซิร์ฟเวอร์นี้ไม่สามารถรันบทสนทนาแบบ Docker ได้ บทสนทนาใหม่จึงเริ่มในเครื่องแทน กรุณาเลือกค่าเริ่มต้นรันไทม์อื่น"
   },
   "CONVERSATION$NO_ACTIVE_AGENT_PROFILE": {
     "en": "No agent profile is active. Choose one in Settings → Agent.",
@@ -47364,7 +47364,7 @@
     "uk": "Експериментальне",
     "ca": "Experimental",
     "id": "Eksperimental",
-    "th": "Experimental"
+    "th": "ทดลอง"
   },
   "SETTINGS$PAGE_EXPERIMENTAL_SUBLINE": {
     "en": "Experimental features you can turn on or off. Changes apply to conversations you start afterwards.",
