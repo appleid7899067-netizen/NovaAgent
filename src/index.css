@@ -177,3 +177,42 @@ code {
 .environment-switch-overlay > div {
   animation: environment-switch-overlay-fade 980ms ease-in-out forwards;
 }
+
+/* ── novaagent appearance: font family & wallpaper ────────────────────── */
+/* Selectors already contain the [data-agent-server-ui] scope (body) so the
+   postcss-prefix-selector pass leaves them untouched. */
+html[data-nova-font] body[data-agent-server-ui] {
+  font-family: var(--nova-font-ui);
+}
+
+html[data-nova-font] [data-agent-server-ui] button,
+html[data-nova-font] [data-agent-server-ui] input,
+html[data-nova-font] [data-agent-server-ui] textarea,
+html[data-nova-font] [data-agent-server-ui] select,
+html[data-nova-font] [data-agent-server-ui] .font-sans {
+  font-family: var(--nova-font-ui);
+}
+
+html[data-nova-wallpaper] body[data-agent-server-ui] {
+  background-image: var(--nova-wallpaper);
+  background-color: var(--nova-wallpaper-color, transparent) !important;
+  background-size: var(--nova-wallpaper-size, cover);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* The embedded root paints an opaque --oh-color-base backdrop that would hide
+   the wallpaper; only the direct child of <body> is the app shell root. */
+html[data-nova-wallpaper] body[data-agent-server-ui] > [data-agent-server-ui] {
+  background-color: transparent !important;
+}
+
+html[data-nova-wallpaper] [data-agent-server-ui] [data-testid="root-layout"] {
+  background-color: transparent;
+}
+
+html[data-nova-wallpaper] [data-agent-server-ui] aside {
+  background-color: color-mix(in srgb, var(--oh-color-base) 74%, transparent);
+  backdrop-filter: blur(16px);
+}
