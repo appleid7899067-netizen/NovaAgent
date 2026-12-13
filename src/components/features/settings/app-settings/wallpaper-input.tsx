@@ -12,6 +12,16 @@ import {
   setWallpaper,
 } from "#/utils/appearance";
 
+const WALLPAPER_LABEL_KEYS: Record<WallpaperKey, I18nKey> = {
+  none: I18nKey.SETTINGS$WALLPAPER_OPTION_NONE,
+  nova: I18nKey.SETTINGS$WALLPAPER_OPTION_NOVA,
+  aurora: I18nKey.SETTINGS$WALLPAPER_OPTION_AURORA,
+  nebula: I18nKey.SETTINGS$WALLPAPER_OPTION_NEBULA,
+  grid: I18nKey.SETTINGS$WALLPAPER_OPTION_GRID,
+  glow: I18nKey.SETTINGS$WALLPAPER_OPTION_TOP_GLOW,
+  custom: I18nKey.SETTINGS$WALLPAPER_OPTION_CUSTOM,
+};
+
 export function WallpaperInput() {
   const { t } = useTranslation("openhands");
   const [selected, setSelected] = React.useState<WallpaperKey>(
@@ -47,7 +57,7 @@ export function WallpaperInput() {
         label={t(I18nKey.SETTINGS$WALLPAPER)}
         items={AVAILABLE_WALLPAPERS.map((wallpaper) => ({
           key: wallpaper.key,
-          label: wallpaper.label,
+          label: t(WALLPAPER_LABEL_KEYS[wallpaper.key]),
         }))}
         defaultSelectedKey={selected}
         onSelectionChange={handleSelectionChange}

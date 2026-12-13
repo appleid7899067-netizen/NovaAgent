@@ -24507,7 +24507,7 @@
     "uk": "Додати бекенд",
     "ca": "Afegir backend",
     "id": "Tambah Backend",
-    "th": "Add Backend"
+    "th": "เพิ่มแบ็กเอนด์"
   },
   "BACKEND$MANAGE": {
     "en": "Manage Backends",
@@ -24526,7 +24526,7 @@
     "uk": "Керувати бекендами",
     "ca": "Gestiona els backends",
     "id": "Kelola Backend",
-    "th": "Manage Backends"
+    "th": "จัดการแบ็กเอนด์"
   },
   "BACKEND$MANAGE_TITLE": {
     "en": "Manage backends",
@@ -24564,7 +24564,7 @@
     "uk": "Повторно підключитися до Cloud",
     "ca": "Torna a connectar a Cloud",
     "id": "Hubungkan kembali ke Cloud",
-    "th": "Reconnect to Cloud"
+    "th": "เชื่อมต่อ Cloud ใหม่"
   },
   "BACKEND$RECONNECT_CLOUD": {
     "en": "Reconnect to Cloud",
@@ -24583,7 +24583,7 @@
     "uk": "Повторно підключитися до Cloud",
     "ca": "Torna a connectar a Cloud",
     "id": "Hubungkan kembali ke Cloud",
-    "th": "Reconnect to Cloud"
+    "th": "เชื่อมต่อ Cloud ใหม่"
   },
   "BACKEND$MANAGE_EMPTY": {
     "en": "No extra backends added yet.",
@@ -24602,7 +24602,7 @@
     "uk": "Додаткові бекенди ще не додано.",
     "ca": "Encara no s'han afegit backends addicionals.",
     "id": "Belum ada backend tambahan yang ditambahkan.",
-    "th": "No extra backends added yet."
+    "th": "ยังไม่มีแบ็กเอนด์อื่นเพิ่มไว้"
   },
   "BACKEND$ADD_TITLE": {
     "en": "Add a backend",
@@ -24621,7 +24621,7 @@
     "uk": "Додати бекенд",
     "ca": "Afegir un backend",
     "id": "Tambah backend",
-    "th": "Add a backend"
+    "th": "เพิ่มแบ็กเอนด์"
   },
   "BACKEND$CHOOSER_TITLE": {
     "en": "Choose how you want to connect",
@@ -24640,7 +24640,7 @@
     "uk": "Виберіть спосіб підключення",
     "ca": "Tria com et vols connectar",
     "id": "Pilih cara Anda ingin terhubung",
-    "th": "Choose how you want to connect"
+    "th": "เลือกวิธีเชื่อมต่อ"
   },
   "BACKEND$CHOOSER_DESCRIPTION": {
     "en": "Connect to an agent-server you control or use the hosted OpenHands experience.",
@@ -24659,7 +24659,7 @@
     "uk": "Підключіться до agent-server під вашим керуванням або скористайтеся хостинговим OpenHands.",
     "ca": "Connecta't a un agent-server que controlis o utilitza l'experiència OpenHands allotjada.",
     "id": "Hubungkan ke server agen yang Anda kendalikan atau gunakan pengalaman OpenHands yang dihosting.",
-    "th": "Connect to an agent-server you control or use the hosted OpenHands experience."
+    "th": "เชื่อมต่อเอเจนต์เซิร์ฟเวอร์ที่คุณดูแลเอง หรือใช้บริการโฮสต์ของ OpenHands"
   },
   "BACKEND$CLOUD_OPTION_DESCRIPTION": {
     "en": "Use the hosted OpenHands experience.",
@@ -24678,7 +24678,7 @@
     "uk": "Скористайтеся хостинговим OpenHands.",
     "ca": "Utilitza l'experiència OpenHands allotjada.",
     "id": "Gunakan pengalaman OpenHands yang dihosting.",
-    "th": "Use the hosted OpenHands experience."
+    "th": "ใช้บริการโฮสต์ของ OpenHands"
   },
   "BACKEND$AGENT_SERVER_TITLE": {
     "en": "Agent-server",
@@ -24697,7 +24697,7 @@
     "uk": "Сервер агента",
     "ca": "Servidor d'agent",
     "id": "Server agen",
-    "th": "Agent-server"
+    "th": "เอเจนต์เซิร์ฟเวอร์"
   },
   "BACKEND$AGENT_SERVER_OPTION_DESCRIPTION": {
     "en": "Connect to a local or remote agent-server.",
@@ -24716,7 +24716,7 @@
     "uk": "Підключіться до локального або віддаленого agent-server.",
     "ca": "Connecta't a un agent-server local o remot.",
     "id": "Hubungkan ke server agen lokal atau jarak jauh.",
-    "th": "Connect to a local or remote agent-server."
+    "th": "เชื่อมต่อเอเจนต์เซิร์ฟเวอร์ในเครื่องหรือระยะไกล"
   },
   "BACKEND$PROVIDERS_TITLE": {
     "en": "Providers",
@@ -24735,7 +24735,7 @@
     "uk": "Провайдери",
     "ca": "Proveïdors",
     "id": "Penyedia",
-    "th": "Providers"
+    "th": "ผู้ให้บริการ"
   },
   "BACKEND$PROVIDERS_OPTION_DESCRIPTION": {
     "en": "Connect through DigitalOcean and more.",
@@ -24754,7 +24754,7 @@
     "uk": "Підключіться через DigitalOcean та інші.",
     "ca": "Connecta't amb DigitalOcean i més.",
     "id": "Terhubung melalui DigitalOcean dan lainnya.",
-    "th": "Connect through DigitalOcean and more."
+    "th": "เชื่อมต่อผ่าน DigitalOcean และผู้ให้บริการอื่น"
   },
   "BACKEND$PROVIDERS_COMING_SOON": {
     "en": "More providers coming soon.",
@@ -24773,7 +24773,7 @@
     "uk": "Незабаром з'являться інші провайдери.",
     "ca": "Aviat hi haurà més proveïdors.",
     "id": "Penyedia lain segera hadir.",
-    "th": "More providers coming soon."
+    "th": "ผู้ให้บริการอื่นจะตามมาเร็ว ๆ นี้"
   },
   "BACKEND$AGENT_SERVER_LOCATION": {
     "en": "Agent-server location",
@@ -24792,7 +24792,7 @@
     "uk": "Розташування сервера агента",
     "ca": "Ubicació del servidor d'agent",
     "id": "Lokasi server agen",
-    "th": "Agent-server location"
+    "th": "ตำแหน่งเอเจนต์เซิร์ฟเวอร์"
   },
   "BACKEND$BEFORE_CONNECT_TITLE": {
     "en": "Before you connect",
@@ -24811,7 +24811,7 @@
     "uk": "Перед підключенням",
     "ca": "Abans de connectar-te",
     "id": "Sebelum Anda menghubungkan",
-    "th": "Before you connect"
+    "th": "ก่อนเชื่อมต่อ"
   },
   "BACKEND$LOCAL_SETUP_DESCRIPTION": {
     "en": "Run the backend-only instance on a different port from this frontend, then enter that host below. For example, start it with",
@@ -24830,7 +24830,7 @@
     "uk": "Запустіть лише бекенд на порту, відмінному від порту цього фронтенду, а потім введіть хост нижче. Наприклад, запустіть його командою",
     "ca": "Executa la instància només de backend en un port diferent del d'aquest frontend i introdueix l'amfitrió a continuació. Per exemple, inicia-la amb",
     "id": "Jalankan instans khusus backend pada port yang berbeda dari frontend ini, lalu masukkan host tersebut di bawah. Misalnya, jalankan dengan",
-    "th": "Run the backend-only instance on a different port from this frontend, then enter that host below. For example, start it with"
+    "th": "รันแบ็กเอนด์บนพอร์ตอื่นที่ไม่ใช่พอร์ตของหน้าจอนี้ แล้วกรอกโฮสต์ด้านล่าง ตัวอย่างคำสั่งเริ่มต้น:"
   },
   "BACKEND$LOCAL_SETUP_DOCS": {
     "en": "Read the local backend setup guide",
@@ -24849,7 +24849,7 @@
     "uk": "Прочитати посібник із налаштування локального бекенду",
     "ca": "Llegeix la guia de configuració del backend local",
     "id": "Baca panduan penyiapan backend lokal",
-    "th": "Read the local backend setup guide"
+    "th": "อ่านคู่มือตั้งค่าแบ็กเอนด์ในเครื่อง"
   },
   "BACKEND$REMOTE_SETUP_TITLE": {
     "en": "Recommended setup",
@@ -24868,7 +24868,7 @@
     "uk": "Рекомендоване налаштування",
     "ca": "Configuració recomanada",
     "id": "Penyiapan yang disarankan",
-    "th": "Recommended setup"
+    "th": "การตั้งค่าที่แนะนำ"
   },
   "BACKEND$REMOTE_SETUP_DESCRIPTION": {
     "en": "Run the remote backend with --public, set a strong LOCAL_BACKEND_API_KEY, and expose it through an SSH tunnel, ngrok, or a TLS reverse proxy.",
@@ -24887,7 +24887,7 @@
     "uk": "Запустіть віддалений бекенд із --public, задайте надійний LOCAL_BACKEND_API_KEY і надайте доступ через SSH-тунель, ngrok або зворотний TLS-проксі.",
     "ca": "Executa el backend remot amb --public, defineix una LOCAL_BACKEND_API_KEY segura i exposa'l mitjançant un túnel SSH, ngrok o un servidor intermediari invers TLS.",
     "id": "Jalankan backend jarak jauh dengan --public, atur LOCAL_BACKEND_API_KEY yang kuat, dan ekspos melalui terowongan SSH, ngrok, atau reverse proxy TLS.",
-    "th": "Run the remote backend with --public, set a strong LOCAL_BACKEND_API_KEY, and expose it through an SSH tunnel, ngrok, or a TLS reverse proxy."
+    "th": "รันแบ็กเอนด์ระยะไกลด้วย --public ตั้ง LOCAL_BACKEND_API_KEY ให้เดายาก และเปิดผ่าน SSH tunnel, ngrok หรือ reverse proxy ที่ใช้ TLS"
   },
   "BACKEND$REMOTE_CONNECTION_TITLE": {
     "en": "Connection details",
@@ -24906,7 +24906,7 @@
     "uk": "Відомості про підключення",
     "ca": "Detalls de la connexió",
     "id": "Detail koneksi",
-    "th": "Connection details"
+    "th": "รายละเอียดการเชื่อมต่อ"
   },
   "BACKEND$REMOTE_CONNECTION_DESCRIPTION": {
     "en": "Use http://localhost:8000 for an SSH tunnel, your ngrok domain for an ngrok setup, or your HTTPS reverse proxy URL.",
@@ -24925,7 +24925,7 @@
     "uk": "Використовуйте http://localhost:8000 для SSH-тунелю, свій домен ngrok для налаштування ngrok або URL-адресу зворотного HTTPS-проксі.",
     "ca": "Utilitza http://localhost:8000 per a un túnel SSH, el teu domini ngrok per a una configuració ngrok o l'URL del servidor intermediari invers HTTPS.",
     "id": "Gunakan http://localhost:8000 untuk terowongan SSH, domain ngrok Anda untuk penyiapan ngrok, atau URL reverse proxy HTTPS Anda.",
-    "th": "Use http://localhost:8000 for an SSH tunnel, your ngrok domain for an ngrok setup, or your HTTPS reverse proxy URL."
+    "th": "ใช้ http://localhost:8000 สำหรับ SSH tunnel ใช้โดเมน ngrok สำหรับ ngrok หรือใช้ URL ของ reverse proxy ที่เป็น HTTPS"
   },
   "BACKEND$REMOTE_SETUP_DOCS": {
     "en": "Read the remote backend setup guide",
@@ -24944,7 +24944,7 @@
     "uk": "Прочитати посібник із налаштування віддаленого бекенду",
     "ca": "Llegeix la guia de configuració del backend remot",
     "id": "Baca panduan penyiapan backend jarak jauh",
-    "th": "Read the remote backend setup guide"
+    "th": "อ่านคู่มือตั้งค่าแบ็กเอนด์ระยะไกล"
   },
   "BACKEND$DEPLOYMENT_OPTIONS": {
     "en": "Compare Cloud, self-hosted, and Enterprise deployment options",
@@ -24963,7 +24963,7 @@
     "uk": "Порівняти варіанти розгортання Cloud, самостійного хостингу та Enterprise",
     "ca": "Compara les opcions de desplegament Cloud, autoallotjat i Enterprise",
     "id": "Bandingkan opsi deployment Cloud, self-hosted, dan Enterprise",
-    "th": "Compare Cloud, self-hosted, and Enterprise deployment options"
+    "th": "เปรียบเทียบตัวเลือก Cloud, self-hosted และ Enterprise"
   },
   "BACKEND$NAME_LABEL": {
     "en": "Host Name",
@@ -24982,7 +24982,7 @@
     "uk": "Ім'я хоста",
     "ca": "Nom del host",
     "id": "Nama Host",
-    "th": "Host Name"
+    "th": "ชื่อโฮสต์"
   },
   "BACKEND$HOST_LABEL": {
     "en": "Host",
@@ -25001,7 +25001,7 @@
     "uk": "Хост",
     "ca": "Host",
     "id": "Host",
-    "th": "Host"
+    "th": "โฮสต์"
   },
   "BACKEND$HOST_HELPER": {
     "en": "URL of your agent server",
@@ -25020,7 +25020,7 @@
     "uk": "URL-адреса вашого сервера агентів",
     "ca": "URL del vostre servidor d'agent",
     "id": "URL server agen Anda",
-    "th": "URL of your agent server"
+    "th": "URL ของเอเจนต์เซิร์ฟเวอร์ของคุณ"
   },
   "BACKEND$KEY_LABEL": {
     "en": "API Key",
@@ -25039,7 +25039,7 @@
     "uk": "API-ключ",
     "ca": "Clau API",
     "id": "Kunci API",
-    "th": "API Key"
+    "th": "คีย์ API"
   },
   "BACKEND$KIND_LABEL": {
     "en": "Type",
@@ -25058,7 +25058,7 @@
     "uk": "Тип",
     "ca": "Tipus",
     "id": "Tipe",
-    "th": "Type"
+    "th": "ประเภท"
   },
   "BACKEND$KIND_LOCAL": {
     "en": "Local",
@@ -25077,7 +25077,7 @@
     "uk": "Локальний",
     "ca": "Local",
     "id": "Lokal",
-    "th": "Local"
+    "th": "เครื่องนี้"
   },
   "BACKEND$KIND_CLOUD": {
     "en": "Cloud",
@@ -25096,7 +25096,7 @@
     "uk": "Хмара",
     "ca": "Núvol",
     "id": "Cloud",
-    "th": "Cloud"
+    "th": "คลาวด์"
   },
   "BACKEND$KIND_REMOTE": {
     "en": "Remote",
@@ -25115,7 +25115,7 @@
     "uk": "Віддалений",
     "ca": "Remot",
     "id": "Jarak jauh",
-    "th": "Remote"
+    "th": "ระยะไกล"
   },
   "BACKEND$VERSION_LABEL": {
     "en": "v{{version}}",
@@ -25153,7 +25153,7 @@
     "tr": "Bağlantı başarısız",
     "uk": "Не вдалося з'єднатися",
     "id": "Koneksi gagal",
-    "th": "Connection failed"
+    "th": "เชื่อมต่อไม่สำเร็จ"
   },
   "BACKEND$HEALTH_FAILED_DETAIL": {
     "en": "Stopped retrying after {{count}} attempts. Update the host or API key to retry.",
@@ -25172,7 +25172,7 @@
     "tr": "{{count}} denemeden sonra yeniden deneme durduruldu. Yeniden denemek için sunucuyu veya API anahtarını güncelleyin.",
     "uk": "Зупинено повторні спроби після {{count}} спроб. Оновіть хост або API-ключ, щоб повторити.",
     "id": "Berhenti mencoba ulang setelah {{count}} upaya. Perbarui host atau kunci API untuk mencoba lagi.",
-    "th": "Stopped retrying after {{count}} attempts. Update the host or API key to retry."
+    "th": "หยุดลองใหม่หลังพยายาม {{count}} ครั้ง แก้ไขโฮสต์หรือคีย์ API เพื่อลองอีกครั้ง"
   },
   "BACKEND$STATUS_DISCONNECTED_ADD_API_KEY": {
     "en": "Disconnected (add API key)",
@@ -25191,7 +25191,7 @@
     "tr": "Bağlantı kesildi (API anahtarı ekleyin)",
     "uk": "Від’єднано (додайте API-ключ)",
     "id": "Terputus (tambahkan kunci API)",
-    "th": "Disconnected (add API key)"
+    "th": "ตัดการเชื่อมต่อ (ยังไม่ได้ใส่คีย์ API)"
   },
   "BACKEND$STATUS_DISCONNECTED_CHECK_API_KEY": {
     "en": "Disconnected (check API key)",
@@ -25210,7 +25210,7 @@
     "tr": "Bağlantı kesildi (API anahtarını kontrol edin)",
     "uk": "Від’єднано (перевірте API-ключ)",
     "id": "Terputus (periksa kunci API)",
-    "th": "Disconnected (check API key)"
+    "th": "ตัดการเชื่อมต่อ (ตรวจสอบคีย์ API)"
   },
   "BACKEND$STATUS_DISCONNECTED_CHECK_CLOUD_ACCESS": {
     "en": "Disconnected (check API key or network)",
@@ -25229,7 +25229,7 @@
     "tr": "Bağlantı kesildi (API anahtarını veya ağı kontrol edin)",
     "uk": "Від’єднано (перевірте API-ключ або мережу)",
     "id": "Terputus (periksa kunci API atau jaringan)",
-    "th": "Disconnected (check API key or network)"
+    "th": "ตัดการเชื่อมต่อ (ตรวจสอบคีย์ API หรือเครือข่าย)"
   },
   "BACKEND$STATUS_DISCONNECTED_CHECK_TUNNEL": {
     "en": "Disconnected (request timed out)",
@@ -25248,7 +25248,7 @@
     "tr": "Bağlantı kesildi (istek zaman aşımına uğradı)",
     "uk": "Від’єднано (час очікування запиту минув)",
     "id": "Terputus (permintaan kehabisan waktu)",
-    "th": "Disconnected (request timed out)"
+    "th": "ตัดการเชื่อมต่อ (คำขอหมดเวลา)"
   },
   "BACKEND$STATUS_DISCONNECTED_CHECK_URL_OR_NETWORK": {
     "en": "Disconnected (check URL or network)",
@@ -25267,7 +25267,7 @@
     "tr": "Bağlantı kesildi (URL'yi veya ağı kontrol edin)",
     "uk": "Від’єднано (перевірте URL або мережу)",
     "id": "Terputus (periksa URL atau jaringan)",
-    "th": "Disconnected (check URL or network)"
+    "th": "ตัดการเชื่อมต่อ (ตรวจสอบ URL หรือเครือข่าย)"
   },
   "SETTINGS$BACKEND_SYNCED_BADGE": {
     "en": "These settings are synced from {{name}} backend ({{host}})",
@@ -25343,7 +25343,7 @@
     "uk": "Видалити",
     "ca": "Eliminar",
     "id": "Hapus",
-    "th": "Remove"
+    "th": "ลบ"
   },
   "BACKEND$REMOVE_CONFIRMATION": {
     "en": "Remove backend \"{{name}}\"? If it is active, the app will switch back to Local.",
@@ -25362,7 +25362,7 @@
     "uk": "Видалити бекенд \"{{name}}\"? Якщо він активний, застосунок повернеться до локального режиму.",
     "ca": "Vols eliminar el backend \"{{name}}\"? Si és l'actiu, l'aplicació tornarà a Local.",
     "id": "Hapus backend \"{{name}}\"? Jika aktif, aplikasi akan beralih kembali ke Lokal.",
-    "th": "Remove backend \"{{name}}\"? If it is active, the app will switch back to Local."
+    "th": "ลบแบ็กเอนด์ \"{{name}}\" หรือไม่ ถ้าเป็นตัวที่ใช้อยู่ แอปจะสลับกลับไปที่เครื่องนี้"
   },
   "BACKEND$EDIT": {
     "en": "Edit",
@@ -25381,7 +25381,7 @@
     "uk": "Редагувати",
     "ca": "Editar",
     "id": "Edit",
-    "th": "Edit"
+    "th": "แก้ไข"
   },
   "BACKEND$EDIT_TITLE": {
     "en": "Edit backend",
@@ -25400,7 +25400,7 @@
     "uk": "Редагувати бекенд",
     "ca": "Editar backend",
     "id": "Edit backend",
-    "th": "Edit backend"
+    "th": "แก้ไขแบ็กเอนด์"
   },
   "BACKEND$SAVE": {
     "en": "Save",
@@ -25419,7 +25419,7 @@
     "uk": "Зберегти",
     "ca": "Desar",
     "id": "Simpan",
-    "th": "Save"
+    "th": "บันทึก"
   },
   "BACKEND$CONNECTION_TEST_FAILED": {
     "en": "Could not connect to {{host}}",
@@ -25438,7 +25438,7 @@
     "uk": "Не вдалося підключитися до {{host}}",
     "ca": "No s'ha pogut connectar a {{host}}",
     "id": "Tidak dapat terhubung ke {{host}}",
-    "th": "Could not connect to {{host}}"
+    "th": "เชื่อมต่อ {{host}} ไม่ได้"
   },
   "BACKEND$PERSONAL_WORKSPACE": {
     "en": "Personal Workspace",
@@ -25457,7 +25457,7 @@
     "uk": "Особистий робочий простір",
     "ca": "Espai de treball personal",
     "id": "Ruang Kerja Pribadi",
-    "th": "Personal Workspace"
+    "th": "เวิร์กสเปซส่วนตัว"
   },
   "BACKEND$SWITCHING_TO": {
     "en": "Switching to {{environment}}",
@@ -25476,7 +25476,7 @@
     "uk": "Перемикання на {{environment}}",
     "ca": "Canviant a {{environment}}",
     "id": "Beralih ke {{environment}}",
-    "th": "Switching to {{environment}}"
+    "th": "กำลังสลับไปที่ {{environment}}"
   },
   "BACKEND$LOGIN_WITH_OPENHANDS": {
     "en": "Connect to OpenHands",
@@ -25495,7 +25495,7 @@
     "uk": "Підключитися до OpenHands",
     "ca": "Connecta't a OpenHands",
     "id": "Hubungkan ke OpenHands",
-    "th": "Connect to OpenHands"
+    "th": "เชื่อมต่อกับ OpenHands"
   },
   "BACKEND$LOG_BACK_IN": {
     "en": "Log back in",
@@ -25514,7 +25514,7 @@
     "zh-CN": "重新登录",
     "zh-TW": "重新登入",
     "id": "Masuk kembali",
-    "th": "Log back in"
+    "th": "ลงชื่อเข้าใช้อีกครั้ง"
   },
   "BACKEND$LOGGED_OUT": {
     "en": "Logged out",
@@ -25533,7 +25533,7 @@
     "zh-CN": "已退出登录",
     "zh-TW": "已登出",
     "id": "Telah keluar",
-    "th": "Logged out"
+    "th": "ออกจากระบบแล้ว"
   },
   "BACKEND$LOGIN_CLOUD_HINT": {
     "en": "Works with OpenHands Cloud or your self-hosted OpenHands Cloud deployment.",
@@ -25552,7 +25552,7 @@
     "uk": "Працює з OpenHands Cloud або вашим самостійно розміщеним розгортанням OpenHands Cloud.",
     "ca": "Funciona amb OpenHands Cloud o el vostre desplegament autoallotjat d'OpenHands Cloud.",
     "id": "Berfungsi dengan OpenHands Cloud atau deployment OpenHands Cloud self-hosted Anda.",
-    "th": "Works with OpenHands Cloud or your self-hosted OpenHands Cloud deployment."
+    "th": "ใช้ได้กับ OpenHands Cloud หรือ deployment OpenHands Cloud ที่คุณโฮสต์เอง"
   },
   "BACKEND$CLOUD_TITLE": {
     "en": "OpenHands Cloud",
@@ -25590,7 +25590,7 @@
     "uk": "Пропустіть налаштування — підключіться миттєво за допомогою облікового запису OpenHands Cloud.",
     "ca": "Ometeu la configuració — connecteu-vos instantàniament amb el vostre compte d'OpenHands Cloud.",
     "id": "Hubungkan segera ke OpenHands Cloud untuk menggunakan novaagent",
-    "th": "Connect instantly to OpenHands Cloud to use novaagent"
+    "th": "เชื่อมต่อ OpenHands Cloud เพื่อใช้งาน novaagent ได้ทันที"
   },
   "BACKEND$CONNECT": {
     "en": "Connect",
@@ -25609,7 +25609,7 @@
     "uk": "Підключити",
     "ca": "Connecta",
     "id": "Hubungkan",
-    "th": "Connect"
+    "th": "เชื่อมต่อ"
   },
   "BACKEND$ADVANCED": {
     "en": "Advanced",
@@ -25628,7 +25628,7 @@
     "uk": "Розширені",
     "ca": "Avançat",
     "id": "Lanjutan",
-    "th": "Advanced"
+    "th": "ขั้นสูง"
   },
   "BACKEND$NAME_HELPER": {
     "en": "A friendly label for this backend",
@@ -25647,7 +25647,7 @@
     "uk": "Зрозуміла назва для цього бекенду",
     "ca": "Una etiqueta descriptiva per a aquest backend",
     "id": "Label yang mudah dikenali untuk backend ini",
-    "th": "A friendly label for this backend"
+    "th": "ชื่อเรียกที่จำง่ายสำหรับแบ็กเอนด์นี้"
   },
   "BACKEND$AUTH_STARTING": {
     "en": "Starting authentication...",
@@ -25666,7 +25666,7 @@
     "uk": "Запуск автентифікації...",
     "ca": "Iniciant autenticació...",
     "id": "Memulai autentikasi...",
-    "th": "Starting authentication..."
+    "th": "กำลังเริ่มการยืนยันตัวตน…"
   },
   "BACKEND$AUTH_AWAITING": {
     "en": "Waiting for authorization...",
@@ -25685,7 +25685,7 @@
     "uk": "Очікування авторизації...",
     "ca": "Esperant autorització...",
     "id": "Menunggu otorisasi...",
-    "th": "Waiting for authorization..."
+    "th": "กำลังรอการอนุญาต…"
   },
   "BACKEND$AUTH_BROWSER_OPENED": {
     "en": "Browser opened. Complete sign-in to continue.",
@@ -25704,7 +25704,7 @@
     "uk": "Браузер відкрито. Завершіть вхід, щоб продовжити.",
     "ca": "Navegador obert. Completa l'inici de sessió per continuar.",
     "id": "Peramban terbuka. Selesaikan proses masuk untuk melanjutkan.",
-    "th": "Browser opened. Complete sign-in to continue."
+    "th": "เปิดเบราว์เซอร์แล้ว ทำขั้นตอนลงชื่อเข้าใช้ให้เสร็จเพื่อไปต่อ"
   },
   "BACKEND$AUTH_OPEN_MANUALLY": {
     "en": "If browser didn't open, visit:",
@@ -25723,7 +25723,7 @@
     "uk": "Якщо браузер не відкрився, перейдіть за адресою:",
     "ca": "Si el navegador no s'ha obert, visita:",
     "id": "Jika peramban tidak terbuka, kunjungi:",
-    "th": "If browser didn't open, visit:"
+    "th": "ถ้าเบราว์เซอร์ไม่เปิด ให้ไปที่:"
   },
   "BACKEND$AUTH_CANCEL": {
     "en": "Cancel",
@@ -25742,7 +25742,7 @@
     "uk": "Скасувати",
     "ca": "Cancel·la",
     "id": "Batal",
-    "th": "Cancel"
+    "th": "ยกเลิก"
   },
   "BACKEND$AUTH_RETRY": {
     "en": "Try again",
@@ -25761,7 +25761,7 @@
     "uk": "Спробувати ще раз",
     "ca": "Torna-ho a provar",
     "id": "Coba lagi",
-    "th": "Try again"
+    "th": "ลองอีกครั้ง"
   },
   "TELEMETRY$CONSENT_TITLE": {
     "en": "Help improve novaagent",
@@ -31575,7 +31575,7 @@
     "uk": "Ім'я обов'язкове",
     "ca": "El nom és obligatori",
     "id": "Nama wajib diisi",
-    "th": "Name is required"
+    "th": "ต้องกรอกชื่อ"
   },
   "BACKEND$HOST_REQUIRED": {
     "en": "Host is required",
@@ -31594,7 +31594,7 @@
     "uk": "Хост обов'язковий",
     "ca": "L'host és obligatori",
     "id": "Host wajib diisi",
-    "th": "Host is required"
+    "th": "ต้องกรอกโฮสต์"
   },
   "BACKEND$HOST_INVALID": {
     "en": "Enter a valid URL (e.g. http://localhost:8080)",
@@ -31613,7 +31613,7 @@
     "uk": "Введіть дійсну URL-адресу (наприклад, http://localhost:8080)",
     "ca": "Introduïu un URL vàlid (p. ex. http://localhost:8080)",
     "id": "Masukkan URL yang valid (mis. http://localhost:8080)",
-    "th": "Enter a valid URL (e.g. http://localhost:8080)"
+    "th": "กรอก URL ให้ถูกต้อง (เช่น http://localhost:8080)"
   },
   "BACKEND$NO_BACKEND_AVAILABLE": {
     "ar": "لا يوجد خادم خلفي متاح",
@@ -31632,7 +31632,7 @@
     "zh-CN": "没有可用的后端",
     "zh-TW": "沒有可用的後端",
     "id": "Tidak Ada Backend yang Tersedia",
-    "th": "No Backend Available"
+    "th": "ไม่มีแบ็กเอนด์ที่ใช้ได้"
   },
   "ONBOARDING$ACP_SECRET_FILE_BLOB_HINT": {
     "en": "Paste the full contents of {{file}}. Run `cat {{file}}` to get it. Saved as a secret and written to disk for the agent at runtime.",
@@ -34520,7 +34520,7 @@
     "uk": "Версія",
     "ca": "Versió",
     "id": "Versi",
-    "th": "Version"
+    "th": "เวอร์ชัน"
   },
   "SETTINGS$APP_UPDATE_BADGE_UP_TO_DATE": {
     "en": "Up to date",
@@ -36629,7 +36629,7 @@
     "uk": "Версії, що працюють",
     "ca": "Versions en execució",
     "id": "Versi yang sedang berjalan",
-    "th": "Running versions"
+    "th": "เวอร์ชันที่กำลังทำงาน"
   },
   "SETTINGS$RUNNING_VERSIONS_DESCRIPTION": {
     "en": "Versions reported by this novaagent and its connected OpenHands services.",
@@ -36667,7 +36667,7 @@
     "uk": "Служба OpenHands Cloud",
     "ca": "Servei d’OpenHands Cloud",
     "id": "Layanan OpenHands Cloud",
-    "th": "OpenHands Cloud service"
+    "th": "บริการ OpenHands Cloud"
   },
   "SETTINGS$RUNNING_VERSIONS_NOT_REPORTED": {
     "en": "Not reported",
@@ -36686,7 +36686,7 @@
     "uk": "Не повідомляється",
     "ca": "No comunicada",
     "id": "Tidak dilaporkan",
-    "th": "Not reported"
+    "th": "ยังไม่รายงาน"
   },
   "SETTINGS$RUNNING_VERSIONS_CHECKING": {
     "en": "Checking connected services…",
@@ -36705,7 +36705,7 @@
     "uk": "Перевіряємо підключені служби…",
     "ca": "S’estan comprovant els serveis connectats…",
     "id": "Memeriksa layanan yang terhubung…",
-    "th": "Checking connected services…"
+    "th": "กำลังตรวจสอบบริการที่เชื่อมต่อ…"
   },
   "SETTINGS$VERSION_NPM_RECOMMENDED": {
     "en": "npm",
@@ -36762,7 +36762,7 @@
     "uk": "Копіювати",
     "ca": "Copia",
     "id": "Salin",
-    "th": "Copy"
+    "th": "คัดลอก"
   },
   "SETTINGS$VERSION_RELEASE_NOTES": {
     "en": "What's new",
@@ -36781,7 +36781,7 @@
     "uk": "Що нового",
     "ca": "Novetats",
     "id": "Apa yang baru",
-    "th": "What's new"
+    "th": "มีอะไรใหม่"
   },
   "SETTINGS$VERSION_PRODUCT_NAME": {
     "en": "novaagent",
@@ -36819,7 +36819,7 @@
     "uk": "Доступна нова версія",
     "ca": "Nova versió disponible",
     "id": "Versi Baru Tersedia",
-    "th": "New Version Available"
+    "th": "มีเวอร์ชันใหม่"
   },
   "SETTINGS$VERSION_TILE_ARIA_LABEL": {
     "en": "Open novaagent version details",
@@ -36838,7 +36838,7 @@
     "uk": "Відкрити відомості про версію novaagent",
     "ca": "Obre els detalls de la versió d'novaagent",
     "id": "Buka detail versi novaagent",
-    "th": "Open novaagent version details"
+    "th": "เปิดรายละเอียดเวอร์ชันของ novaagent"
   },
   "SETTINGS$VERSION_MODAL_ARIA_LABEL": {
     "en": "novaagent version details",
@@ -36857,7 +36857,7 @@
     "uk": "Відомості про версію novaagent",
     "ca": "Detalls de la versió d'novaagent",
     "id": "Detail versi novaagent",
-    "th": "novaagent version details"
+    "th": "รายละเอียดเวอร์ชันของ novaagent"
   },
   "SETTINGS$VERSION_UPDATE_AVAILABLE": {
     "en": "New version available",
@@ -36876,7 +36876,7 @@
     "uk": "Доступна нова версія",
     "ca": "Nova versió disponible",
     "id": "Versi baru tersedia",
-    "th": "New version available"
+    "th": "มีเวอร์ชันใหม่ให้อัปเดต"
   },
   "SETTINGS$VERSION_UP_TO_DATE_TITLE": {
     "en": "Up to date",
@@ -36895,7 +36895,7 @@
     "uk": "Актуальна версія",
     "ca": "Actualitzat",
     "id": "Terbaru",
-    "th": "Up to date"
+    "th": "เป็นเวอร์ชันล่าสุดแล้ว"
   },
   "SETTINGS$VERSION_INSTALLED": {
     "en": "You're on {{version}}",
@@ -36914,7 +36914,7 @@
     "uk": "У вас версія {{version}}",
     "ca": "Estàs a la {{version}}",
     "id": "Anda menggunakan {{version}}",
-    "th": "You're on {{version}}"
+    "th": "คุณใช้เวอร์ชัน {{version}}"
   },
   "SETTINGS$VERSION_UPDATE_MESSAGE": {
     "en": "You're on {{installed}}. To update to {{latest}}, copy a command below, run it in your terminal, then restart novaagent.",
@@ -36933,7 +36933,7 @@
     "uk": "У вас версія {{installed}}. Щоб оновити до {{latest}}, скопіюйте команду нижче, виконайте її в терміналі, потім перезапустіть novaagent.",
     "ca": "Estàs a la {{installed}}. Per actualitzar a la {{latest}}, copia una ordre de sota, executa-la al terminal i reinicia novaagent.",
     "id": "Anda menggunakan {{installed}}. Untuk memperbarui ke {{latest}}, salin perintah di bawah, jalankan di terminal Anda, lalu mulai ulang novaagent.",
-    "th": "You're on {{installed}}. To update to {{latest}}, copy a command below, run it in your terminal, then restart novaagent."
+    "th": "คุณใช้ {{installed}} ถ้าต้องการอัปเดตเป็น {{latest}} ให้คัดลอกคำสั่งไปรัน"
   },
   "SETTINGS$VERSION_LATEST_MESSAGE": {
     "en": "You're running the latest version.",
@@ -36952,7 +36952,7 @@
     "uk": "Ви використовуєте найновішу версію.",
     "ca": "Estàs executant la versió més recent.",
     "id": "Anda menjalankan versi terbaru.",
-    "th": "You're running the latest version."
+    "th": "คุณใช้เวอร์ชันล่าสุดอยู่แล้ว"
   },
   "SETTINGS$VERSION_CHECK_UNAVAILABLE": {
     "en": "Unable to check for updates.",
@@ -36990,7 +36990,7 @@
     "uk": "Перевірити наявність оновлень",
     "ca": "Comprova si hi ha actualitzacions",
     "id": "Periksa pembaruan",
-    "th": "Check for updates"
+    "th": "ตรวจหาการอัปเดต"
   },
   "CHILD_CONVERSATION$LAUNCHED_LOCAL": {
     "en": "Launched a local child conversation",
@@ -40106,7 +40106,7 @@
     "tr": "Çalışma alanlarınız yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.",
     "uk": "Не вдалося завантажити робочі простори. Перевірте з’єднання та спробуйте ще раз.",
     "id": "Tidak dapat memuat ruang kerja Anda. Periksa koneksi Anda dan coba lagi.",
-    "th": "Could not load your workspaces. Check your connection and try again."
+    "th": "โหลดเวิร์กสเปซไม่สำเร็จ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง"
   },
   "BACKEND$ORGANIZATIONS_EMPTY": {
     "en": "No accessible workspaces are available. Ask your administrator to check your access.",
@@ -40125,7 +40125,7 @@
     "tr": "Erişilebilir çalışma alanı yok. Yöneticinizden erişim izinlerinizi kontrol etmesini isteyin.",
     "uk": "Немає доступних робочих просторів. Попросіть адміністратора перевірити ваші права доступу.",
     "id": "Tidak ada ruang kerja yang dapat diakses. Minta administrator Anda memeriksa akses Anda.",
-    "th": "No accessible workspaces are available. Ask your administrator to check your access."
+    "th": "ไม่มีเวิร์กสเปซที่เข้าถึงได้ ขอให้ผู้ดูแลระบบตรวจสอบสิทธิ์ของคุณ"
   },
   "BACKEND$ORGANIZATION_SUSPENDED": {
     "en": "{{name}} is suspended. Contact your administrator to restore access.",
@@ -40144,7 +40144,7 @@
     "uk": "Робочий простір {{name}} призупинено. Зверніться до адміністратора, щоб відновити доступ.",
     "ca": "L'espai de treball {{name}} està suspès. Contacta amb l'administrador per restaurar l'accés.",
     "id": "{{name}} ditangguhkan. Hubungi administrator Anda untuk memulihkan akses.",
-    "th": "{{name}} is suspended. Contact your administrator to restore access."
+    "th": "{{name}} ถูกระงับ ติดต่อผู้ดูแลระบบเพื่อเปิดใช้งานคืน"
   },
   "BACKEND$MEMBERSHIP_SUSPENDED": {
     "en": "Your access to {{name}} is suspended. Contact your administrator to restore it.",
@@ -40163,7 +40163,7 @@
     "uk": "Ваш доступ до {{name}} призупинено. Зверніться до адміністратора, щоб відновити його.",
     "ca": "El teu accés a {{name}} està suspès. Contacta amb l'administrador per restaurar-lo.",
     "id": "Akses Anda ke {{name}} ditangguhkan. Hubungi administrator Anda untuk memulihkannya.",
-    "th": "Your access to {{name}} is suspended. Contact your administrator to restore it."
+    "th": "สิทธิ์การเข้าถึง {{name}} ของคุณถูกระงับ ติดต่อผู้ดูแลระบบเพื่อคืนสิทธิ์"
   },
   "BACKEND$SWITCH_WORKSPACE": {
     "en": "Switch to another workspace",
@@ -40182,7 +40182,7 @@
     "uk": "Перейти до іншого робочого простору",
     "ca": "Canvia a un altre espai de treball",
     "id": "Beralih ke ruang kerja lain",
-    "th": "Switch to another workspace"
+    "th": "สลับไปเวิร์กสเปซอื่น"
   },
   "SETTINGS$APPS_VIEW_LOADING": {
     "en": "Loading app view...",
@@ -40429,7 +40429,7 @@
     "uk": "Додати інше",
     "ca": "Afegeix-ne una altra",
     "id": "Tambah lagi",
-    "th": "Add another"
+    "th": "เพิ่มอีกอัน"
   },
   "BACKEND$DIGITALOCEAN_AGENTS_EMPTY": {
     "en": "No hosted agents found for this team.",
@@ -40448,7 +40448,7 @@
     "uk": "Для цієї команди не знайдено розміщених агентів.",
     "ca": "No s'ha trobat cap agent allotjat per a aquest equip.",
     "id": "Tidak ada agen yang dihosting ditemukan untuk tim ini.",
-    "th": "No hosted agents found for this team."
+    "th": "ไม่พบเอเจนต์แบบโฮสต์ของทีมนี้"
   },
   "BACKEND$DIGITALOCEAN_AGENTS_FAILED": {
     "en": "Could not load your DigitalOcean agents.",
@@ -40467,7 +40467,7 @@
     "uk": "Не вдалося завантажити ваших агентів DigitalOcean.",
     "ca": "No s'han pogut carregar els teus agents de DigitalOcean.",
     "id": "Tidak dapat memuat agen DigitalOcean Anda.",
-    "th": "Could not load your DigitalOcean agents."
+    "th": "โหลดเอเจนต์ DigitalOcean ไม่สำเร็จ"
   },
   "BACKEND$DIGITALOCEAN_AGENTS_LOADING": {
     "en": "Loading agents…",
@@ -40486,7 +40486,7 @@
     "uk": "Завантаження агентів…",
     "ca": "S'estan carregant els agents…",
     "id": "Memuat agen…",
-    "th": "Loading agents…"
+    "th": "กำลังโหลดเอเจนต์…"
   },
   "BACKEND$DIGITALOCEAN_AGENTS_REFRESH": {
     "en": "Refresh agents",
@@ -40505,7 +40505,7 @@
     "uk": "Оновити агентів",
     "ca": "Actualitza els agents",
     "id": "Segarkan agen",
-    "th": "Refresh agents"
+    "th": "รีเฟรชเอเจนต์"
   },
   "BACKEND$DIGITALOCEAN_ATTACH_FAILED": {
     "en": "Could not attach to that session.",
@@ -40524,7 +40524,7 @@
     "uk": "Не вдалося підключитися до цієї сесії.",
     "ca": "No s'ha pogut connectar amb aquesta sessió.",
     "id": "Tidak dapat melampirkan ke sesi itu.",
-    "th": "Could not attach to that session."
+    "th": "แนบกับเซสชันนั้นไม่สำเร็จ"
   },
   "BACKEND$DIGITALOCEAN_AUTH_FAILED": {
     "en": "Could not connect to DigitalOcean.",
@@ -40543,7 +40543,7 @@
     "uk": "Не вдалося підключитися до DigitalOcean.",
     "ca": "No s'ha pogut connectar amb DigitalOcean.",
     "id": "Tidak dapat terhubung ke DigitalOcean.",
-    "th": "Could not connect to DigitalOcean."
+    "th": "เชื่อมต่อ DigitalOcean ไม่สำเร็จ"
   },
   "BACKEND$DIGITALOCEAN_CREATING_SESSION": {
     "en": "Launching a new session…",
@@ -40562,7 +40562,7 @@
     "uk": "Запуск нового сеансу…",
     "ca": "S'està iniciant una sessió nova…",
     "id": "Meluncurkan sesi baru…",
-    "th": "Launching a new session…"
+    "th": "กำลังเปิดเซสชันใหม่…"
   },
   "BACKEND$DIGITALOCEAN_EXPIRED": {
     "en": "This DigitalOcean sign-in has expired. Sign in again to continue.",
@@ -40581,7 +40581,7 @@
     "uk": "Термін дії цього входу DigitalOcean закінчився. Увійдіть знову, щоб продовжити.",
     "ca": "Aquest inici de sessió de DigitalOcean ha caducat. Torna a iniciar la sessió per continuar.",
     "id": "Proses masuk DigitalOcean ini telah kedaluwarsa. Masuk lagi untuk melanjutkan.",
-    "th": "This DigitalOcean sign-in has expired. Sign in again to continue."
+    "th": "การลงชื่อเข้าใช้ DigitalOcean หมดอายุแล้ว ลงชื่อเข้าใช้อีกครั้งเพื่อไปต่อ"
   },
   "BACKEND$DIGITALOCEAN_SESSION_CREATE_FAILED": {
     "en": "Could not launch a new session.",
@@ -40600,7 +40600,7 @@
     "uk": "Не вдалося запустити новий сеанс.",
     "ca": "No s'ha pogut iniciar una sessió nova.",
     "id": "Tidak dapat meluncurkan sesi baru.",
-    "th": "Could not launch a new session."
+    "th": "เปิดเซสชันใหม่ไม่สำเร็จ"
   },
   "BACKEND$DIGITALOCEAN_SIGNING_IN": {
     "en": "Waiting for your browser…",
@@ -40619,7 +40619,7 @@
     "uk": "Очікування вашого браузера…",
     "ca": "Esperant el teu navegador…",
     "id": "Menunggu peramban Anda…",
-    "th": "Waiting for your browser…"
+    "th": "กำลังรอเบราว์เซอร์ของคุณ…"
   },
   "BACKEND$DIGITALOCEAN_SIGN_IN": {
     "en": "Sign in with DigitalOcean",
@@ -40638,7 +40638,7 @@
     "uk": "Увійти через DigitalOcean",
     "ca": "Inicia la sessió amb DigitalOcean",
     "id": "Masuk dengan DigitalOcean",
-    "th": "Sign in with DigitalOcean"
+    "th": "ลงชื่อเข้าใช้ด้วย DigitalOcean"
   },
   "BACKEND$DIGITALOCEAN_SIGN_OUT": {
     "en": "Sign out",
@@ -40657,7 +40657,7 @@
     "uk": "Вийти",
     "ca": "Tanca la sessió",
     "id": "Keluar",
-    "th": "Sign out"
+    "th": "ออกจากระบบ"
   },
   "BACKEND$DIGITALOCEAN_SWITCH_CONNECTION": {
     "en": "Connection",
@@ -40676,7 +40676,7 @@
     "uk": "Підключення",
     "ca": "Connexió",
     "id": "Koneksi",
-    "th": "Connection"
+    "th": "การเชื่อมต่อ"
   },
   "BACKEND$DIGITALOCEAN_TOKEN_HINT": {
     "en": "Use a token to connect a specific team, or when your organization does not allow third-party sign-in.",
@@ -40695,7 +40695,7 @@
     "uk": "Використовуйте токен, щоб підключити конкретну команду або якщо ваша організація не дозволяє вхід через сторонні сервіси.",
     "ca": "Utilitza un token per connectar un equip concret o quan la teva organització no permeti l'inici de sessió de tercers.",
     "id": "Gunakan token untuk menghubungkan tim tertentu, atau saat organisasi Anda tidak mengizinkan masuk pihak ketiga.",
-    "th": "Use a token to connect a specific team, or when your organization does not allow third-party sign-in."
+    "th": "ใช้โทเคนเพื่อเชื่อมต่อทีมที่ต้องการ หรือเมื่อองค์กรของคุณไม่อนุญาตให้ลงชื่อเข้าใช้ผ่านบุคคลที่สาม"
   },
   "BACKEND$DIGITALOCEAN_TOKEN_LABEL": {
     "en": "Personal access token",
@@ -40714,7 +40714,7 @@
     "uk": "Особистий токен доступу",
     "ca": "Token d'accés personal",
     "id": "Token akses pribadi",
-    "th": "Personal access token"
+    "th": "โทเคนการเข้าถึงส่วนตัว"
   },
   "BACKEND$DIGITALOCEAN_TOKEN_SUBMIT": {
     "en": "Connect with token",
@@ -40733,7 +40733,7 @@
     "uk": "Підключитися за токеном",
     "ca": "Connecta amb un token",
     "id": "Hubungkan dengan token",
-    "th": "Connect with token"
+    "th": "เชื่อมต่อด้วยโทเคน"
   },
   "DO_AGENTS$AGENTS_HEADING": {
     "ar": "وكلاء OpenHands",
@@ -44248,7 +44248,7 @@
     "tr": "\"{{name}}\" kaldırılsın mı? Bu yalnızca buradaki bağlantıyı keser: DigitalOcean oturumu çalışmaya (ve faturalandırılmaya) devam eder ve Yönetilen Ajanlar'dan yeniden bağlanabilirsiniz. Oturumu sonlandırıp sandbox'ını silmek için bunun yerine oturumu durdurun.",
     "uk": "Видалити «{{name}}»? Це лише від'єднає її тут: сесія DigitalOcean продовжить працювати (і тарифікуватися), і ви зможете повторно під'єднатися з розділу «Керовані агенти». Щоб завершити її та видалити пісочницю, натомість зупиніть сесію.",
     "id": "Hapus \"{{name}}\"? Ini hanya memutuskan koneksinya di sini: sesi DigitalOcean tetap berjalan (dan tetap ditagih) dan Anda dapat menghubungkannya kembali dari Managed Agents. Untuk mengakhirinya dan menghapus sandbox-nya, hentikan sesinya.",
-    "th": "Remove \"{{name}}\"? This only disconnects it here: the DigitalOcean session keeps running (and billing) and you can reconnect it from Managed Agents. To end it and delete its sandbox, stop the session instead."
+    "th": "ลบ \"{{name}}\" หรือไม่ การลบนี้ตัดการเชื่อมต่อที่นี่เท่านั้น เซสชัน DigitalOcean ยังทำงานอยู่ (และยังคิดค่าบริการ) และคุณเชื่อมต่อกลับได้จาก Managed Agents ถ้าต้องการจบและลบแซนด์บ็อกซ์ ให้หยุดเซสชันแทน"
   },
   "BACKEND$DISCONNECT_ONLY": {
     "en": "Disconnect only",
@@ -44267,7 +44267,7 @@
     "tr": "Yalnızca bağlantıyı kes",
     "uk": "Лише від'єднати",
     "id": "Hanya putuskan",
-    "th": "Disconnect only"
+    "th": "ตัดการเชื่อมต่อเท่านั้น"
   },
   "SETTINGS$NAV_CONVERSATION_LIMITS": {
     "en": "Conversation limits",
@@ -53448,22 +53448,249 @@
   },
   "BRANDING$NOVAAGENT_NAME": {
     "en": "novaagent",
-    "th": "novaagent"
+    "th": "novaagent",
+    "ja": "novaagent",
+    "zh-CN": "novaagent",
+    "zh-TW": "novaagent",
+    "ko-KR": "novaagent",
+    "no": "novaagent",
+    "ar": "novaagent",
+    "de": "novaagent",
+    "fr": "novaagent",
+    "it": "novaagent",
+    "pt": "novaagent",
+    "es": "novaagent",
+    "ca": "novaagent",
+    "tr": "novaagent",
+    "uk": "novaagent",
+    "id": "novaagent"
   },
   "HOME$STARTER_PROMPT_WEB_PAGE": {
     "en": "Build me a portfolio page",
-    "th": "สร้างหน้าเว็บพอร์ตโฟลิโอให้หน่อย"
+    "th": "สร้างหน้าเว็บพอร์ตโฟลิโอให้หน่อย",
+    "ja": "ポートフォリオページを作って",
+    "zh-CN": "帮我做一个作品集页面",
+    "zh-TW": "幫我做一個作品集頁面",
+    "ko-KR": "포트폴리오 페이지를 만들어 줘",
+    "no": "Lag meg en porteføljeside",
+    "ar": "أنشئ لي صفحة أعمال",
+    "de": "Erstelle mir eine Portfolio-Seite",
+    "fr": "Crée-moi une page portfolio",
+    "it": "Crea una pagina portfolio per me",
+    "pt": "Crie uma página de portfólio para mim",
+    "es": "Crea una página de portafolio",
+    "ca": "Crea'm una pàgina de portafoli",
+    "tr": "Bana bir portföy sayfası oluştur",
+    "uk": "Створи мені сторінку портфоліо",
+    "id": "Buatkan halaman portofolio"
   },
   "HOME$STARTER_PROMPT_TESTS": {
     "en": "Add tests to this project",
-    "th": "เพิ่มเทสต์ให้โปรเจกต์นี้"
+    "th": "เพิ่มเทสต์ให้โปรเจกต์นี้",
+    "ja": "このプロジェクトにテストを追加して",
+    "zh-CN": "为这个项目添加测试",
+    "zh-TW": "為這個專案加入測試",
+    "ko-KR": "이 프로젝트에 테스트를 추가해 줘",
+    "no": "Legg til tester i dette prosjektet",
+    "ar": "أضف اختبارات إلى هذا المشروع",
+    "de": "Füge Tests zu diesem Projekt hinzu",
+    "fr": "Ajoute des tests à ce projet",
+    "it": "Aggiungi test a questo progetto",
+    "pt": "Adicione testes a este projeto",
+    "es": "Añade pruebas a este proyecto",
+    "ca": "Afegeix proves a aquest projecte",
+    "tr": "Bu projeye test ekle",
+    "uk": "Додай тести до цього проєкту",
+    "id": "Tambahkan tes ke proyek ini"
   },
   "HOME$STARTER_PROMPT_EXPLAIN": {
     "en": "Explain this project's structure",
-    "th": "อธิบายโครงสร้างโปรเจกต์นี้"
+    "th": "อธิบายโครงสร้างโปรเจกต์นี้",
+    "ja": "このプロジェクトの構成を説明して",
+    "zh-CN": "说明这个项目的结构",
+    "zh-TW": "說明這個專案的結構",
+    "ko-KR": "이 프로젝트의 구조를 설명해 줘",
+    "no": "Forklar strukturen i dette prosjektet",
+    "ar": "اشرح بنية هذا المشروع",
+    "de": "Erkläre die Struktur dieses Projekts",
+    "fr": "Explique la structure de ce projet",
+    "it": "Spiega la struttura di questo progetto",
+    "pt": "Explique a estrutura deste projeto",
+    "es": "Explica la estructura de este proyecto",
+    "ca": "Explica l'estructura d'aquest projecte",
+    "tr": "Bu projenin yapısını açıkla",
+    "uk": "Поясни структуру цього проєкту",
+    "id": "Jelaskan struktur proyek ini"
   },
   "HOME$STARTER_PROMPTS_LABEL": {
     "en": "Try:",
-    "th": "ลอง:"
+    "th": "ลอง:",
+    "ja": "例:",
+    "zh-CN": "试试：",
+    "zh-TW": "試試：",
+    "ko-KR": "예:",
+    "no": "Prøv:",
+    "ar": "جرّب:",
+    "de": "Probier es:",
+    "fr": "Essayez :",
+    "it": "Prova:",
+    "pt": "Experimente:",
+    "es": "Prueba:",
+    "ca": "Prova:",
+    "tr": "Dene:",
+    "uk": "Спробуйте:",
+    "id": "Coba:"
+  },
+  "SETTINGS$FONT_OPTION_SYSTEM": {
+    "en": "System default",
+    "th": "ค่าเริ่มต้นของระบบ",
+    "ja": "システムの既定",
+    "zh-CN": "系统默认",
+    "zh-TW": "系統預設",
+    "ko-KR": "시스템 기본값",
+    "no": "Systemstandard",
+    "ar": "افتراضي النظام",
+    "de": "Systemstandard",
+    "fr": "Par défaut du système",
+    "it": "Predefinito di sistema",
+    "pt": "Padrão do sistema",
+    "es": "Predeterminado del sistema",
+    "ca": "Per defecte del sistema",
+    "tr": "Sistem varsayılanı",
+    "uk": "Системний за замовчуванням",
+    "id": "Bawaan sistem"
+  },
+  "SETTINGS$WALLPAPER_OPTION_NONE": {
+    "en": "None",
+    "th": "ไม่มี",
+    "ja": "なし",
+    "zh-CN": "无",
+    "zh-TW": "無",
+    "ko-KR": "없음",
+    "no": "Ingen",
+    "ar": "بلا",
+    "de": "Keine",
+    "fr": "Aucun",
+    "it": "Nessuno",
+    "pt": "Nenhum",
+    "es": "Ninguno",
+    "ca": "Cap",
+    "tr": "Yok",
+    "uk": "Немає",
+    "id": "Tidak ada"
+  },
+  "SETTINGS$WALLPAPER_OPTION_NOVA": {
+    "en": "Nova (default)",
+    "th": "Nova (ค่าเริ่มต้น)",
+    "ja": "Nova（既定）",
+    "zh-CN": "Nova（默认）",
+    "zh-TW": "Nova（預設）",
+    "ko-KR": "Nova (기본)",
+    "no": "Nova (standard)",
+    "ar": "Nova (الافتراضي)",
+    "de": "Nova (Standard)",
+    "fr": "Nova (par défaut)",
+    "it": "Nova (predefinito)",
+    "pt": "Nova (padrão)",
+    "es": "Nova (predeterminado)",
+    "ca": "Nova (per defecte)",
+    "tr": "Nova (varsayılan)",
+    "uk": "Nova (за замовчуванням)",
+    "id": "Nova (bawaan)"
+  },
+  "SETTINGS$WALLPAPER_OPTION_AURORA": {
+    "en": "Aurora",
+    "th": "Aurora",
+    "ja": "Aurora",
+    "zh-CN": "Aurora",
+    "zh-TW": "Aurora",
+    "ko-KR": "Aurora",
+    "no": "Aurora",
+    "ar": "Aurora",
+    "de": "Aurora",
+    "fr": "Aurora",
+    "it": "Aurora",
+    "pt": "Aurora",
+    "es": "Aurora",
+    "ca": "Aurora",
+    "tr": "Aurora",
+    "uk": "Aurora",
+    "id": "Aurora"
+  },
+  "SETTINGS$WALLPAPER_OPTION_NEBULA": {
+    "en": "Nebula",
+    "th": "Nebula",
+    "ja": "Nebula",
+    "zh-CN": "Nebula",
+    "zh-TW": "Nebula",
+    "ko-KR": "Nebula",
+    "no": "Nebula",
+    "ar": "Nebula",
+    "de": "Nebula",
+    "fr": "Nebula",
+    "it": "Nebula",
+    "pt": "Nebula",
+    "es": "Nebula",
+    "ca": "Nebula",
+    "tr": "Nebula",
+    "uk": "Nebula",
+    "id": "Nebula"
+  },
+  "SETTINGS$WALLPAPER_OPTION_GRID": {
+    "en": "Grid",
+    "th": "เส้นตาราง",
+    "ja": "グリッド",
+    "zh-CN": "网格",
+    "zh-TW": "格線",
+    "ko-KR": "격자",
+    "no": "Rutenett",
+    "ar": "شبكة",
+    "de": "Raster",
+    "fr": "Grille",
+    "it": "Griglia",
+    "pt": "Grade",
+    "es": "Cuadrícula",
+    "ca": "Quadrícula",
+    "tr": "Izgara",
+    "uk": "Сітка",
+    "id": "Kisi"
+  },
+  "SETTINGS$WALLPAPER_OPTION_TOP_GLOW": {
+    "en": "Top glow",
+    "th": "เรืองแสงด้านบน",
+    "ja": "上部のグロー",
+    "zh-CN": "顶部光晕",
+    "zh-TW": "頂部光暈",
+    "ko-KR": "상단 광채",
+    "no": "Glød øverst",
+    "ar": "توهج علوي",
+    "de": "Leuchten oben",
+    "fr": "Lueur en haut",
+    "it": "Bagliore in alto",
+    "pt": "Brilho no topo",
+    "es": "Resplandor superior",
+    "ca": "Resplendor a dalt",
+    "tr": "Üst parıltı",
+    "uk": "Світіння вгорі",
+    "id": "Cahaya di atas"
+  },
+  "SETTINGS$WALLPAPER_OPTION_CUSTOM": {
+    "en": "Custom image URL…",
+    "th": "URL รูปภาพของฉัน…",
+    "ja": "カスタム画像のURL…",
+    "zh-CN": "自定义图片 URL…",
+    "zh-TW": "自訂圖片 URL…",
+    "ko-KR": "사용자 지정 이미지 URL…",
+    "no": "Egendefinert bilde-URL…",
+    "ar": "رابط صورة مخصص…",
+    "de": "Eigene Bild-URL…",
+    "fr": "URL d'image personnalisée…",
+    "it": "URL immagine personalizzata…",
+    "pt": "URL de imagem personalizada…",
+    "es": "URL de imagen personalizada…",
+    "ca": "URL d'imatge personalitzada…",
+    "tr": "Özel görsel URL'si…",
+    "uk": "URL власного зображення…",
+    "id": "URL gambar khusus…"
   }
 }
