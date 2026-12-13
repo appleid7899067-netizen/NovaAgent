@@ -33,7 +33,7 @@ export const AVAILABLE_FONTS: readonly FontOption[] = [
     key: "system",
     label: "System default",
     stack:
-      '-apple-system, "SF Pro", BlinkMacSystemFont, "Segoe UI", "Roboto", "Helvetica Neue", sans-serif',
+      '-apple-system, "SF Pro", BlinkMacSystemFont, "Segoe UI", "Roboto", "Helvetica Neue", "Leelawadee UI", Tahoma, "Noto Sans Thai", sans-serif',
   },
   {
     key: "inter",
@@ -44,13 +44,13 @@ export const AVAILABLE_FONTS: readonly FontOption[] = [
     key: "noto-sans-thai",
     label: "Noto Sans Thai",
     stack:
-      '"Noto Sans Thai", "Noto Sans", ui-sans-serif, system-ui, sans-serif',
+      '"Noto Sans Thai", "Leelawadee UI", Tahoma, "Noto Sans", ui-sans-serif, system-ui, sans-serif',
   },
   {
     key: "ibm-plex-sans-thai",
     label: "IBM Plex Sans Thai",
     stack:
-      '"IBM Plex Sans Thai", "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif',
+      '"IBM Plex Sans Thai", "IBM Plex Sans", "Leelawadee UI", Tahoma, ui-sans-serif, system-ui, sans-serif',
   },
   {
     key: "sarabun",

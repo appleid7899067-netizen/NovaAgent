@@ -1,5 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Outfit:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
 
 @import "./themes/color-theme/definitions/paper/newsreader.css";
 
@@ -185,12 +186,10 @@ html[data-nova-font] body[data-agent-server-ui] {
   font-family: var(--nova-font-ui);
 }
 
-html[data-nova-font] [data-agent-server-ui] button,
-html[data-nova-font] [data-agent-server-ui] input,
-html[data-nova-font] [data-agent-server-ui] textarea,
-html[data-nova-font] [data-agent-server-ui] select,
-html[data-nova-font] [data-agent-server-ui] .font-sans {
-  font-family: var(--nova-font-ui);
+html[data-nova-font]
+  [data-agent-server-ui]
+  :not(code, pre, kbd, samp, [class*="font-mono"]) {
+  font-family: var(--nova-font-ui) !important;
 }
 
 html[data-nova-wallpaper] body[data-agent-server-ui] {

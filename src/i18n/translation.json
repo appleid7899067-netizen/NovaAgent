@@ -548,7 +548,7 @@
     "zh-CN": "结果已截断",
     "zh-TW": "結果已截斷",
     "id": "Hasil dipotong",
-    "th": "ผลลัพธ์ถูกตัดบางส่วน"
+    "th": "ผลลัพธ์ถูกตัดทอน"
   },
   "OBSERVATION$EXIT_CODE": {
     "ar": "خروج {{code}}",
@@ -985,7 +985,7 @@
     "uk": "З'єднання WebSocket було закрито.",
     "ca": "La connexió WebSocket s'ha tancat.",
     "id": "Koneksi WebSocket ditutup.",
-    "th": "The WebSocket connection was closed."
+    "th": "การเชื่อมต่อ WebSocket ถูกปิด"
   },
   "HOME$LLM_NOT_CONFIGURED_MESSAGE": {
     "en": "Your LLM isn't set up yet, so conversations won't run. Finish setup to get started.",
@@ -2144,7 +2144,7 @@
     "uk": "Профіль агента",
     "ca": "Perfil d'agent",
     "id": "Profil agen",
-    "th": "Agent profile"
+    "th": "โปรไฟล์เอเจนต์"
   },
   "CHAT$SWITCH_AGENT_PROFILE": {
     "en": "Switch agent profile",
@@ -2163,7 +2163,7 @@
     "uk": "Змінити профіль агента",
     "ca": "Canvia el perfil d'agent",
     "id": "Ganti profil agen",
-    "th": "Switch agent profile"
+    "th": "สลับโปรไฟล์เอเจนต์"
   },
   "CHAT$MANAGE_AGENT_PROFILES": {
     "en": "Manage agent profiles",
@@ -2182,7 +2182,7 @@
     "uk": "Керувати профілями агента",
     "ca": "Gestiona els perfils d'agent",
     "id": "Kelola profil agen",
-    "th": "Manage agent profiles"
+    "th": "จัดการโปรไฟล์เอเจนต์"
   },
   "CHAT$START_NEW_WITH_PROFILE_HINT": {
     "en": "Selecting starts a new conversation",
@@ -2201,7 +2201,7 @@
     "uk": "Вибір розпочинає нову розмову",
     "ca": "Seleccionar inicia una nova conversa",
     "id": "Memilih akan memulai percakapan baru",
-    "th": "Selecting starts a new conversation"
+    "th": "การเลือกจะเริ่มบทสนทนาใหม่"
   },
   "SETTINGS$COLOR_THEME": {
     "en": "Color Theme",
@@ -2258,7 +2258,7 @@
     "uk": "Надсилати анонімні дані про використання",
     "ca": "Envia dades d'ús anònimes",
     "id": "Kirim data penggunaan anonim",
-    "th": "Send anonymous usage data"
+    "th": "ส่งข้อมูลการใช้งานแบบไม่ระบุตัวตน"
   },
   "SETTINGS$SAVING": {
     "en": "Saving...",
@@ -5735,7 +5735,7 @@
     "uk": "Додаток",
     "ca": "Aplicació",
     "id": "Aplikasi",
-    "th": "Application"
+    "th": "แอปพลิเคชัน"
   },
   "SETTINGS$NAV_SECRETS": {
     "en": "Secrets",
@@ -7749,7 +7749,7 @@
     "uk": "Звукові сповіщення",
     "ca": "Notificacions de so",
     "id": "Notifikasi Suara",
-    "th": "Sound Notifications"
+    "th": "การแจ้งเตือนเสียง"
   },
   "SETTINGS$CUSTOM_MODEL": {
     "en": "Custom Model",
@@ -8433,7 +8433,7 @@
     "uk": "Підключено до сервера",
     "ca": "Connectat al servidor",
     "id": "Terhubung ke server",
-    "th": "Connected to server"
+    "th": "เชื่อมต่อกับเซิร์ฟเวอร์แล้ว"
   },
   "CONFIGURATION$ERROR_FETCH_MODELS": {
     "en": "Failed to fetch models and agents",
@@ -9345,7 +9345,7 @@
     "uk": "Створіть додаток Hello World",
     "ca": "Crea una aplicació Hola, món",
     "id": "Buat aplikasi Hello World",
-    "th": "Create a Hello World app"
+    "th": "สร้างแอป Hello World"
   },
   "SUGGESTIONS$TODO_APP": {
     "en": "Build a todo list application",
@@ -9364,7 +9364,7 @@
     "uk": "Створіть додаток для списку справ",
     "ca": "Construeix una aplicació de llista de tasques",
     "id": "Bangun aplikasi daftar tugas",
-    "th": "Build a todo list application"
+    "th": "สร้างแอปจัดการรายการสิ่งที่ต้องทำ"
   },
   "SUGGESTIONS$HACKER_NEWS": {
     "en": "Write a bash script that shows the top story on Hacker News",
@@ -9383,7 +9383,7 @@
     "uk": "Напишіть bash-скрипт, який показує головну новину на Hacker News",
     "ca": "Escriu un script bash que mostri la notícia principal de Hacker News",
     "id": "Tulis skrip bash yang menampilkan berita teratas di Hacker News",
-    "th": "Write a bash script that shows the top story on Hacker News"
+    "th": "เขียนสคริปต์ bash ที่แสดงข่าวยอดนิยมบน Hacker News"
   },
   "GITHUB$NO_RESULTS": {
     "en": "No results found.",
@@ -12974,7 +12974,7 @@
     "uk": "Плагіни",
     "ca": "Connectors",
     "id": "Plugin",
-    "th": "Plugins"
+    "th": "ปลั๊กอิน"
   },
   "AUTOMATIONS$DETAIL$DESCRIPTION": {
     "en": "Description",
@@ -14798,7 +14798,7 @@
     "uk": "Підключення до середовища виконання...",
     "ca": "Connectant a l'entorn d'execució...",
     "id": "Menghubungkan ke runtime...",
-    "th": "Connecting to runtime..."
+    "th": "กำลังเชื่อมต่อรันไทม์..."
   },
   "STATUS$STARTING_RUNTIME": {
     "en": "Starting runtime... (this may take 1-2 minutes)",
@@ -14817,7 +14817,7 @@
     "uk": "Запуск середовища виконання... (це може зайняти 1-2 хвилини)",
     "ca": "Iniciant l'entorn d'execució... (això pot trigar 1-2 minuts)",
     "id": "Memulai runtime... (ini mungkin memerlukan 1-2 menit)",
-    "th": "Starting runtime... (this may take 1-2 minutes)"
+    "th": "กำลังเริ่มรันไทม์... (อาจใช้เวลา 1-2 นาที)"
   },
   "STATUS$SETTING_UP_WORKSPACE": {
     "en": "Setting up workspace...",
@@ -14836,7 +14836,7 @@
     "uk": "Налаштування робочого простору...",
     "ca": "Configurant l'espai de treball...",
     "id": "Menyiapkan ruang kerja...",
-    "th": "Setting up workspace..."
+    "th": "กำลังตั้งค่าพื้นที่ทำงาน..."
   },
   "STATUS$SETTING_UP_GIT_HOOKS": {
     "en": "Adding git hooks",
@@ -14855,7 +14855,7 @@
     "uk": "Налаштування git-хуків...",
     "ca": "Configurant els hooks de Git...",
     "id": "Menambahkan hook git",
-    "th": "Adding git hooks"
+    "th": "กำลังเพิ่ม Git hooks"
   },
   "STATUS$SETTING_UP_SKILLS": {
     "en": "Adding skills",
@@ -14874,7 +14874,7 @@
     "uk": "Додавання навичок",
     "ca": "Afegint habilitats",
     "id": "Menambahkan skill",
-    "th": "Adding skills"
+    "th": "กำลังเพิ่มสกิล"
   },
   "STATUS$ERROR_LLM_AUTHENTICATION": {
     "en": "Error authenticating with the LLM provider. Please check your API key",
@@ -14893,7 +14893,7 @@
     "uk": "Помилка автентифікації у постачальника LLM. Перевірте свій ключ API.",
     "ca": "Error d'autenticació amb el proveïdor de LLM. Comproveu la vostra clau d'API",
     "id": "Kesalahan autentikasi dengan penyedia LLM. Silakan periksa kunci API Anda",
-    "th": "Error authenticating with the LLM provider. Please check your API key"
+    "th": "ยืนยันตัวตนกับผู้ให้บริการ LLM ไม่สำเร็จ กรุณาตรวจสอบคีย์ API"
   },
   "STATUS$ERROR_LLM_SERVICE_UNAVAILABLE": {
     "en": "The LLM provider is currently unavailable. Please try again later.",
@@ -14912,7 +14912,7 @@
     "uk": "Постачальник LLM наразі недоступний. Будь ласка, спробуйте пізніше.",
     "ca": "El proveïdor de LLM no està disponible actualment. Torneu-ho a intentar més tard.",
     "id": "Penyedia LLM saat ini tidak tersedia. Silakan coba lagi nanti.",
-    "th": "The LLM provider is currently unavailable. Please try again later."
+    "th": "ผู้ให้บริการ LLM ไม่พร้อมใช้งานในขณะนี้ กรุณาลองใหม่ภายหลัง"
   },
   "STATUS$ERROR_LLM_INTERNAL_SERVER_ERROR": {
     "en": "The request failed with an internal server error.",
@@ -14931,7 +14931,7 @@
     "uk": "Запит не вдалося виконати через внутрішню помилку сервера.",
     "ca": "La sol·licitud ha fallat amb un error intern del servidor.",
     "id": "Permintaan gagal dengan kesalahan server internal.",
-    "th": "The request failed with an internal server error."
+    "th": "คำขอล้มเหลวเนื่องจากข้อผิดพลาดภายในเซิร์ฟเวอร์"
   },
   "STATUS$ERROR_LLM_CONTENT_POLICY_VIOLATION": {
     "en": "Content policy violation. The output was blocked by content filtering policy.",
@@ -14950,7 +14950,7 @@
     "uk": "Порушення політики щодо вмісту. Вивід було заблоковано політикою фільтрації вмісту.",
     "ca": "Infracció de la política de contingut. La sortida ha estat bloquejada per la política de filtratge de contingut.",
     "id": "Pelanggaran kebijakan konten. Keluaran diblokir oleh kebijakan penyaringan konten.",
-    "th": "Content policy violation. The output was blocked by content filtering policy."
+    "th": "ละเมิดนโยบายเนื้อหา เอาต์พุตถูกบล็อกโดยระบบกรองเนื้อหา"
   },
   "STATUS$ERROR": {
     "en": "An error occurred. Please try again.",
@@ -14969,7 +14969,7 @@
     "uk": "Сталася помилка. Будь ласка, спробуйте ще раз.",
     "ca": "S'ha produït un error. Torneu-ho a intentar.",
     "id": "Terjadi kesalahan. Silakan coba lagi.",
-    "th": "An error occurred. Please try again."
+    "th": "เกิดข้อผิดพลาด กรุณาลองอีกครั้ง"
   },
   "STATUS$ERROR_RUNTIME_DISCONNECTED": {
     "en": "There was an error while connecting to the runtime. Please refresh the page.",
@@ -14988,7 +14988,7 @@
     "uk": "Під час підключення до середовища виконання сталася помилка. Оновіть сторінку.",
     "ca": "S'ha produït un error en connectar a l'entorn d'execució. Actualitzeu la pàgina.",
     "id": "Terjadi kesalahan saat menghubungkan ke runtime. Silakan muat ulang halaman.",
-    "th": "There was an error while connecting to the runtime. Please refresh the page."
+    "th": "เกิดข้อผิดพลาดระหว่างเชื่อมต่อรันไทม์ กรุณารีเฟรชหน้า"
   },
   "STATUS$ERROR_MEMORY": {
     "en": "Memory error occurred. Please try reducing the workload or restarting.",
@@ -15007,7 +15007,7 @@
     "uk": "Сталася помилка пам'яті. Спробуйте зменшити навантаження або перезапустити.",
     "ca": "S'ha produït un error de memòria. Intenteu reduir la càrrega de treball o reiniciar.",
     "id": "Terjadi kesalahan memori. Silakan coba kurangi beban kerja atau mulai ulang.",
-    "th": "Memory error occurred. Please try reducing the workload or restarting."
+    "th": "หน่วยความจำมีปัญหา กรุณาลดภาระงานหรือเริ่มระบบใหม่"
   },
   "STATUS$GIT_PROVIDER_AUTHENTICATION_ERROR": {
     "en": "Error authenticating with the Git provider. Please check your credentials.",
@@ -15026,7 +15026,7 @@
     "uk": "Помилка автентифікації у постачальника Git. Перевірте свої облікові дані.",
     "ca": "Error d'autenticació amb el proveïdor de Git. Comproveu les vostres credencials.",
     "id": "Kesalahan autentikasi dengan penyedia Git. Silakan periksa kredensial Anda.",
-    "th": "Error authenticating with the Git provider. Please check your credentials."
+    "th": "ยืนยันตัวตนกับผู้ให้บริการ Git ไม่สำเร็จ กรุณาตรวจสอบข้อมูลรับรอง"
   },
   "STATUS$LLM_RETRY": {
     "en": "Retrying LLM request",
@@ -15045,7 +15045,7 @@
     "uk": "Повторна спроба запиту LLM",
     "ca": "Reintentant la sol·licitud al LLM",
     "id": "Mencoba lagi permintaan LLM",
-    "th": "Retrying LLM request"
+    "th": "กำลังลองคำขอ LLM อีกครั้ง"
   },
   "AGENT_ERROR$BAD_ACTION": {
     "en": "Agent tried to execute a malformed action.",
@@ -15653,7 +15653,7 @@
     "uk": "Підключено",
     "ca": "Connectat",
     "id": "Terhubung",
-    "th": "Connected"
+    "th": "เชื่อมต่อแล้ว"
   },
   "STATUS$CONNECTION_LOST": {
     "en": "Connection lost",
@@ -15672,7 +15672,7 @@
     "uk": "Втрачено з'єднання",
     "ca": "Connexió perduda",
     "id": "Koneksi terputus",
-    "th": "Connection lost"
+    "th": "การเชื่อมต่อขาดหาย"
   },
   "STATUS$DISCONNECTED_REFRESH_PAGE": {
     "en": "Disconnected. Please refresh the page",
@@ -15691,7 +15691,7 @@
     "uk": "Відключено. Будь ласка, оновіть сторінку",
     "ca": "Desconnectat. Actualitzeu la pàgina",
     "id": "Terputus. Silakan muat ulang halaman",
-    "th": "Disconnected. Please refresh the page"
+    "th": "ขาดการเชื่อมต่อ กรุณารีเฟรชหน้า"
   },
   "BROWSER$URL_PLACEHOLDER": {
     "en": "No URL loaded",
@@ -15805,7 +15805,7 @@
     "tr": "Özel",
     "uk": "Приватні",
     "id": "Pribadi",
-    "th": "Private"
+    "th": "ส่วนตัว"
   },
   "CONVERSATION_PANEL$SHARED": {
     "en": "Shared",
@@ -15824,7 +15824,7 @@
     "tr": "Paylaşılan",
     "uk": "Спільні",
     "id": "Dibagikan",
-    "th": "Shared"
+    "th": "แชร์แล้ว"
   },
   "CONVERSATION_PANEL$SUB_CONVERSATIONS": {
     "en": "Child conversations ({{count}})",
@@ -15843,7 +15843,7 @@
     "tr": "Alt sohbetler ({{count}})",
     "uk": "Дочірні розмови ({{count}})",
     "id": "Percakapan anak ({{count}})",
-    "th": "Child conversations ({{count}})"
+    "th": "บทสนทนาย่อย ({{count}})"
   },
   "CONVERSATION_PANEL$FILTER_LABEL": {
     "en": "Filter conversations",
@@ -15862,7 +15862,7 @@
     "tr": "Konuşmaları filtrele",
     "uk": "Фільтрувати розмови",
     "id": "Filter percakapan",
-    "th": "Filter conversations"
+    "th": "กรองบทสนทนา"
   },
   "CONVERSATION_PANEL$ORGANIZE": {
     "en": "Organize",
@@ -15881,7 +15881,7 @@
     "tr": "Düzenle",
     "uk": "Упорядкувати",
     "id": "Atur",
-    "th": "Organize"
+    "th": "จัดกลุ่ม"
   },
   "CONVERSATION_PANEL$BY_WORKSPACE": {
     "en": "By workspace",
@@ -15900,7 +15900,7 @@
     "tr": "Çalışma alanına göre",
     "uk": "За робочим простором",
     "id": "Berdasarkan ruang kerja",
-    "th": "By workspace"
+    "th": "ตามพื้นที่ทำงาน"
   },
   "CONVERSATION_PANEL$BY_REPOSITORY": {
     "en": "By repository",
@@ -15919,7 +15919,7 @@
     "tr": "Depoya göre",
     "uk": "За репозиторієм",
     "id": "Berdasarkan repositori",
-    "th": "By repository"
+    "th": "ตามที่เก็บโค้ด"
   },
   "CONVERSATION_PANEL$BY_TAG": {
     "en": "By tag",
@@ -15938,7 +15938,7 @@
     "tr": "Etikete göre",
     "uk": "За тегом",
     "id": "Berdasarkan tag",
-    "th": "By tag"
+    "th": "ตามแท็ก"
   },
   "CONVERSATION_PANEL$CHRONOLOGICAL": {
     "en": "By date",
@@ -15957,7 +15957,7 @@
     "tr": "Tarihe göre",
     "uk": "За датою",
     "id": "Berdasarkan tanggal",
-    "th": "By date"
+    "th": "ตามวันที่"
   },
   "CONVERSATION_PANEL$CLEAR_FILTERS": {
     "en": "Clear all",
@@ -15976,7 +15976,7 @@
     "uk": "Очистити все",
     "ca": "Esborrar tot",
     "id": "Hapus semua",
-    "th": "Clear all"
+    "th": "ล้างทั้งหมด"
   },
   "CONVERSATION_PANEL$SORT_BY": {
     "en": "Sort by",
@@ -15995,7 +15995,7 @@
     "tr": "Sırala",
     "uk": "Сортувати за",
     "id": "Urutkan berdasarkan",
-    "th": "Sort by"
+    "th": "เรียงตาม"
   },
   "CONVERSATION_PANEL$SORT_CREATED": {
     "en": "Created",
@@ -16014,7 +16014,7 @@
     "tr": "Oluşturulma",
     "uk": "Створено",
     "id": "Dibuat",
-    "th": "Created"
+    "th": "วันที่สร้าง"
   },
   "CONVERSATION_PANEL$SORT_UPDATED": {
     "en": "Updated",
@@ -16033,7 +16033,7 @@
     "tr": "Güncellendi",
     "uk": "Оновлено",
     "id": "Diperbarui",
-    "th": "Updated"
+    "th": "วันที่อัปเดต"
   },
   "CONVERSATION_PANEL$OLDER_OVER_ONE_HOUR": {
     "en": "Over 1 hour",
@@ -16052,7 +16052,7 @@
     "tr": "1 saati aşkın",
     "uk": "Понад 1 годину",
     "id": "Lebih dari 1 jam",
-    "th": "Over 1 hour"
+    "th": "เกิน 1 ชั่วโมง"
   },
   "CONVERSATION_PANEL$OLDER_OVER_ONE_DAY": {
     "en": "Over 1 day",
@@ -16071,7 +16071,7 @@
     "tr": "1 günden eski",
     "uk": "Понад 1 день",
     "id": "Lebih dari 1 hari",
-    "th": "Over 1 day"
+    "th": "เกิน 1 วัน"
   },
   "CONVERSATION_PANEL$OLDER_OVER_ONE_WEEK": {
     "en": "Over 1 week",
@@ -16090,7 +16090,7 @@
     "tr": "1 haftadan eski",
     "uk": "Понад 1 тиждень",
     "id": "Lebih dari 1 minggu",
-    "th": "Over 1 week"
+    "th": "เกิน 1 สัปดาห์"
   },
   "CONVERSATION_PANEL$OLDER_OVER_THIRTY_DAYS": {
     "en": "Over 30 days",
@@ -16109,7 +16109,7 @@
     "tr": "30 günden eski",
     "uk": "Понад 30 днів",
     "id": "Lebih dari 30 hari",
-    "th": "Over 30 days"
+    "th": "เกิน 30 วัน"
   },
   "CONVERSATION_PANEL$HIDE_CONVERSATIONS": {
     "en": "Hide old conversations",
@@ -16128,7 +16128,7 @@
     "tr": "Eski konuşmaları gizle",
     "uk": "Приховати старі розмови",
     "id": "Sembunyikan percakapan lama",
-    "th": "Hide old conversations"
+    "th": "ซ่อนบทสนทนาเก่า"
   },
   "CONVERSATION_PANEL$OLDER_CUTOFF_LABEL": {
     "en": "Hide conversations older than",
@@ -16147,7 +16147,7 @@
     "tr": "Şundan eski konuşmaları gizle",
     "uk": "Приховати розмови старіші за",
     "id": "Sembunyikan percakapan lebih lama dari",
-    "th": "Hide conversations older than"
+    "th": "ซ่อนบทสนทนาที่เก่ากว่า"
   },
   "CONVERSATION_PANEL$SHOW": {
     "en": "Additional",
@@ -16166,7 +16166,7 @@
     "tr": "Ek",
     "uk": "Додатково",
     "id": "Tambahan",
-    "th": "Additional"
+    "th": "เพิ่มเติม"
   },
   "CONVERSATION_PANEL$THREADS": {
     "en": "Threads",
@@ -16185,7 +16185,7 @@
     "tr": "Konular",
     "uk": "Потоки",
     "id": "Thread",
-    "th": "Threads"
+    "th": "เธรด"
   },
   "CONVERSATION_PANEL$ALL_THREADS": {
     "en": "All threads",
@@ -16204,7 +16204,7 @@
     "tr": "Tüm konular",
     "uk": "Усі потоки",
     "id": "Semua thread",
-    "th": "All threads"
+    "th": "ทุกเธรด"
   },
   "CONVERSATION_PANEL$RELEVANT_THREADS": {
     "en": "Active only",
@@ -16223,7 +16223,7 @@
     "tr": "Yalnızca aktif",
     "uk": "Лише активні",
     "id": "Hanya aktif",
-    "th": "Active only"
+    "th": "เฉพาะที่ใช้งาน"
   },
   "CONVERSATION_PANEL$SHOW_ARCHIVED": {
     "en": "Show archived",
@@ -16242,7 +16242,7 @@
     "uk": "Показати архівовані",
     "ca": "Mostra les arxivades",
     "id": "Tampilkan yang diarsipkan",
-    "th": "Show archived"
+    "th": "แสดงที่เก็บถาวร"
   },
   "CONVERSATION_PANEL$METADATA": {
     "en": "Metadata",
@@ -16261,7 +16261,7 @@
     "tr": "Üst veri",
     "uk": "Метадані",
     "id": "Metadata",
-    "th": "Metadata"
+    "th": "ข้อมูลประกอบ"
   },
   "CONVERSATION_PANEL$LLM_MODEL": {
     "en": "Agent / model",
@@ -16280,7 +16280,7 @@
     "tr": "Aracı / model",
     "uk": "Агент / модель",
     "id": "Agen / model",
-    "th": "Agent / model"
+    "th": "เอเจนต์ / โมเดล"
   },
   "CONVERSATION_PANEL$REPO_BRANCH": {
     "en": "Repo and branch",
@@ -16299,7 +16299,7 @@
     "tr": "Depo ve dal",
     "uk": "Репозиторій і гілка",
     "id": "Repo dan cabang",
-    "th": "Repo and branch"
+    "th": "ที่เก็บโค้ดและสาขา"
   },
   "CONVERSATION_PANEL$TAG_CHIPS": {
     "en": "Show tags",
@@ -16318,7 +16318,7 @@
     "tr": "Etiketleri göster",
     "uk": "Показати теги",
     "id": "Tampilkan tag",
-    "th": "Show tags"
+    "th": "แสดงแท็ก"
   },
   "CONVERSATION_PANEL$LAYOUTS_HEADING": {
     "en": "View",
@@ -16337,7 +16337,7 @@
     "tr": "Görünüm",
     "uk": "Вигляд",
     "id": "Lihat",
-    "th": "View"
+    "th": "มุมมอง"
   },
   "CONVERSATION_PANEL$LAYOUT_RECENT_ACTIVITY": {
     "en": "Recent",
@@ -16356,7 +16356,7 @@
     "tr": "Son",
     "uk": "Нещодавні",
     "id": "Terbaru",
-    "th": "Recent"
+    "th": "ล่าสุด"
   },
   "CONVERSATION_PANEL$LAYOUT_FOCUSED": {
     "en": "Active",
@@ -16375,7 +16375,7 @@
     "tr": "Aktif",
     "uk": "Активний",
     "id": "Aktif",
-    "th": "Active"
+    "th": "ที่ใช้งาน"
   },
   "CONVERSATION_PANEL$LAYOUT_MINIMAL": {
     "en": "Compact",
@@ -16394,7 +16394,7 @@
     "tr": "Kompakt",
     "uk": "Компактно",
     "id": "Ringkas",
-    "th": "Compact"
+    "th": "กะทัดรัด"
   },
   "CONVERSATION_PANEL$TAG_FILTERS": {
     "en": "Filter by tags",
@@ -16413,7 +16413,7 @@
     "tr": "Etiketlere göre filtrele",
     "uk": "Фільтрувати за тегами",
     "id": "Filter berdasarkan tag",
-    "th": "Filter by tags"
+    "th": "กรองตามแท็ก"
   },
   "CONVERSATION_PANEL$NO_VISIBLE_TAGS": {
     "en": "No tags yet",
@@ -16432,7 +16432,7 @@
     "tr": "Henüz etiket yok",
     "uk": "Тегів ще немає",
     "id": "Belum ada tag",
-    "th": "No tags yet"
+    "th": "ยังไม่มีแท็ก"
   },
   "CONVERSATION_PANEL$ADVANCED_OPTIONS": {
     "en": "More options",
@@ -16451,7 +16451,7 @@
     "tr": "Daha fazla seçenek",
     "uk": "Інші параметри",
     "id": "Opsi lainnya",
-    "th": "More options"
+    "th": "ตัวเลือกเพิ่มเติม"
   },
   "CONVERSATION_PANEL$ADVANCED_OPTIONS_CUSTOM": {
     "en": "Custom",
@@ -16470,7 +16470,7 @@
     "tr": "Özel",
     "uk": "Користувацький",
     "id": "Khusus",
-    "th": "Custom"
+    "th": "กำหนดเอง"
   },
   "CONVERSATION_PANEL$ADVANCED_OPTIONS_DESCRIPTION": {
     "en": "Choose how conversations are grouped and what each row shows. Changes save automatically.",
@@ -16489,7 +16489,7 @@
     "tr": "Konuşmaların nasıl gruplanacağını ve her satırda ne görüneceğini seçin. Değişiklikler otomatik kaydedilir.",
     "uk": "Оберіть, як групувати розмови та що показувати в кожному рядку. Зміни зберігаються автоматично.",
     "id": "Pilih cara percakapan dikelompokkan dan apa yang ditampilkan setiap baris. Perubahan disimpan otomatis.",
-    "th": "Choose how conversations are grouped and what each row shows. Changes save automatically."
+    "th": "เลือกวิธีจัดกลุ่มบทสนทนาและข้อมูลที่แสดงในแต่ละแถว การเปลี่ยนแปลงจะบันทึกอัตโนมัติ"
   },
   "CONVERSATION_PANEL$AUTOMATIONS": {
     "en": "Automations",
@@ -16508,7 +16508,7 @@
     "tr": "Otomasyonlar",
     "uk": "Автоматизації",
     "id": "Otomatisasi",
-    "th": "Automations"
+    "th": "ระบบอัตโนมัติ"
   },
   "CONVERSATION_PANEL$AUTOMATIONS_ALL": {
     "en": "Shown with all",
@@ -16527,7 +16527,7 @@
     "tr": "Tümüyle göster",
     "uk": "Показані з усіма",
     "id": "Ditampilkan dengan semua",
-    "th": "Shown with all"
+    "th": "แสดงรวมกับทั้งหมด"
   },
   "CONVERSATION_PANEL$AUTOMATIONS_HIDE": {
     "en": "Hide automation runs",
@@ -16546,7 +16546,7 @@
     "tr": "Otomasyon çalıştırmalarını gizle",
     "uk": "Приховати запуски автоматизацій",
     "id": "Sembunyikan jalannya otomatisasi",
-    "th": "Hide automation runs"
+    "th": "ซ่อนการรันระบบอัตโนมัติ"
   },
   "CONVERSATION_PANEL$AUTOMATIONS_ONLY": {
     "en": "Only automation runs",
@@ -16565,7 +16565,7 @@
     "tr": "Yalnızca otomasyon çalıştırmaları",
     "uk": "Лише запуски автоматизацій",
     "id": "Hanya jalannya otomatisasi",
-    "th": "Only automation runs"
+    "th": "เฉพาะการรันระบบอัตโนมัติ"
   },
   "CONVERSATION_PANEL$AUTOMATION_UNNAMED": {
     "en": "Unnamed automation",
@@ -16584,7 +16584,7 @@
     "tr": "Adsız otomasyon",
     "uk": "Автоматизація без назви",
     "id": "Otomatisasi tanpa nama",
-    "th": "Unnamed automation"
+    "th": "ระบบอัตโนมัติไม่มีชื่อ"
   },
   "CONVERSATION_PANEL$NO_AUTOMATION_MATCHES": {
     "en": "No conversations match the automation filter",
@@ -16603,7 +16603,7 @@
     "tr": "Otomasyon filtresiyle eşleşen konuşma yok",
     "uk": "Немає розмов, що відповідають фільтру автоматизацій",
     "id": "Tidak ada percakapan yang cocok dengan filter otomatisasi",
-    "th": "No conversations match the automation filter"
+    "th": "ไม่มีบทสนทนาที่ตรงกับตัวกรองระบบอัตโนมัติ"
   },
   "CONVERSATION_PANEL$NO_TAG_MATCHES": {
     "en": "No conversations match the tag filter",
@@ -16622,7 +16622,7 @@
     "tr": "Etiket filtresiyle eşleşen konuşma yok",
     "uk": "Немає розмов, що відповідають фільтру тегів",
     "id": "Tidak ada percakapan yang cocok dengan filter tag",
-    "th": "No conversations match the tag filter"
+    "th": "ไม่มีบทสนทนาที่ตรงกับตัวกรองแท็ก"
   },
   "CONVERSATION_PANEL$HOVER_METADATA": {
     "en": "Details on hover",
@@ -16641,7 +16641,7 @@
     "tr": "Üzerine gelince ayrıntılar",
     "uk": "Подробиці при наведенні",
     "id": "Detail saat kursor diarahkan",
-    "th": "Details on hover"
+    "th": "รายละเอียดเมื่อชี้"
   },
   "CONVERSATION_PANEL$NO_WORKSPACE": {
     "en": "No workspace",
@@ -16660,7 +16660,7 @@
     "tr": "Çalışma alanı yok",
     "uk": "Немає робочого простору",
     "id": "Tidak ada ruang kerja",
-    "th": "No workspace"
+    "th": "ไม่มีพื้นที่ทำงาน"
   },
   "CONVERSATION_PANEL$NO_REPOSITORY": {
     "en": "No repository",
@@ -16679,7 +16679,7 @@
     "tr": "Depo yok",
     "uk": "Немає репозиторію",
     "id": "Tidak ada repositori",
-    "th": "No repository"
+    "th": "ไม่มีที่เก็บโค้ด"
   },
   "CONVERSATION_PANEL$NO_TAG": {
     "en": "No tag",
@@ -16698,7 +16698,7 @@
     "tr": "Etiket yok",
     "uk": "Без тегу",
     "id": "Tanpa tag",
-    "th": "No tag"
+    "th": "ไม่มีแท็ก"
   },
   "CONVERSATION_PANEL$NEW_THREAD_FOLDER_ARIA": {
     "en": "Create thread folder — choose workspace or repository",
@@ -16717,7 +16717,7 @@
     "tr": "Konu klasörü oluştur — çalışma alanı veya depo seçin",
     "uk": "Створити папку тредів — оберіть робочий простір або репозиторій",
     "id": "Buat folder thread — pilih ruang kerja atau repositori",
-    "th": "Create thread folder — choose workspace or repository"
+    "th": "สร้างโฟลเดอร์เธรด — เลือกพื้นที่ทำงานหรือที่เก็บโค้ด"
   },
   "CONVERSATION_PANEL$ADD_CONVERSATION_TO_GROUP": {
     "en": "Start new conversation in {{label}}",
@@ -16736,7 +16736,7 @@
     "tr": "{{label}} içinde yeni sohbet başlat",
     "uk": "Почати нову розмову в {{label}}",
     "id": "Mulai percakapan baru di {{label}}",
-    "th": "Start new conversation in {{label}}"
+    "th": "เริ่มบทสนทนาใหม่ใน {{label}}"
   },
   "CONVERSATION_PANEL$MORE": {
     "en": "More",
@@ -16755,7 +16755,7 @@
     "tr": "Daha fazla",
     "uk": "Більше",
     "id": "Lainnya",
-    "th": "More"
+    "th": "เพิ่มเติม"
   },
   "CONVERSATION_PANEL$LESS": {
     "en": "Less",
@@ -16774,7 +16774,7 @@
     "tr": "Daha az",
     "uk": "Менше",
     "id": "Lebih sedikit",
-    "th": "Less"
+    "th": "ย่อ"
   },
   "CONVERSATION_PANEL$EXPAND_FOLDER": {
     "en": "Expand {{label}} folder",
@@ -16793,7 +16793,7 @@
     "tr": "{{label}} klasörünü genişlet",
     "uk": "Розгорнути папку {{label}}",
     "id": "Bentangkan folder {{label}}",
-    "th": "Expand {{label}} folder"
+    "th": "ขยายโฟลเดอร์ {{label}}"
   },
   "CONVERSATION_PANEL$COLLAPSE_FOLDER": {
     "en": "Collapse {{label}} folder",
@@ -16812,7 +16812,7 @@
     "tr": "{{label}} klasörünü daralt",
     "uk": "Згорнути папку {{label}}",
     "id": "Ciutkan folder {{label}}",
-    "th": "Collapse {{label}} folder"
+    "th": "ย่อโฟลเดอร์ {{label}}"
   },
   "CONVERSATION_PANEL$PINNED": {
     "en": "Pinned",
@@ -16831,7 +16831,7 @@
     "tr": "Sabitlenmiş",
     "uk": "Закріплені",
     "id": "Disematkan",
-    "th": "Pinned"
+    "th": "ปักหมุด"
   },
   "CONVERSATION_PANEL$PREVIEW_DIRECTORY": {
     "en": "Directory",
@@ -16850,7 +16850,7 @@
     "tr": "Dizin",
     "uk": "Каталог",
     "id": "Direktori",
-    "th": "Directory"
+    "th": "ไดเรกทอรี"
   },
   "CONVERSATION_PANEL$PREVIEW_MODEL": {
     "en": "Model",
@@ -16869,7 +16869,7 @@
     "tr": "Model",
     "uk": "Модель",
     "id": "Model",
-    "th": "Model"
+    "th": "โมเดล"
   },
   "CONVERSATION_PANEL$PREVIEW_AGENT_PROFILE": {
     "en": "Agent profile",
@@ -16888,7 +16888,7 @@
     "tr": "Ajan profili",
     "uk": "Профіль агента",
     "id": "Profil agen",
-    "th": "Agent profile"
+    "th": "โปรไฟล์เอเจนต์"
   },
   "CONVERSATION_PANEL$PREVIEW_AGENT_PROFILE_ID": {
     "en": "Agent profile ID",
@@ -16907,7 +16907,7 @@
     "tr": "Ajan profili kimliği",
     "uk": "ID профілю агента",
     "id": "ID profil agen",
-    "th": "Agent profile ID"
+    "th": "รหัสโปรไฟล์เอเจนต์"
   },
   "CONVERSATION_PANEL$CORRUPTED": {
     "en": "Corrupted",
@@ -16926,7 +16926,7 @@
     "tr": "Bozuk",
     "uk": "Пошкоджено",
     "id": "Rusak",
-    "th": "Corrupted"
+    "th": "เสียหาย"
   },
   "CONVERSATION_PANEL$CORRUPTED_METADATA": {
     "en": "The saved conversation metadata could not be read.",
@@ -16945,7 +16945,7 @@
     "tr": "Kaydedilmiş konuşma üst verileri okunamadı.",
     "uk": "Не вдалося прочитати збережені метадані розмови.",
     "id": "Metadata percakapan yang tersimpan tidak dapat dibaca.",
-    "th": "The saved conversation metadata could not be read."
+    "th": "ไม่สามารถอ่านข้อมูลประกอบของบทสนทนาที่บันทึกไว้ได้"
   },
   "CONVERSATION_PANEL$CORRUPTED_STATE": {
     "en": "The saved conversation state could not be read.",
@@ -16964,7 +16964,7 @@
     "tr": "Kaydedilmiş konuşma durumu okunamadı.",
     "uk": "Не вдалося прочитати збережений стан розмови.",
     "id": "Status percakapan yang tersimpan tidak dapat dibaca.",
-    "th": "The saved conversation state could not be read."
+    "th": "ไม่สามารถอ่านสถานะบทสนทนาที่บันทึกไว้ได้"
   },
   "CONVERSATION_PANEL$CORRUPTED_DELETE_FAILED": {
     "en": "Could not delete the corrupted conversation.",
@@ -16983,7 +16983,7 @@
     "tr": "Bozuk konuşma silinemedi.",
     "uk": "Не вдалося видалити пошкоджену розмову.",
     "id": "Percakapan yang rusak tidak dapat dihapus.",
-    "th": "Could not delete the corrupted conversation."
+    "th": "ไม่สามารถลบบทสนทนาที่เสียหายได้"
   },
   "CONVERSATION_PANEL$PIN_CONVERSATION": {
     "en": "Pin conversation",
@@ -17002,7 +17002,7 @@
     "tr": "Konuşmayı sabitle",
     "uk": "Закріпити розмову",
     "id": "Sematkan percakapan",
-    "th": "Pin conversation"
+    "th": "ปักหมุดบทสนทนา"
   },
   "CONVERSATION_PANEL$UNPIN_CONVERSATION": {
     "en": "Unpin conversation",
@@ -17021,7 +17021,7 @@
     "tr": "Konuşmanın sabitlemesini kaldır",
     "uk": "Відкріпити розмову",
     "id": "Lepas sematan percakapan",
-    "th": "Unpin conversation"
+    "th": "เลิกปักหมุดบทสนทนา"
   },
   "CONVERSATION$CONFIRM_DELETE_ALL_TITLE": {
     "en": "Delete all conversations",
@@ -17097,7 +17097,7 @@
     "uk": "Створення середовища виконання...",
     "ca": "Construint l'entorn d'execució...",
     "id": "Membangun Runtime...",
-    "th": "Building Runtime..."
+    "th": "กำลังสร้างรันไทม์..."
   },
   "SUGGESTIONS$WHAT_TO_BUILD": {
     "en": "What do you want to build?",
@@ -17116,7 +17116,7 @@
     "uk": "Що ви хочете побудувати?",
     "ca": "Què vols construir?",
     "id": "Apa yang ingin Anda bangun?",
-    "th": "What do you want to build?"
+    "th": "คุณต้องการสร้างอะไร?"
   },
   "BUTTON$EXPORT_CONVERSATION": {
     "en": "Export Conversation",
@@ -18218,7 +18218,7 @@
     "uk": "Шлях:",
     "ca": "Camí:",
     "id": "Jalur:",
-    "th": "พาธ:"
+    "th": "เส้นทาง:"
   },
   "SKILLS$TRIGGERED_SKILL_KNOWLEDGE": {
     "en": "Triggered Skill Knowledge:",
@@ -18351,7 +18351,7 @@
     "uk": "Не вдалося отримати навички. Будь ласка, спробуйте пізніше.",
     "ca": "No s'han pogut obtenir les habilitats. Torneu-ho a intentar més tard.",
     "id": "Gagal mengambil skill. Silakan coba lagi nanti.",
-    "th": "โหลดสกิลไม่สำเร็จ กรุณาลองใหม่ภายหลัง"
+    "th": "ดึงข้อมูลสกิลไม่สำเร็จ กรุณาลองใหม่ภายหลัง"
   },
   "HOME$WORKSPACES_TAB": {
     "en": "Workspaces",
@@ -19111,7 +19111,7 @@
     "uk": "Пошук репозиторіїв",
     "ca": "Cerca repositoris",
     "id": "Cari repositori",
-    "th": "ค้นหา repository"
+    "th": "ค้นหาที่เก็บโค้ด"
   },
   "COMMON$STOPPED": {
     "en": "Stopped",
@@ -20859,7 +20859,7 @@
     "uk": "Створити нову гілку",
     "ca": "Crea una nova branca",
     "id": "Buat Cabang Baru",
-    "th": "สร้าง branch ใหม่"
+    "th": "สร้างสาขาใหม่"
   },
   "COMMON$CREATE_PR": {
     "en": "Create PR",
@@ -21011,7 +21011,7 @@
     "uk": "Інструменти Git доступні лише для підключених репозиторіїв",
     "ca": "Les eines de Git només estan disponibles per als repositoris connectats",
     "id": "Alat Git hanya tersedia untuk repositori yang terhubung",
-    "th": "เครื่องมือ Git ใช้ได้เฉพาะ repository ที่เชื่อมต่อแล้ว"
+    "th": "เครื่องมือ Git ใช้ได้เฉพาะกับที่เก็บโค้ดที่เชื่อมต่อแล้ว"
   },
   "COMMON$MACROS": {
     "en": "Macros",
@@ -21049,7 +21049,7 @@
     "uk": "Гілка відсутня",
     "ca": "Sense branca",
     "id": "Tidak Ada Cabang",
-    "th": "ไม่มี branch"
+    "th": "ไม่มีสาขา"
   },
   "COMMON$NO_REPOSITORY": {
     "en": "No Repository",
@@ -21068,7 +21068,7 @@
     "uk": "Немає репозиторію",
     "ca": "Sense repositori",
     "id": "Tidak Ada Repositori",
-    "th": "ไม่มี repository"
+    "th": "ไม่มีที่เก็บโค้ด"
   },
   "COMMON$CONNECT_REPO": {
     "en": "Connect Repo",
@@ -21087,7 +21087,7 @@
     "uk": "Підключити репозиторій",
     "ca": "Connecta el repositori",
     "id": "Hubungkan Repo",
-    "th": "เชื่อมต่อ repo"
+    "th": "เชื่อมต่อที่เก็บโค้ด"
   },
   "COMMON$WORKSPACE_MODE_LOCAL_REPO": {
     "en": "Local",
@@ -21106,7 +21106,7 @@
     "uk": "Локальний",
     "ca": "Local",
     "id": "Lokal",
-    "th": "เครื่องนี้"
+    "th": "ภายในเครื่อง"
   },
   "COMMON$WORKSPACE_MODE_CLOUD_REPO": {
     "en": "Cloud Repo",
@@ -21125,7 +21125,7 @@
     "uk": "Хмарний репозиторій",
     "ca": "Repositori al núvol",
     "id": "Repo Cloud",
-    "th": "Cloud Repo"
+    "th": "ที่เก็บโค้ดบนคลาวด์"
   },
   "COMMON$WORKSPACE_MODE_NEW_WORKTREE": {
     "en": "Worktree",
@@ -21182,7 +21182,7 @@
     "uk": "Відкрити репозиторій",
     "ca": "Obre el repositori",
     "id": "Buka Repositori",
-    "th": "เปิด repository"
+    "th": "เปิดที่เก็บโค้ด"
   },
   "COMMON$PULL": {
     "en": "Pull",
@@ -21201,7 +21201,7 @@
     "uk": "Пул",
     "ca": "Pull",
     "id": "Tarik",
-    "th": "Pull"
+    "th": "ดึง"
   },
   "COMMON$PULL_REQUEST": {
     "en": "Pull Request",
@@ -21220,7 +21220,7 @@
     "uk": "Запит на злиття",
     "ca": "Sol·licitud de canvis",
     "id": "Pull Request",
-    "th": "Pull Request"
+    "th": "คำขอรวมโค้ด"
   },
   "COMMON$PUSH": {
     "en": "Push",
@@ -21239,7 +21239,7 @@
     "uk": "Пуш",
     "ca": "Push",
     "id": "Dorong",
-    "th": "Push"
+    "th": "ส่ง"
   },
   "COMMON$RUNNING": {
     "en": "Running",
@@ -21334,7 +21334,7 @@
     "uk": "Очікування пісочниці",
     "ca": "Esperant l’entorn aïllat",
     "id": "Menunggu sandbox",
-    "th": "กำลังรอ sandbox"
+    "th": "กำลังรอแซนด์บ็อกซ์"
   },
   "COMMON$SERVER_STATUS": {
     "en": "Server Status",
@@ -21448,7 +21448,7 @@
     "uk": "Переглянути менше",
     "ca": "Mostra menys",
     "id": "Lihat Lebih Sedikit",
-    "th": "ดูน้อยลง"
+    "th": "ย่อ"
   },
   "COMMON$VIEW_MORE": {
     "en": "View More",
@@ -21733,7 +21733,7 @@
     "uk": "Режим підтвердження увімкнено",
     "ca": "Mode de confirmació activat",
     "id": "Mode konfirmasi diaktifkan",
-    "th": "เปิดโหมดยืนยัน"
+    "th": "เปิดโหมดยืนยันแล้ว"
   },
   "COMMON$MOST_RECENT": {
     "en": "Most Recent",
@@ -21885,7 +21885,7 @@
     "uk": "Зупинка розмови...",
     "ca": "Aturant la conversa...",
     "id": "Menghentikan percakapan...",
-    "th": "Stopping conversation..."
+    "th": "กำลังหยุดบทสนทนา..."
   },
   "TOAST$FAILED_TO_STOP_CONVERSATION": {
     "en": "Failed to stop conversation",
@@ -21904,7 +21904,7 @@
     "uk": "Не вдалося зупинити розмову",
     "ca": "No s'ha pogut aturar la conversa",
     "id": "Gagal menghentikan percakapan",
-    "th": "Failed to stop conversation"
+    "th": "หยุดบทสนทนาไม่สำเร็จ"
   },
   "TOAST$CONVERSATION_STOPPED": {
     "en": "Conversation stopped",
@@ -21923,7 +21923,7 @@
     "uk": "Розмову зупинено",
     "ca": "Conversa aturada",
     "id": "Percakapan dihentikan",
-    "th": "Conversation stopped"
+    "th": "หยุดบทสนทนาแล้ว"
   },
   "AGENT_STATUS$WAITING_FOR_USER_CONFIRMATION": {
     "en": "User needed",
@@ -22189,7 +22189,7 @@
     "uk": "Пишіть, редагуйте та налагоджуйте з підтримкою ШІ у реальному часі.",
     "ca": "Escriu, edita i depura amb assistència d'IA en temps real.",
     "id": "Tulis, edit, dan debug dengan bantuan AI secara real time.",
-    "th": "เขียน แก้ไข และดีบักโค้ดด้วย AI แบบเรียลไทม์"
+    "th": "เขียน แก้ไข และดีบักด้วยความช่วยเหลือของ AI แบบเรียลไทม์"
   },
   "COMMON$PLAN_AGENT_DESCRIPTION": {
     "en": "Outline goals, structure tasks, and map your next steps.",
@@ -22208,7 +22208,7 @@
     "uk": "Окресліть цілі, структуруйте завдання та сплануйте наступні кроки.",
     "ca": "Defineix objectius, estructura tasques i planifica els propers passos.",
     "id": "Uraikan tujuan, susun tugas, dan petakan langkah berikutnya.",
-    "th": "กำหนดเป้าหมาย โครงงาน และขั้นตอนถัดไป"
+    "th": "กำหนดเป้าหมาย จัดโครงสร้างงาน และวางขั้นตอนถัดไป"
   },
   "CHANGE_AGENT$SWITCH_AFTER_CONVERSATION": {
     "en": "Agent mode can be switched after a conversation begins",
@@ -22626,7 +22626,7 @@
     "uk": "Запустити",
     "ca": "Inicia",
     "id": "Luncurkan",
-    "th": "Launch"
+    "th": "เปิดใช้งาน"
   },
   "LAUNCH$MODAL_TITLE_GENERIC": {
     "en": "Launch Plugin",
@@ -22645,7 +22645,7 @@
     "uk": "Запустити плагін",
     "ca": "Inicia el connector",
     "id": "Luncurkan Plugin",
-    "th": "Launch Plugin"
+    "th": "เปิดใช้งานปลั๊กอิน"
   },
   "LAUNCH$ADDITIONAL_PLUGINS": {
     "en": "Additional Plugins",
@@ -22664,7 +22664,7 @@
     "uk": "Додаткові плагіни",
     "ca": "Connectors addicionals",
     "id": "Plugin Tambahan",
-    "th": "Additional Plugins"
+    "th": "ปลั๊กอินเพิ่มเติม"
   },
   "LAUNCH$PLUGINS": {
     "en": "Plugins",
@@ -22683,7 +22683,7 @@
     "uk": "Плагіни",
     "ca": "Connectors",
     "id": "Plugin",
-    "th": "Plugins"
+    "th": "ปลั๊กอิน"
   },
   "LAUNCH$START_CONVERSATION": {
     "en": "Start Conversation",
@@ -22702,7 +22702,7 @@
     "uk": "Почати розмову",
     "ca": "Inicia la conversa",
     "id": "Mulai Percakapan",
-    "th": "Start Conversation"
+    "th": "เริ่มบทสนทนา"
   },
   "LAUNCH$STARTING": {
     "en": "Starting...",
@@ -22721,7 +22721,7 @@
     "uk": "Запуск...",
     "ca": "Iniciant...",
     "id": "Memulai...",
-    "th": "Starting..."
+    "th": "กำลังเริ่ม..."
   },
   "LAUNCH$INSTALL_AUTOMATION": {
     "en": "Install Automation",
@@ -22740,7 +22740,7 @@
     "uk": "Встановити автоматизацію",
     "ca": "Instal·la l'automatització",
     "id": "Instal Otomatisasi",
-    "th": "Install Automation"
+    "th": "ติดตั้งระบบอัตโนมัติ"
   },
   "LAUNCH$ERROR_INSTALL_UNKNOWN": {
     "en": "Failed to install the automation. Please try again.",
@@ -22759,7 +22759,7 @@
     "uk": "Не вдалося встановити автоматизацію. Спробуйте ще раз.",
     "ca": "No s'ha pogut instal·lar l'automatització. Torna-ho a provar.",
     "id": "Gagal menginstal otomatisasi. Coba lagi.",
-    "th": "Failed to install the automation. Please try again."
+    "th": "ติดตั้งระบบอัตโนมัติไม่สำเร็จ กรุณาลองอีกครั้ง"
   },
   "LAUNCH$ERROR_TITLE": {
     "en": "Unable to Launch",
@@ -22778,7 +22778,7 @@
     "uk": "Не вдалося запустити",
     "ca": "No s'ha pogut iniciar",
     "id": "Tidak Dapat Meluncurkan",
-    "th": "Unable to Launch"
+    "th": "เปิดใช้งานไม่สำเร็จ"
   },
   "LAUNCH$ERROR_NO_PLUGINS": {
     "en": "No plugins were specified. Please provide at least one plugin to launch.",
@@ -22797,7 +22797,7 @@
     "uk": "Плагіни не вказано. Будь ласка, вкажіть принаймні один плагін для запуску.",
     "ca": "No s'han especificat connectors. Proporcioneu almenys un connector per iniciar.",
     "id": "Tidak ada plugin yang ditentukan. Harap berikan setidaknya satu plugin untuk diluncurkan.",
-    "th": "No plugins were specified. Please provide at least one plugin to launch."
+    "th": "ยังไม่ได้ระบุปลั๊กอิน กรุณาระบุอย่างน้อยหนึ่งปลั๊กอินเพื่อเปิดใช้งาน"
   },
   "LAUNCH$ERROR_INVALID_FORMAT": {
     "en": "The plugin configuration is invalid. Please check the URL and try again.",
@@ -22816,7 +22816,7 @@
     "uk": "Конфігурація плагіна недійсна. Будь ласка, перевірте URL та спробуйте ще раз.",
     "ca": "La configuració del connector no és vàlida. Comproveu l'URL i torneu-ho a provar.",
     "id": "Konfigurasi plugin tidak valid. Silakan periksa URL dan coba lagi.",
-    "th": "The plugin configuration is invalid. Please check the URL and try again."
+    "th": "การตั้งค่าปลั๊กอินไม่ถูกต้อง กรุณาตรวจสอบ URL แล้วลองอีกครั้ง"
   },
   "LAUNCH$ERROR_CREATION_FAILED": {
     "en": "Failed to Start Conversation",
@@ -22835,7 +22835,7 @@
     "uk": "Не вдалося розпочати розмову",
     "ca": "No s'ha pogut iniciar la conversa",
     "id": "Gagal Memulai Percakapan",
-    "th": "Failed to Start Conversation"
+    "th": "เริ่มบทสนทนาไม่สำเร็จ"
   },
   "LAUNCH$ERROR_CREATION_UNKNOWN": {
     "en": "An unexpected error occurred while starting the conversation. Please try again.",
@@ -22854,7 +22854,7 @@
     "uk": "Під час запуску розмови виникла неочікувана помилка. Будь ласка, спробуйте ще раз.",
     "ca": "S'ha produït un error inesperat en iniciar la conversa. Torneu-ho a provar.",
     "id": "Terjadi kesalahan tak terduga saat memulai percakapan. Silakan coba lagi.",
-    "th": "An unexpected error occurred while starting the conversation. Please try again."
+    "th": "เกิดข้อผิดพลาดระหว่างเริ่มบทสนทนา กรุณาลองอีกครั้ง"
   },
   "LAUNCH$ALREADY_INSTALLED_TITLE": {
     "en": "Already Installed",
@@ -22873,7 +22873,7 @@
     "uk": "Вже встановлено",
     "ca": "Ja instal·lat",
     "id": "Sudah Terpasang",
-    "th": "Already Installed"
+    "th": "ติดตั้งแล้ว"
   },
   "LAUNCH$ALREADY_INSTALLED_BODY": {
     "en": "This automation is already installed. Your configuration and schedule changes were not applied. Open it to edit the settings there.",
@@ -22892,7 +22892,7 @@
     "uk": "Ця автоматизація вже встановлена. Ваші зміни конфігурації та розкладу не застосовано. Відкрийте її, щоб змінити налаштування там.",
     "ca": "Aquesta automatització ja està instal·lada. Els canvis de configuració i planificació no s'han aplicat. Obriu-la per editar-ne la configuració.",
     "id": "Otomatisasi ini sudah terpasang. Perubahan konfigurasi dan jadwal Anda tidak diterapkan. Buka untuk mengedit pengaturan di sana.",
-    "th": "This automation is already installed. Your configuration and schedule changes were not applied. Open it to edit the settings there."
+    "th": "ระบบอัตโนมัตินี้ถูกติดตั้งไว้แล้ว การเปลี่ยนแปลงการตั้งค่าและตารางเวลาของคุณยังไม่ถูกนำไปใช้ เปิดรายการเพื่อแก้ไขการตั้งค่าได้ที่นั่น"
   },
   "LAUNCH$OPEN_TO_EDIT": {
     "en": "Open to Edit",
@@ -22911,7 +22911,7 @@
     "uk": "Відкрити для редагування",
     "ca": "Obre per editar",
     "id": "Buka untuk Mengedit",
-    "th": "Open to Edit"
+    "th": "เปิดเพื่อแก้ไข"
   },
   "LAUNCH$GO_HOME": {
     "en": "Go Home",
@@ -22930,7 +22930,7 @@
     "uk": "На головну",
     "ca": "Anar a l'inici",
     "id": "Ke Beranda",
-    "th": "Go Home"
+    "th": "กลับหน้าหลัก"
   },
   "LAUNCH$TRY_AGAIN": {
     "en": "Try Again",
@@ -22949,7 +22949,7 @@
     "uk": "Спробувати ще раз",
     "ca": "Torna-ho a provar",
     "id": "Coba Lagi",
-    "th": "Try Again"
+    "th": "ลองอีกครั้ง"
   },
   "LAUNCH$PLUGIN_REF": {
     "en": "ref:",
@@ -23006,7 +23006,7 @@
     "uk": "Завантаження конфігурації плагіна…",
     "ca": "Carregant la configuració del plugin…",
     "id": "Memuat konfigurasi plugin…",
-    "th": "Loading plugin configuration…"
+    "th": "กำลังโหลดการตั้งค่าปลั๊กอิน…"
   },
   "LAUNCH$TRUST_PLUGIN_CHECKBOX": {
     "en": "I trust this plugin from {{sources}} with the agent secrets defined in my account.",
@@ -23025,7 +23025,7 @@
     "uk": "Я довіряю цьому плагіну з {{sources}} із секретами агента, визначеними в моєму обліковому записі.",
     "ca": "Confio en aquest connector de {{sources}} amb els secrets de l'agent definits al meu compte.",
     "id": "Saya memercayai plugin dari {{sources}} ini dengan rahasia agen yang ditentukan di akun saya.",
-    "th": "I trust this plugin from {{sources}} with the agent secrets defined in my account."
+    "th": "ฉันไว้วางใจปลั๊กอินนี้จาก {{sources}} ด้วยความลับของเอเจนต์ที่กำหนดไว้ในบัญชีของฉัน"
   },
   "SETTINGS$SKILLS_TITLE": {
     "en": "Skills",
@@ -24545,7 +24545,7 @@
     "uk": "Керувати бекендами",
     "ca": "Gestiona els backends",
     "id": "Kelola backend",
-    "th": "Manage backends"
+    "th": "จัดการแบ็กเอนด์"
   },
   "BACKEND$RECONNECT_CLOUD_TITLE": {
     "en": "Reconnect to Cloud",
@@ -25780,7 +25780,7 @@
     "tr": "OpenHands'i geliştirmeye yardım edin",
     "uk": "Допоможіть покращити OpenHands",
     "id": "Bantu tingkatkan OpenHands",
-    "th": "Help improve OpenHands"
+    "th": "ช่วยปรับปรุง novaagent"
   },
   "TELEMETRY$CONSENT_DESCRIPTION": {
     "en": "We collect anonymous usage data to improve the product. No personal information is collected. You can change this setting anytime.",
@@ -25799,7 +25799,7 @@
     "tr": "Ürünü geliştirmek için anonim kullanım verileri topluyoruz. Kişisel bilgi toplanmaz. Bu ayarı istediğiniz zaman değiştirebilirsiniz.",
     "uk": "Ми збираємо анонімні дані про використання для покращення продукту. Особиста інформація не збирається. Ви можете змінити цей параметр у будь-який час.",
     "id": "Kami mengumpulkan data penggunaan anonim untuk meningkatkan produk. Tidak ada informasi pribadi yang dikumpulkan. Anda dapat mengubah pengaturan ini kapan saja.",
-    "th": "We collect anonymous usage data to improve the product. No personal information is collected. You can change this setting anytime."
+    "th": "เราเก็บข้อมูลการใช้งานแบบไม่ระบุตัวตนเพื่อปรับปรุงผลิตภัณฑ์ ไม่มีการเก็บข้อมูลส่วนบุคคล คุณสามารถเปลี่ยนการตั้งค่านี้ได้ทุกเมื่อ"
   },
   "TELEMETRY$BACKEND_SCOPE": {
     "en": "This preference is saved for the local backend “{{name}}” at {{host}}.",
@@ -25818,7 +25818,7 @@
     "tr": "Bu tercih, {{host}} adresindeki “{{name}}” yerel arka ucu için kaydedilir.",
     "uk": "Цей параметр зберігається для локального бекенда «{{name}}» на {{host}}.",
     "id": "Preferensi ini disimpan untuk backend lokal “{{name}}” di {{host}}.",
-    "th": "This preference is saved for the local backend “{{name}}” at {{host}}."
+    "th": "การตั้งค่านี้ถูกบันทึกสำหรับแบ็กเอนด์ภายในเครื่อง “{{name}}” ที่ {{host}}"
   },
   "TELEMETRY$SEND_ANONYMOUS_DATA": {
     "en": "Send anonymous usage data",
@@ -25837,7 +25837,7 @@
     "tr": "Anonim kullanım verileri gönder",
     "uk": "Надіслати анонімні дані використання",
     "id": "Kirim data penggunaan anonim",
-    "th": "Send anonymous usage data"
+    "th": "ส่งข้อมูลการใช้งานแบบไม่ระบุตัวตน"
   },
   "TELEMETRY$CONFIRM_PREFERENCES": {
     "en": "Confirm preferences",
@@ -25856,7 +25856,7 @@
     "tr": "Tercihleri onayla",
     "uk": "Підтвердити налаштування",
     "id": "Konfirmasi preferensi",
-    "th": "Confirm preferences"
+    "th": "ยืนยันการตั้งค่า"
   },
   "HOME$REMOVE_WORKSPACE_CONFIRMATION": {
     "en": "Remove \"{{name}}\" from your saved workspaces?",
@@ -29352,7 +29352,7 @@
     "tr": "Doğrulanıyor...",
     "uk": "Перевірка...",
     "id": "Memvalidasi...",
-    "th": "Validating..."
+    "th": "กำลังตรวจสอบ..."
   },
   "STATUS$SAVING": {
     "en": "Saving...",
@@ -29371,7 +29371,7 @@
     "uk": "Збереження...",
     "ca": "Desant...",
     "id": "Menyimpan...",
-    "th": "Saving..."
+    "th": "กำลังบันทึก..."
   },
   "THINKING$TITLE": {
     "en": "Thinking",
@@ -29466,7 +29466,7 @@
     "uk": "Налаштувати",
     "ca": "Personalitza",
     "id": "Sesuaikan",
-    "th": "Customize"
+    "th": "ปรับแต่ง"
   },
   "SETTINGS$APPS_PAGE_TITLE": {
     "en": "Apps for novaagent",
@@ -29504,7 +29504,7 @@
     "uk": "Незабаром",
     "ca": "Pròximament",
     "id": "Segera Hadir",
-    "th": "Coming Soon"
+    "th": "เร็ว ๆ นี้"
   },
   "SETTINGS$PLUGINS_TITLE": {
     "en": "Plugins",
@@ -29523,7 +29523,7 @@
     "uk": "Плагіни",
     "ca": "Connectors",
     "id": "Plugin",
-    "th": "Plugins"
+    "th": "ปลั๊กอิน"
   },
   "SETTINGS$PLUGINS_PAGE_DESCRIPTION": {
     "en": "Browse, install, enable, and uninstall plugins. Enabled plugins load automatically into new conversations.",
@@ -31214,7 +31214,7 @@
     "tr": "Önerilen otomasyonlar",
     "uk": "Рекомендовані автоматизації",
     "id": "Otomatisasi yang disarankan",
-    "th": "Recommended automations"
+    "th": "ระบบอัตโนมัติที่แนะนำ"
   },
   "RECOMMENDED_AUTOMATIONS$FILTER_ALL": {
     "ar": "الكل",
@@ -31233,7 +31233,7 @@
     "zh-CN": "全部",
     "zh-TW": "全部",
     "id": "Semua",
-    "th": "All"
+    "th": "ทั้งหมด"
   },
   "RECOMMENDED_AUTOMATIONS$FILTERS_LABEL": {
     "ar": "تصفية القوالب",
@@ -31252,7 +31252,7 @@
     "zh-CN": "筛选模板",
     "zh-TW": "篩選範本",
     "id": "Filter templat",
-    "th": "Filter templates"
+    "th": "กรองเทมเพลต"
   },
   "RECOMMENDED_AUTOMATIONS$TRIGGER_CRON": {
     "ar": "Cron (مجدول)",
@@ -31271,7 +31271,7 @@
     "zh-CN": "Cron（定时）",
     "zh-TW": "Cron（定時）",
     "id": "Cron",
-    "th": "Cron"
+    "th": "ตามเวลา"
   },
   "RECOMMENDED_AUTOMATIONS$TRIGGER_EVENT": {
     "ar": "مدفوع بالأحداث",
@@ -31290,7 +31290,7 @@
     "zh-CN": "事件驱动",
     "zh-TW": "事件驅動",
     "id": "Berbasis peristiwa",
-    "th": "Event driven"
+    "th": "ตามเหตุการณ์"
   },
   "RECOMMENDED_AUTOMATIONS$NO_MATCHING_TEMPLATES": {
     "ar": "لم يتم العثور على قوالب مطابقة — عد للتحقق قريبًا.",
@@ -31309,7 +31309,7 @@
     "zh-CN": "未找到匹配的模板 — 请稍后再来查看。",
     "zh-TW": "找不到符合的範本 — 請稍後再回來查看。",
     "id": "Tidak ada templat yang cocok — periksa kembali nanti.",
-    "th": "No matching templates found — check back again soon."
+    "th": "ไม่พบเทมเพลตที่ตรงกัน — กรุณากลับมาดูใหม่ภายหลัง"
   },
   "RECOMMENDED_AUTOMATIONS$DISMISS_LABEL": {
     "en": "Hide Recommended automations",
@@ -31328,7 +31328,7 @@
     "tr": "Önerilen otomasyonları gizle",
     "uk": "Сховати рекомендовані автоматизації",
     "id": "Sembunyikan otomatisasi yang disarankan",
-    "th": "Hide Recommended automations"
+    "th": "ซ่อนระบบอัตโนมัติที่แนะนำ"
   },
   "RECOMMENDED_AUTOMATIONS$SUGGESTED_TITLE": {
     "en": "Suggested",
@@ -31347,7 +31347,7 @@
     "tr": "Önerilenler",
     "uk": "Рекомендовані",
     "id": "Disarankan",
-    "th": "Suggested"
+    "th": "แนะนำ"
   },
   "RECOMMENDED_AUTOMATIONS$MORE_TITLE": {
     "en": "More templates",
@@ -31366,7 +31366,7 @@
     "tr": "Daha fazla şablon",
     "uk": "Більше шаблонів",
     "id": "Template lainnya",
-    "th": "More templates"
+    "th": "เทมเพลตเพิ่มเติม"
   },
   "RECOMMENDED_AUTOMATIONS$SECTION_DESCRIPTION": {
     "en": "Each template bundles an agent prompt, an implementation sketch, and the MCPs needed to make it useful. Pick one to open a pre-filled conversation and finish the details with the agent.",
@@ -31385,7 +31385,7 @@
     "tr": "Her şablon bir ajan istemini, uygulama taslağını ve onu kullanışlı kılan MCP'leri içerir. Önceden doldurulmuş bir konuşma açmak ve ayrıntıları ajanla tamamlamak için birini seçin.",
     "uk": "Кожен шаблон містить запит для агента, ескіз реалізації та MCP, потрібні, щоб зробити його корисним. Виберіть один, щоб відкрити попередньо заповнену розмову й завершити деталі з агентом.",
     "id": "Setiap templat menyertakan prompt agen, sketsa implementasi, dan MCP yang diperlukan agar berguna. Pilih satu untuk membuka percakapan yang sudah terisi dan selesaikan detailnya bersama agen.",
-    "th": "Each template bundles an agent prompt, an implementation sketch, and the MCPs needed to make it useful. Pick one to open a pre-filled conversation and finish the details with the agent."
+    "th": "แต่ละเทมเพลตประกอบด้วยพรอมต์ของเอเจนต์ โครงร่างการทำงาน และ MCP ที่จำเป็น เลือกหนึ่งรายการเพื่อเปิดบทสนทนาที่กรอกข้อมูลไว้แล้วและปรับรายละเอียดกับเอเจนต์"
   },
   "RECOMMENDED_AUTOMATIONS$BETA_LABEL": {
     "en": "Beta",
@@ -31404,7 +31404,7 @@
     "tr": "Beta",
     "uk": "Бета",
     "id": "Beta",
-    "th": "Beta"
+    "th": "เบต้า"
   },
   "RECOMMENDED_AUTOMATIONS$PROVIDER_NOT_CONFIGURED": {
     "en": "This OpenHands Enterprise instance does not have the Built-in {{provider}} Integration configured.",
@@ -31423,7 +31423,7 @@
     "tr": "Bu OpenHands Enterprise örneğinde yerleşik {{provider}} entegrasyonu yapılandırılmamış.",
     "uk": "На цьому екземплярі OpenHands Enterprise не налаштовано вбудовану інтеграцію {{provider}}.",
     "id": "Instans OpenHands Enterprise ini belum mengonfigurasi integrasi {{provider}} bawaan.",
-    "th": "This OpenHands Enterprise instance does not have the Built-in {{provider}} Integration configured."
+    "th": "อินสแตนซ์ OpenHands Enterprise นี้ยังไม่ได้ตั้งค่าการเชื่อมต่อ {{provider}} แบบในตัว"
   },
   "RECOMMENDED_AUTOMATIONS$PROVIDER_ALTERNATIVE": {
     "en": "As an alternative, you can continue setup using a {{provider}} MCP or token.",
@@ -31442,7 +31442,7 @@
     "tr": "Alternatif olarak, kuruluma bir {{provider}} MCP'si veya belirteci ile devam edebilirsiniz.",
     "uk": "Як альтернативу ви можете продовжити налаштування за допомогою MCP або токена {{provider}}.",
     "id": "Sebagai alternatif, Anda dapat melanjutkan penyiapan menggunakan MCP atau token {{provider}}.",
-    "th": "As an alternative, you can continue setup using a {{provider}} MCP or token."
+    "th": "อีกทางเลือกหนึ่ง คุณสามารถตั้งค่าต่อโดยใช้ MCP หรือโทเคนของ {{provider}}"
   },
   "RECOMMENDED_AUTOMATIONS$MISSING_CONNECT": {
     "en": "{{count}} MCPs to connect before launch",
@@ -31461,7 +31461,7 @@
     "tr": "Başlatmadan önce bağlanacak {{count}} MCP",
     "uk": "{{count}} MCP потрібно підключити перед запуском",
     "id": "{{count}} MCP untuk dihubungkan sebelum peluncuran",
-    "th": "{{count}} MCPs to connect before launch"
+    "th": "ต้องเชื่อมต่อ MCP {{count}} รายการก่อนเริ่ม"
   },
   "RECOMMENDED_AUTOMATIONS$MISSING_CONNECT_one": {
     "en": "{{count}} MCP to connect before launch",
@@ -31480,7 +31480,7 @@
     "tr": "Başlatmadan önce bağlanacak {{count}} MCP",
     "uk": "{{count}} MCP потрібно підключити перед запуском",
     "id": "{{count}} MCP untuk dihubungkan sebelum peluncuran",
-    "th": "{{count}} MCP to connect before launch"
+    "th": "ต้องเชื่อมต่อ MCP {{count}} รายการก่อนเริ่ม"
   },
   "RECOMMENDED_AUTOMATIONS$MISSING_CONNECT_other": {
     "en": "{{count}} MCPs to connect before launch",
@@ -31499,7 +31499,7 @@
     "tr": "Başlatmadan önce bağlanacak {{count}} MCP",
     "uk": "{{count}} MCP потрібно підключити перед запуском",
     "id": "{{count}} MCP untuk dihubungkan sebelum peluncuran",
-    "th": "{{count}} MCPs to connect before launch"
+    "th": "ต้องเชื่อมต่อ MCP {{count}} รายการก่อนเริ่ม"
   },
   "RECOMMENDED_AUTOMATIONS$EXTERNAL_SETUP": {
     "en": "Needs external setup",
@@ -31518,7 +31518,7 @@
     "tr": "Harici kurulum gerektirir",
     "uk": "Потрібне зовнішнє налаштування",
     "id": "Memerlukan penyiapan eksternal",
-    "th": "Needs external setup"
+    "th": "ต้องตั้งค่าภายนอก"
   },
   "RECOMMENDED_AUTOMATIONS$UNKNOWN_SETUP": {
     "en": "Integration unavailable",
@@ -31537,7 +31537,7 @@
     "tr": "Entegrasyon kullanılamıyor",
     "uk": "Інтеграція недоступна",
     "id": "Integrasi tidak tersedia",
-    "th": "Integration unavailable"
+    "th": "การเชื่อมต่อไม่พร้อมใช้งาน"
   },
   "RECOMMENDED_AUTOMATIONS$CONNECTED": {
     "en": "Connected",
@@ -31556,7 +31556,7 @@
     "tr": "Bağlandı",
     "uk": "Підключено",
     "id": "Terhubung",
-    "th": "Connected"
+    "th": "เชื่อมต่อแล้ว"
   },
   "BACKEND$NAME_REQUIRED": {
     "en": "Name is required",
@@ -31993,7 +31993,7 @@
     "uk": "Пошук репозиторіїв...",
     "ca": "Cerca repositoris...",
     "id": "Cari repositori...",
-    "th": "ค้นหา repository..."
+    "th": "ค้นหาที่เก็บโค้ด..."
   },
   "COMMON$SELECT_BRANCH_PLACEHOLDER": {
     "en": "Select branch...",
@@ -32012,7 +32012,7 @@
     "uk": "Виберіть гілку...",
     "ca": "Selecciona una branca...",
     "id": "Pilih cabang...",
-    "th": "เลือก branch..."
+    "th": "เลือกสาขา..."
   },
   "CHAT_INTERFACE$FAILED_TO_SEND_MESSAGE": {
     "en": "Failed to send message",
@@ -32088,7 +32088,7 @@
     "zh-CN": "搜索命令",
     "zh-TW": "搜尋指令",
     "id": "Cari perintah",
-    "th": "Search commands"
+    "th": "ค้นหาคำสั่ง"
   },
   "COMMAND_MENU$CLOSE_LABEL": {
     "ar": "Close command menu",
@@ -32164,7 +32164,7 @@
     "zh-CN": "Search commands",
     "zh-TW": "Search commands",
     "id": "Cari perintah",
-    "th": "Search commands"
+    "th": "ค้นหาคำสั่ง"
   },
   "COMMAND_MENU$SHORTCUT": {
     "ar": "⌘K",
@@ -32240,7 +32240,7 @@
     "zh-CN": "Settings",
     "zh-TW": "Settings",
     "id": "Pengaturan",
-    "th": "Settings"
+    "th": "การตั้งค่า"
   },
   "COMMAND_MENU$GROUP_ACTIONS": {
     "ar": "Actions",
@@ -32430,7 +32430,7 @@
     "zh-CN": "Customize",
     "zh-TW": "Customize",
     "id": "Sesuaikan",
-    "th": "Customize"
+    "th": "ปรับแต่ง"
   },
   "COMMAND_MENU$CUSTOMIZE_DESCRIPTION": {
     "ar": "Browse skills, plugins, and integrations.",
@@ -32544,7 +32544,7 @@
     "zh-CN": "Settings",
     "zh-TW": "Settings",
     "id": "Pengaturan",
-    "th": "Settings"
+    "th": "การตั้งค่า"
   },
   "COMMAND_MENU$SETTINGS_DESCRIPTION": {
     "ar": "Open the settings overview.",
@@ -33627,7 +33627,7 @@
     "uk": "Автоматизації",
     "ca": "Automatitzacions",
     "id": "Otomatisasi",
-    "th": "Automations"
+    "th": "ระบบอัตโนมัติ"
   },
   "FEATURED_AUTOMATIONS$MANAGE": {
     "en": "Add or manage automations",
@@ -33646,7 +33646,7 @@
     "uk": "Додати або керувати автоматизаціями",
     "ca": "Afegeix o gestiona automatitzacions",
     "id": "Tambah atau kelola otomatisasi",
-    "th": "Add or manage automations"
+    "th": "เพิ่มหรือจัดการระบบอัตโนมัติ"
   },
   "FEATURED_AUTOMATIONS$VIEW_DETAILS": {
     "en": "View automation details",
@@ -33665,7 +33665,7 @@
     "uk": "Переглянути деталі автоматизації",
     "ca": "Mostra els detalls de l'automatització",
     "id": "Lihat detail otomatisasi",
-    "th": "View automation details"
+    "th": "ดูรายละเอียดระบบอัตโนมัติ"
   },
   "FEATURED_AUTOMATIONS$LAST_RUN_SUCCEEDED": {
     "en": "Last run succeeded",
@@ -33684,7 +33684,7 @@
     "uk": "Останнє виконання успішне",
     "ca": "Última execució correcta",
     "id": "Jalannya terakhir berhasil",
-    "th": "Last run succeeded"
+    "th": "การรันล่าสุดสำเร็จ"
   },
   "FEATURED_AUTOMATIONS$LAST_RUN_FAILED": {
     "en": "Last run failed",
@@ -33703,7 +33703,7 @@
     "uk": "Останнє виконання не вдалося",
     "ca": "L'última execució ha fallat",
     "id": "Jalannya terakhir gagal",
-    "th": "Last run failed"
+    "th": "การรันล่าสุดล้มเหลว"
   },
   "FEATURED_AUTOMATIONS$RUN_IN_PROGRESS": {
     "en": "Run in progress",
@@ -33722,7 +33722,7 @@
     "uk": "Виконання триває",
     "ca": "Execució en curs",
     "id": "Jalannya sedang berlangsung",
-    "th": "Run in progress"
+    "th": "กำลังรัน"
   },
   "FEATURED_AUTOMATIONS$STATUS_UNKNOWN": {
     "en": "Latest run status unknown",
@@ -33741,7 +33741,7 @@
     "uk": "Статус останнього виконання невідомий",
     "ca": "Estat de l'última execució desconegut",
     "id": "Status jalannya terbaru tidak diketahui",
-    "th": "Latest run status unknown"
+    "th": "ไม่ทราบสถานะการรันล่าสุด"
   },
   "FEATURED_AUTOMATIONS$STATUS_UNAVAILABLE": {
     "en": "Status unavailable",
@@ -33760,7 +33760,7 @@
     "uk": "Статус недоступний",
     "ca": "Estat no disponible",
     "id": "Status tidak tersedia",
-    "th": "Status unavailable"
+    "th": "ไม่สามารถดูสถานะได้"
   },
   "FEATURED_AUTOMATIONS$RECENT_GROUP_LABEL": {
     "en": "Running and recently finished automations",
@@ -33779,7 +33779,7 @@
     "uk": "Running and recently finished automations",
     "ca": "Running and recently finished automations",
     "id": "Otomatisasi yang sedang berjalan dan baru selesai",
-    "th": "Running and recently finished automations"
+    "th": "ระบบอัตโนมัติที่กำลังรันและเพิ่งเสร็จสิ้น"
   },
   "FEATURED_AUTOMATIONS$VIEW_ALL": {
     "en": "View All",
@@ -33798,7 +33798,7 @@
     "uk": "Переглянути всі",
     "ca": "Mostra-ho tot",
     "id": "Lihat Semua",
-    "th": "View All"
+    "th": "ดูทั้งหมด"
   },
   "FEATURED_AUTOMATIONS$EMPTY_HINT": {
     "en": "No automations yet. Add one to automate repetitive work.",
@@ -33817,7 +33817,7 @@
     "uk": "Ще немає автоматизацій. Додайте одну, щоб автоматизувати повторювану роботу.",
     "ca": "Encara no hi ha automatitzacions. Afegeix-ne una per automatitzar tasques repetitives.",
     "id": "Belum ada otomatisasi. Tambahkan satu untuk mengotomatiskan pekerjaan berulang.",
-    "th": "No automations yet. Add one to automate repetitive work."
+    "th": "ยังไม่มีระบบอัตโนมัติ เพิ่มรายการเพื่อทำงานซ้ำ ๆ โดยอัตโนมัติ"
   },
   "FEATURED_AUTOMATIONS$RUN_ACTIVITY_LABEL": {
     "en": "{{count}} recent runs",
@@ -33836,7 +33836,7 @@
     "uk": "{{count}} недавніх запусків",
     "ca": "{{count}} execucions recents",
     "id": "{{count}} jalannya terbaru",
-    "th": "{{count}} recent runs"
+    "th": "การรันล่าสุด {{count}} ครั้ง"
   },
   "FEATURED_AUTOMATIONS$RUN_DURATION": {
     "en": "Duration",
@@ -33855,7 +33855,7 @@
     "uk": "Тривалість",
     "ca": "Durada",
     "id": "Durasi",
-    "th": "Duration"
+    "th": "ระยะเวลา"
   },
   "CHAT_INTERFACE$LOADING_CONVERSATION": {
     "en": "Loading conversation",
@@ -34197,7 +34197,7 @@
     "uk": "Плагіни",
     "ca": "Connectors",
     "id": "Plugin",
-    "th": "Plugins"
+    "th": "ปลั๊กอิน"
   },
   "CONVERSATION$SHOW_PLUGINS": {
     "en": "Show Plugins",
@@ -34235,7 +34235,7 @@
     "uk": "Плагіни",
     "ca": "Connectors",
     "id": "Plugin",
-    "th": "Plugins"
+    "th": "ปลั๊กอิน"
   },
   "PLUGINS$PICKER_TITLE": {
     "en": "Attach plugins",
@@ -34786,7 +34786,7 @@
     "uk": "Архівувати розмову",
     "ca": "Arxiva la conversa",
     "id": "Arsipkan Percakapan",
-    "th": "เก็บบทสนทนาเป็นถาวร"
+    "th": "เก็บบทสนทนาเข้าคลัง"
   },
   "COMMON$UNARCHIVE_CONVERSATION": {
     "en": "Unarchive Conversation",
@@ -34805,7 +34805,7 @@
     "uk": "Розархівувати розмову",
     "ca": "Desarxiva la conversa",
     "id": "Batalkan Arsip Percakapan",
-    "th": "เลิกเก็บบทสนทนา"
+    "th": "นำบทสนทนาออกจากคลัง"
   },
   "BUTTON$CONTINUE": {
     "en": "Continue",
@@ -35299,7 +35299,7 @@
     "uk": "Автоматизація",
     "ca": "Automatitza",
     "id": "Otomatiskan",
-    "th": "Automate"
+    "th": "ระบบอัตโนมัติ"
   },
   "CONVERSATION$OVERVIEW": {
     "en": "Overview",
@@ -35717,7 +35717,7 @@
     "uk": "Pin to dashboard",
     "ca": "Pin to dashboard",
     "id": "Sematkan ke dasbor",
-    "th": "Pin to dashboard"
+    "th": "ปักหมุดไว้ที่แดชบอร์ด"
   },
   "FEATURED_AUTOMATIONS$UNPIN": {
     "en": "Unpin from dashboard",
@@ -35736,7 +35736,7 @@
     "uk": "Unpin from dashboard",
     "ca": "Unpin from dashboard",
     "id": "Lepas sematan dari dasbor",
-    "th": "Unpin from dashboard"
+    "th": "เลิกปักหมุดจากแดชบอร์ด"
   },
   "FEATURED_AUTOMATIONS$ROW_MENU_LABEL": {
     "en": "Actions for {{name}}",
@@ -35755,7 +35755,7 @@
     "uk": "Actions for {{name}}",
     "ca": "Actions for {{name}}",
     "id": "Tindakan untuk {{name}}",
-    "th": "Actions for {{name}}"
+    "th": "การกระทำสำหรับ {{name}}"
   },
   "FEATURED_AUTOMATIONS$PINNED_TITLE": {
     "en": "Pinned automations",
@@ -35774,7 +35774,7 @@
     "uk": "Pinned automations",
     "ca": "Pinned automations",
     "id": "Otomatisasi yang disematkan",
-    "th": "Pinned automations"
+    "th": "ระบบอัตโนมัติที่ปักหมุด"
   },
   "FEATURED_AUTOMATIONS$PINNED_DASHBOARD_LABEL": {
     "en": "Pinned automation dashboard",
@@ -35793,7 +35793,7 @@
     "uk": "Pinned automation dashboard",
     "ca": "Pinned automation dashboard",
     "id": "Dasbor otomatisasi yang disematkan",
-    "th": "Pinned automation dashboard"
+    "th": "แดชบอร์ดระบบอัตโนมัติที่ปักหมุด"
   },
   "AUTOMATIONS$CANCEL_RUN": {
     "en": "Cancel run",
@@ -35926,7 +35926,7 @@
     "uk": "Змінити порядок {{name}}",
     "ca": "Reordenar {{name}}",
     "id": "Urutkan ulang {{name}}",
-    "th": "Reorder {{name}}"
+    "th": "จัดลำดับ {{name}} ใหม่"
   },
   "CONVERSATION$CONTEXT_WINDOW_UNKNOWN": {
     "en": "window size unknown",
@@ -36515,7 +36515,7 @@
     "tr": "Depo",
     "uk": "Репо",
     "id": "Repo",
-    "th": "Repo"
+    "th": "ที่เก็บโค้ด"
   },
   "CONVERSATION_PANEL$PREVIEW_BRANCH": {
     "en": "Branch",
@@ -36534,7 +36534,7 @@
     "tr": "Dal",
     "uk": "Гілка",
     "id": "Cabang",
-    "th": "Branch"
+    "th": "สาขา"
   },
   "CONVERSATION_PANEL$PREVIEW_WORKSPACE": {
     "en": "Workspace",
@@ -36553,7 +36553,7 @@
     "tr": "Çalışma alanı",
     "uk": "Робочий простір",
     "id": "Ruang Kerja",
-    "th": "Workspace"
+    "th": "พื้นที่ทำงาน"
   },
   "CONVERSATION_PANEL$PREVIEW_APP_MODE": {
     "en": "App mode",
@@ -36572,7 +36572,7 @@
     "tr": "Uygulama modu",
     "uk": "Режим застосунку",
     "id": "Mode aplikasi",
-    "th": "App mode"
+    "th": "โหมดแอป"
   },
   "CONVERSATION_PANEL$PREVIEW_WORK_TOOLS": {
     "en": "Work tools",
@@ -36591,7 +36591,7 @@
     "tr": "Çalışma araçları",
     "uk": "Робочі інструменти",
     "id": "Alat kerja",
-    "th": "Work tools"
+    "th": "เครื่องมือทำงาน"
   },
   "CONVERSATION_PANEL$PREVIEW_WORK_WSID": {
     "en": "Workspace ID",
@@ -36610,7 +36610,7 @@
     "tr": "Çalışma alanı kimliği",
     "uk": "ID робочого простору",
     "id": "ID Ruang Kerja",
-    "th": "Workspace ID"
+    "th": "รหัสพื้นที่ทำงาน"
   },
   "SETTINGS$RUNNING_VERSIONS_TITLE": {
     "en": "Running versions",
@@ -37617,7 +37617,7 @@
     "uk": "Показувати контрольний список «Початок роботи»",
     "ca": "Mostra la llista Per començar",
     "id": "Tampilkan daftar periksa Memulai",
-    "th": "Show Getting Started checklist"
+    "th": "แสดงรายการเริ่มต้นใช้งาน"
   },
   "SETTINGS$SHOW_RECOMMENDED_AUTOMATIONS": {
     "en": "Show Recommended automations",
@@ -37636,7 +37636,7 @@
     "uk": "Показувати рекомендовані автоматизації",
     "ca": "Mostra les automatitzacions recomanades",
     "id": "Tampilkan otomatisasi yang disarankan",
-    "th": "Show Recommended automations"
+    "th": "แสดงระบบอัตโนมัติที่แนะนำ"
   },
   "ONBOARDING$SKIP_GETTING_STARTED_CHECKLIST": {
     "en": "Skip Getting Started checklist",
@@ -44780,7 +44780,7 @@
     "tr": "Bu yerel arka uç eklenti parametrelerini desteklemiyor. Sohbet başlatmadan önce parametreleri başlatma bağlantısından kaldırın.",
     "uk": "Цей локальний сервер не підтримує параметри плагінів. Видаліть параметри з посилання запуску перед початком розмови.",
     "id": "Backend lokal ini tidak mendukung parameter plugin. Hapus parameter dari tautan peluncuran sebelum memulai percakapan.",
-    "th": "This local backend does not support plugin parameters. Remove the parameters from the launch link before starting a conversation."
+    "th": "แบ็กเอนด์ภายในเครื่องนี้ไม่รองรับพารามิเตอร์ของปลั๊กอิน กรุณาลบพารามิเตอร์ออกจากลิงก์เปิดใช้งานก่อนเริ่มบทสนทนา"
   },
   "SETTINGS$AGENT_PROFILE_SKILLS": {
     "en": "Skills",
@@ -45065,7 +45065,7 @@
     "tr": "Zamanlama",
     "uk": "Розклад",
     "id": "Jadwal",
-    "th": "Schedule"
+    "th": "ตารางเวลา"
   },
   "LAUNCH$TRIGGER_TIMEZONE_LABEL": {
     "en": "Timezone",
@@ -45084,7 +45084,7 @@
     "tr": "Saat dilimi",
     "uk": "Часовий пояс",
     "id": "Zona waktu",
-    "th": "Timezone"
+    "th": "เขตเวลา"
   },
   "LAUNCH$TRIGGER_EDIT_HINT": {
     "en": "You can adjust the schedule as needed.",
@@ -45103,7 +45103,7 @@
     "tr": "Zamanlamayı gerektiği gibi ayarlayabilirsiniz.",
     "uk": "Ви можете за потреби налаштувати розклад.",
     "id": "Anda dapat menyesuaikan jadwal sesuai kebutuhan.",
-    "th": "You can adjust the schedule as needed."
+    "th": "คุณสามารถปรับตารางเวลาได้ตามต้องการ"
   },
   "LAUNCH$TRIGGER_SCHEDULE_PLACEHOLDER": {
     "en": "0 9 * * *",
@@ -46775,7 +46775,7 @@
     "uk": "Налаштування",
     "ca": "Configuració",
     "id": "Pengaturan",
-    "th": "Settings"
+    "th": "การตั้งค่า"
   },
   "AUTOMATIONS$DETAIL$RUNS": {
     "en": "Runs",
@@ -47592,7 +47592,7 @@
     "uk": "Зупинити пісочницю",
     "ca": "Atura el sandbox",
     "id": "Hentikan sandbox",
-    "th": "หยุด sandbox"
+    "th": "หยุดแซนด์บ็อกซ์"
   },
   "COMMON$START_SANDBOX": {
     "en": "Start Sandbox",
@@ -47611,7 +47611,7 @@
     "uk": "Запустити пісочницю",
     "ca": "Inicia el sandbox",
     "id": "Mulai sandbox",
-    "th": "เริ่ม sandbox"
+    "th": "เริ่มแซนด์บ็อกซ์"
   },
   "CONVERSATION$CONFIRM_STOP_SANDBOX": {
     "en": "Confirm Stop Sandbox",
@@ -47668,7 +47668,7 @@
     "uk": "Зупинка пісочниці...",
     "ca": "S'està aturant el sandbox...",
     "id": "Menghentikan sandbox...",
-    "th": "Stopping sandbox..."
+    "th": "กำลังหยุดแซนด์บ็อกซ์..."
   },
   "TOAST$SANDBOX_STOPPED": {
     "en": "Sandbox stopped",
@@ -47687,7 +47687,7 @@
     "uk": "Пісочницю зупинено",
     "ca": "Sandbox aturat",
     "id": "Sandbox dihentikan",
-    "th": "Sandbox stopped"
+    "th": "หยุดแซนด์บ็อกซ์แล้ว"
   },
   "PROJECTS$TITLE": {
     "en": "Projects",
@@ -47706,7 +47706,7 @@
     "uk": "Проєкти",
     "ca": "Projectes",
     "id": "Proyek",
-    "th": "Projects"
+    "th": "โปรเจกต์"
   },
   "PROJECTS$NEW": {
     "en": "New project",
@@ -48200,7 +48200,7 @@
     "uk": "Розмови",
     "ca": "Converses",
     "id": "Percakapan",
-    "th": "Conversations"
+    "th": "บทสนทนา"
   },
   "PROJECTS$BOARD_EMPTY": {
     "en": "No other conversations yet. Ask the coordinator to start the work.",
@@ -49169,7 +49169,7 @@
     "uk": "Почати розмову",
     "ca": "Inicia la conversa",
     "id": "Mulai Percakapan",
-    "th": "Start Conversation"
+    "th": "เริ่มบทสนทนา"
   },
   "LICENSE$MISSING_KEY": {
     "en": "No OpenHands Enterprise license key is set. Set OPENHANDS_LICENSE_KEY to activate this install.",
@@ -49359,7 +49359,7 @@
     "uk": "Розмови",
     "ca": "Converses",
     "id": "Percakapan",
-    "th": "Conversations"
+    "th": "บทสนทนา"
   },
   "CHAT_INTERFACE$UNTITLED_CONVERSATION": {
     "en": "Untitled conversation",
@@ -49492,7 +49492,7 @@
     "tr": "Kanıtlanmış bir iş akışıyla başlayın",
     "uk": "Почніть із перевіреного робочого процесу",
     "id": "Mulai dari alur kerja yang terbukti",
-    "th": "Start from a proven workflow"
+    "th": "เริ่มจากขั้นตอนการทำงานที่ผ่านการพิสูจน์"
   },
   "SETTINGS$APPS_BACKEND_SECRETS": {
     "en": "Required server secrets: {{names}}",
@@ -50138,7 +50138,7 @@
     "uk": "Автоматизації",
     "ca": "Automatitzacions",
     "id": "Otomatisasi",
-    "th": "Automations"
+    "th": "ระบบอัตโนมัติ"
   },
   "FACTORIES$NONE": {
     "en": "No factories yet",
@@ -51316,7 +51316,7 @@
     "uk": "Ці додатки доступні лише в цій розмові.",
     "ca": "Només aquesta conversa pot utilitzar aquests elements.",
     "id": "Hanya percakapan ini yang dapat menggunakan tambahan ini.",
-    "th": "Only this conversation can use these additions."
+    "th": "เฉพาะบทสนทนานี้เท่านั้นที่ใช้ส่วนเพิ่มเหล่านี้ได้"
   },
   "CHAT$CONVERSATION_CONFIGURATION_SUCCESS": {
     "en": "Added {{name}} to this conversation.",
@@ -51335,7 +51335,7 @@
     "uk": "{{name}} додано до цієї розмови.",
     "ca": "S'ha afegit {{name}} a aquesta conversa.",
     "id": "{{name}} ditambahkan ke percakapan ini.",
-    "th": "Added {{name}} to this conversation."
+    "th": "เพิ่ม {{name}} ลงในบทสนทนานี้แล้ว"
   },
   "CHAT$CONVERSATION_CONFIGURATION_FAILED": {
     "en": "Could not add to this conversation. Check permissions and try again.",
@@ -51354,7 +51354,7 @@
     "uk": "Не вдалося додати до цієї розмови. Перевірте дозволи та спробуйте ще раз.",
     "ca": "No s’ha pogut afegir a aquesta conversa. Comprova els permisos i torna-ho a provar.",
     "id": "Tidak dapat ditambahkan ke percakapan ini. Periksa izin dan coba lagi.",
-    "th": "Could not add to this conversation. Check permissions and try again."
+    "th": "ไม่สามารถเพิ่มลงในบทสนทนานี้ได้ ตรวจสอบสิทธิ์แล้วลองอีกครั้ง"
   },
   "CHAT$CONVERSATION_CONFIGURATION_ALREADY_ADDED": {
     "en": "Already added",
@@ -51373,7 +51373,7 @@
     "uk": "Уже додано",
     "ca": "Ja afegit",
     "id": "Sudah ditambahkan",
-    "th": "Already added"
+    "th": "เพิ่มแล้ว"
   },
   "CHAT$CONVERSATION_CONFIGURATION_ADD_AVAILABLE_LLM_PROFILE": {
     "en": "Add available LLM profile to this conversation",
@@ -51392,7 +51392,7 @@
     "uk": "Додати доступний профіль LLM до цієї розмови",
     "ca": "Afegeix un perfil LLM disponible a aquesta conversa",
     "id": "Tambahkan profil LLM yang tersedia ke percakapan ini",
-    "th": "Add available LLM profile to this conversation"
+    "th": "เพิ่มโปรไฟล์ LLM ที่ใช้ได้ลงในบทสนทนานี้"
   },
   "CHAT$CONVERSATION_CONFIGURATION_ADD_MCP": {
     "en": "Add MCP",
@@ -51411,7 +51411,7 @@
     "uk": "Додати MCP",
     "ca": "Afegeix MCP",
     "id": "Tambahkan MCP",
-    "th": "Add MCP"
+    "th": "เพิ่ม MCP"
   },
   "MCP$ATTACH_TO_CONVERSATION": {
     "en": "Add {{name}} to this conversation",
@@ -52038,7 +52038,7 @@
     "tr": "Eklentiler",
     "uk": "Плагіни",
     "id": "Plugin",
-    "th": "Plugins"
+    "th": "ปลั๊กอิน"
   },
   "MARKETPLACES$KIND_PLUGIN_ONE": {
     "en": "Plugin",
