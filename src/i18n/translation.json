@@ -53445,5 +53445,25 @@
     "zh-CN": "Enter a valid image URL.",
     "zh-TW": "Enter a valid image URL.",
     "th": "กรุณาใส่ URL ของภาพให้ถูกต้อง"
+  },
+  "BRANDING$NOVAAGENT_NAME": {
+    "en": "novaagent",
+    "th": "novaagent"
+  },
+  "HOME$STARTER_PROMPT_WEB_PAGE": {
+    "en": "Build me a portfolio page",
+    "th": "สร้างหน้าเว็บพอร์ตโฟลิโอให้หน่อย"
+  },
+  "HOME$STARTER_PROMPT_TESTS": {
+    "en": "Add tests to this project",
+    "th": "เพิ่มเทสต์ให้โปรเจกต์นี้"
+  },
+  "HOME$STARTER_PROMPT_EXPLAIN": {
+    "en": "Explain this project's structure",
+    "th": "อธิบายโครงสร้างโปรเจกต์นี้"
+  },
+  "HOME$STARTER_PROMPTS_LABEL": {
+    "en": "Try:",
+    "th": "ลอง:"
   }
 }

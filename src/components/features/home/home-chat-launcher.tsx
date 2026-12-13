@@ -31,6 +31,7 @@ import { useIsCreatingConversation } from "#/hooks/use-is-creating-conversation"
 import { useRememberedRepositorySelection } from "#/hooks/use-remembered-repository-selection";
 import { LocalWorkspace } from "#/types/workspace";
 import { I18nKey } from "#/i18n/declaration";
+import { HomeStarterPrompts } from "./home-starter-prompts";
 import { cn } from "#/utils/utils";
 import {
   displayErrorToast,
@@ -747,6 +748,10 @@ export function HomeChatLauncher() {
             }
           />
         </div>
+
+        {!activeLaunch && !isAutomateMode ? (
+          <HomeStarterPrompts disabled={isCreating || llmBlocked} />
+        ) : null}
 
         {!activeLaunch && isolated && (
           <p role="status" className="text-xs text-text-secondary">
