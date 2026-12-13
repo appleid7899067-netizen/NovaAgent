@@ -172,3 +172,12 @@ upstream ships them; branding, copy, and appearance are ours.
 - Product-name copy says novaagent. Keep external names as-is: OpenHands
   Cloud, OpenHands Router/Pro/Flash, OpenHands Enterprise, and
   `OpenHands/extensions/...` registry paths.
+
+### Naming rule
+
+The product speaks as **novaagent** about itself: onboarding, checklists,
+agent profiles, automations, feedback, and settings copy. `OpenHands` survives
+only where it names something outside this app — the hosted Cloud service, its
+licensing, the Router model provider, and the extensions catalog.
+`src/i18n/brand-consistency.test.ts` enforces this with an allowlist, so a new
+string that names the upstream product fails CI instead of shipping.
