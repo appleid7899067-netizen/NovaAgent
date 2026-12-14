@@ -871,7 +871,7 @@
     "zh-CN": "已通过订阅或登录账号登录？请将这些字段留空 — 无需 API 密钥。",
     "zh-TW": "已透過訂閱或登入帳號登入？請將這些欄位留空 — 不需要 API 金鑰。",
     "id": "Sudah masuk dengan langganan atau login? Biarkan kosong — tidak perlu kunci API.",
-    "th": "Already signed in with a subscription or login? Leave these blank — no API key needed."
+    "th": "สมัครสมาชิกหรือล็อกอินไว้แล้วใช่ไหม? เว้นช่องเหล่านี้ว่างไว้ได้ — ไม่ต้องใช้ API key"
   },
   "ONBOARDING$ACP_AUTH_DETECTED": {
     "ar": "أنت مسجّل الدخول بالفعل إلى {{provider}} — يمكنك ترك الحقول أدناه فارغة.",
@@ -890,7 +890,7 @@
     "zh-CN": "您已登录 {{provider}} — 下面的字段可以留空。",
     "zh-TW": "您已登入 {{provider}} — 下方欄位可以留空。",
     "id": "Anda sudah masuk ke {{provider}} — Anda dapat membiarkan kolom di bawah kosong.",
-    "th": "You're already signed in to {{provider}} — you can leave the fields below blank."
+    "th": "คุณล็อกอิน {{provider}} ไว้แล้ว — เว้นช่องด้านล่างว่างไว้ได้"
   },
   "ONBOARDING$ACP_AUTH_CHECKING": {
     "ar": "جارٍ التحقق من وجود تسجيل دخول حالي إلى {{provider}}…",
@@ -909,7 +909,7 @@
     "zh-CN": "正在检查现有的 {{provider}} 登录…",
     "zh-TW": "正在檢查現有的 {{provider}} 登入…",
     "id": "Memeriksa login {{provider}} yang sudah ada…",
-    "th": "Checking for an existing {{provider}} login…"
+    "th": "กำลังตรวจสอบการล็อกอิน {{provider}} ที่มีอยู่…"
   },
   "ONBOARDING$ACP_CREDENTIALS_CONFIGURED": {
     "ar": "بيانات اعتماد {{provider}} مُهيّأة — يمكنك ترك الحقول أدناه فارغة.",
@@ -928,7 +928,7 @@
     "zh-CN": "{{provider}} 的凭据已配置 — 下面的字段可以留空。",
     "zh-TW": "{{provider}} 的憑證已設定 — 下方欄位可以留空。",
     "id": "Kredensial untuk {{provider}} sudah dikonfigurasi — Anda dapat membiarkan kolom di bawah kosong.",
-    "th": "Credentials for {{provider}} are configured — you can leave the fields below blank."
+    "th": "ตั้งค่าข้อมูลรับรองของ {{provider}} ไว้แล้ว — เว้นช่องด้านล่างว่างไว้ได้"
   },
   "MAINTENANCE$SCHEDULED_MESSAGE": {
     "en": "Scheduled maintenance will begin at {{time}}",
@@ -1726,7 +1726,7 @@
     "uk": "Розширений",
     "ca": "Avançat",
     "id": "Lanjutan",
-    "th": "Advanced"
+    "th": "ขั้นสูง"
   },
   "SETTINGS$ALL": {
     "en": "All",
@@ -2296,7 +2296,7 @@
     "uk": "Зберегти зміни",
     "ca": "Desa els canvis",
     "id": "Simpan Perubahan",
-    "th": "Save Changes"
+    "th": "บันทึกการเปลี่ยนแปลง"
   },
   "SETTINGS$SDK_SCHEMA_UNAVAILABLE": {
     "en": "SDK settings schema unavailable.",
@@ -6932,7 +6932,7 @@
     "uk": "Модель",
     "ca": "Model",
     "id": "Model",
-    "th": "Model"
+    "th": "โมเดล"
   },
   "SETTINGS$AGENT_CUSTOM_MODEL": {
     "en": "Custom model",
@@ -7692,7 +7692,7 @@
     "uk": "Git налаштування",
     "ca": "Configuració de Git",
     "id": "Pengaturan Git",
-    "th": "Git Settings"
+    "th": "การตั้งค่า Git"
   },
   "SETTINGS$GIT_SETTINGS_DESCRIPTION": {
     "en": "Configure the username and email that Nova uses to commit changes.",
@@ -10124,7 +10124,7 @@
     "uk": "Налаштування збережено",
     "ca": "Configuració desada",
     "id": "Pengaturan disimpan",
-    "th": "Settings saved"
+    "th": "บันทึกการตั้งค่าแล้ว"
   },
   "SETTINGS$SAVED_WARNING": {
     "en": "Settings saved. For old conversations, you will need to stop and restart the conversation to see the changes.",
@@ -19187,7 +19187,7 @@
     "uk": "Ім'я користувача Git",
     "ca": "Nom d'usuari de Git",
     "id": "Nama Pengguna Git",
-    "th": "Git Username"
+    "th": "ชื่อผู้ใช้ Git"
   },
   "SETTINGS$GIT_EMAIL": {
     "en": "Git Email",
@@ -19206,7 +19206,7 @@
     "uk": "Електронна пошта Git",
     "ca": "Correu electrònic de Git",
     "id": "Email Git",
-    "th": "Git Email"
+    "th": "อีเมล Git"
   },
   "SETTINGS$GIT_USERNAME_PLACEHOLDER": {
     "en": "Username for git commits",
@@ -19225,7 +19225,7 @@
     "uk": "Ім'я користувача для git-комітів",
     "ca": "Nom d'usuari per als commits de Git",
     "id": "Nama pengguna untuk commit git",
-    "th": "Username for git commits"
+    "th": "ชื่อผู้ใช้สำหรับคอมมิต Git"
   },
   "SETTINGS$GIT_EMAIL_PLACEHOLDER": {
     "en": "Email for git commits",
@@ -19244,7 +19244,7 @@
     "uk": "Електронна пошта для git-комітів",
     "ca": "Correu electrònic per als commits de Git",
     "id": "Email untuk commit git",
-    "th": "Email for git commits"
+    "th": "อีเมลสำหรับคอมมิต Git"
   },
   "SETTINGS$MCP_SERVER_TYPE_SSE": {
     "en": "SSE",
@@ -27376,7 +27376,7 @@
     "tr": "Nova'e hoş geldiniz",
     "uk": "Ласкаво просимо до Nova",
     "id": "Selamat datang di Nova",
-    "th": "Welcome to Nova"
+    "th": "ยินดีต้อนรับสู่ Nova"
   },
   "ONBOARDING$NEXT": {
     "en": "Next",
@@ -27414,7 +27414,7 @@
     "tr": "Geri",
     "uk": "Назад",
     "id": "Kembali",
-    "th": "Back"
+    "th": "ย้อนกลับ"
   },
   "ONBOARDING$SKIP": {
     "en": "Skip for now",
@@ -27452,7 +27452,7 @@
     "tr": "Aracınızı seçin",
     "uk": "Виберіть агента",
     "id": "Pilih agen Anda",
-    "th": "Choose your agent"
+    "th": "เลือกเอเจนต์ของคุณ"
   },
   "ONBOARDING$AGENT_SUBTITLE": {
     "en": "Pick the agent that will drive your conversations. You can change this later.",
@@ -27471,7 +27471,7 @@
     "tr": "Sohbetlerinizi yürütecek aracı seçin. Bunu daha sonra değiştirebilirsiniz.",
     "uk": "Виберіть агента, який вестиме ваші розмови. Це можна змінити пізніше.",
     "id": "Pilih agen yang akan menjalankan percakapan Anda. Anda dapat mengubahnya nanti.",
-    "th": "Pick the agent that will drive your conversations. You can change this later."
+    "th": "เลือกเอเจนต์ที่จะขับเคลื่อนบทสนทนาของคุณ เปลี่ยนภายหลังได้"
   },
   "ONBOARDING$AGENT_OPENHANDS_DESCRIPTION": {
     "en": "The default Nova agent. Best for general-purpose coding and exploration.",
@@ -27509,7 +27509,7 @@
     "tr": "Anthropic'in Claude Code aracı.",
     "uk": "Агент Claude Code від Anthropic.",
     "id": "Agen Claude Code dari Anthropic.",
-    "th": "Anthropic's Claude Code agent."
+    "th": "เอเจนต์ Claude Code ของ Anthropic"
   },
   "ONBOARDING$AGENT_CODEX_DESCRIPTION": {
     "en": "OpenAI's Codex agent.",
@@ -27528,7 +27528,7 @@
     "tr": "OpenAI'nin Codex aracı.",
     "uk": "Агент Codex від OpenAI.",
     "id": "Agen Codex dari OpenAI.",
-    "th": "OpenAI's Codex agent."
+    "th": "เอเจนต์ Codex ของ OpenAI"
   },
   "ONBOARDING$AGENT_GEMINI_CLI_DESCRIPTION": {
     "en": "Google's Gemini CLI agent.",
@@ -27547,7 +27547,7 @@
     "tr": "Google'ın Gemini CLI aracısı.",
     "uk": "Агент Gemini CLI від Google.",
     "id": "Agen Gemini CLI dari Google.",
-    "th": "Google's Gemini CLI agent."
+    "th": "เอเจนต์ Gemini CLI ของ Google"
   },
   "ONBOARDING$AGENT_PI_DESCRIPTION": {
     "en": "The open source Pi coding agent.",
@@ -27566,7 +27566,7 @@
     "tr": "Açık kaynaklı Pi kodlama aracı.",
     "uk": "Агент програмування з відкритим кодом Pi.",
     "id": "Agen coding Pi yang open source.",
-    "th": "The open source Pi coding agent."
+    "th": "เอเจนต์เขียนโค้ด Pi โอเพนซอร์ส"
   },
   "ONBOARDING$AGENT_OPENCODE_DESCRIPTION": {
     "en": "The open source OpenCode coding agent.",
@@ -27585,7 +27585,7 @@
     "tr": "Açık kaynaklı OpenCode kodlama aracısı.",
     "uk": "Агент програмування з відкритим кодом OpenCode.",
     "id": "Agen coding OpenCode yang open source.",
-    "th": "The open source OpenCode coding agent."
+    "th": "เอเจนต์เขียนโค้ด OpenCode โอเพนซอร์ส"
   },
   "ONBOARDING$BACKEND_TITLE": {
     "en": "Check your backend",
@@ -27604,7 +27604,7 @@
     "tr": "Sunucu tarafını kontrol edin",
     "uk": "Перевірте бекенд",
     "id": "Periksa backend Anda",
-    "th": "Check your backend"
+    "th": "ตรวจสอบแบ็กเอนด์ของคุณ"
   },
   "ONBOARDING$LOGIN_TO_CLOUD_TITLE": {
     "en": "Login to cloud",
@@ -27623,7 +27623,7 @@
     "tr": "Buluta giriş yap",
     "uk": "Увійти в хмару",
     "id": "Masuk ke cloud",
-    "th": "Login to cloud"
+    "th": "เข้าสู่ระบบคลาวด์"
   },
   "ONBOARDING$BACKEND_SUBTITLE": {
     "en": "Nova talks to an agent server. Make sure the default backend is reachable.",
@@ -27661,7 +27661,7 @@
     "tr": "Bağlandınız! 🎉",
     "uk": "З'єднання встановлено! 🎉",
     "id": "Anda terhubung! 🎉",
-    "th": "You're connected! 🎉"
+    "th": "เชื่อมต่อแล้ว! 🎉"
   },
   "ONBOARDING$BACKEND_CONNECTED_BODY": {
     "en": "We've started a default backend to run your agents, but you can connect as many agent backends as you want. You could have one on your laptop, one sandboxed in Docker, and one on a remote VM.",
@@ -27680,7 +27680,7 @@
     "tr": "Ajanlarınızı çalıştırmak için varsayılan bir backend başlattık, ancak istediğiniz kadar ajan backend'i bağlayabilirsiniz. Dizüstü bilgisayarınızda bir tane, Docker'da sandbox'lanmış bir tane ve uzak bir VM'de bir tane olabilir.",
     "uk": "Ми запустили типовий бекенд для ваших агентів, але ви можете підключити скільки завгодно бекендів агентів. Один може бути на ноутбуці, один у Docker sandbox і один на віддаленій VM.",
     "id": "Kami telah memulai backend default untuk menjalankan agen Anda, tetapi Anda dapat menghubungkan sebanyak mungkin backend agen yang Anda inginkan. Anda dapat memiliki satu di laptop, satu di sandbox Docker, dan satu di VM jarak jauh.",
-    "th": "We've started a default backend to run your agents, but you can connect as many agent backends as you want. You could have one on your laptop, one sandboxed in Docker, and one on a remote VM."
+    "th": "เราเริ่มแบ็กเอนด์เริ่มต้นให้เอเจนต์ของคุณแล้ว แต่คุณเชื่อมต่อแบ็กเอนด์ได้หลายตัวตามต้องการ จะมีที่แล็ปท็อปหนึ่ง ที่รันใน Docker หนึ่ง และบน VM ระยะไกลอีกหนึ่งก็ได้"
   },
   "ONBOARDING$BACKEND_SHOW_CONFIGURATION": {
     "en": "Show configuration",
@@ -27699,7 +27699,7 @@
     "tr": "Yapılandırmayı göster",
     "uk": "Показати конфігурацію",
     "id": "Tampilkan konfigurasi",
-    "th": "Show configuration"
+    "th": "แสดงการตั้งค่า"
   },
   "ONBOARDING$BACKEND_HIDE_CONFIGURATION": {
     "en": "Hide configuration",
@@ -27718,7 +27718,7 @@
     "tr": "Yapılandırmayı gizle",
     "uk": "Приховати конфігурацію",
     "id": "Sembunyikan konfigurasi",
-    "th": "Hide configuration"
+    "th": "ซ่อนการตั้งค่า"
   },
   "ONBOARDING$BACKEND_CHECKING": {
     "en": "Checking your backend connection…",
@@ -27737,7 +27737,7 @@
     "tr": "Sunucu bağlantınız kontrol ediliyor…",
     "uk": "Перевірка з'єднання з бекендом…",
     "id": "Memeriksa koneksi backend Anda…",
-    "th": "Checking your backend connection…"
+    "th": "กำลังตรวจสอบการเชื่อมต่อแบ็กเอนด์…"
   },
   "ONBOARDING$BACKEND_DISCONNECTED_BODY": {
     "en": "Update the connection details below and save to retry.",
@@ -27756,7 +27756,7 @@
     "tr": "Aşağıdaki bağlantı bilgilerini güncelleyin ve yeniden denemek için kaydedin.",
     "uk": "Оновіть нижче параметри з'єднання та збережіть, щоб повторити спробу.",
     "id": "Perbarui detail koneksi di bawah dan simpan untuk mencoba lagi.",
-    "th": "Update the connection details below and save to retry."
+    "th": "อัปเดตรายละเอียดการเชื่อมต่อด้านล่างแล้วบันทึกเพื่อลองใหม่"
   },
   "ONBOARDING$BACKEND_STATUS_CONNECTED": {
     "en": "Connected",
@@ -27775,7 +27775,7 @@
     "tr": "Bağlı",
     "uk": "З'єднано",
     "id": "Terhubung",
-    "th": "Connected"
+    "th": "เชื่อมต่อแล้ว"
   },
   "ONBOARDING$BACKEND_STATUS_DISCONNECTED": {
     "en": "Disconnected",
@@ -27794,7 +27794,7 @@
     "tr": "Bağlantı yok",
     "uk": "Не з'єднано",
     "id": "Terputus",
-    "th": "Disconnected"
+    "th": "ไม่ได้เชื่อมต่อ"
   },
   "ONBOARDING$BACKEND_STATUS_CHECKING": {
     "en": "Checking…",
@@ -27813,7 +27813,7 @@
     "tr": "Kontrol ediliyor…",
     "uk": "Перевіряємо…",
     "id": "Memeriksa…",
-    "th": "Checking…"
+    "th": "กำลังตรวจสอบ…"
   },
   "ONBOARDING$LLM_TITLE": {
     "en": "Set up your LLM",
@@ -27832,7 +27832,7 @@
     "tr": "LLM'inizi yapılandırın",
     "uk": "Налаштуйте свій LLM",
     "id": "Siapkan LLM Anda",
-    "th": "Set up your LLM"
+    "th": "ตั้งค่า LLM ของคุณ"
   },
   "ONBOARDING$LLM_SUBTITLE": {
     "en": "Pick a provider and model. We've pre-selected OpenAI GPT-5.6 Sol.",
@@ -27851,7 +27851,7 @@
     "tr": "Bir sağlayıcı ve model seçin. OpenAI GPT-5.6 Sol'i önceden seçtik.",
     "uk": "Виберіть провайдера та модель. OpenAI GPT-5.6 Sol уже обрано.",
     "id": "Pilih penyedia dan model. Kami telah memilih sebelumnya OpenAI GPT-5.6 Sol.",
-    "th": "Pick a provider and model. We've pre-selected OpenAI GPT-5.6 Sol."
+    "th": "เลือกผู้ให้บริการและโมเดล เราเลือก OpenAI GPT-5.6 Sol ไว้ให้แล้ว"
   },
   "ONBOARDING$LLM_SUBTITLE_CURRENT_PROFILE": {
     "en": "Pick a provider and model. We've filled in your current LLM profile.",
@@ -27870,7 +27870,7 @@
     "tr": "Bir sağlayıcı ve model seçin. Mevcut LLM profilinizi doldurduk.",
     "uk": "Виберіть провайдера та модель. Ми заповнили ваш поточний профіль LLM.",
     "id": "Pilih penyedia dan model. Kami telah mengisi profil LLM Anda saat ini.",
-    "th": "Pick a provider and model. We've filled in your current LLM profile."
+    "th": "เลือกผู้ให้บริการและโมเดล เราเติมโปรไฟล์ LLM ปัจจุบันของคุณไว้ให้แล้ว"
   },
   "ONBOARDING$HELLO_TITLE": {
     "en": "Say hello 👋",
@@ -27889,7 +27889,7 @@
     "tr": "Selam ver 👋",
     "uk": "Привітайтеся 👋",
     "id": "Sapa hai 👋",
-    "th": "Say hello 👋"
+    "th": "ทักทายกันหน่อย 👋"
   },
   "ONBOARDING$HELLO_SUBTITLE": {
     "en": "Send your first message to Nova. We'll start a fresh conversation with no workspace.",
@@ -27946,7 +27946,7 @@
     "tr": "Sohbet başlatılıyor…",
     "uk": "Розпочинаємо розмову…",
     "id": "Memulai percakapan…",
-    "th": "Starting conversation…"
+    "th": "กำลังเริ่มบทสนทนา…"
   },
   "ONBOARDING$ACP_SECRETS_TITLE": {
     "en": "Add your API keys",
@@ -27965,7 +27965,7 @@
     "tr": "API anahtarlarınızı ekleyin",
     "uk": "Додайте свої ключі API",
     "id": "Tambahkan kunci API Anda",
-    "th": "Add your API keys"
+    "th": "เพิ่ม API key ของคุณ"
   },
   "ONBOARDING$ACP_SECRETS_SUBTITLE": {
     "en": "Store the credentials {{provider}} needs to run. They're saved as secrets you can manage anytime under Settings → Secrets.",
@@ -27984,7 +27984,7 @@
     "tr": "{{provider}} öğesinin çalışması için gereken kimlik bilgilerini saklayın. Bunlar, Ayarlar → Gizli Bilgiler altında istediğiniz zaman yönetebileceğiniz gizli bilgiler olarak kaydedilir.",
     "uk": "Збережіть облікові дані, потрібні для роботи {{provider}}. Вони зберігаються як секрети, якими можна керувати будь-коли в розділі Налаштування → Секрети.",
     "id": "Simpan kredensial yang dibutuhkan {{provider}} untuk berjalan. Kredensial disimpan sebagai rahasia yang dapat Anda kelola kapan saja di Pengaturan → Rahasia.",
-    "th": "Store the credentials {{provider}} needs to run. They're saved as secrets you can manage anytime under Settings → Secrets."
+    "th": "เก็บข้อมูลรับรองที่ {{provider}} ต้องใช้ ระบบจะบันทึกเป็น secret ที่จัดการได้ทุกเมื่อใน ตั้งค่า → Secrets"
   },
   "ONBOARDING$ACP_SECRET_API_KEY_HINT": {
     "en": "Used to authenticate the agent. Leave blank to use credentials already set on your backend.",
@@ -28003,7 +28003,7 @@
     "tr": "Aracıyı doğrulamak için kullanılır. Arka uçta zaten ayarlanmış kimlik bilgilerini kullanmak için boş bırakın.",
     "uk": "Використовується для автентифікації агента. Залиште порожнім, щоб використати облікові дані, уже налаштовані на вашому бекенді.",
     "id": "Digunakan untuk mengautentikasi agen. Biarkan kosong untuk menggunakan kredensial yang sudah diatur di backend Anda.",
-    "th": "Used to authenticate the agent. Leave blank to use credentials already set on your backend."
+    "th": "ใช้ยืนยันตัวตนของเอเจนต์ เว้นว่างไว้เพื่อใช้ข้อมูลรับรองที่ตั้งไว้บนแบ็กเอนด์แล้ว"
   },
   "ONBOARDING$ACP_SECRET_BASE_URL_HINT": {
     "en": "Optional. Point the agent at a custom API endpoint, such as a proxy or gateway.",
@@ -28022,7 +28022,7 @@
     "tr": "İsteğe bağlı. Aracıyı proxy veya ağ geçidi gibi özel bir API uç noktasına yönlendirin.",
     "uk": "Необов'язково. Спрямуйте агента на власну кінцеву точку API, наприклад проксі або шлюз.",
     "id": "Opsional. Arahkan agen ke endpoint API khusus, seperti proxy atau gateway.",
-    "th": "Optional. Point the agent at a custom API endpoint, such as a proxy or gateway."
+    "th": "ไม่บังคับ กำหนดปลายทาง API แบบกำหนดเอง เช่น พร็อกซีหรือเกตเวย์"
   },
   "ONBOARDING$ACP_SECRET_ALREADY_SET": {
     "en": "Already saved — leave blank to keep",
@@ -28041,7 +28041,7 @@
     "tr": "Zaten kaydedildi — korumak için boş bırakın",
     "uk": "Уже збережено — залиште порожнім, щоб зберегти",
     "id": "Sudah disimpan — biarkan kosong untuk mempertahankan",
-    "th": "Already saved — leave blank to keep"
+    "th": "บันทึกไว้แล้ว — เว้นว่างเพื่อคงค่าเดิม"
   },
   "ERROR$FAILED_TO_LOAD_PROFILE_TRY_AGAIN": {
     "en": "Failed to load existing profile. Please try again.",
@@ -31651,7 +31651,7 @@
     "tr": "{{file}} dosyasının tüm içeriğini yapıştırın. Almak için `cat {{file}}` çalıştırın. Bir secret olarak kaydedilir ve çalışma zamanında aracı için diske yazılır.",
     "uk": "Вставте повний вміст {{file}}. Виконайте `cat {{file}}`, щоб отримати його. Зберігається як секрет і записується на диск для агента під час виконання.",
     "id": "Tempelkan seluruh isi {{file}}. Jalankan `cat {{file}}` untuk mendapatkannya. Disimpan sebagai rahasia dan ditulis ke disk untuk agen saat runtime.",
-    "th": "Paste the full contents of {{file}}. Run `cat {{file}}` to get it. Saved as a secret and written to disk for the agent at runtime."
+    "th": "วางเนื้อหาทั้งหมดของ {{file}} รัน `cat {{file}}` เพื่อดูเนื้อหา ระบบจะบันทึกเป็น secret และเขียนลงดิสก์ให้เอเจนต์ตอนรัน"
   },
   "ONBOARDING$ACP_SECRET_AUTH_CONTENT_HINT": {
     "en": "Paste the full contents of {{file}}. Run `cat {{file}}` to get it. Saved as a secret and passed to the agent at runtime.",
@@ -31670,7 +31670,7 @@
     "tr": "{{file}} dosyasının tüm içeriğini yapıştırın. Almak için `cat {{file}}` çalıştırın. Bir secret olarak kaydedilir ve çalışma zamanında araca iletilir.",
     "uk": "Вставте повний вміст {{file}}. Виконайте `cat {{file}}`, щоб отримати його. Зберігається як секрет і передається агенту під час виконання.",
     "id": "Tempelkan seluruh isi {{file}}. Jalankan `cat {{file}}` untuk mendapatkannya. Disimpan sebagai rahasia dan diteruskan ke agen saat runtime.",
-    "th": "Paste the full contents of {{file}}. Run `cat {{file}}` to get it. Saved as a secret and passed to the agent at runtime."
+    "th": "วางเนื้อหาทั้งหมดของ {{file}} รัน `cat {{file}}` เพื่อดูเนื้อหา ระบบจะบันทึกเป็น secret และส่งให้เอเจนต์ตอนรัน"
   },
   "ONBOARDING$ACP_SECRET_OAUTH_TOKEN_HINT": {
     "en": "Subscription OAuth token for Claude Pro/Max. Run `claude setup-token` in your terminal to get it.",
@@ -31689,7 +31689,7 @@
     "tr": "Claude Pro/Max abonelik OAuth belirteci. Almak için terminalde `claude setup-token` çalıştırın.",
     "uk": "OAuth-токен передплати Claude Pro/Max. Виконайте `claude setup-token` у терміналі, щоб отримати його.",
     "id": "Token OAuth langganan untuk Claude Pro/Max. Jalankan `claude setup-token` di terminal Anda untuk mendapatkannya.",
-    "th": "Subscription OAuth token for Claude Pro/Max. Run `claude setup-token` in your terminal to get it."
+    "th": "OAuth token สำหรับการสมัครสมาชิก Claude Pro/Max รัน `claude setup-token` ในเทอร์มินัลเพื่อรับ token"
   },
   "ONBOARDING$ACP_SECRET_GCP_PROJECT_HINT": {
     "en": "Google Cloud project ID for Vertex AI (e.g. the output of `gcloud config get-value project`).",
@@ -31708,7 +31708,7 @@
     "tr": "Vertex AI için Google Cloud proje kimliği (örn. `gcloud config get-value project` çıktısı).",
     "uk": "Ідентифікатор проєкту Google Cloud для Vertex AI (напр. вивід `gcloud config get-value project`).",
     "id": "ID proyek Google Cloud untuk Vertex AI (mis. keluaran dari `gcloud config get-value project`).",
-    "th": "Google Cloud project ID for Vertex AI (e.g. the output of `gcloud config get-value project`)."
+    "th": "Google Cloud project ID สำหรับ Vertex AI (เช่น ผลลัพธ์ของ `gcloud config get-value project`)"
   },
   "ONBOARDING$ACP_SECRET_GCP_LOCATION_HINT": {
     "en": "Vertex AI region, for example us-central1.",
@@ -31727,7 +31727,7 @@
     "tr": "Vertex AI bölgesi, örneğin us-central1.",
     "uk": "Регіон Vertex AI, наприклад us-central1.",
     "id": "Wilayah Vertex AI, misalnya us-central1.",
-    "th": "Vertex AI region, for example us-central1."
+    "th": "ภูมิภาคของ Vertex AI เช่น us-central1"
   },
   "ONBOARDING$ACP_SECRET_VERTEXAI_FLAG_HINT": {
     "en": "Set to true to route Gemini through Vertex AI using the credentials above.",
@@ -31746,7 +31746,7 @@
     "tr": "Yukarıdaki kimlik bilgilerini kullanarak Gemini'yi Vertex AI üzerinden yönlendirmek için true yapın.",
     "uk": "Установіть true, щоб спрямувати Gemini через Vertex AI з наведеними вище обліковими даними.",
     "id": "Atur ke true untuk merutekan Gemini melalui Vertex AI menggunakan kredensial di atas.",
-    "th": "Set to true to route Gemini through Vertex AI using the credentials above."
+    "th": "ตั้งเป็น true เพื่อส่ง Gemini ผ่าน Vertex AI ด้วยข้อมูลรับรองด้านบน"
   },
   "ONBOARDING$ACP_SECRETS_REQUIRED_NOTE": {
     "en": "This backend has no host login, so credentials are required to run {{provider}}.",
@@ -31765,7 +31765,7 @@
     "tr": "Bu arka uçta ana makine girişi yok, bu yüzden {{provider}} çalıştırmak için kimlik bilgileri gerekir.",
     "uk": "Цей бекенд не має входу на хост, тому для запуску {{provider}} потрібні облікові дані.",
     "id": "Backend ini tidak memiliki login host, jadi kredensial diperlukan untuk menjalankan {{provider}}.",
-    "th": "This backend has no host login, so credentials are required to run {{provider}}."
+    "th": "แบ็กเอนด์นี้ไม่มีการล็อกอินระดับโฮสต์ จึงต้องใช้ข้อมูลรับรองเพื่อรัน {{provider}}"
   },
   "ONBOARDING$ACP_SECRETS_REQUIRED_BLOCKED": {
     "en": "Add the credentials above to continue, or sign in on the backend.",
@@ -31784,7 +31784,7 @@
     "tr": "Devam etmek için yukarıdaki kimlik bilgilerini ekleyin veya arka uçta oturum açın.",
     "uk": "Додайте облікові дані вище, щоб продовжити, або увійдіть на бекенді.",
     "id": "Tambahkan kredensial di atas untuk melanjutkan, atau masuk di backend.",
-    "th": "Add the credentials above to continue, or sign in on the backend."
+    "th": "เพิ่มข้อมูลรับรองด้านบนเพื่อดำเนินการต่อ หรือลงชื่อเข้าใช้บนแบ็กเอนด์"
   },
   "ONBOARDING$ACP_SECRETS_ORPHANED_WARNING": {
     "en": "Saved, but this backend can't use these credentials yet — they'll apply once it supports ACP file credentials.",
@@ -31803,7 +31803,7 @@
     "tr": "Kaydedildi, ancak bu arka uç bu kimlik bilgilerini henüz kullanamıyor — ACP dosya kimlik bilgilerini desteklediğinde geçerli olacaklar.",
     "uk": "Збережено, але цей бекенд поки не може використовувати ці облікові дані — вони застосуються, щойно він підтримає файлові облікові дані ACP.",
     "id": "Tersimpan, tetapi backend ini belum dapat menggunakan kredensial ini — kredensial akan berlaku setelah mendukung kredensial file ACP.",
-    "th": "Saved, but this backend can't use these credentials yet — they'll apply once it supports ACP file credentials."
+    "th": "บันทึกแล้ว แต่แบ็กเอนด์นี้ยังใช้ข้อมูลรับรองเหล่านี้ไม่ได้ — จะมีผลเมื่อรองรับข้อมูลรับรองไฟล์ ACP"
   },
   "SETTINGS$UPGRADE_BUTTON": {
     "en": "Upgrade",
@@ -37655,7 +37655,7 @@
     "uk": "Пропустити контрольний список «Початок роботи»",
     "ca": "Omet la llista Per començar",
     "id": "Lewati daftar periksa Memulai",
-    "th": "Skip Getting Started checklist"
+    "th": "ข้ามรายการเริ่มต้นใช้งาน"
   },
   "ONBOARDING$SETUP_GUIDE_TITLE": {
     "en": "Setup guide",
@@ -37674,7 +37674,7 @@
     "tr": "Kurulum rehberi",
     "uk": "Посібник із налаштування",
     "id": "Panduan penyiapan",
-    "th": "Setup guide"
+    "th": "คู่มือการตั้งค่า"
   },
   "ONBOARDING$SETUP_GUIDE_STEP_LLM": {
     "en": "Add an LLM",
@@ -37693,7 +37693,7 @@
     "tr": "Bir LLM ekleyin",
     "uk": "Додайте LLM",
     "id": "Tambahkan LLM",
-    "th": "Add an LLM"
+    "th": "เพิ่ม LLM"
   },
   "ONBOARDING$SETUP_GUIDE_STEP_GIT": {
     "en": "Connect Git",
@@ -37712,7 +37712,7 @@
     "tr": "Git'i bağlayın",
     "uk": "Підключіть Git",
     "id": "Hubungkan Git",
-    "th": "Connect Git"
+    "th": "เชื่อมต่อ Git"
   },
   "ONBOARDING$SETUP_GUIDE_STEP_INTEGRATION": {
     "en": "Add an integration",
@@ -37731,7 +37731,7 @@
     "tr": "Bir entegrasyon ekleyin",
     "uk": "Додайте інтеграцію",
     "id": "Tambahkan integrasi",
-    "th": "Add an integration"
+    "th": "เพิ่มการเชื่อมต่อ"
   },
   "ONBOARDING$SETUP_GUIDE_STEP_AUTOMATION": {
     "en": "Create an automation",
@@ -37750,7 +37750,7 @@
     "tr": "Bir otomasyon oluşturun",
     "uk": "Створіть автоматизацію",
     "id": "Buat otomatisasi",
-    "th": "Create an automation"
+    "th": "สร้างระบบอัตโนมัติ"
   },
   "ONBOARDING$SETUP_GUIDE_STEP_INVITE": {
     "en": "Invite users",
@@ -37769,7 +37769,7 @@
     "tr": "Kullanıcıları davet edin",
     "uk": "Запросіть користувачів",
     "id": "Undang pengguna",
-    "th": "Invite users"
+    "th": "เชิญผู้ใช้"
   },
   "ONBOARDING$SETUP_GUIDE_STEP_SAML": {
     "en": "Optional: SAML / instance",
@@ -37788,7 +37788,7 @@
     "tr": "İsteğe bağlı: SAML / örnek",
     "uk": "Необов'язково: SAML / екземпляр",
     "id": "Opsional: SAML / instans",
-    "th": "Optional: SAML / instance"
+    "th": "ไม่บังคับ: SAML / อินสแตนซ์"
   },
   "ONBOARDING$SETUP_GUIDE_NEXT": {
     "en": "Next: {{step}}",
@@ -37807,7 +37807,7 @@
     "tr": "Sıradaki: {{step}}",
     "uk": "Далі: {{step}}",
     "id": "Berikutnya: {{step}}",
-    "th": "Next: {{step}}"
+    "th": "ถัดไป: {{step}}"
   },
   "ONBOARDING$SETUP_GUIDE_START": {
     "en": "Start",
@@ -37826,7 +37826,7 @@
     "tr": "Başla",
     "uk": "Почати",
     "id": "Mulai",
-    "th": "Start"
+    "th": "เริ่ม"
   },
   "ONBOARDING$SETUP_GUIDE_DISMISS_CONFIRM": {
     "en": "Hide the Setup guide? You can turn it back on in Super Admin Instance Settings.",
@@ -37845,7 +37845,7 @@
     "tr": "Kurulum rehberi gizlensin mi? Super Admin'deki Instance Settings bölümünden yeniden açabilirsiniz.",
     "uk": "Приховати посібник із налаштування? Його можна знову ввімкнути в Super Admin, у розділі Instance Settings.",
     "id": "Sembunyikan panduan penyiapan? Anda dapat mengaktifkannya kembali di Super Admin, pada Instance Settings.",
-    "th": "Hide the Setup guide? You can turn it back on in Super Admin Instance Settings."
+    "th": "ซ่อนคู่มือการตั้งค่า? เปิดกลับได้ใน Super Admin Instance Settings"
   },
   "ONBOARDING$SETUP_GUIDE_TOUR_TEMPLATE_TITLE": {
     "en": "Choose a template",
@@ -37864,7 +37864,7 @@
     "tr": "Bir şablon seçin",
     "uk": "Виберіть шаблон",
     "id": "Pilih templat",
-    "th": "Choose a template"
+    "th": "เลือกเทมเพลต"
   },
   "ONBOARDING$SETUP_GUIDE_TOUR_TEMPLATE_BODY": {
     "en": "Pick an automation to start from. Its setup opens next.",
@@ -37883,7 +37883,7 @@
     "tr": "Başlamak için bir otomasyon seçin. Ardından kurulumu açılır.",
     "uk": "Виберіть автоматизацію, з якої почнете. Далі відкриється її налаштування.",
     "id": "Pilih otomatisasi untuk dijadikan titik awal. Penyiapannya akan terbuka berikutnya.",
-    "th": "Pick an automation to start from. Its setup opens next."
+    "th": "เลือกระบบอัตโนมัติเป็นจุดเริ่มต้น หน้าตั้งค่าจะเปิดขึ้นถัดไป"
   },
   "ONBOARDING$SETUP_GUIDE_TOUR_AUTOMATION_TITLE": {
     "en": "Set up the automation",
@@ -37902,7 +37902,7 @@
     "tr": "Otomasyonu kurun",
     "uk": "Налаштуйте автоматизацію",
     "id": "Siapkan otomatisasi",
-    "th": "Set up the automation"
+    "th": "ตั้งค่าระบบอัตโนมัติ"
   },
   "ONBOARDING$SETUP_GUIDE_TOUR_AUTOMATION_BODY": {
     "en": "Fill in the details, review them and create the automation. The guide moves on once it is created.",
@@ -37921,7 +37921,7 @@
     "tr": "Ayrıntıları doldurun, gözden geçirin ve otomasyonu oluşturun. Oluşturulduğunda rehber bir sonraki adıma geçer.",
     "uk": "Заповніть дані, перевірте їх і створіть автоматизацію. Щойно її буде створено, посібник перейде далі.",
     "id": "Isi detailnya, tinjau, lalu buat otomatisasinya. Panduan berlanjut setelah otomatisasi dibuat.",
-    "th": "Fill in the details, review them and create the automation. The guide moves on once it is created."
+    "th": "กรอกรายละเอียด ตรวจสอบ แล้วสร้างระบบอัตโนมัติ คู่มือจะไปขั้นถัดไปเมื่อสร้างเสร็จ"
   },
   "ONBOARDING$SETUP_GUIDE_TOUR_MCP_ADD_TITLE": {
     "en": "Add an MCP server",
@@ -37940,7 +37940,7 @@
     "tr": "Bir MCP sunucusu ekleyin",
     "uk": "Додайте MCP-сервер",
     "id": "Tambahkan server MCP",
-    "th": "Add an MCP server"
+    "th": "เพิ่มเซิร์ฟเวอร์ MCP"
   },
   "ONBOARDING$SETUP_GUIDE_TOUR_MCP_ADD_BODY": {
     "en": "Pick a server from the library to set it up.",
@@ -37959,7 +37959,7 @@
     "tr": "Kurmak için kütüphaneden bir sunucu seçin.",
     "uk": "Виберіть сервер у бібліотеці, щоб налаштувати його.",
     "id": "Pilih server dari pustaka untuk menyiapkannya.",
-    "th": "Pick a server from the library to set it up."
+    "th": "เลือกเซิร์ฟเวอร์จากคลังเพื่อตั้งค่า"
   },
   "ONBOARDING$SETUP_GUIDE_TOUR_MCP_FORM_TITLE": {
     "en": "Connect the server",
@@ -37978,7 +37978,7 @@
     "tr": "Sunucuyu bağlayın",
     "uk": "Підключіть сервер",
     "id": "Hubungkan server",
-    "th": "Connect the server"
+    "th": "เชื่อมต่อเซิร์ฟเวอร์"
   },
   "ONBOARDING$SETUP_GUIDE_TOUR_MCP_FORM_BODY": {
     "en": "Enter the server's details and save it. The guide moves on once the server is added.",
@@ -37997,7 +37997,7 @@
     "tr": "Sunucunun ayrıntılarını girin ve kaydedin. Sunucu eklendiğinde rehber bir sonraki adıma geçer.",
     "uk": "Введіть дані сервера й збережіть їх. Щойно сервер буде додано, посібник перейде далі.",
     "id": "Masukkan detail server lalu simpan. Panduan berlanjut setelah server ditambahkan.",
-    "th": "Enter the server's details and save it. The guide moves on once the server is added."
+    "th": "กรอกรายละเอียดของเซิร์ฟเวอร์แล้วบันทึก คู่มือจะไปขั้นถัดไปเมื่อเพิ่มเสร็จ"
   },
   "ONBOARDING$SETUP_GUIDE_TOUR_GIT_PICK_TITLE": {
     "en": "Connect your Git provider",
@@ -38016,7 +38016,7 @@
     "tr": "Git sağlayıcınızı bağlayın",
     "uk": "Підключіть свого Git-провайдера",
     "id": "Hubungkan penyedia Git Anda",
-    "th": "Connect your Git provider"
+    "th": "เชื่อมต่อผู้ให้บริการ Git"
   },
   "ONBOARDING$SETUP_GUIDE_TOUR_GIT_PICK_BODY": {
     "en": "Fastest: pick GitHub and connect with a personal access token. Prefer OAuth? A Super Admin can add the built-in integration under Auth Providers, then connect it under Settings > Integrations.",
@@ -38035,7 +38035,7 @@
     "tr": "En hızlısı: GitHub'ı seçin ve kişisel erişim belirteciyle bağlanın. OAuth mu tercih ediyorsunuz? Bir süper yönetici Kimlik Doğrulama Sağlayıcıları altında yerleşik entegrasyonu ekleyip Ayarlar > Entegrasyonlar altında bağlayabilir.",
     "uk": "Найшвидше: виберіть GitHub і підключіться за допомогою персонального токена доступу. Надаєте перевагу OAuth? Суперадміністратор може додати вбудовану інтеграцію в розділі «Провайдери автентифікації», а потім підключити її в «Налаштування > Інтеграції».",
     "id": "Tercepat: pilih GitHub dan hubungkan dengan token akses pribadi. Lebih suka OAuth? Super Admin dapat menambahkan integrasi bawaan di Penyedia Autentikasi, lalu menghubungkannya di Pengaturan > Integrasi.",
-    "th": "Fastest: pick GitHub and connect with a personal access token. Prefer OAuth? A Super Admin can add the built-in integration under Auth Providers, then connect it under Settings > Integrations."
+    "th": "เร็วที่สุด: เลือก GitHub แล้วเชื่อมต่อด้วย personal access token อยากใช้ OAuth? Super Admin เพิ่มการเชื่อมต่อในตัวได้ที่ Auth Providers แล้วเชื่อมต่อที่ ตั้งค่า > การเชื่อมต่อ"
   },
   "ONBOARDING$SETUP_GUIDE_TOUR_GIT_TOKEN_TITLE": {
     "en": "Add a personal access token",
@@ -38054,7 +38054,7 @@
     "tr": "Kişisel erişim belirteci ekleyin",
     "uk": "Додайте персональний токен доступу",
     "id": "Tambahkan token akses pribadi",
-    "th": "Add a personal access token"
+    "th": "เพิ่ม personal access token"
   },
   "ONBOARDING$SETUP_GUIDE_TOUR_GIT_TOKEN_BODY": {
     "en": "Paste a token with repository access and save. Keep \"Also save as secret\" on so automations can use it too. The guide moves on once the server is added.",
@@ -38073,7 +38073,7 @@
     "tr": "Depo erişimi olan bir belirteci yapıştırın ve kaydedin. Otomasyonların da kullanabilmesi için \"Gizli değer olarak da kaydet\" seçeneğini açık bırakın. Sunucu eklendiğinde rehber bir sonraki adıma geçer.",
     "uk": "Вставте токен із доступом до репозиторіїв і збережіть. Залиште ввімкненим «Також зберегти як секрет», щоб автоматизації теж могли ним користуватися. Щойно сервер буде додано, посібник перейде далі.",
     "id": "Tempel token dengan akses repositori lalu simpan. Biarkan \"Simpan juga sebagai rahasia\" tetap aktif agar otomatisasi juga dapat menggunakannya. Panduan berlanjut setelah server ditambahkan.",
-    "th": "Paste a token with repository access and save. Keep \"Also save as secret\" on so automations can use it too. The guide moves on once the server is added."
+    "th": "วาง token ที่เข้าถึง repository ได้แล้วบันทึก เปิด “บันทึกเป็น secret ด้วย” ไว้เพื่อให้ระบบอัตโนมัติใช้ได้ คู่มือจะไปขั้นถัดไปเมื่อเพิ่มเสร็จ"
   },
   "ONBOARDING$SETUP_GUIDE_TOUR_DONE": {
     "en": "Done",
@@ -38092,7 +38092,7 @@
     "tr": "Bitti",
     "uk": "Готово",
     "id": "Selesai",
-    "th": "Done"
+    "th": "เสร็จสิ้น"
   },
   "AUTOMATIONS$GIT_SYNC$NAV_BUTTON": {
     "en": "Git Sync",
@@ -39631,7 +39631,7 @@
     "tr": "ChatGPT aboneliğiyle Codex'te oturum açarken gereklidir. {{file}} dosyasının tüm içeriğini yapıştırın. OPENAI_API_KEY kullanırken bu alanı boş bırakın. Almak için `cat {{file}}` çalıştırın. Bir secret olarak kaydedilir ve çalışma zamanında aracı için diske yazılır.",
     "uk": "Обов’язково для входу в Codex за допомогою підписки ChatGPT. Вставте повний вміст {{file}}. Залиште поле порожнім, якщо використовуєте OPENAI_API_KEY. Виконайте `cat {{file}}`, щоб отримати його. Зберігається як секрет і записується на диск для агента під час виконання.",
     "id": "Diperlukan saat masuk ke Codex dengan langganan ChatGPT. Tempelkan seluruh isi {{file}}. Biarkan kosong saat menggunakan OPENAI_API_KEY. Jalankan `cat {{file}}` untuk mendapatkannya. Disimpan sebagai rahasia dan ditulis ke disk untuk agen saat runtime.",
-    "th": "Required when signing in to Codex with a ChatGPT subscription. Paste the full contents of {{file}}. Leave this blank when using OPENAI_API_KEY. Run `cat {{file}}` to get it. Saved as a secret and written to disk for the agent at runtime."
+    "th": "จำเป็นเมื่อลงชื่อเข้าใช้ Codex ด้วยการสมัครสมาชิก ChatGPT วางเนื้อหาทั้งหมดของ {{file}} เว้นว่างเมื่อใช้ OPENAI_API_KEY รัน `cat {{file}}` เพื่อดูเนื้อหา ระบบจะบันทึกเป็น secret และเขียนลงดิสก์ให้เอเจนต์ตอนรัน"
   },
   "SETTINGS$PROVIDER_CONNECTION_UPDATED": {
     "ar": "تم تحديث الاتصال \"{{name}}\"",
@@ -40372,7 +40372,7 @@
     "uk": "Голосове введення",
     "ca": "Entrada de veu",
     "id": "Input suara",
-    "th": "Voice input"
+    "th": "อินพุตเสียง"
   },
   "SETTINGS$VOICE_INPUT_DESCRIPTION": {
     "en": "The microphone button in the chat input uses your browser's speech recognition. To use your own transcription service instead, such as a local Whisper server, enter an OpenAI-compatible endpoint. These settings are stored in this browser only.",
@@ -40410,7 +40410,7 @@
     "uk": "Автоматично зберігається локально під час введення. Зберегти зміни застосовується лише до інших налаштувань застосунку.",
     "ca": "Es desa automàticament en aquest navegador mentre escrius. Desa els canvis només s'aplica a la resta de paràmetres de l'aplicació.",
     "id": "Disimpan otomatis secara lokal saat Anda mengetik. Simpan Perubahan hanya berlaku untuk pengaturan aplikasi lainnya.",
-    "th": "Auto-saved locally as you type. Save Changes only applies to the other application settings."
+    "th": "บันทึกอัตโนมัติในเครื่องขณะพิมพ์ ปุ่ม “บันทึกการเปลี่ยนแปลง” ใช้กับการตั้งค่าอื่นของแอปเท่านั้น"
   },
   "BACKEND$DIGITALOCEAN_ADD_CONNECTION": {
     "en": "Add another",

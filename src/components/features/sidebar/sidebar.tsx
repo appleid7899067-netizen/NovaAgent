@@ -84,6 +84,7 @@ function MobileSidebarDrawer({
       aria-modal={visible}
       aria-label={t(I18nKey.SIDEBAR$NAVIGATION_LABEL)}
       data-testid="sidebar-mobile-drawer"
+      data-app-sidebar="true"
       tabIndex={-1}
       onFocus={focus.onFocus}
       onKeyDown={handleKeyDown}
@@ -311,6 +312,7 @@ export function Sidebar() {
         ref={desktopSidebarRef}
         aria-label={t(I18nKey.SIDEBAR$NAVIGATION_LABEL)}
         data-collapsed={collapsed ? "true" : "false"}
+        data-app-sidebar="true"
         onClick={handleCollapsedRailClick}
         onMouseEnter={() => {
           if (collapsed) {

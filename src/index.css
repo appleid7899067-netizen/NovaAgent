@@ -211,7 +211,7 @@ html[data-nova-wallpaper] [data-agent-server-ui] [data-testid="root-layout"] {
   background-color: transparent;
 }
 
-html[data-nova-wallpaper] [data-agent-server-ui] aside {
+html[data-nova-wallpaper] [data-agent-server-ui] aside[data-app-sidebar] {
   background-color: color-mix(in srgb, var(--oh-color-base) 74%, transparent);
   backdrop-filter: blur(16px);
 }
@@ -224,7 +224,7 @@ html[data-nova-wallpaper] [data-agent-server-ui] aside {
   --nova-hairline: color-mix(in srgb, var(--oh-color-content) 9%, transparent);
 }
 
-[data-agent-server-ui] aside {
+[data-agent-server-ui] aside[data-app-sidebar] {
   background-color: color-mix(in srgb, var(--oh-color-base) 84%, transparent);
   backdrop-filter: blur(18px) saturate(140%);
   border-right: 1px solid var(--nova-hairline);
