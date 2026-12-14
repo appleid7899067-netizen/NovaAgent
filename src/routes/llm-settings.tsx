@@ -303,6 +303,21 @@ export function LlmSettingsScreen({
         />
       );
 
+      // Choosing a paid provider leaves only the key: move the cursor there so
+      // the user can paste it straight away. Free OpenHands models need none.
+      const focusApiKeyInput = (nextModel: string) => {
+        if (isOpenHandsProviderModel(nextModel)) return;
+        if (apiKeyIsSet || apiKeyValue.length > 0) return;
+        window.requestAnimationFrame(() => {
+          const input = document.querySelector<HTMLInputElement>(
+            `[data-testid="llm-api-key-input"]`,
+          );
+          if (!input || input.disabled) return;
+          input.focus({ preventScroll: true });
+          input.scrollIntoView({ block: "center", behavior: "smooth" });
+        });
+      };
+
       const renderApiKeyInput = (
         testId: string,
         helpTestId: string,
@@ -441,6 +456,7 @@ export function LlmSettingsScreen({
                       const nextModel = buildModelId(provider, model);
                       if (nextModel) {
                         onChange("llm.model", nextModel);
+                        focusApiKeyInput(nextModel);
                       }
                     }}
                     wrapperClassName="!flex-col !gap-6"
