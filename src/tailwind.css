@@ -272,9 +272,9 @@
   --oh-segment-foreground: var(--cool-grey-100);
   --oh-border-width: 1px;
   --oh-field-border-width: 1px;
-  --oh-border: var(--cool-grey-700);
+  --oh-border: var(--cool-grey-725);
   --oh-border-input: var(
-    --cool-grey-700
+    --cool-grey-725
   ); /* unified with --oh-border; same stroke weight everywhere */
   --oh-border-subtle: var(
     --cool-grey-800
