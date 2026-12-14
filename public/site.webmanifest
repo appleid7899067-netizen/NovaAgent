@@ -1,7 +1,7 @@
 {
     "name": "Nova",
     "short_name": "Nova",
-    "description": "novaagent — พื้นที่ทำงาน AI ที่เรียบง่าย เริ่มสร้างได้ทันที",
+    "description": "Nova — พื้นที่ทำงาน AI ที่เรียบง่าย เริ่มสร้างได้ทันที",
     "start_url": "./",
     "scope": "./",
     "categories": [
