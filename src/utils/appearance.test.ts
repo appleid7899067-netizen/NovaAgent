@@ -110,7 +110,7 @@ describe("appearance", () => {
     );
     expect(root().dataset.novaWallpaper).toBe("custom");
     expect(root().style.getPropertyValue("--nova-wallpaper")).toBe(
-      'url("https://example.com/wall.jpg")',
+      'linear-gradient(rgba(6, 8, 12, 0.45), rgba(6, 8, 12, 0.65)), url("https://example.com/wall.jpg")',
     );
   });
 });

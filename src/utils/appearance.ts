@@ -174,8 +174,10 @@ export function resolveWallpaperBackground(
 ): { background: string; color?: string; size?: string } {
   if (key === "custom") {
     if (!isSafeImageUrl(customUrl)) return { background: "none" };
+    const image = `url("${customUrl.trim().replace(/"/g, "%22")}")`;
+    // Photos have arbitrary brightness; a fixed scrim keeps UI text legible.
     return {
-      background: `url("${customUrl.trim().replace(/"/g, "%22")}")`,
+      background: `linear-gradient(rgba(6, 8, 12, 0.45), rgba(6, 8, 12, 0.65)), ${image}`,
       color: "transparent",
     };
   }

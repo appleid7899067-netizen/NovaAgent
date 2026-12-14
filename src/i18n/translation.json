@@ -53390,23 +53390,8 @@
     "th": "ภาพพื้นหลัง"
   },
   "SETTINGS$WALLPAPER_CUSTOM_URL": {
-    "ar": "Image URL",
-    "ca": "Image URL",
-    "de": "Image URL",
-    "en": "Image URL",
-    "es": "Image URL",
-    "fr": "Image URL",
-    "id": "Image URL",
-    "it": "Image URL",
-    "ja": "Image URL",
-    "ko-KR": "Image URL",
-    "no": "Image URL",
-    "pt": "Image URL",
-    "tr": "Image URL",
-    "uk": "Image URL",
-    "zh-CN": "Image URL",
-    "zh-TW": "Image URL",
-    "th": "URL ของภาพ"
+    "en": "Image link (optional)",
+    "th": "ลิงก์ภาพ (ไม่บังคับ)"
   },
   "SETTINGS$WALLPAPER_CUSTOM_URL_HINT": {
     "ar": "Use an https:// image link or a local path.",
@@ -53426,6 +53411,30 @@
     "zh-CN": "Use an https:// image link or a local path.",
     "zh-TW": "Use an https:// image link or a local path.",
     "th": "ใช้ลิงก์ภาพแบบ https:// หรือพาธในเครื่อง"
+  },
+  "SETTINGS$WALLPAPER_UPLOAD": {
+    "en": "Upload from device",
+    "th": "อัปโหลดจากเครื่อง"
+  },
+  "SETTINGS$WALLPAPER_UPLOAD_PROCESSING": {
+    "en": "Preparing photo…",
+    "th": "กำลังเตรียมรูป…"
+  },
+  "SETTINGS$WALLPAPER_UPLOAD_HINT": {
+    "en": "Pick a photo from your library. It stays on this device.",
+    "th": "เลือกรูปจากคลังภาพในมือถือ รูปจะเก็บไว้ในเครื่องนี้เท่านั้น"
+  },
+  "SETTINGS$WALLPAPER_UPLOAD_REMOVE": {
+    "en": "Remove photo",
+    "th": "ลบรูปออก"
+  },
+  "SETTINGS$WALLPAPER_UPLOAD_PREVIEW": {
+    "en": "Selected photo",
+    "th": "รูปที่เลือก"
+  },
+  "SETTINGS$WALLPAPER_UPLOAD_ERROR": {
+    "en": "That file could not be used. Try a JPG, PNG, or WebP photo.",
+    "th": "ใช้ไฟล์นี้ไม่ได้ ลองเป็นรูป JPG, PNG หรือ WebP"
   },
   "SETTINGS$WALLPAPER_CUSTOM_URL_INVALID": {
     "ar": "Enter a valid image URL.",
@@ -53675,23 +53684,8 @@
     "id": "Cahaya di atas"
   },
   "SETTINGS$WALLPAPER_OPTION_CUSTOM": {
-    "en": "Custom image URL…",
-    "th": "URL รูปภาพของฉัน…",
-    "ja": "カスタム画像のURL…",
-    "zh-CN": "自定义图片 URL…",
-    "zh-TW": "自訂圖片 URL…",
-    "ko-KR": "사용자 지정 이미지 URL…",
-    "no": "Egendefinert bilde-URL…",
-    "ar": "رابط صورة مخصص…",
-    "de": "Eigene Bild-URL…",
-    "fr": "URL d'image personnalisée…",
-    "it": "URL immagine personalizzata…",
-    "pt": "URL de imagem personalizada…",
-    "es": "URL de imagen personalizada…",
-    "ca": "URL d'imatge personalitzada…",
-    "tr": "Özel görsel URL'si…",
-    "uk": "URL власного зображення…",
-    "id": "URL gambar khusus…"
+    "en": "Custom image…",
+    "th": "รูปของฉัน…"
   },
   "BRANDING$NOVAAGENT_LOGO": {
     "en": "NovaAgent logo",
