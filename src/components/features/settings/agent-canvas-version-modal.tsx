@@ -248,6 +248,20 @@ export function AgentCanvasVersionModal({
             </button>
           </div>
         ) : null}
+
+        <p
+          data-testid="novaagent-upstream-credit"
+          className="border-t border-border pt-4 text-xs leading-5 text-muted"
+        >
+          <a
+            href="https://github.com/OpenHands/agent-canvas"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline decoration-border underline-offset-2 hover:text-contrast"
+          >
+            {t(I18nKey.BRANDING$UPSTREAM_CREDIT)}
+          </a>
+        </p>
       </section>
     </ModalBackdrop>
   );

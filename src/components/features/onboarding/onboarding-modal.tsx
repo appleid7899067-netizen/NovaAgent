@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { isNoBackend } from "#/api/backend-registry/active-store";
 import { getLockedCloudHost, isSameCloudHost } from "#/api/agent-server-config";
 import { useSidebarOnboardingChecklistDismissed } from "#/components/features/sidebar/use-sidebar-onboarding-checklist-dismissed";
+import NovaMark from "#/assets/branding/nova-mark.svg?react";
 import { ModalBackdrop } from "#/components/shared/modals/modal-backdrop";
 import {
   MODAL_MAX_WIDTH_VIEWPORT,
@@ -321,6 +322,15 @@ export function OnboardingModal({
           )}
         >
           <header className="flex flex-col gap-3 px-7 pt-7 shrink-0">
+            <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+              <NovaMark width={20} height={20} aria-hidden />
+              <span className="text-sm font-semibold tracking-tight text-contrast">
+                {t(I18nKey.BRANDING$NOVAAGENT_NAME)}
+              </span>
+              <span className="text-xs text-muted">
+                {t(I18nKey.BRANDING$TAGLINE)}
+              </span>
+            </div>
             <OnboardingProgressBar
               currentStep={currentStep}
               totalSteps={totalSteps}

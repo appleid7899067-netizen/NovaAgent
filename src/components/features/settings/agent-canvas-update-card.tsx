@@ -283,6 +283,16 @@ function AgentCanvasUpdateModal({
               <UpdateCommandTabs />
             </div>
           ) : null}
+
+          <a
+            data-testid="novaagent-upstream-credit"
+            href="https://github.com/OpenHands/agent-canvas"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full border-t border-border pt-3 text-xs leading-5 text-muted underline decoration-border underline-offset-2 hover:text-contrast"
+          >
+            {t(I18nKey.BRANDING$UPSTREAM_CREDIT)}
+          </a>
         </div>
       </ModalBody>
     </ModalBackdrop>

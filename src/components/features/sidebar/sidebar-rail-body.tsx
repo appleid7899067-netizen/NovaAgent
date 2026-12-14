@@ -8,7 +8,7 @@ import {
   Server,
   Settings,
 } from "lucide-react";
-import { OpenHandsLogoButton } from "#/components/shared/buttons/openhands-logo-button";
+import { NovaMarkButton } from "#/components/shared/buttons/nova-mark-button";
 import { NavigationLink } from "#/components/shared/navigation-link";
 import { getLockedCloudHost } from "#/api/agent-server-config";
 import {
@@ -61,8 +61,7 @@ import {
 } from "./sidebar-projects";
 
 const ICON_SIZE = 18;
-const SIDEBAR_LOGO_WIDTH = 34;
-const SIDEBAR_LOGO_HEIGHT = Math.round((SIDEBAR_LOGO_WIDTH * 30) / 46);
+const SIDEBAR_MARK_SIZE = 22;
 
 export interface SidebarRailBodyProps {
   collapsed: boolean;
@@ -188,10 +187,8 @@ export function SidebarRailBody({
               collapsed && showCollapsedExpandButton && "opacity-0",
             )}
           >
-            <OpenHandsLogoButton
-              logoWidth={SIDEBAR_LOGO_WIDTH}
-              logoHeight={SIDEBAR_LOGO_HEIGHT}
-              logoClassName="max-w-none"
+            <NovaMarkButton
+              size={SIDEBAR_MARK_SIZE}
               className={cn(SIDEBAR_ICON_SLOT_CLASS, "overflow-visible")}
             />
             {!collapsed ? (

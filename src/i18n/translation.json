@@ -27395,7 +27395,7 @@
     "tr": "İleri",
     "uk": "Далі",
     "id": "Berikutnya",
-    "th": "Next"
+    "th": "ถัดไป"
   },
   "ONBOARDING$BACK": {
     "en": "Back",
@@ -27433,7 +27433,7 @@
     "tr": "Şimdilik atla",
     "uk": "Поки що пропустити",
     "id": "Lewati untuk sekarang",
-    "th": "Skip for now"
+    "th": "ข้ามไปก่อน"
   },
   "ONBOARDING$AGENT_TITLE": {
     "en": "Choose your agent",
@@ -53692,5 +53692,62 @@
     "tr": "Özel görsel URL'si…",
     "uk": "URL власного зображення…",
     "id": "URL gambar khusus…"
+  },
+  "BRANDING$NOVAAGENT_LOGO": {
+    "en": "novaagent",
+    "th": "novaagent",
+    "ja": "novaagent",
+    "zh-CN": "novaagent",
+    "zh-TW": "novaagent",
+    "ko-KR": "novaagent",
+    "no": "novaagent",
+    "ar": "novaagent",
+    "de": "novaagent",
+    "fr": "novaagent",
+    "it": "novaagent",
+    "pt": "novaagent",
+    "es": "novaagent",
+    "ca": "novaagent",
+    "tr": "novaagent",
+    "uk": "novaagent",
+    "id": "novaagent"
+  },
+  "BRANDING$TAGLINE": {
+    "en": "Hands on. Not just answers.",
+    "th": "ลงมือทำ ไม่ใช่แค่ตอบ",
+    "ja": "Hands on. Not just answers.",
+    "zh-CN": "Hands on. Not just answers.",
+    "zh-TW": "Hands on. Not just answers.",
+    "ko-KR": "Hands on. Not just answers.",
+    "no": "Hands on. Not just answers.",
+    "ar": "Hands on. Not just answers.",
+    "de": "Hands on. Not just answers.",
+    "fr": "Hands on. Not just answers.",
+    "it": "Hands on. Not just answers.",
+    "pt": "Hands on. Not just answers.",
+    "es": "Hands on. Not just answers.",
+    "ca": "Hands on. Not just answers.",
+    "tr": "Hands on. Not just answers.",
+    "uk": "Hands on. Not just answers.",
+    "id": "Hands on. Not just answers."
+  },
+  "BRANDING$UPSTREAM_CREDIT": {
+    "en": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "th": "novaagent สร้างบน OpenHands Agent Canvas · Apache-2.0",
+    "ja": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "zh-CN": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "zh-TW": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "ko-KR": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "no": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "ar": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "de": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "fr": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "it": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "pt": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "es": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "ca": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "tr": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "uk": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
+    "id": "novaagent is built on OpenHands Agent Canvas · Apache-2.0"
   }
 }
