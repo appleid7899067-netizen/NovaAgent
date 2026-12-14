@@ -30,6 +30,19 @@ const freeModelBadgeClassName = cn(
   statusToneBadgeClassName.warning,
 );
 
+// The providers most people pick, kept at the top of the list so the long tail
+// of supported providers does not bury them.
+const RECOMMENDED_PROVIDER_NAMES = [
+  "openhands",
+  "anthropic",
+  "openai",
+  "gemini",
+  "deepseek",
+  "xai",
+  "groq",
+  "openrouter",
+];
+
 const comboBoxPopoverClassName = "rounded-xl border border-border";
 const comboBoxListBoxClassName =
   "settings-combobox-list-height overflow-y-auto overscroll-contain";
@@ -92,6 +105,24 @@ export function ModelSelector({
   const unverifiedProviders = React.useMemo(
     () => providers.filter((p) => !p.verified).sort(compareProviderLabels),
     [providers],
+  );
+
+  const recommendedProviders = React.useMemo(
+    () =>
+      RECOMMENDED_PROVIDER_NAMES.flatMap((name) => {
+        const provider = verifiedProviders.find(
+          (p) => p.name.toLowerCase() === name,
+        );
+        return provider ? [provider] : [];
+      }),
+    [verifiedProviders],
+  );
+  const remainingProviders = React.useMemo(
+    () =>
+      verifiedProviders.filter(
+        (p) => !RECOMMENDED_PROVIDER_NAMES.includes(p.name.toLowerCase()),
+      ),
+    [verifiedProviders],
   );
 
   const verifiedModels = React.useMemo(
@@ -231,9 +262,9 @@ export function ModelSelector({
             <ListBox className={comboBoxListBoxClassName}>
               <ListBox.Section>
                 <Header className="text-muted">
-                  {t(I18nKey.MODEL_SELECTOR$VERIFIED)}
+                  {t(I18nKey.MODEL_SELECTOR$RECOMMENDED)}
                 </Header>
-                {verifiedProviders.map((provider) => (
+                {recommendedProviders.map((provider) => (
                   <ListBox.Item
                     data-testid={`provider-item-${provider.name}`}
                     id={provider.name}
@@ -244,6 +275,23 @@ export function ModelSelector({
                   </ListBox.Item>
                 ))}
               </ListBox.Section>
+              {remainingProviders.length > 0 ? (
+                <ListBox.Section>
+                  <Header className="text-muted">
+                    {t(I18nKey.MODEL_SELECTOR$ALL_PROVIDERS)}
+                  </Header>
+                  {remainingProviders.map((provider) => (
+                    <ListBox.Item
+                      data-testid={`provider-item-${provider.name}`}
+                      id={provider.name}
+                      key={provider.name}
+                      textValue={mapProvider(provider.name)}
+                    >
+                      {mapProvider(provider.name)}
+                    </ListBox.Item>
+                  ))}
+                </ListBox.Section>
+              ) : null}
               {unverifiedProviders.length > 0 ? (
                 <ListBox.Section>
                   <Header className="text-muted">

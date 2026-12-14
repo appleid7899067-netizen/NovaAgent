@@ -17764,6 +17764,14 @@
     "id": "Model Terverifikasi",
     "th": "Verified Models"
   },
+  "MODEL_SELECTOR$RECOMMENDED": {
+    "en": "Recommended",
+    "th": "แนะนำ"
+  },
+  "MODEL_SELECTOR$ALL_PROVIDERS": {
+    "en": "All providers",
+    "th": "ทุกผู้ให้บริการ"
+  },
   "MODEL_SELECTOR$OTHERS": {
     "en": "Other Models",
     "ja": "その他のモデル",

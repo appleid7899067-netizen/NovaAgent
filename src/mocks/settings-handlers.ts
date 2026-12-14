@@ -747,6 +747,9 @@ const MOCK_VERIFIED_MODELS = new Set([
   "together/Qwen3-235B-A22B-Instruct",
   "ollama/llama3.2",
   "qwen/qwen3-coder-plus",
+  "openrouter/anthropic/claude-sonnet-4.5",
+  "cerebras/llama3.3-70b",
+  "fireworks/llama-v3p3-70b-instruct",
 ]);
 
 // DB-driven free / default flags for the OpenHands provider. Mirrors the
