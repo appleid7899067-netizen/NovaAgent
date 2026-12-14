@@ -31,13 +31,13 @@ export function LlmNotConfiguredBanner() {
     <div
       data-testid="home-llm-not-configured-banner"
       role="alert"
-      className="mt-3 flex w-full flex-col gap-3 rounded-xl border border-border bg-surface-raised px-4 py-3 text-foreground sm:flex-row sm:items-center sm:justify-between sm:py-4"
+      className="mt-3 flex w-full flex-col gap-2.5 rounded-xl border border-feedback-warning/20 bg-feedback-warning/6 px-4 py-2.5 text-foreground sm:flex-row sm:items-center sm:justify-between"
     >
       <div className="flex min-w-0 items-start sm:items-center">
         <div className="flex-shrink-0">
-          <FaTriangleExclamation className="align-middle text-feedback-warning" />
+          <FaTriangleExclamation className="align-middle text-feedback-warning/85" />
         </div>
-        <Typography.Text className="ml-3 text-sm font-medium">
+        <Typography.Text className="ml-3 text-sm">
           {t(I18nKey.HOME$LLM_NOT_CONFIGURED_MESSAGE)}
         </Typography.Text>
       </div>
@@ -47,8 +47,8 @@ export function LlmNotConfiguredBanner() {
         <BrandButton
           testId="home-llm-not-configured-action"
           type="button"
-          variant="primary"
-          className="w-fit shrink-0 self-start whitespace-nowrap sm:self-auto"
+          variant="secondary"
+          className="w-fit shrink-0 self-start whitespace-nowrap px-3 py-1.5 text-sm sm:self-auto"
           onClick={() => navigate("/agents")}
         >
           {t(I18nKey.HOME$LLM_NOT_CONFIGURED_ACTION)}

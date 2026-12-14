@@ -7407,7 +7407,7 @@
     "uk": "Репозиторій",
     "ca": "Repositori",
     "id": "Repositori",
-    "th": "Repository"
+    "th": "ที่เก็บโค้ด"
   },
   "CONVERSATION$BRANCH": {
     "en": "Branch",
@@ -7426,7 +7426,7 @@
     "uk": "Гілка",
     "ca": "Branca",
     "id": "Cabang",
-    "th": "Branch"
+    "th": "สาขา"
   },
   "CONVERSATION$BRANCHED": {
     "en": "Branched this conversation",
@@ -7445,7 +7445,7 @@
     "uk": "Створено відгалуження цієї розмови",
     "ca": "S'ha creat una branca d'aquesta conversa",
     "id": "Membuat cabang dari percakapan ini",
-    "th": "Branched this conversation"
+    "th": "แตกบทสนทนานี้แล้ว"
   },
   "CONVERSATION$BRANCH_MISSING_SOURCE": {
     "en": "Cannot branch without a source conversation",
@@ -7464,7 +7464,7 @@
     "uk": "Неможливо створити відгалуження без вихідної розмови",
     "ca": "No es pot crear una branca sense una conversa d'origen",
     "id": "Tidak dapat membuat cabang tanpa percakapan sumber",
-    "th": "Cannot branch without a source conversation"
+    "th": "แตกบทสนทนาไม่ได้ถ้าไม่มีบทสนทนาต้นทาง"
   },
   "CONVERSATION$GIT_PROVIDER": {
     "en": "Git Provider",
@@ -7483,7 +7483,7 @@
     "uk": "Git-провайдер",
     "ca": "Proveïdor de Git",
     "id": "Penyedia Git",
-    "th": "Git Provider"
+    "th": "ผู้ให้บริการ Git"
   },
   "WORKSPACE$JUPYTER_TAB_LABEL": {
     "en": "Jupyter",
@@ -9573,7 +9573,7 @@
     "uk": "Підтвердити видалення",
     "ca": "Confirma l'eliminació",
     "id": "Konfirmasi Hapus",
-    "th": "Confirm Delete"
+    "th": "ยืนยันการลบ"
   },
   "CONVERSATION$CONFIRM_CLOSE_CONVERSATION": {
     "en": "Confirm Stop Conversation",
@@ -9592,7 +9592,7 @@
     "uk": "Підтвердити зупинку розмови",
     "ca": "Confirma aturar la conversa",
     "id": "Konfirmasi Hentikan Percakapan",
-    "th": "Confirm Stop Conversation"
+    "th": "ยืนยันการหยุดบทสนทนา"
   },
   "CONVERSATION$CLOSE_CONVERSATION_WARNING": {
     "en": "Are you sure you want to stop this conversation?",
@@ -9611,7 +9611,7 @@
     "uk": "Ви впевнені, що хочете зупинити цю розмову?",
     "ca": "Esteu segur que voleu aturar aquesta conversa?",
     "id": "Yakin ingin menghentikan percakapan ini?",
-    "th": "Are you sure you want to stop this conversation?"
+    "th": "ต้องการหยุดบทสนทนานี้หรือไม่?"
   },
   "CONVERSATION$CREATED": {
     "en": "Created",
@@ -9630,7 +9630,7 @@
     "uk": "Створено",
     "ca": "Creat",
     "id": "Dibuat",
-    "th": "Created"
+    "th": "สร้างเมื่อ"
   },
   "CONVERSATION$CREATED_BY": {
     "en": "Created by",
@@ -9649,7 +9649,7 @@
     "uk": "Створив",
     "ca": "Creat per",
     "id": "Dibuat oleh",
-    "th": "Created by"
+    "th": "สร้างโดย"
   },
   "CONVERSATION$AGO": {
     "en": "ago",
@@ -9668,7 +9668,7 @@
     "uk": "тому",
     "ca": "fa",
     "id": "lalu",
-    "th": "ago"
+    "th": "ที่แล้ว"
   },
   "CONVERSATION$ACP_AGENT_GENERIC": {
     "en": "ACP",
@@ -9706,7 +9706,7 @@
     "uk": "Вийти з розмови",
     "ca": "Surt de la conversa",
     "id": "Keluar dari Percakapan",
-    "th": "Exit Conversation"
+    "th": "ออกจากบทสนทนา"
   },
   "CONVERSATION$TITLE_UPDATED": {
     "en": "Conversation title updated successfully",
@@ -9725,7 +9725,7 @@
     "uk": "Назву розмови успішно оновлено",
     "ca": "El títol de la conversa s'ha actualitzat correctament",
     "id": "Judul percakapan berhasil diperbarui",
-    "th": "Conversation title updated successfully"
+    "th": "อัปเดตชื่อบทสนทนาแล้ว"
   },
   "LANDING$OR": {
     "en": "Or",
@@ -15767,7 +15767,7 @@
     "uk": "Розмов не знайдено",
     "ca": "No s'han trobat converses",
     "id": "Tidak ada percakapan yang ditemukan",
-    "th": "No conversations found"
+    "th": "ไม่พบบทสนทนา"
   },
   "CONVERSATION$DELETE_ALL": {
     "en": "delete all",
@@ -15786,7 +15786,7 @@
     "tr": "tümünü sil",
     "uk": "видалити всі",
     "id": "hapus semua",
-    "th": "delete all"
+    "th": "ลบทั้งหมด"
   },
   "CONVERSATION_PANEL$PRIVATE": {
     "en": "Private",
@@ -17040,7 +17040,7 @@
     "tr": "Tüm sohbetleri sil",
     "uk": "Видалити всі розмови",
     "id": "Hapus semua percakapan",
-    "th": "Delete all conversations"
+    "th": "ลบบทสนทนาทั้งหมด"
   },
   "CONVERSATION$CONFIRM_DELETE_ALL_DESC": {
     "en": "Are you sure you want to delete {{count}} conversations? This action cannot be undone.",
@@ -17059,7 +17059,7 @@
     "tr": "{{count}} sohbeti silmek istediğinize emin misiniz? Bu işlem geri alınamaz.",
     "uk": "Видалити {{count}} розмов? Цю дію не можна скасувати.",
     "id": "Yakin ingin menghapus {{count}} percakapan? Tindakan ini tidak dapat dibatalkan.",
-    "th": "Are you sure you want to delete {{count}} conversations? This action cannot be undone."
+    "th": "ต้องการลบ {{count}} บทสนทนาหรือไม่? การกระทำนี้ย้อนกลับไม่ได้"
   },
   "CONVERSATION$LOAD_MORE": {
     "en": "Load more",
@@ -17078,7 +17078,7 @@
     "tr": "Daha fazla yükle",
     "uk": "Завантажити більше",
     "id": "Muat lebih banyak",
-    "th": "Load more"
+    "th": "โหลดเพิ่ม"
   },
   "STATUS$BUILDING_RUNTIME": {
     "en": "Building Runtime...",
@@ -17439,7 +17439,7 @@
     "uk": "Немає даних про показники",
     "ca": "No hi ha dades de mètriques disponibles",
     "id": "Tidak ada data metrik yang tersedia",
-    "th": "No metrics data available"
+    "th": "ยังไม่มีข้อมูลตัวชี้วัด"
   },
   "CONVERSATION$DOWNLOAD_ERROR": {
     "en": "Couldn't download the conversation data: {{error}}",
@@ -17458,7 +17458,7 @@
     "uk": "Не вдалося завантажити дані розмови: {{error}}",
     "ca": "No s'han pogut descarregar les dades de la conversa: {{error}}",
     "id": "Tidak dapat mengunduh data percakapan: {{error}}",
-    "th": "Couldn't download the conversation data: {{error}}"
+    "th": "ดาวน์โหลดข้อมูลบทสนทนาไม่สำเร็จ: {{error}}"
   },
   "CONVERSATION$TOTAL_COST": {
     "en": "Total Cost",
@@ -17477,7 +17477,7 @@
     "uk": "Загальна вартість",
     "ca": "Cost total",
     "id": "Total Biaya",
-    "th": "Total Cost"
+    "th": "ค่าใช้จ่ายรวม"
   },
   "CONVERSATION$COST_ESTIMATE_NOTE": {
     "en": "Estimated from model pricing — may differ from what your provider bills.",
@@ -17496,7 +17496,7 @@
     "uk": "Розрахунок на основі цін моделі — може відрізнятися від рахунку вашого провайдера.",
     "ca": "Estimat segons el preu del model — pot diferir del que et facturi el proveïdor.",
     "id": "Diperkirakan dari harga model — dapat berbeda dari yang ditagihkan penyedia Anda.",
-    "th": "Estimated from model pricing — may differ from what your provider bills."
+    "th": "ประมาณจากราคาของโมเดล อาจต่างจากที่ผู้ให้บริการเรียกเก็บ"
   },
   "CONVERSATION$NO_COST_DATA": {
     "en": "Usage with no reported cost (unpriced or free models) is not included in the total.",
@@ -17515,7 +17515,7 @@
     "uk": "Використання без повідомлених витрат (моделі без ціни або безкоштовні) не враховано в загальній сумі.",
     "ca": "L'ús sense cost informat (models sense preu o gratuïts) no s'inclou al total.",
     "id": "Penggunaan tanpa biaya yang dilaporkan (model tanpa harga atau gratis) tidak termasuk dalam total.",
-    "th": "Usage with no reported cost (unpriced or free models) is not included in the total."
+    "th": "การใช้งานที่ไม่มีการรายงานค่าใช้จ่าย (โมเดลที่ไม่มีราคาหรือใช้ฟรี) ไม่ถูกรวมในยอดรวม"
   },
   "CONVERSATION$BY_MODEL": {
     "en": "By model",
@@ -17534,7 +17534,7 @@
     "uk": "За моделлю",
     "ca": "Per model",
     "id": "Per model",
-    "th": "By model"
+    "th": "แยกตามโมเดล"
   },
   "CONVERSATION$INPUT": {
     "en": "Input",
@@ -17553,7 +17553,7 @@
     "uk": "Вхідні дані",
     "ca": "Entrada",
     "id": "Masukan",
-    "th": "Input"
+    "th": "อินพุต"
   },
   "CONVERSATION$OUTPUT": {
     "en": "Output",
@@ -17572,7 +17572,7 @@
     "uk": "Результат",
     "ca": "Sortida",
     "id": "Keluaran",
-    "th": "Output"
+    "th": "เอาต์พุต"
   },
   "CONVERSATION$TOTAL": {
     "en": "Total",
@@ -17591,7 +17591,7 @@
     "uk": "Всього",
     "ca": "Total",
     "id": "Total",
-    "th": "Total"
+    "th": "รวม"
   },
   "CONVERSATION$CONTEXT_WINDOW": {
     "en": "Context Window",
@@ -17610,7 +17610,7 @@
     "uk": "Вікно контексту",
     "ca": "Finestra de context",
     "id": "Jendela Konteks",
-    "th": "Context Window"
+    "th": "หน้าต่างบริบท"
   },
   "CONVERSATION$USED": {
     "en": "used",
@@ -17629,7 +17629,7 @@
     "uk": "використано",
     "ca": "utilitzat",
     "id": "digunakan",
-    "th": "used"
+    "th": "ใช้ไป"
   },
   "ERROR$GENERIC_OOPS": {
     "en": "Oops! An error occurred!",
@@ -17724,7 +17724,7 @@
     "uk": "Ви впевнені, що хочете видалити цю розмову? Цю дію не можна скасувати.",
     "ca": "Esteu segur que voleu eliminar aquesta conversa? Aquesta acció no es pot desfer.",
     "id": "Yakin ingin menghapus percakapan ini? Tindakan ini tidak dapat dibatalkan.",
-    "th": "Are you sure you want to delete this conversation? This action cannot be undone."
+    "th": "ต้องการลบบทสนทนานี้หรือไม่? การกระทำนี้ย้อนกลับไม่ได้"
   },
   "CONVERSATION$DELETE_WARNING_WITH_TITLE": {
     "en": "Are you sure you want to delete the \"<title>{{title}}</title>\" conversation? This action cannot be undone.",
@@ -17743,7 +17743,7 @@
     "uk": "Ви впевнені, що хочете видалити розмову «<title>{{title}}</title>»? Цю дію не можна скасувати.",
     "ca": "Esteu segur que voleu eliminar la conversa \"<title>{{title}}</title>\"? Aquesta acció no es pot desfer.",
     "id": "Yakin ingin menghapus percakapan \"<title>{{title}}</title>\"? Tindakan ini tidak dapat dibatalkan.",
-    "th": "Are you sure you want to delete the \"<title>{{title}}</title>\" conversation? This action cannot be undone."
+    "th": "ต้องการลบบทสนทนา \"<title>{{title}}</title>\" หรือไม่? การกระทำนี้ย้อนกลับไม่ได้"
   },
   "MODEL_SELECTOR$VERIFIED": {
     "en": "Verified Models",
@@ -18123,7 +18123,7 @@
     "uk": "У цій розмові не знайдено доступних навичок.",
     "ca": "No s'han trobat habilitats disponibles per a aquesta conversa.",
     "id": "Tidak ada skill yang tersedia untuk percakapan ini.",
-    "th": "No available skills found for this conversation."
+    "th": "ไม่พบสกิลที่ใช้ได้สำหรับบทสนทนานี้"
   },
   "CONVERSATION$NO_HOOKS": {
     "en": "No hooks configured for this conversation.",
@@ -18142,7 +18142,7 @@
     "uk": "Для цієї розмови не налаштовано хуків.",
     "ca": "No hi ha hooks configurats per a aquesta conversa.",
     "id": "Tidak ada hook yang dikonfigurasi untuk percakapan ini.",
-    "th": "No hooks configured for this conversation."
+    "th": "บทสนทนานี้ยังไม่ได้ตั้งค่าฮุก"
   },
   "CONVERSATION$SHOW_HOOKS": {
     "en": "Show Available Hooks",
@@ -18161,7 +18161,7 @@
     "uk": "Показати доступні хуки",
     "ca": "Mostra els hooks disponibles",
     "id": "Tampilkan Hook yang Tersedia",
-    "th": "Show Available Hooks"
+    "th": "แสดงฮุกที่ใช้ได้"
   },
   "SKILLS_MODAL$WARNING": {
     "en": "If you update the skills, you will need to stop the conversation and then click on the refresh button to see the changes.",
@@ -18921,7 +18921,7 @@
     "uk": "Кеш-хіт",
     "ca": "Encert de la memòria cau",
     "id": "Cache Hit",
-    "th": "Cache Hit"
+    "th": "แคชที่ใช้ซ้ำ"
   },
   "CONVERSATION$CACHE_WRITE": {
     "en": "Cache Write",
@@ -18940,7 +18940,7 @@
     "uk": "Запис у кеш",
     "ca": "Escriptura a la memòria cau",
     "id": "Cache Write",
-    "th": "Cache Write"
+    "th": "เขียนแคช"
   },
   "BUTTON$CONFIRM": {
     "en": "Confirm",
@@ -21790,7 +21790,7 @@
     "uk": "Помилка запуску розмови",
     "ca": "Error en iniciar la conversa",
     "id": "Kesalahan memulai percakapan",
-    "th": "Error starting conversation"
+    "th": "เริ่มบทสนทนาไม่สำเร็จ"
   },
   "CONVERSATION$READY": {
     "en": "Ready",
@@ -21809,7 +21809,7 @@
     "uk": "Готово",
     "ca": "Preparat",
     "id": "Siap",
-    "th": "Ready"
+    "th": "พร้อม"
   },
   "CONVERSATION$STARTING_CONVERSATION": {
     "en": "Starting",
@@ -21828,7 +21828,7 @@
     "uk": "Запуск",
     "ca": "Iniciant",
     "id": "Memulai",
-    "th": "Starting"
+    "th": "กำลังเริ่ม"
   },
   "CONVERSATION$FAILED_TO_START_FROM_TASK": {
     "en": "Failed to start the conversation from task.",
@@ -21847,7 +21847,7 @@
     "uk": "Не вдалося запустити розмову із завдання.",
     "ca": "No s'ha pogut iniciar la conversa des de la tasca.",
     "id": "Gagal memulai percakapan dari tugas.",
-    "th": "Failed to start the conversation from task."
+    "th": "เริ่มบทสนทนาจากงานนี้ไม่สำเร็จ"
   },
   "CONVERSATION$NOT_EXIST_OR_NO_PERMISSION": {
     "en": "This conversation does not exist, or you do not have permission to access it. If this is your conversation, try switching to the workspace where it was created.",
@@ -21866,7 +21866,7 @@
     "uk": "Ця розмова не існує або у вас немає дозволу на доступ до неї. Якщо це ваша розмова, спробуйте перейти до робочої області, де вона була створена.",
     "ca": "Aquesta conversa no existeix o no teniu permís per accedir-hi.",
     "id": "Percakapan ini tidak ada, atau Anda tidak memiliki izin untuk mengaksesnya. Jika ini percakapan Anda, coba beralih ke ruang kerja tempat percakapan dibuat.",
-    "th": "This conversation does not exist, or you do not have permission to access it. If this is your conversation, try switching to the workspace where it was created."
+    "th": "ไม่พบบทสนทนานี้ หรือคุณไม่มีสิทธิ์เข้าถึง หากเป็นบทสนทนาของคุณ ลองสลับไปยังเวิร์กสเปซที่สร้างไว้"
   },
   "TOAST$STOPPING_CONVERSATION": {
     "en": "Stopping conversation...",
@@ -22284,7 +22284,7 @@
     "uk": "Показати доступні навички",
     "ca": "Mostra les habilitats disponibles",
     "id": "Tampilkan Skill yang Tersedia",
-    "th": "Show Available Skills"
+    "th": "แสดงสกิลที่ใช้ได้"
   },
   "CONVERSATION$UNAVAILABLE_FOR_ARCHIVES": {
     "en": "Unavailable for Archives",
@@ -22303,7 +22303,7 @@
     "uk": "Недоступно для архівів",
     "ca": "No disponible per a arxius",
     "id": "Tidak Tersedia untuk Arsip",
-    "th": "Unavailable for Archives"
+    "th": "ใช้ไม่ได้กับรายการที่เก็บถาวร"
   },
   "SKILLS_MODAL$TITLE": {
     "en": "Available Skills",
@@ -22398,7 +22398,7 @@
     "uk": "Поділитися публічно",
     "ca": "Comparteix públicament",
     "id": "Bagikan Publik",
-    "th": "Public Share"
+    "th": "แชร์สาธารณะ"
   },
   "CONVERSATION$SHARE_WITH_ORG_USERS": {
     "en": "Share with Org users",
@@ -22417,7 +22417,7 @@
     "uk": "Поділитися з користувачами організації",
     "ca": "Comparteix amb els usuaris de l'organització",
     "id": "Bagikan dengan pengguna organisasi",
-    "th": "Share with Org users"
+    "th": "แชร์ให้ผู้ใช้ในองค์กร"
   },
   "CONVERSATION$FAILED_TO_UPDATE_PUBLIC_SHARING": {
     "en": "Failed to update public sharing",
@@ -22436,7 +22436,7 @@
     "uk": "Не вдалося оновити публічний доступ",
     "ca": "No s'ha pogut actualitzar la compartició pública",
     "id": "Gagal memperbarui berbagi publik",
-    "th": "Failed to update public sharing"
+    "th": "อัปเดตการแชร์สาธารณะไม่สำเร็จ"
   },
   "CONVERSATION$REPOSITORY_UPDATED": {
     "en": "Repository updated successfully",
@@ -22455,7 +22455,7 @@
     "uk": "Репозиторій успішно оновлено",
     "ca": "Repositori actualitzat correctament",
     "id": "Repositori berhasil diperbarui",
-    "th": "Repository updated successfully"
+    "th": "อัปเดตที่เก็บโค้ดแล้ว"
   },
   "CONVERSATION$FAILED_TO_UPDATE_REPOSITORY": {
     "en": "Failed to update repository",
@@ -22474,7 +22474,7 @@
     "uk": "Не вдалося оновити репозиторій",
     "ca": "No s'ha pogut actualitzar el repositori",
     "id": "Gagal memperbarui repositori",
-    "th": "Failed to update repository"
+    "th": "อัปเดตที่เก็บโค้ดไม่สำเร็จ"
   },
   "CONVERSATION$CLONE_COMMAND_FAILED_DISCONNECTED": {
     "en": "Repository updated but clone command could not be sent. Please reconnect and manually clone.",
@@ -22493,7 +22493,7 @@
     "uk": "Репозиторій оновлено, але команду клонування не вдалося надіслати. Підключіться знову та клонуйте вручну.",
     "ca": "Repositori actualitzat però no s'ha pogut enviar la comanda de clonació. Reconnecteu i cloneu manualment.",
     "id": "Repositori diperbarui tetapi perintah kloning tidak dapat dikirim. Silakan hubungkan kembali dan kloning secara manual.",
-    "th": "Repository updated but clone command could not be sent. Please reconnect and manually clone."
+    "th": "อัปเดตที่เก็บโค้ดแล้ว แต่ส่งคำสั่งโคลนไม่ได้ กรุณาเชื่อมต่อใหม่แล้วโคลนด้วยตัวเอง"
   },
   "CONVERSATION$OPEN_REPOSITORY": {
     "en": "Open Repository",
@@ -22512,7 +22512,7 @@
     "uk": "Відкрити репозиторій",
     "ca": "Obre el repositori",
     "id": "Buka Repositori",
-    "th": "Open Repository"
+    "th": "เปิดที่เก็บโค้ด"
   },
   "CONVERSATION$SELECT_OR_INSERT_LINK": {
     "en": "Select or insert a link",
@@ -22531,7 +22531,7 @@
     "uk": "Виберіть або вставте посилання",
     "ca": "Seleccioneu o inseriu un enllaç",
     "id": "Pilih atau sisipkan tautan",
-    "th": "Select or insert a link"
+    "th": "เลือกหรือแทรกลิงก์"
   },
   "CONVERSATION$NOT_FOUND": {
     "en": "Conversation not found",
@@ -22550,7 +22550,7 @@
     "uk": "Розмову не знайдено",
     "ca": "Conversa no trobada",
     "id": "Percakapan tidak ditemukan",
-    "th": "Conversation not found"
+    "th": "ไม่พบบทสนทนา"
   },
   "CONVERSATION$NO_HISTORY_AVAILABLE": {
     "en": "No conversation history available",
@@ -22569,7 +22569,7 @@
     "uk": "Історія розмов недоступна",
     "ca": "No hi ha historial de conversa disponible",
     "id": "Tidak ada riwayat percakapan yang tersedia",
-    "th": "No conversation history available"
+    "th": "ไม่มีประวัติบทสนทนา"
   },
   "CONVERSATION$SHARED_CONVERSATION": {
     "en": "Shared Conversation",
@@ -22588,7 +22588,7 @@
     "uk": "Публічна розмова",
     "ca": "Conversa compartida",
     "id": "Percakapan yang Dibagikan",
-    "th": "Shared Conversation"
+    "th": "บทสนทนาที่แชร์"
   },
   "CONVERSATION$LINK_COPIED": {
     "en": "Link copied to clipboard",
@@ -22607,7 +22607,7 @@
     "uk": "Посилання скопійовано в буфер обміну",
     "ca": "Enllaç copiat al porta-retalls",
     "id": "Tautan disalin ke papan klip",
-    "th": "Link copied to clipboard"
+    "th": "คัดลอกลิงก์แล้ว"
   },
   "LAUNCH$MODAL_TITLE": {
     "en": "Launch",
@@ -23956,7 +23956,7 @@
     "uk": "Нічого очищувати. Ця розмова ще не має повідомлень.",
     "ca": "No hi ha res a esborrar. Aquesta conversa encara no té missatges.",
     "id": "Tidak ada yang perlu dihapus. Percakapan ini belum memiliki pesan.",
-    "th": "Nothing to clear. This conversation has no messages yet."
+    "th": "ไม่มีอะไรให้ล้าง บทสนทนานี้ยังไม่มีข้อความ"
   },
   "CONVERSATION$CLEAR_NO_ID": {
     "en": "No conversation ID found",
@@ -23975,7 +23975,7 @@
     "uk": "Ідентифікатор розмови не знайдено",
     "ca": "No s'ha trobat l'identificador de la conversa",
     "id": "Tidak ada ID percakapan yang ditemukan",
-    "th": "No conversation ID found"
+    "th": "ไม่พบรหัสบทสนทนา"
   },
   "CONVERSATION$CLEAR_UNKNOWN_ERROR": {
     "en": "Unknown error",
@@ -23994,7 +23994,7 @@
     "uk": "Невідома помилка",
     "ca": "Error desconegut",
     "id": "Kesalahan tidak diketahui",
-    "th": "Unknown error"
+    "th": "ข้อผิดพลาดที่ไม่ทราบสาเหตุ"
   },
   "CONVERSATION$CLEAR_FAILED": {
     "en": "Failed to start new conversation: {{error}}",
@@ -24013,7 +24013,7 @@
     "uk": "Не вдалося розпочати нову розмову: {{error}}",
     "ca": "No s'ha pogut iniciar una nova conversa: {{error}}",
     "id": "Gagal memulai percakapan baru: {{error}}",
-    "th": "Failed to start new conversation: {{error}}"
+    "th": "เริ่มบทสนทนาใหม่ไม่สำเร็จ: {{error}}"
   },
   "CONVERSATION$CLEAR_SUCCESS": {
     "en": "Starting a new conversation.",
@@ -24032,7 +24032,7 @@
     "uk": "Розпочинається нова розмова.",
     "ca": "S'està iniciant una nova conversa.",
     "id": "Memulai percakapan baru.",
-    "th": "Starting a new conversation."
+    "th": "กำลังเริ่มบทสนทนาใหม่"
   },
   "CONVERSATION$CLEARING": {
     "en": "Creating new conversation...",
@@ -24051,7 +24051,7 @@
     "uk": "Створення нової розмови...",
     "ca": "S'està creant una nova conversa...",
     "id": "Membuat percakapan baru...",
-    "th": "Creating new conversation..."
+    "th": "กำลังสร้างบทสนทนาใหม่..."
   },
   "DEVICE$SUCCESS_TITLE": {
     "en": "Success!",
@@ -33912,7 +33912,7 @@
     "uk": "(без назви)",
     "ca": "(sense títol)",
     "id": "(tanpa judul)",
-    "th": "(untitled)"
+    "th": "(ไม่มีชื่อ)"
   },
   "CONVERSATION$TABS_LABEL": {
     "en": "Conversation panels",
@@ -33931,7 +33931,7 @@
     "uk": "Панелі розмови",
     "ca": "Panells de la conversa",
     "id": "Panel percakapan",
-    "th": "Conversation panels"
+    "th": "แผงบทสนทนา"
   },
   "CONVERSATION$CUSTOMIZE_TABS": {
     "en": "Customize tabs",
@@ -33950,7 +33950,7 @@
     "uk": "Налаштувати вкладки",
     "ca": "Personalitza les pestanyes",
     "id": "Sesuaikan tab",
-    "th": "Customize tabs"
+    "th": "ปรับแต่งแท็บ"
   },
   "CONVERSATION$UNPIN_TAB": {
     "en": "Unpin tab from bar",
@@ -33969,7 +33969,7 @@
     "uk": "Відкріпити вкладку від панелі",
     "ca": "Deixa de fixar la pestanya de la barra",
     "id": "Lepas sematan tab dari bilah",
-    "th": "Unpin tab from bar"
+    "th": "เลิกปักหมุดแท็บ"
   },
   "CONVERSATION$PIN_TAB": {
     "en": "Pin tab to bar",
@@ -33988,7 +33988,7 @@
     "uk": "Закріпити вкладку на панелі",
     "ca": "Fixa la pestanya a la barra",
     "id": "Sematkan tab ke bilah",
-    "th": "Pin tab to bar"
+    "th": "ปักหมุดแท็บ"
   },
   "COMMON$CLEAR_SELECTION": {
     "en": "Clear selection",
@@ -34710,7 +34710,7 @@
     "uk": "Архівувати розмову",
     "ca": "Arxiva la conversa",
     "id": "Arsipkan percakapan",
-    "th": "Archive conversation"
+    "th": "เก็บบทสนทนาถาวร"
   },
   "CONVERSATION$ARCHIVE_WARNING": {
     "en": "The conversation stays available with its full history and can be restored from Show archived.",
@@ -34729,7 +34729,7 @@
     "uk": "Розмова зберігається з усією історією, і її можна відновити через «Показати архівовані».",
     "ca": "La conversa es manté amb tot l'historial i es pot restaurar des de \"Mostra les arxivades\".",
     "id": "Percakapan tetap tersedia dengan riwayat lengkapnya dan dapat dipulihkan dari Tampilkan yang diarsipkan.",
-    "th": "The conversation stays available with its full history and can be restored from Show archived."
+    "th": "บทสนทนายังอยู่พร้อมประวัติทั้งหมด และกู้คืนได้จาก “แสดงรายการที่เก็บถาวร”"
   },
   "CONVERSATION$ARCHIVE_WARNING_WITH_TITLE": {
     "en": "Archive \"<title>{{title}}</title>\"? The conversation stays available with its full history and can be restored from Show archived.",
@@ -34748,7 +34748,7 @@
     "uk": "Архівувати «<title>{{title}}</title>»? Розмова зберігається з усією історією, і її можна відновити через «Показати архівовані».",
     "ca": "Vols arxivar \"<title>{{title}}</title>\"? La conversa es manté amb tot l'historial i es pot restaurar des de \"Mostra les arxivades\".",
     "id": "Arsipkan \"<title>{{title}}</title>\"? Percakapan tetap tersedia dengan riwayat lengkapnya dan dapat dipulihkan dari Tampilkan yang diarsipkan.",
-    "th": "Archive \"<title>{{title}}</title>\"? The conversation stays available with its full history and can be restored from Show archived."
+    "th": "เก็บ \"<title>{{title}}</title>\" ถาวรหรือไม่? บทสนทนายังอยู่พร้อมประวัติทั้งหมด และกู้คืนได้จาก “แสดงรายการที่เก็บถาวร”"
   },
   "ACTION$CONFIRM_ARCHIVE": {
     "en": "Archive",
@@ -35318,7 +35318,7 @@
     "uk": "Огляд",
     "ca": "Resum",
     "id": "Ringkasan",
-    "th": "Overview"
+    "th": "ภาพรวม"
   },
   "CONVERSATION$SHOW_OVERVIEW": {
     "en": "Show overview",
@@ -35337,7 +35337,7 @@
     "uk": "Показати огляд",
     "ca": "Mostra el resum",
     "id": "Tampilkan ringkasan",
-    "th": "Show overview"
+    "th": "แสดงภาพรวม"
   },
   "CONVERSATION$HIDE_OVERVIEW": {
     "en": "Hide overview",
@@ -35356,7 +35356,7 @@
     "uk": "Приховати огляд",
     "ca": "Amaga el resum",
     "id": "Sembunyikan ringkasan",
-    "th": "Hide overview"
+    "th": "ซ่อนภาพรวม"
   },
   "CONVERSATION$OVERVIEW_WORKSPACE": {
     "en": "Workspace",
@@ -35375,7 +35375,7 @@
     "uk": "Робоча область",
     "ca": "Espai de treball",
     "id": "Ruang Kerja",
-    "th": "Workspace"
+    "th": "เวิร์กสเปซ"
   },
   "CONVERSATION$OVERVIEW_NONE": {
     "en": "None",
@@ -35394,7 +35394,7 @@
     "uk": "Немає",
     "ca": "Cap",
     "id": "Tidak ada",
-    "th": "None"
+    "th": "ไม่มี"
   },
   "CONVERSATION$OVERVIEW_UNAVAILABLE": {
     "en": "—",
@@ -35432,7 +35432,7 @@
     "uk": "Відкрити зміни",
     "ca": "Obre els canvis",
     "id": "Buka perubahan",
-    "th": "Open changes"
+    "th": "เปิดการเปลี่ยนแปลง"
   },
   "CONVERSATION$OVERVIEW_DIFF_GIT_ACTIONS": {
     "en": "Git actions",
@@ -35451,7 +35451,7 @@
     "uk": "Дії Git",
     "ca": "Accions Git",
     "id": "Tindakan Git",
-    "th": "Git actions"
+    "th": "คำสั่ง Git"
   },
   "CONVERSATION$OVERVIEW_DIFF_ADDITIONS": {
     "en": "+{{count}}",
@@ -35527,7 +35527,7 @@
     "uk": "Закріпити в огляді",
     "ca": "Fixa al resum",
     "id": "Sematkan ke ringkasan",
-    "th": "Pin to overview"
+    "th": "ปักหมุดในภาพรวม"
   },
   "CONVERSATION$UNPIN_OVERVIEW_SECTION": {
     "en": "Unpin from overview",
@@ -35546,7 +35546,7 @@
     "uk": "Відкріпити з огляду",
     "ca": "Deixa de fixar del resum",
     "id": "Lepas sematan dari ringkasan",
-    "th": "Unpin from overview"
+    "th": "เลิกปักหมุดจากภาพรวม"
   },
   "CONVERSATION$OVERVIEW_PULL_REQUESTS": {
     "en": "Pull Requests",
@@ -35565,7 +35565,7 @@
     "uk": "Pull request'и",
     "ca": "Pull requests",
     "id": "Pull Request",
-    "th": "Pull Requests"
+    "th": "พูลรีเควสต์"
   },
   "CONVERSATION$OVERVIEW_ISSUES": {
     "en": "Issues",
@@ -35584,7 +35584,7 @@
     "uk": "Issues",
     "ca": "Issues",
     "id": "Issue",
-    "th": "Issues"
+    "th": "ปัญหา"
   },
   "CONVERSATION$OVERVIEW_PULL_REQUESTS_EMPTY": {
     "en": "No open pull requests",
@@ -35603,7 +35603,7 @@
     "uk": "Немає відкритих pull request'ів",
     "ca": "No hi ha pull requests obertes",
     "id": "Tidak ada pull request terbuka",
-    "th": "No open pull requests"
+    "th": "ไม่มีพูลรีเควสต์ที่เปิดอยู่"
   },
   "CONVERSATION$OVERVIEW_ISSUES_EMPTY": {
     "en": "No open issues",
@@ -35622,7 +35622,7 @@
     "uk": "Немає відкритих issues",
     "ca": "No hi ha issues obertes",
     "id": "Tidak ada issue terbuka",
-    "th": "No open issues"
+    "th": "ไม่มีปัญหาที่เปิดอยู่"
   },
   "CONVERSATION$OVERVIEW_GIT_UNAVAILABLE": {
     "en": "Connect a git repository to view pull requests and issues",
@@ -35641,7 +35641,7 @@
     "uk": "Підключіть git-репозиторій, щоб переглядати pull request'и та issues",
     "ca": "Connecteu un repositori git per veure pull requests i issues",
     "id": "Hubungkan repositori git untuk melihat pull request dan issue",
-    "th": "Connect a git repository to view pull requests and issues"
+    "th": "เชื่อมต่อที่เก็บโค้ด Git เพื่อดูพูลรีเควสต์และปัญหา"
   },
   "CONVERSATION$OVERVIEW_GIT_ITEMS_ERROR": {
     "en": "Couldn't load items from the git provider. Check that the repository is public or that a provider token secret is configured.",
@@ -35660,7 +35660,7 @@
     "uk": "Не вдалося завантажити елементи від git-провайдера. Перевірте, що репозиторій публічний або налаштовано секрет токена провайдера.",
     "ca": "No s'han pogut carregar elements del proveïdor git. Comproveu que el repositori sigui públic o que hi hagi un secret de token del proveïdor configurat.",
     "id": "Tidak dapat memuat item dari penyedia git. Periksa apakah repositori bersifat publik atau rahasia token penyedia sudah dikonfigurasi.",
-    "th": "Couldn't load items from the git provider. Check that the repository is public or that a provider token secret is configured."
+    "th": "โหลดรายการจากผู้ให้บริการ Git ไม่สำเร็จ ตรวจสอบว่าที่เก็บโค้ดเป็นสาธารณะ หรือตั้งค่า secret ของโทเค็นผู้ให้บริการแล้ว"
   },
   "CONVERSATION$OVERVIEW_VIEW_ON_PROVIDER": {
     "en": "View on {{provider}}",
@@ -35679,7 +35679,7 @@
     "uk": "Переглянути на {{provider}}",
     "ca": "Mostra a {{provider}}",
     "id": "Lihat di {{provider}}",
-    "th": "View on {{provider}}"
+    "th": "ดูบน {{provider}}"
   },
   "SETUP$REPOSITORY_COUNT": {
     "en": "{{total}} repositories",
@@ -35945,7 +35945,7 @@
     "uk": "розмір вікна невідомий",
     "ca": "mida de finestra desconeguda",
     "id": "ukuran jendela tidak diketahui",
-    "th": "window size unknown"
+    "th": "ไม่ทราบขนาดหน้าต่างบริบท"
   },
   "CONVERSATION$LEFT": {
     "en": "left",
@@ -35964,7 +35964,7 @@
     "uk": "залишилось",
     "ca": "restant",
     "id": "tersisa",
-    "th": "left"
+    "th": "เหลือ"
   },
   "CONVERSATION$COMPACT_CONTEXT_DESCRIPTION": {
     "en": "Summarizes older messages to free context space while keeping recent details.",
@@ -35983,7 +35983,7 @@
     "uk": "Стискає старіші повідомлення, звільняючи місце в контексті та зберігаючи недавні деталі.",
     "ca": "Resumeix els missatges antics per alliberar espai de context i conserva els detalls recents.",
     "id": "Meringkas pesan lama untuk membebaskan ruang konteks sambil mempertahankan detail terbaru.",
-    "th": "Summarizes older messages to free context space while keeping recent details."
+    "th": "สรุปข้อความเก่าเพื่อคืนพื้นที่บริบท โดยเก็บรายละเอียดล่าสุดไว้"
   },
   "CONVERSATION$COMPACT_CONTEXT_STARTED": {
     "en": "Context compaction started",
@@ -36002,7 +36002,7 @@
     "uk": "Розпочато стиснення контексту",
     "ca": "S'ha iniciat la compactació del context",
     "id": "Pemadatan konteks dimulai",
-    "th": "Context compaction started"
+    "th": "เริ่มการบีบอัดบริบทแล้ว"
   },
   "CONVERSATION$COMPACT_CONTEXT_COMPLETE": {
     "en": "Context compacted — freed {{saved}} tokens ({{before}} → {{after}})",
@@ -36021,7 +36021,7 @@
     "uk": "Контекст стиснуто — звільнено {{saved}} токенів ({{before}} → {{after}})",
     "ca": "Context compactat — s'han alliberat {{saved}} tokens ({{before}} → {{after}})",
     "id": "Konteks diringkas — membebaskan {{saved}} token ({{before}} → {{after}})",
-    "th": "Context compacted — freed {{saved}} tokens ({{before}} → {{after}})"
+    "th": "บีบอัดบริบทแล้ว — คืนพื้นที่ {{saved}} โทเค็น ({{before}} → {{after}})"
   },
   "CONVERSATION$COMPACT_CONTEXT_COMPLETE_NO_CHANGE": {
     "en": "Context compacted",
@@ -36040,7 +36040,7 @@
     "uk": "Контекст стиснуто",
     "ca": "Context compactat",
     "id": "Konteks diringkas",
-    "th": "Context compacted"
+    "th": "บีบอัดบริบทแล้ว"
   },
   "CONVERSATION$COMPACT_CONTEXT_FAILED": {
     "en": "Failed to compact context",
@@ -36059,7 +36059,7 @@
     "uk": "Не вдалося стиснути контекст",
     "ca": "No s'ha pogut compactar el context",
     "id": "Gagal memadatkan konteks",
-    "th": "Failed to compact context"
+    "th": "บีบอัดบริบทไม่สำเร็จ"
   },
   "CONVERSATION$TOKEN_USAGE": {
     "en": "Token Usage",
@@ -36078,7 +36078,7 @@
     "uk": "Використання токенів",
     "ca": "Ús de tokens",
     "id": "Penggunaan Token",
-    "th": "Token Usage"
+    "th": "การใช้โทเค็น"
   },
   "CONVERSATION$PLAN_USAGE_NOTE": {
     "en": "Plan usage — API-equivalent estimate",
@@ -36097,7 +36097,7 @@
     "uk": "Використання плану — оцінка в еквіваленті API",
     "ca": "Ús del pla — estimació equivalent a l'API",
     "id": "Penggunaan paket — perkiraan setara API",
-    "th": "Plan usage — API-equivalent estimate"
+    "th": "การใช้ตามแพ็กเกจ — ประมาณการเทียบเท่า API"
   },
   "COMMON$USAGE": {
     "en": "Usage",
@@ -36135,7 +36135,7 @@
     "uk": "Стиснути контекст",
     "ca": "Compacta el context",
     "id": "Ringkas konteks",
-    "th": "Compact context"
+    "th": "บีบอัดบริบท"
   },
   "CONVERSATION$CONTEXT_FILLING_UP": {
     "en": "Context is filling up — compacting frees space",
@@ -36154,7 +36154,7 @@
     "uk": "Контекст заповнюється — стиснення звільнить місце",
     "ca": "El context s'està omplint — compactar allibera espai",
     "id": "Konteks mulai penuh — pemadatan membebaskan ruang",
-    "th": "Context is filling up — compacting frees space"
+    "th": "บริบทใกล้เต็ม — บีบอัดเพื่อคืนพื้นที่"
   },
   "CONVERSATION$PROVIDER_BALANCE": {
     "en": "Provider balance",
@@ -36173,7 +36173,7 @@
     "uk": "Баланс провайдера",
     "ca": "Saldo del proveïdor",
     "id": "Saldo penyedia",
-    "th": "Provider balance"
+    "th": "ยอดคงเหลือผู้ให้บริการ"
   },
   "CONVERSATION$CREDITS_REMAINING": {
     "en": "Credits remaining",
@@ -36192,7 +36192,7 @@
     "uk": "Залишок кредитів",
     "ca": "Crèdits restants",
     "id": "Kredit tersisa",
-    "th": "Credits remaining"
+    "th": "เครดิตคงเหลือ"
   },
   "CONVERSATION$CREDITS_USED": {
     "en": "Credits used",
@@ -36211,7 +36211,7 @@
     "uk": "Використані кредити",
     "ca": "Crèdits utilitzats",
     "id": "Kredit terpakai",
-    "th": "Credits used"
+    "th": "เครดิตที่ใช้ไป"
   },
   "CONVERSATION$FREE_TIER": {
     "en": "Free tier",
@@ -36230,7 +36230,7 @@
     "uk": "Безкоштовний рівень",
     "ca": "Nivell gratuït",
     "id": "Tingkat gratis",
-    "th": "Free tier"
+    "th": "แพ็กเกจฟรี"
   },
   "CHAT_INTERFACE$CONTEXT_WINDOW_METER_LABEL": {
     "en": "Context window usage",
@@ -36287,7 +36287,7 @@
     "tr": "{{count}} etiket daha göster",
     "uk": "Показати ще {{count}} тегів",
     "id": "Tampilkan {{count}} tag lagi",
-    "th": "Show {{count}} more tags"
+    "th": "แสดงแท็กเพิ่มอีก {{count}} รายการ"
   },
   "CONVERSATION$EDIT_TAGS": {
     "en": "Edit tags",
@@ -36306,7 +36306,7 @@
     "tr": "Etiketleri düzenle",
     "uk": "Редагувати теги",
     "id": "Edit tag",
-    "th": "Edit tags"
+    "th": "แก้ไขแท็ก"
   },
   "CONVERSATION$EDIT_TAGS_DESCRIPTION": {
     "en": "Add or remove tags on this conversation.",
@@ -36325,7 +36325,7 @@
     "tr": "Bu konuşmaya etiket ekleyin veya kaldırın.",
     "uk": "Додайте або видаліть теги цієї розмови.",
     "id": "Tambah atau hapus tag pada percakapan ini.",
-    "th": "Add or remove tags on this conversation."
+    "th": "เพิ่มหรือลบแท็กของบทสนทนานี้"
   },
   "CONVERSATION$TAG_KEY_PLACEHOLDER": {
     "en": "Name",
@@ -36344,7 +36344,7 @@
     "tr": "Ad",
     "uk": "Назва",
     "id": "Nama",
-    "th": "Name"
+    "th": "ชื่อ"
   },
   "CONVERSATION$TAG_VALUE_PLACEHOLDER": {
     "en": "Value (optional)",
@@ -36363,7 +36363,7 @@
     "tr": "Değer (isteğe bağlı)",
     "uk": "Значення (необов'язково)",
     "id": "Nilai (opsional)",
-    "th": "Value (optional)"
+    "th": "ค่า (ไม่บังคับ)"
   },
   "CONVERSATION$REMOVE_TAG": {
     "en": "Remove tag",
@@ -36382,7 +36382,7 @@
     "tr": "Etiketi kaldır",
     "uk": "Видалити тег",
     "id": "Hapus tag",
-    "th": "Remove tag"
+    "th": "ลบแท็ก"
   },
   "CONVERSATION$TAG_KEY_INVALID": {
     "en": "Tag names may only contain lowercase letters and numbers",
@@ -36401,7 +36401,7 @@
     "tr": "Etiket adları yalnızca küçük harf ve rakam içerebilir",
     "uk": "Назви тегів можуть містити лише малі літери та цифри",
     "id": "Nama tag hanya boleh berisi huruf kecil dan angka",
-    "th": "Tag names may only contain lowercase letters and numbers"
+    "th": "ชื่อแท็กใช้ได้เฉพาะตัวพิมพ์เล็กและตัวเลข"
   },
   "CONVERSATION$TAG_KEY_RESERVED": {
     "en": "This tag name is reserved",
@@ -36420,7 +36420,7 @@
     "tr": "Bu etiket adı ayrılmıştır",
     "uk": "Цю назву тегу зарезервовано",
     "id": "Nama tag ini dicadangkan",
-    "th": "This tag name is reserved"
+    "th": "ชื่อแท็กนี้ถูกสงวนไว้"
   },
   "CONVERSATION$TAG_KEY_DUPLICATE": {
     "en": "This tag name is already in use",
@@ -36439,7 +36439,7 @@
     "tr": "Bu etiket adı zaten kullanılıyor",
     "uk": "Цю назву тегу вже використано",
     "id": "Nama tag ini sudah digunakan",
-    "th": "This tag name is already in use"
+    "th": "ชื่อแท็กนี้ถูกใช้แล้ว"
   },
   "CONVERSATION$TAG_VALUE_INVALID": {
     "en": "Tag values must be 256 characters or fewer",
@@ -36458,7 +36458,7 @@
     "tr": "Etiket değerleri en fazla 256 karakter olmalıdır",
     "uk": "Значення тегів мають містити не більше 256 символів",
     "id": "Nilai tag harus 256 karakter atau kurang",
-    "th": "Tag values must be 256 characters or fewer"
+    "th": "ค่าของแท็กต้องไม่เกิน 256 ตัวอักษร"
   },
   "CONVERSATION$TAGS_UPDATED": {
     "en": "Tags updated",
@@ -36477,7 +36477,7 @@
     "tr": "Etiketler güncellendi",
     "uk": "Теги оновлено",
     "id": "Tag diperbarui",
-    "th": "Tags updated"
+    "th": "อัปเดตแท็กแล้ว"
   },
   "CONVERSATION_PANEL$PREVIEW_GIT": {
     "en": "Git",
@@ -45027,7 +45027,7 @@
     "uk": "Немає активного профілю агента. Виберіть його в Налаштування → Агент.",
     "ca": "No hi ha cap perfil d'agent actiu. Trieu-ne un a Configuració → Agent.",
     "id": "Tidak ada profil agen yang aktif. Pilih satu di Pengaturan → Agen.",
-    "th": "No agent profile is active. Choose one in Settings → Agent."
+    "th": "ยังไม่ได้เลือกโปรไฟล์เอเจนต์ เลือกได้ที่ ตั้งค่า → เอเจนต์"
   },
   "CONVERSATION$PROJECT_AGENT_PROFILE_RESERVED": {
     "en": "{{name}} is kept for Projects. Choose another agent profile to start a chat.",
@@ -45046,7 +45046,7 @@
     "uk": "{{name}} зарезервовано для Проєктів. Виберіть інший профіль агента, щоб почати чат.",
     "ca": "{{name}} està reservat per als Projectes. Tria un altre perfil d'agent per començar un xat.",
     "id": "{{name}} dicadangkan untuk Proyek. Pilih profil agen lain untuk memulai obrolan.",
-    "th": "{{name}} is kept for Projects. Choose another agent profile to start a chat."
+    "th": "{{name}} ถูกสงวนไว้สำหรับโปรเจกต์ เลือกโปรไฟล์เอเจนต์อื่นเพื่อเริ่มแชท"
   },
   "LAUNCH$TRIGGER_SCHEDULE_LABEL": {
     "en": "Schedule",
@@ -45198,7 +45198,7 @@
     "uk": "Нова розмова",
     "ca": "Conversa nova",
     "id": "Percakapan baru",
-    "th": "New Conversation"
+    "th": "บทสนทนาใหม่"
   },
   "CONVERSATION$NEW_WORKSPACE_IN_SANDBOX": {
     "en": "New workspace in this sandbox",
@@ -45217,7 +45217,7 @@
     "uk": "Новий робочий простір у цій пісочниці",
     "ca": "Espai de treball nou en aquest sandbox",
     "id": "Ruang kerja baru di sandbox ini",
-    "th": "New workspace in this sandbox"
+    "th": "เวิร์กสเปซใหม่ในแซนด์บ็อกซ์นี้"
   },
   "CONVERSATION$NEW_WORKSPACE_IN_SANDBOX_DESCRIPTION": {
     "en": "Separate checkout. Shares the runtime and running services with this conversation.",
@@ -45236,7 +45236,7 @@
     "uk": "Окремий checkout. Спільні з цією розмовою середовище виконання та запущені сервіси.",
     "ca": "Checkout independent. Comparteix l'entorn d'execució i els serveis en execució amb aquesta conversa.",
     "id": "Checkout terpisah. Berbagi runtime dan layanan yang berjalan dengan percakapan ini.",
-    "th": "Separate checkout. Shares the runtime and running services with this conversation."
+    "th": "แยกโฟลเดอร์ทำงาน แต่ใช้รันไทม์และบริการที่รันอยู่ร่วมกับบทสนทนานี้"
   },
   "CONVERSATION$SAME_WORKSPACE": {
     "en": "Same workspace",
@@ -45255,7 +45255,7 @@
     "uk": "Той самий робочий простір",
     "ca": "Mateix espai de treball",
     "id": "Ruang kerja yang sama",
-    "th": "Same workspace"
+    "th": "เวิร์กสเปซเดิม"
   },
   "CONVERSATION$SAME_WORKSPACE_DESCRIPTION": {
     "en": "Fresh chat. Shares the checkout with this conversation, including uncommitted changes.",
@@ -45274,7 +45274,7 @@
     "uk": "Новий чат. Спільний із цією розмовою checkout, зокрема незакомічені зміни.",
     "ca": "Xat nou. Comparteix el checkout amb aquesta conversa, inclosos els canvis sense commit.",
     "id": "Chat baru. Berbagi checkout dengan percakapan ini, termasuk perubahan yang belum di-commit.",
-    "th": "Fresh chat. Shares the checkout with this conversation, including uncommitted changes."
+    "th": "แชทใหม่ แต่ใช้โฟลเดอร์ทำงานร่วมกับบทสนทนานี้ รวมถึงการเปลี่ยนแปลงที่ยังไม่คอมมิต"
   },
   "FEEDBACK$TITLE": {
     "en": "Feedback",
@@ -45996,7 +45996,7 @@
     "uk": "Середовище змінилося. Поверніться до початкового середовища, щоб продовжити.",
     "ca": "L’entorn ha canviat. Torna a l’entorn original per continuar.",
     "id": "Lingkungan telah berubah. Kembali ke lingkungan semula untuk melanjutkan.",
-    "th": "The environment changed. Return to the original environment to continue."
+    "th": "สภาพแวดล้อมเปลี่ยนไป กลับไปยังสภาพแวดล้อมเดิมเพื่อดำเนินการต่อ"
   },
   "CONVERSATION$START_NOT_IN_TAB": {
     "en": "This start is no longer available in this tab. Check your recent conversations before starting again.",
@@ -46015,7 +46015,7 @@
     "uk": "Цей запуск більше недоступний у цій вкладці. Перевірте нещодавні розмови, перш ніж починати знову.",
     "ca": "Aquest inici ja no està disponible en aquesta pestanya. Revisa les converses recents abans de tornar a començar.",
     "id": "Informasi mulai ini tidak lagi tersedia di tab ini. Periksa percakapan terbaru sebelum memulai lagi.",
-    "th": "This start is no longer available in this tab. Check your recent conversations before starting again."
+    "th": "การเริ่มนี้ใช้ไม่ได้ในแท็บนี้แล้ว ตรวจสอบบทสนทนาล่าสุดก่อนเริ่มใหม่"
   },
   "CONVERSATION$OPEN_CREATED": {
     "en": "Open conversation",
@@ -46034,7 +46034,7 @@
     "uk": "Відкрити розмову",
     "ca": "Obre la conversa",
     "id": "Buka percakapan",
-    "th": "Open conversation"
+    "th": "เปิดบทสนทนา"
   },
   "CONVERSATION$START_UPLOAD_FAILED": {
     "en": "Your message was not sent because a file could not be uploaded. Your draft and files are ready to retry.",
@@ -46053,7 +46053,7 @@
     "uk": "Повідомлення не надіслано, оскільки не вдалося завантажити файл. Чернетку та файли збережено для повторної спроби.",
     "ca": "No s’ha enviat el missatge perquè no s’ha pogut pujar un fitxer. L’esborrany i els fitxers estan preparats per tornar-ho a provar.",
     "id": "Pesan Anda tidak terkirim karena file tidak dapat diunggah. Draf dan file Anda siap untuk dicoba lagi.",
-    "th": "Your message was not sent because a file could not be uploaded. Your draft and files are ready to retry."
+    "th": "ข้อความของคุณไม่ได้ถูกส่งเพราะอัปโหลดไฟล์ไม่สำเร็จ ฉบับร่างและไฟล์พร้อมให้ลองใหม่"
   },
   "EVENT_GROUP$SESSION_INITIALIZED": {
     "en": "Initialized session",
@@ -47630,7 +47630,7 @@
     "uk": "Підтвердити зупинку пісочниці",
     "ca": "Confirma l'aturada del sandbox",
     "id": "Konfirmasi hentikan sandbox",
-    "th": "Confirm Stop Sandbox"
+    "th": "ยืนยันการหยุดแซนด์บ็อกซ์"
   },
   "CONVERSATION$STOP_SANDBOX_WARNING": {
     "en": "Are you sure you want to stop this conversation's sandbox? Any other conversations you've started in this sandbox will also stop.",
@@ -47649,7 +47649,7 @@
     "uk": "Ви впевнені, що хочете зупинити пісочницю цієї розмови? Інші розмови, які ви почали в цій пісочниці, також буде зупинено.",
     "ca": "Segur que vols aturar el sandbox d'aquesta conversa? També s'aturaran les altres converses que hagis iniciat en aquest sandbox.",
     "id": "Yakin ingin menghentikan sandbox percakapan ini? Percakapan lain yang Anda mulai di sandbox ini juga akan berhenti.",
-    "th": "Are you sure you want to stop this conversation's sandbox? Any other conversations you've started in this sandbox will also stop."
+    "th": "ต้องการหยุดแซนด์บ็อกซ์ของบทสนทนานี้หรือไม่? บทสนทนาอื่นที่คุณเริ่มในแซนด์บ็อกซ์นี้จะหยุดด้วย"
   },
   "TOAST$STOPPING_SANDBOX": {
     "en": "Stopping sandbox...",

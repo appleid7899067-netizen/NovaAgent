@@ -192,7 +192,7 @@ export function SidebarRailBody({
               className={cn(SIDEBAR_ICON_SLOT_CLASS, "overflow-visible")}
             />
             {!collapsed ? (
-              <span className="ml-2.5 select-none truncate text-sm-plus font-bold tracking-[-0.01em] text-contrast">
+              <span className="ml-2.5 select-none truncate text-sm-plus font-bold tracking-tight text-contrast">
                 {t(I18nKey.BRANDING$NOVAAGENT_NAME)}
               </span>
             ) : null}
