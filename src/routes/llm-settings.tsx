@@ -2,6 +2,7 @@ import React from "react";
 import { Navigate } from "react-router";
 import { useTranslation } from "react-i18next";
 import { ModelSelector } from "#/components/shared/modals/settings/model-selector";
+import { FreeModelQuickPick } from "#/components/features/settings/llm-profiles/free-model-quick-pick";
 import { useAgentSettingsSchema } from "#/hooks/query/use-agent-settings-schema";
 import { useSettings } from "#/hooks/query/use-settings";
 import { SettingsInput } from "#/components/features/settings/settings-input";
@@ -428,6 +429,12 @@ export function LlmSettingsScreen({
                 renderSubscriptionSettings()
               ) : (
                 <>
+                  <FreeModelQuickPick
+                    currentModel={modelValue || undefined}
+                    isDisabled={isDisabled}
+                    onSelect={(model) => onChange("llm.model", model)}
+                  />
+
                   <ModelSelector
                     currentModel={modelValue || undefined}
                     onChange={(provider, model) => {

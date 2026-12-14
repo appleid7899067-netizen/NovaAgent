@@ -28993,6 +28993,14 @@
     "id": "Kunci API",
     "th": "API key"
   },
+  "SETTINGS$LLM_FREE_QUICK_PICK_LABEL": {
+    "en": "Free models",
+    "th": "โมเดลฟรี"
+  },
+  "SETTINGS$LLM_FREE_QUICK_PICK_HINT": {
+    "en": "ready to use, no API key needed",
+    "th": "ใช้ได้เลย ไม่ต้องใส่คีย์"
+  },
   "SETTINGS$LLM_AUTH_TYPE_SUBSCRIPTION": {
     "en": "ChatGPT subscription",
     "ja": "ChatGPTサブスクリプション",

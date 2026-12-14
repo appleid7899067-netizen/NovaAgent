@@ -694,7 +694,33 @@ const MOCK_MODELS = [
   "openai/gpt-6-astra",
   "openhands/deepseek-v4-flash",
   "openhands/glm-5.2",
+  "openhands/qwen3-coder",
   "sambanova/Meta-Llama-3.1-8B-Instruct",
+  "gemini/gemini-2.5-pro",
+  "gemini/gemini-2.5-flash",
+  "deepseek/deepseek-chat",
+  "deepseek/deepseek-reasoner",
+  "moonshot/kimi-k2",
+  "moonshot/kimi-k2-thinking",
+  "minimax/minimax-m2",
+  "mistral/mistral-large-latest",
+  "mistral/codestral-latest",
+  "openrouter/anthropic/claude-sonnet-4.5",
+  "openrouter/google/gemini-2.5-flash",
+  "groq/llama-3.3-70b-versatile",
+  "groq/qwen-2.5-72b-instruct",
+  "groq/kimi-k2-instruct",
+  "xai/grok-4",
+  "xai/grok-4-mini",
+  "together/Qwen3-235B-A22B-Instruct",
+  "together/DeepSeek-R1",
+  "fireworks/llama-v3p3-70b-instruct",
+  "cerebras/llama3.3-70b",
+  "ollama/llama3.2",
+  "ollama/qwen2.5-coder",
+  "qwen/qwen3-coder-plus",
+  "openai/gpt-5.5-mini",
+  "anthropic/claude-haiku-4-5",
 ];
 
 const MOCK_OPENAI_SUBSCRIPTION_MODELS = ["gpt-5.2", "gpt-5.3-codex"];
@@ -710,12 +736,27 @@ const MOCK_VERIFIED_MODELS = new Set([
   "openai/gpt-6-astra",
   "openhands/deepseek-v4-flash",
   "openhands/glm-5.2",
+  "openhands/qwen3-coder",
+  "gemini/gemini-2.5-pro",
+  "deepseek/deepseek-chat",
+  "moonshot/kimi-k2",
+  "minimax/minimax-m2",
+  "mistral/mistral-large-latest",
+  "groq/llama-3.3-70b-versatile",
+  "xai/grok-4",
+  "together/Qwen3-235B-A22B-Instruct",
+  "ollama/llama3.2",
+  "qwen/qwen3-coder-plus",
 ]);
 
 // DB-driven free / default flags for the OpenHands provider. Mirrors the
 // enterprise verified-models seed used to render the "Free" badge and preselect
 // the default model.
-const MOCK_FREE_MODELS = new Set(["openhands/glm-5.2"]);
+const MOCK_FREE_MODELS = new Set([
+  "openhands/glm-5.2",
+  "openhands/deepseek-v4-flash",
+  "openhands/qwen3-coder",
+]);
 const MOCK_DEFAULT_MODEL = "openhands/glm-5.2";
 
 const MOCK_VERIFIED_PROVIDERS = [
@@ -727,6 +768,14 @@ const MOCK_VERIFIED_PROVIDERS = [
   "deepseek",
   "moonshot",
   "minimax",
+  "openrouter",
+  "groq",
+  "xai",
+  "together",
+  "fireworks",
+  "cerebras",
+  "ollama",
+  "qwen",
 ];
 
 const MOCK_MODEL_PROVIDERS = Array.from(
