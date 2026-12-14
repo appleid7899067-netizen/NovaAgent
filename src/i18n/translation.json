@@ -53447,8 +53447,8 @@
     "th": "กรุณาใส่ URL ของภาพให้ถูกต้อง"
   },
   "BRANDING$NOVAAGENT_NAME": {
-    "en": "Nova",
-    "th": "Nova",
+    "en": "NovaAgent",
+    "th": "NovaAgent",
     "ja": "Nova",
     "zh-CN": "Nova",
     "zh-TW": "Nova",
@@ -53694,8 +53694,8 @@
     "id": "URL gambar khusus…"
   },
   "BRANDING$NOVAAGENT_LOGO": {
-    "en": "Nova",
-    "th": "Nova",
+    "en": "NovaAgent logo",
+    "th": "โลโก้ NovaAgent",
     "ja": "Nova",
     "zh-CN": "Nova",
     "zh-TW": "Nova",

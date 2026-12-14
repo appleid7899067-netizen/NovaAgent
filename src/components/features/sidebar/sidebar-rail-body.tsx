@@ -61,7 +61,7 @@ import {
 } from "./sidebar-projects";
 
 const ICON_SIZE = 18;
-const SIDEBAR_MARK_SIZE = 22;
+const SIDEBAR_MARK_SIZE = 24;
 
 export interface SidebarRailBodyProps {
   collapsed: boolean;
@@ -192,7 +192,7 @@ export function SidebarRailBody({
               className={cn(SIDEBAR_ICON_SLOT_CLASS, "overflow-visible")}
             />
             {!collapsed ? (
-              <span className="ml-2.5 select-none truncate text-sm-plus font-semibold tracking-tight text-contrast">
+              <span className="ml-2.5 select-none truncate text-sm-plus font-bold tracking-[-0.01em] text-contrast">
                 {t(I18nKey.BRANDING$NOVAAGENT_NAME)}
               </span>
             ) : null}
