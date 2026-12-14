@@ -66,7 +66,7 @@ export function extensionManagementPath(
 
 interface ExtensionNavItem {
   to: string;
-  label: string;
+  labelKey: I18nKey;
   icon: React.ReactElement;
   end?: boolean;
   comingSoon?: boolean;
@@ -80,25 +80,25 @@ interface VisibleExtensionNavItem extends ExtensionNavItem {
 export const EXTENSIONS_NAV_ITEMS: ExtensionNavItem[] = [
   {
     to: "/marketplace",
-    label: "Marketplace",
+    labelKey: I18nKey.MARKETPLACES$TITLE,
     icon: <Store width={16} height={16} aria-hidden="true" />,
     end: true,
   },
   {
     to: "/mcp",
-    label: "MCP Servers",
+    labelKey: I18nKey.MARKETPLACES$KIND_MCP,
     icon: <ServerProcessIcon width={16} height={16} />,
     end: true,
   },
   {
     to: "/skills",
-    label: "Skills",
+    labelKey: I18nKey.MARKETPLACES$KIND_SKILL,
     icon: <SkillsIcon width={16} height={16} aria-hidden="true" />,
     end: true,
   },
   {
     to: "/plugins",
-    label: "Plugins",
+    labelKey: I18nKey.MARKETPLACES$KIND_PLUGIN,
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -121,7 +121,7 @@ export const EXTENSIONS_NAV_ITEMS: ExtensionNavItem[] = [
   },
   {
     to: "/apps",
-    label: "Apps",
+    labelKey: I18nKey.MARKETPLACES$KIND_APP,
     icon: <Blocks width={16} height={16} aria-hidden="true" />,
     end: true,
   },
@@ -197,7 +197,7 @@ function ExtensionsNavigationLinks() {
           <span className="truncate">
             {item.isCloudSkillsLink
               ? t(I18nKey.SIDEBAR$SKILLS_AND_PLUGINS_CLOUD_LINK)
-              : item.label}
+              : t(item.labelKey)}
           </span>
         );
         const comingSoonBadge = item.comingSoon && (
@@ -266,7 +266,7 @@ export function ExtensionsCompactNavigation() {
   return (
     <CompactSectionNavigation
       label={t(I18nKey.NAV$CUSTOMIZE)}
-      currentLabel={currentItem?.label}
+      currentLabel={currentItem ? t(currentItem.labelKey) : undefined}
       testId="extensions-compact-navigation"
     >
       <ExtensionsNavigationLinks />

@@ -4,6 +4,7 @@ import { BrandButton } from "#/components/features/settings/brand-button";
 import { I18nKey } from "#/i18n/declaration";
 import { extensionModuleEmptyStateClassName } from "#/utils/extension-module-card-classes";
 import { type CatalogError, isCatalogKind } from "#/types/marketplaces";
+import { getApiErrorMessage } from "#/utils/api-error-message";
 import { CATALOG_KIND_LABEL_KEYS } from "./catalog-kinds";
 
 interface CatalogErrorsProps {
@@ -54,7 +55,7 @@ export function LoadError({ error, onRetry, testId }: LoadErrorProps) {
   return (
     <div data-testid={testId} className={extensionModuleEmptyStateClassName}>
       <p className="text-sm text-tertiary-light">
-        {error instanceof Error ? error.message : t(I18nKey.ERROR$GENERIC)}
+        {getApiErrorMessage(error, t(I18nKey.ERROR$GENERIC))}
       </p>
       <BrandButton
         type="button"

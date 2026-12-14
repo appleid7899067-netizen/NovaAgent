@@ -41,7 +41,7 @@ export function ExtensionsMobileHub() {
               <span className={cn(sidebarNavLabelClassName(false), "flex-1")}>
                 {item.isCloudSkillsLink
                   ? t(I18nKey.SIDEBAR$SKILLS_AND_PLUGINS_CLOUD_LINK)
-                  : item.label}
+                  : t(item.labelKey)}
               </span>
               <ExternalLink
                 className="size-4 shrink-0 text-muted"
@@ -52,7 +52,7 @@ export function ExtensionsMobileHub() {
             <SidebarNavLink
               key={item.to}
               to={item.to}
-              label={item.label}
+              label={t(item.labelKey)}
               end={item.end}
               testId={`sidebar-extensions-${item.to}`}
               icon={item.icon}

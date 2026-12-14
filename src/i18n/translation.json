@@ -1840,7 +1840,7 @@
     "uk": "Створюйте та керуйте багаторазовими налаштуваннями агента.",
     "ca": "Crea i gestiona configuracions d'agent reutilitzables.",
     "id": "Buat dan kelola penyiapan agen yang dapat digunakan kembali.",
-    "th": "Create and manage reusable agent setups."
+    "th": "สร้างและจัดการชุดตั้งค่าเอเจนต์ที่ใช้ซ้ำได้"
   },
   "SETTINGS$AGENT_SETUP_MOVED_TITLE": {
     "en": "Agent setup has moved here",
@@ -1859,7 +1859,7 @@
     "uk": "Налаштування агентів перенесено сюди",
     "ca": "La configuració dels agents s'ha traslladat aquí",
     "id": "Pengaturan agen kini ada di sini",
-    "th": "Agent setup has moved here"
+    "th": "การตั้งค่าเอเจนต์ย้ายมาที่นี่"
   },
   "SETTINGS$AGENT_SETUP_MOVED_MESSAGE": {
     "en": "Choose an agent to manage its model, behavior, tools, and access to skills, MCP servers, and secrets. App-wide preferences remain in Settings.",
@@ -1878,7 +1878,7 @@
     "uk": "Виберіть агента, щоб керувати його моделлю, поведінкою, інструментами й доступом до навичок, серверів MCP і секретів. Загальні параметри застосунку залишаються в Налаштуваннях.",
     "ca": "Tria un agent per gestionar-ne el model, el comportament, les eines i l'accés a les habilitats, els servidors MCP i els secrets. Les preferències generals continuen a Configuració.",
     "id": "Pilih agen untuk mengelola model, perilaku, alat, serta akses ke keterampilan, server MCP, dan rahasia. Preferensi seluruh aplikasi tetap ada di Pengaturan.",
-    "th": "Choose an agent to manage its model, behavior, tools, and access to skills, MCP servers, and secrets. App-wide preferences remain in Settings."
+    "th": "เลือกเอเจนต์เพื่อจัดการโมเดล พฤติกรรม เครื่องมือ และสิทธิ์เข้าถึงสกิล เซิร์ฟเวอร์ MCP และซีเคร็ต"
   },
   "SETTINGS$ADD_AGENT_PROFILE": {
     "en": "Add agent profile",
@@ -1897,7 +1897,7 @@
     "uk": "Додати профіль агента",
     "ca": "Afegeix un perfil d'agent",
     "id": "Tambah profil agen",
-    "th": "Add agent profile"
+    "th": "เพิ่มโปรไฟล์เอเจนต์"
   },
   "SETTINGS$EDIT_AGENT_PROFILE": {
     "en": "Edit agent profile",
@@ -1916,7 +1916,7 @@
     "uk": "Редагувати профіль агента",
     "ca": "Edita el perfil d'agent",
     "id": "Edit profil agen",
-    "th": "Edit agent profile"
+    "th": "แก้ไขโปรไฟล์เอเจนต์"
   },
   "SETTINGS$AGENT_PROFILE_LLM_LABEL": {
     "en": "LLM profile",
@@ -1935,7 +1935,7 @@
     "uk": "Профіль LLM",
     "ca": "Perfil LLM",
     "id": "Profil LLM",
-    "th": "LLM profile"
+    "th": "โปรไฟล์ LLM"
   },
   "SETTINGS$AGENT_PROFILE_AVAILABLE_LLM_LABEL": {
     "en": "Available LLM profiles",
@@ -1954,7 +1954,7 @@
     "uk": "Доступні профілі LLM",
     "ca": "Perfils LLM disponibles",
     "id": "Profil LLM yang tersedia",
-    "th": "Available LLM profiles"
+    "th": "โปรไฟล์ LLM ที่ใช้ได้"
   },
   "SETTINGS$AGENT_PROFILE_AVAILABLE_LLM_DESCRIPTION": {
     "en": "Choose which LLM profiles conversations using this agent can switch to. The default LLM is always included.",
@@ -1992,7 +1992,7 @@
     "uk": "Усі профілі LLM",
     "ca": "Tots els perfils LLM",
     "id": "Semua profil LLM",
-    "th": "All LLM profiles"
+    "th": "ทุกโปรไฟล์ LLM"
   },
   "SETTINGS$AGENT_PROFILE_AVAILABLE_LLM_ALL_DESCRIPTION": {
     "en": "Expose every saved LLM profile to conversations using this agent.",
@@ -2030,7 +2030,7 @@
     "uk": "Типовий профіль використовує активний профіль LLM. Вибір іншого тут робить його активним.",
     "ca": "El perfil per defecte fa servir el perfil LLM actiu. Triar-ne un altre aquí el fa actiu.",
     "id": "Profil bawaan memakai profil LLM yang aktif. Memilih yang lain di sini membuatnya aktif.",
-    "th": "The default profile uses the active LLM profile. Picking another one here makes it active."
+    "th": "โปรไฟล์เริ่มต้นใช้โปรไฟล์ LLM ที่ใช้งานอยู่ การเลือกโปรไฟล์อื่นที่นี่จะทำให้โปรไฟล์นั้นเป็นตัวที่ใช้งาน"
   },
   "SETTINGS$AGENT_PROFILE_DEFAULT_LOCKED": {
     "en": "The default profile can't be renamed or deleted.",
@@ -2049,7 +2049,7 @@
     "uk": "Типовий профіль не можна перейменувати чи видалити.",
     "ca": "El perfil per defecte no es pot reanomenar ni suprimir.",
     "id": "Profil bawaan tidak dapat diganti namanya atau dihapus.",
-    "th": "The default profile can't be renamed or deleted."
+    "th": "โปรไฟล์เริ่มต้นเปลี่ยนชื่อหรือลบไม่ได้"
   },
   "SETTINGS$AGENT_PROFILE_PROJECTS_BADGE": {
     "en": "Projects",
@@ -2068,7 +2068,7 @@
     "uk": "Проєкти",
     "ca": "Projectes",
     "id": "Proyek",
-    "th": "Projects"
+    "th": "โปรเจกต์"
   },
   "SETTINGS$AGENT_PROFILE_PROJECTS_NOT_ACTIVE": {
     "en": "Projects runs its coordinator and workers with this profile, so it can't be your active profile.",
@@ -2087,7 +2087,7 @@
     "uk": "Проєкти запускають координатора й виконавців із цим профілем, тому він не може бути вашим активним профілем.",
     "ca": "Els projectes executen el coordinador i els workers amb aquest perfil, així que no pot ser el teu perfil actiu.",
     "id": "Proyek menjalankan koordinator dan pekerjanya dengan profil ini, jadi profil ini tidak bisa menjadi profil aktif Anda.",
-    "th": "Projects runs its coordinator and workers with this profile, so it can't be your active profile."
+    "th": "โปรเจกต์ใช้โปรไฟล์นี้รันตัวประสานงานและเวิร์กเกอร์ จึงตั้งเป็นโปรไฟล์ที่ใช้งานไม่ได้"
   },
   "SETTINGS$AGENT_PROFILE_LLM_REQUIRED": {
     "en": "Select an LLM profile for this agent.",
@@ -2106,7 +2106,7 @@
     "uk": "Виберіть профіль LLM для цього агента.",
     "ca": "Selecciona un perfil LLM per a aquest agent.",
     "id": "Pilih profil LLM untuk agen ini.",
-    "th": "Select an LLM profile for this agent."
+    "th": "เลือกโปรไฟล์ LLM ให้เอเจนต์นี้"
   },
   "SETTINGS$AGENT_PROFILE_NO_LLM": {
     "en": "Create an LLM profile first to define a novaagent agent.",
@@ -2277,7 +2277,7 @@
     "uk": "Зберігаю...",
     "ca": "Desant...",
     "id": "Menyimpan...",
-    "th": "Saving..."
+    "th": "กำลังบันทึก..."
   },
   "SETTINGS$SAVE_CHANGES": {
     "en": "Save Changes",
@@ -6400,7 +6400,7 @@
     "uk": "Профіль агента із такою назвою вже існує. Виберіть іншу назву або відредагуйте наявний.",
     "ca": "Ja existeix un perfil d’agent amb aquest nom. Tria un altre nom o edita l’existent.",
     "id": "Profil agen dengan nama ini sudah ada. Pilih nama lain, atau edit yang sudah ada.",
-    "th": "An agent profile with this name already exists. Choose a different name, or edit the existing one."
+    "th": "มีโปรไฟล์เอเจนต์ชื่อนี้อยู่แล้ว เลือกชื่ออื่น หรือแก้ไขโปรไฟล์เดิม"
   },
   "SETTINGS$META_PROFILE_UNSUPPORTED": {
     "en": "This backend doesn't support model routing yet. Update the agent server to manage meta-profiles.",
@@ -6685,7 +6685,7 @@
     "uk": "ACP (зовнішній підпроцес)",
     "ca": "ACP (subprocés extern)",
     "id": "ACP (subproses eksternal)",
-    "th": "ACP (external subprocess)"
+    "th": "ACP (โปรเซสภายนอก)"
   },
   "SETTINGS$AGENT_PROFILE_MCP": {
     "en": "MCP servers",
@@ -7844,7 +7844,7 @@
     "uk": "Сталася помилка",
     "ca": "S'ha produït un error",
     "id": "Terjadi kesalahan",
-    "th": "An error occurred"
+    "th": "เกิดข้อผิดพลาด"
   },
   "ERROR$ACP_AUTH_REQUIRED_TITLE": {
     "en": "Authentication required",
@@ -13696,7 +13696,7 @@
     "uk": "Встановлено",
     "ca": "Instal·lat",
     "id": "Terinstal",
-    "th": "Installed"
+    "th": "ติดตั้งแล้ว"
   },
   "MCP$INSTALLED_EMPTY_TITLE": {
     "en": "No MCP servers installed yet.",
@@ -14703,7 +14703,7 @@
     "uk": "Додати власний сервер",
     "ca": "Afegeix un servidor personalitzat",
     "id": "Tambah server khusus",
-    "th": "Add custom server"
+    "th": "เพิ่มเซิร์ฟเวอร์เอง"
   },
   "MCP$INSTALL_UNAVAILABLE": {
     "en": "{{name}} can't be installed from the library here. Add it as a custom server instead.",
@@ -28421,7 +28421,7 @@
     "uk": "Додати профіль LLM",
     "ca": "Afegeix perfil LLM",
     "id": "Tambah Profil LLM",
-    "th": "Add LLM Profile"
+    "th": "เพิ่มโปรไฟล์ LLM"
   },
   "SETTINGS$PROFILE_MENU": {
     "en": "Profile menu",
@@ -28440,7 +28440,7 @@
     "uk": "Меню профілю",
     "ca": "Menú del perfil",
     "id": "Menu profil",
-    "th": "Profile menu"
+    "th": "เมนูโปรไฟล์"
   },
   "SETTINGS$PROFILE_NAME_LABEL": {
     "en": "Profile Name",
@@ -28535,7 +28535,7 @@
     "uk": "Видалити профіль",
     "ca": "Elimina el perfil",
     "id": "Hapus Profil",
-    "th": "Delete Profile"
+    "th": "ลบโปรไฟล์"
   },
   "SETTINGS$LLM_PROFILE_DELETE_WARNING": {
     "en": "This LLM configuration is shared. Deleting it removes it for every agent profile that uses it. If you only want to change this agent, choose a different LLM in its form instead. Deletion may be blocked while other profiles use it.",
@@ -28573,7 +28573,7 @@
     "uk": "Ви впевнені, що хочете видалити профіль \"{{name}}\"? Цю дію не можна скасувати.",
     "ca": "Esteu segur que voleu eliminar el perfil \"{{name}}\"? Aquesta acció no es pot desfer.",
     "id": "Yakin ingin menghapus profil \"{{name}}\"? Tindakan ini tidak dapat dibatalkan.",
-    "th": "Are you sure you want to delete the profile \"{{name}}\"? This action cannot be undone."
+    "th": "ลบโปรไฟล์ \"{{name}}\" หรือไม่ การลบย้อนกลับไม่ได้"
   },
   "SETTINGS$PROFILE_DELETED": {
     "en": "Profile \"{{name}}\" deleted",
@@ -28592,7 +28592,7 @@
     "uk": "Профіль \"{{name}}\" видалено",
     "ca": "Perfil \"{{name}}\" eliminat",
     "id": "Profil \"{{name}}\" dihapus",
-    "th": "Profile \"{{name}}\" deleted"
+    "th": "ลบโปรไฟล์ \"{{name}}\" แล้ว"
   },
   "SETTINGS$PROFILE_RENAMED": {
     "en": "Profile renamed to \"{{name}}\"",
@@ -28630,7 +28630,7 @@
     "uk": "Профіль дубльовано як \"{{name}}\"",
     "ca": "Perfil duplicat com a \"{{name}}\"",
     "id": "Profil diduplikasi sebagai \"{{name}}\"",
-    "th": "Profile duplicated as \"{{name}}\""
+    "th": "ทำสำเนาโปรไฟล์เป็น \"{{name}}\" แล้ว"
   },
   "SETTINGS$PROFILES_LOAD_ERROR": {
     "en": "Failed to load profiles",
@@ -28649,7 +28649,7 @@
     "uk": "Не вдалося завантажити профілі",
     "ca": "No s'han pogut carregar els perfils",
     "id": "Gagal memuat profil",
-    "th": "Failed to load profiles"
+    "th": "โหลดโปรไฟล์ไม่สำเร็จ"
   },
   "SETTINGS$PROFILES_EMPTY": {
     "en": "No profiles saved yet. Add a profile to save your LLM configurations.",
@@ -28668,7 +28668,7 @@
     "uk": "Ще немає збережених профілів. Додайте профіль, щоб зберегти налаштування LLM.",
     "ca": "Encara no hi ha perfils desats. Afegiu un perfil per desar les vostres configuracions LLM.",
     "id": "Belum ada profil yang disimpan. Tambahkan profil untuk menyimpan konfigurasi LLM Anda.",
-    "th": "No profiles saved yet. Add a profile to save your LLM configurations."
+    "th": "ยังไม่มีโปรไฟล์ที่บันทึกไว้ เพิ่มโปรไฟล์เพื่อเก็บการตั้งค่า LLM ของคุณ"
   },
   "SETTINGS$PROFILE_LOADED": {
     "en": "Editing profile \"{{name}}\" - save to apply changes",
@@ -28687,7 +28687,7 @@
     "uk": "Редагування профілю \"{{name}}\" - збережіть, щоб застосувати зміни",
     "ca": "Editant el perfil \"{{name}}\" - desa per aplicar els canvis",
     "id": "Mengedit profil \"{{name}}\" - simpan untuk menerapkan perubahan",
-    "th": "Editing profile \"{{name}}\" - save to apply changes"
+    "th": "กำลังแก้ไขโปรไฟล์ \"{{name}}\" กดบันทึกเพื่อใช้การเปลี่ยนแปลง"
   },
   "SETTINGS$PROFILE_SAVE_HINT": {
     "en": "Configure your LLM settings below, then click Save to create this profile.",
@@ -28725,7 +28725,7 @@
     "uk": "Налаштуйте агента нижче, потім натисніть Зберегти, щоб створити цей профіль.",
     "ca": "Configura l'agent a continuació i fes clic a Desa per crear aquest perfil.",
     "id": "Konfigurasikan agen di bawah ini, lalu klik Simpan untuk membuat profil ini.",
-    "th": "Configure the agent below, then click Save to create this profile."
+    "th": "ตั้งค่าเอเจนต์ด้านล่าง แล้วกดบันทึกเพื่อสร้างโปรไฟล์นี้"
   },
   "SETTINGS$AVAILABLE_PROFILES": {
     "en": "Available Profiles",
@@ -28744,7 +28744,7 @@
     "uk": "Доступні профілі",
     "ca": "Perfils disponibles",
     "id": "Profil yang Tersedia",
-    "th": "Available Profiles"
+    "th": "โปรไฟล์ที่ใช้ได้"
   },
   "SETTINGS$EDIT_LLM_PROFILE": {
     "en": "Edit LLM Profile",
@@ -28763,7 +28763,7 @@
     "uk": "Редагувати профіль LLM",
     "ca": "Edita el perfil LLM",
     "id": "Edit Profil LLM",
-    "th": "Edit LLM Profile"
+    "th": "แก้ไขโปรไฟล์ LLM"
   },
   "SETTINGS$PROFILE_SET_ACTIVE": {
     "en": "Set as active",
@@ -28782,7 +28782,7 @@
     "uk": "Встановити як активний",
     "ca": "Establir com a actiu",
     "id": "Jadikan sebagai aktif",
-    "th": "Set as active"
+    "th": "ตั้งเป็นโปรไฟล์ที่ใช้งาน"
   },
   "SETTINGS$PROFILE_DEFAULT": {
     "en": "Default",
@@ -28801,7 +28801,7 @@
     "uk": "За замовчуванням",
     "ca": "Predeterminat",
     "id": "Default",
-    "th": "Default"
+    "th": "ค่าเริ่มต้น"
   },
   "SETTINGS$PROFILE_SET_DEFAULT": {
     "en": "Set as default",
@@ -28820,7 +28820,7 @@
     "uk": "Зробити за замовчуванням",
     "ca": "Estableix com a predeterminat",
     "id": "Jadikan sebagai default",
-    "th": "Set as default"
+    "th": "ตั้งเป็นค่าเริ่มต้น"
   },
   "SETTINGS$PROFILE_EDIT": {
     "en": "Edit",
@@ -28858,7 +28858,7 @@
     "uk": "Перемкнено на профіль \"{{name}}\"",
     "ca": "Canviat al perfil \"{{name}}\"",
     "id": "Beralih ke profil \"{{name}}\"",
-    "th": "Switched to profile \"{{name}}\""
+    "th": "สลับไปใช้โปรไฟล์ \"{{name}}\" แล้ว"
   },
   "SETTINGS$PROFILE_ACTIVE": {
     "en": "Active",
@@ -28877,7 +28877,7 @@
     "uk": "Активний",
     "ca": "Actiu",
     "id": "Aktif",
-    "th": "Active"
+    "th": "ใช้งานอยู่"
   },
   "CHAT_INTERFACE$FETCHING_OLDER_MESSAGES": {
     "en": "Fetching older messages…",
@@ -28915,7 +28915,7 @@
     "uk": "Профіль \"{{name}}\" створено",
     "ca": "Perfil \"{{name}}\" creat",
     "id": "Profil \"{{name}}\" dibuat",
-    "th": "Profile \"{{name}}\" created"
+    "th": "สร้างโปรไฟล์ \"{{name}}\" แล้ว"
   },
   "SETTINGS$PROFILE_UPDATED": {
     "en": "Profile \"{{name}}\" updated",
@@ -28934,7 +28934,7 @@
     "uk": "Профіль \"{{name}}\" оновлено",
     "ca": "Perfil \"{{name}}\" actualitzat",
     "id": "Profil \"{{name}}\" diperbarui",
-    "th": "Profile \"{{name}}\" updated"
+    "th": "อัปเดตโปรไฟล์ \"{{name}}\" แล้ว"
   },
   "SETTINGS$MODEL_REQUIRED": {
     "en": "Model is required",
@@ -29561,7 +29561,7 @@
     "tr": "Eklenti ekle",
     "uk": "Додати плагін",
     "id": "Tambah plugin",
-    "th": "Add plugin"
+    "th": "เพิ่มปลั๊กอิน"
   },
   "SETTINGS$PLUGINS_SEARCH_PLACEHOLDER": {
     "en": "Search plugins by name, description, or source",
@@ -29580,7 +29580,7 @@
     "tr": "Eklentileri ada, açıklamaya veya kaynağa göre arayın",
     "uk": "Шукати плагіни за назвою, описом або джерелом",
     "id": "Cari plugin berdasarkan nama, deskripsi, atau sumber",
-    "th": "Search plugins by name, description, or source"
+    "th": "ค้นหาปลั๊กอินจากชื่อ คำอธิบาย หรือที่มา"
   },
   "SETTINGS$PLUGINS_NO_PLUGINS": {
     "en": "No plugins found.",
@@ -29599,7 +29599,7 @@
     "tr": "Eklenti bulunamadı.",
     "uk": "Плагінів не знайдено.",
     "id": "Tidak ada plugin yang ditemukan.",
-    "th": "No plugins found."
+    "th": "ไม่พบปลั๊กอิน"
   },
   "SETTINGS$PLUGINS_NO_MATCH": {
     "en": "No plugins match your search.",
@@ -29618,7 +29618,7 @@
     "tr": "Aramanızla eşleşen eklenti yok.",
     "uk": "Жоден плагін не відповідає вашому пошуку.",
     "id": "Tidak ada plugin yang cocok dengan pencarian Anda.",
-    "th": "No plugins match your search."
+    "th": "ไม่มีปลั๊กอินที่ตรงกับคำค้น"
   },
   "SETTINGS$PLUGINS_INSTALL": {
     "en": "Install",
@@ -29637,7 +29637,7 @@
     "tr": "Kur",
     "uk": "Встановити",
     "id": "Instal",
-    "th": "Install"
+    "th": "ติดตั้ง"
   },
   "SETTINGS$PLUGINS_INSTALLING": {
     "en": "Installing…",
@@ -29656,7 +29656,7 @@
     "tr": "Kuruluyor…",
     "uk": "Встановлення…",
     "id": "Menginstal…",
-    "th": "Installing…"
+    "th": "กำลังติดตั้ง…"
   },
   "SETTINGS$PLUGINS_UNINSTALL": {
     "en": "Uninstall",
@@ -29675,7 +29675,7 @@
     "tr": "Kaldır",
     "uk": "Видалити",
     "id": "Hapus instalasi",
-    "th": "Uninstall"
+    "th": "ถอนการติดตั้ง"
   },
   "SETTINGS$PLUGINS_REFRESH": {
     "en": "Update",
@@ -29694,7 +29694,7 @@
     "tr": "Güncelle",
     "uk": "Оновити",
     "id": "Perbarui",
-    "th": "Update"
+    "th": "อัปเดต"
   },
   "SETTINGS$PLUGINS_FILTER_ALL": {
     "en": "All",
@@ -29713,7 +29713,7 @@
     "tr": "Tümü",
     "uk": "Усі",
     "id": "Semua",
-    "th": "All"
+    "th": "ทั้งหมด"
   },
   "SETTINGS$PLUGINS_FILTER_INSTALLED": {
     "en": "Installed",
@@ -29732,7 +29732,7 @@
     "tr": "Kurulu",
     "uk": "Встановлені",
     "id": "Terinstal",
-    "th": "Installed"
+    "th": "ติดตั้งแล้ว"
   },
   "SETTINGS$PLUGINS_FILTER_AVAILABLE": {
     "en": "Available",
@@ -29751,7 +29751,7 @@
     "tr": "Mevcut",
     "uk": "Доступні",
     "id": "Tersedia",
-    "th": "Available"
+    "th": "พร้อมติดตั้ง"
   },
   "SETTINGS$PLUGINS_FILTER_LOCAL": {
     "en": "Local",
@@ -29770,7 +29770,7 @@
     "tr": "Yerel",
     "uk": "Локальний",
     "id": "Lokal",
-    "th": "Local"
+    "th": "ในเครื่อง"
   },
   "SETTINGS$PLUGINS_REF_LABEL": {
     "en": "Ref",
@@ -29789,7 +29789,7 @@
     "tr": "Referans",
     "uk": "Посилання",
     "id": "Ref",
-    "th": "Ref"
+    "th": "เรฟ"
   },
   "SETTINGS$PLUGINS_REPO_PATH_LABEL": {
     "en": "Path",
@@ -29808,7 +29808,7 @@
     "tr": "Yol",
     "uk": "Шлях",
     "id": "Jalur",
-    "th": "Path"
+    "th": "พาธ"
   },
   "SETTINGS$PLUGINS_ADD_MODAL_TITLE": {
     "en": "Add a plugin",
@@ -29827,7 +29827,7 @@
     "tr": "Eklenti ekle",
     "uk": "Додати плагін",
     "id": "Tambah plugin",
-    "th": "Add a plugin"
+    "th": "เพิ่มปลั๊กอิน"
   },
   "SETTINGS$PLUGINS_ADD_MODAL_INTRO": {
     "en": "Install a plugin from a Git source or local path.",
@@ -29846,7 +29846,7 @@
     "tr": "Bir Git kaynağından veya yerel yoldan eklenti kurun.",
     "uk": "Встановіть плагін із джерела Git або локального шляху.",
     "id": "Instal plugin dari sumber Git atau jalur lokal.",
-    "th": "Install a plugin from a Git source or local path."
+    "th": "ติดตั้งปลั๊กอินจากแหล่ง Git หรือพาธในเครื่อง"
   },
   "SETTINGS$PLUGINS_SOURCE_LABEL": {
     "en": "Source",
@@ -29865,7 +29865,7 @@
     "tr": "Kaynak",
     "uk": "Джерело",
     "id": "Sumber",
-    "th": "Source"
+    "th": "ที่มา"
   },
   "SETTINGS$PLUGINS_SOURCE_PLACEHOLDER": {
     "en": "github:owner/repo, a Git URL, or a local path",
@@ -29884,7 +29884,7 @@
     "tr": "github:owner/repo, bir Git URL'si veya yerel yol",
     "uk": "github:owner/repo, URL-адреса Git або локальний шлях",
     "id": "github:owner/repo, URL Git, atau jalur lokal",
-    "th": "github:owner/repo, a Git URL, or a local path"
+    "th": "github:owner/repo, URL ของ Git หรือพาธในเครื่อง"
   },
   "SETTINGS$PLUGINS_INSTALL_SUCCESS": {
     "en": "Plugin installed.",
@@ -29903,7 +29903,7 @@
     "tr": "Eklenti kuruldu.",
     "uk": "Плагін встановлено.",
     "id": "Plugin terinstal.",
-    "th": "Plugin installed."
+    "th": "ติดตั้งปลั๊กอินแล้ว"
   },
   "SETTINGS$PLUGINS_ALREADY_INSTALLED": {
     "en": "This plugin is already installed. Open its card to Update or Uninstall it.",
@@ -29922,7 +29922,7 @@
     "tr": "Bu eklenti zaten yüklü. Güncellemek veya kaldırmak için kartını açın.",
     "uk": "Цей плагін уже встановлено. Відкрийте його картку, щоб оновити або видалити.",
     "id": "Plugin ini sudah terpasang. Buka kartunya untuk Memperbarui atau Menghapus instalasinya.",
-    "th": "This plugin is already installed. Open its card to Update or Uninstall it."
+    "th": "ปลั๊กอินนี้ติดตั้งอยู่แล้ว เปิดการ์ดเพื่ออัปเดตหรือถอนการติดตั้ง"
   },
   "SETTINGS$PLUGINS_UNINSTALL_SUCCESS": {
     "en": "Plugin uninstalled.",
@@ -29941,7 +29941,7 @@
     "tr": "Eklenti kaldırıldı.",
     "uk": "Плагін видалено.",
     "id": "Plugin dihapus.",
-    "th": "Plugin uninstalled."
+    "th": "ถอนการติดตั้งปลั๊กอินแล้ว"
   },
   "SETTINGS$PLUGINS_REFRESH_SUCCESS": {
     "en": "Plugin updated.",
@@ -29960,7 +29960,7 @@
     "tr": "Eklenti güncellendi.",
     "uk": "Плагін оновлено.",
     "id": "Plugin diperbarui.",
-    "th": "Plugin updated."
+    "th": "อัปเดตปลั๊กอินแล้ว"
   },
   "SETTINGS$PLUGINS_ENABLE_PLUGIN": {
     "en": "Enable plugin",
@@ -29979,7 +29979,7 @@
     "uk": "Увімкнути плагін",
     "ca": "Activa el connector",
     "id": "Aktifkan plugin",
-    "th": "Enable plugin"
+    "th": "เปิดใช้ปลั๊กอิน"
   },
   "SETTINGS$PLUGINS_DISABLE_PLUGIN": {
     "en": "Disable plugin",
@@ -29998,7 +29998,7 @@
     "uk": "Вимкнути плагін",
     "ca": "Desactiva el connector",
     "id": "Nonaktifkan plugin",
-    "th": "Disable plugin"
+    "th": "ปิดใช้ปลั๊กอิน"
   },
   "SETTINGS$PLUGINS_SKILLS_IN_BUNDLE": {
     "en": "Skills in this plugin bundle",
@@ -30017,7 +30017,7 @@
     "tr": "Bu eklenti paketindeki yetenekler",
     "uk": "Навички в цьому пакеті плагіна",
     "id": "Skill dalam bundel plugin ini",
-    "th": "Skills in this plugin bundle"
+    "th": "สกิลในชุดปลั๊กอินนี้"
   },
   "SETTINGS$APPS_PAGE_DESCRIPTION": {
     "en": "Apps are built with the Canvas Extensions API",
@@ -34216,7 +34216,7 @@
     "uk": "Показати плагіни",
     "ca": "Mostra els connectors",
     "id": "Tampilkan Plugin",
-    "th": "Show Plugins"
+    "th": "แสดงปลั๊กอิน"
   },
   "PLUGINS_MODAL$TITLE": {
     "en": "Plugins",
@@ -34254,7 +34254,7 @@
     "uk": "Додати плагіни",
     "ca": "Afegeix connectors",
     "id": "Lampirkan plugin",
-    "th": "Attach plugins"
+    "th": "แนบปลั๊กอิน"
   },
   "PLUGINS$PICKER_SUBTITLE": {
     "en": "Select plugins to load when this conversation starts.",
@@ -34273,7 +34273,7 @@
     "uk": "Виберіть плагіни, які завантажаться на початку цієї розмови.",
     "ca": "Selecciona els connectors que es carregaran quan comenci aquesta conversa.",
     "id": "Pilih plugin yang akan dimuat saat percakapan ini dimulai.",
-    "th": "Select plugins to load when this conversation starts."
+    "th": "เลือกปลั๊กอินที่จะโหลดเมื่อเริ่มบทสนทนานี้"
   },
   "PLUGINS$PICKER_SEARCH_PLACEHOLDER": {
     "en": "Search plugins by name, description, or source",
@@ -34292,7 +34292,7 @@
     "uk": "Шукати плагіни за назвою, описом або джерелом",
     "ca": "Cerca connectors per nom, descripció o origen",
     "id": "Cari plugin berdasarkan nama, deskripsi, atau sumber",
-    "th": "Search plugins by name, description, or source"
+    "th": "ค้นหาปลั๊กอินจากชื่อ คำอธิบาย หรือที่มา"
   },
   "PLUGINS$PICKER_LOADING": {
     "en": "Loading...",
@@ -34311,7 +34311,7 @@
     "uk": "Завантаження...",
     "ca": "Carregant...",
     "id": "Memuat...",
-    "th": "Loading..."
+    "th": "กำลังโหลด..."
   },
   "PLUGINS$PICKER_EMPTY": {
     "en": "No plugins available.",
@@ -34330,7 +34330,7 @@
     "uk": "Немає доступних плагінів.",
     "ca": "No hi ha connectors disponibles.",
     "id": "Tidak ada plugin yang tersedia.",
-    "th": "No plugins available."
+    "th": "ยังไม่มีปลั๊กอินที่ใช้ได้"
   },
   "PLUGINS$PICKER_ERROR": {
     "en": "Couldn't load plugins.",
@@ -34349,7 +34349,7 @@
     "uk": "Не вдалося завантажити плагіни.",
     "ca": "No s'han pogut carregar els connectors.",
     "id": "Tidak dapat memuat plugin.",
-    "th": "Couldn't load plugins."
+    "th": "โหลดปลั๊กอินไม่สำเร็จ"
   },
   "PLUGINS$PICKER_DONE": {
     "en": "Done",
@@ -34368,7 +34368,7 @@
     "uk": "Готово",
     "ca": "Fet",
     "id": "Selesai",
-    "th": "Done"
+    "th": "เสร็จ"
   },
   "PLUGINS$PICKER_SELECTED_COUNT": {
     "en": "{{count}} selected",
@@ -34387,7 +34387,7 @@
     "uk": "Вибрано {{count}}",
     "ca": "{{count}} seleccionats",
     "id": "{{count}} dipilih",
-    "th": "{{count}} selected"
+    "th": "เลือก {{count}} รายการ"
   },
   "PLUGINS_MODAL$DESCRIPTION": {
     "en": "Plugins explicitly attached when this conversation started.",
@@ -34406,7 +34406,7 @@
     "uk": "Плагіни, явно додані на початку цієї розмови.",
     "ca": "Connectors adjuntats explícitament quan ha començat aquesta conversa.",
     "id": "Plugin yang dilampirkan secara eksplisit saat percakapan ini dimulai.",
-    "th": "Plugins explicitly attached when this conversation started."
+    "th": "ปลั๊กอินที่แนบไว้เมื่อเริ่มบทสนทนานี้"
   },
   "PLUGINS_MODAL$SOURCE_LOCAL": {
     "en": "Local",
@@ -34425,7 +34425,7 @@
     "uk": "Локальний",
     "ca": "Local",
     "id": "Lokal",
-    "th": "Local"
+    "th": "ในเครื่อง"
   },
   "PLUGINS_MODAL$EMPTY": {
     "en": "No plugins attached to this conversation.",
@@ -34444,7 +34444,7 @@
     "uk": "До цієї розмови не додано жодного плагіна.",
     "ca": "No hi ha cap connector adjuntat a aquesta conversa.",
     "id": "Tidak ada plugin yang dilampirkan ke percakapan ini.",
-    "th": "No plugins attached to this conversation."
+    "th": "ไม่มีปลั๊กอินที่แนบกับบทสนทนานี้"
   },
   "MCP$OAUTH_CONNECT_INFO": {
     "en": "This server uses OAuth for authentication. Click Install to connect — you will be redirected to authorize access.",
@@ -51734,7 +51734,7 @@
     "tr": "Kur",
     "uk": "Встановити",
     "id": "Pasang",
-    "th": "Install"
+    "th": "ติดตั้ง"
   },
   "MARKETPLACES$ACTION_MANAGE": {
     "en": "Manage",
@@ -51753,7 +51753,7 @@
     "tr": "Yönet",
     "uk": "Керувати",
     "id": "Kelola",
-    "th": "Manage"
+    "th": "จัดการ"
   },
   "MARKETPLACES$ACTION_SET_UP": {
     "en": "Set up",
@@ -51772,7 +51772,7 @@
     "tr": "Kur",
     "uk": "Налаштувати",
     "id": "Siapkan",
-    "th": "Set up"
+    "th": "ตั้งค่า"
   },
   "MARKETPLACES$ACTION_REPLACE": {
     "en": "Replace",
@@ -51791,7 +51791,7 @@
     "tr": "Değiştir",
     "uk": "Замінити",
     "id": "Ganti",
-    "th": "Replace"
+    "th": "แทนที่"
   },
   "MARKETPLACES$INSTALLED_FROM_OTHER": {
     "en": "Something with this name is installed from {{source}}. Replace installs this one instead.",
@@ -51810,7 +51810,7 @@
     "tr": "Bu adla {{source}} kaynağından yüklenmiş bir öğe var. Değiştir, bunun yerine bunu yükler.",
     "uk": "Щось із такою назвою встановлено з {{source}}. «Замінити» встановить натомість цей елемент.",
     "id": "Sesuatu dengan nama ini terpasang dari {{source}}. Ganti akan memasang yang ini sebagai gantinya.",
-    "th": "Something with this name is installed from {{source}}. Replace installs this one instead."
+    "th": "มีสิ่งที่ชื่อเดียวกันติดตั้งจาก {{source}} อยู่แล้ว การแทนที่จะติดตั้งอันนี้แทน"
   },
   "MARKETPLACES$ENTRY_SOURCE": {
     "en": "Source: {{source}}",
@@ -51829,7 +51829,7 @@
     "tr": "Kaynak: {{source}}",
     "uk": "Джерело: {{source}}",
     "id": "Sumber: {{source}}",
-    "th": "Source: {{source}}"
+    "th": "ที่มา: {{source}}"
   },
   "MARKETPLACES$CONTENT_NO_CODE": {
     "en": "Runs nothing by itself",
@@ -51848,7 +51848,7 @@
     "tr": "Kendi başına hiçbir şey çalıştırmaz",
     "uk": "Нічого не запускає самостійно",
     "id": "Tidak menjalankan apa pun sendiri",
-    "th": "Runs nothing by itself"
+    "th": "ไม่ได้รันโค้ดเอง"
   },
   "MARKETPLACES$FACET_TAGS": {
     "en": "Tags",
@@ -51867,7 +51867,7 @@
     "tr": "Etiketler",
     "uk": "Теги",
     "id": "Tag",
-    "th": "Tags"
+    "th": "แท็ก"
   },
   "MARKETPLACES$KIND_ALL": {
     "en": "All",
@@ -51886,7 +51886,7 @@
     "tr": "Tümü",
     "uk": "Усе",
     "id": "Semua",
-    "th": "All"
+    "th": "ทั้งหมด"
   },
   "MARKETPLACES$KIND_APP": {
     "en": "Apps",
@@ -51905,7 +51905,7 @@
     "tr": "Uygulamalar",
     "uk": "Застосунки",
     "id": "Aplikasi",
-    "th": "Apps"
+    "th": "แอป"
   },
   "MARKETPLACES$KIND_APP_ONE": {
     "en": "App",
@@ -51924,7 +51924,7 @@
     "tr": "Uygulama",
     "uk": "Застосунок",
     "id": "Aplikasi",
-    "th": "App"
+    "th": "แอป"
   },
   "MARKETPLACES$KIND_AUTOMATION": {
     "en": "Automation templates",
@@ -51943,7 +51943,7 @@
     "tr": "Otomasyon şablonları",
     "uk": "Шаблони автоматизацій",
     "id": "Templat otomatisasi",
-    "th": "Automation templates"
+    "th": "เทมเพลตอัตโนมัติ"
   },
   "MARKETPLACES$KIND_AUTOMATION_ONE": {
     "en": "Automation template",
@@ -51962,7 +51962,7 @@
     "tr": "Otomasyon şablonu",
     "uk": "Шаблон автоматизації",
     "id": "Templat otomatisasi",
-    "th": "Automation template"
+    "th": "เทมเพลตอัตโนมัติ"
   },
   "MARKETPLACES$KIND_FILTER_LABEL": {
     "en": "Filter by kind",
@@ -51981,7 +51981,7 @@
     "tr": "Türe göre filtrele",
     "uk": "Фільтрувати за типом",
     "id": "Filter menurut jenis",
-    "th": "Filter by kind"
+    "th": "กรองตามชนิด"
   },
   "MARKETPLACES$KIND_MCP": {
     "en": "MCP servers",
@@ -52000,7 +52000,7 @@
     "tr": "MCP sunucuları",
     "uk": "MCP-сервери",
     "id": "Server MCP",
-    "th": "MCP servers"
+    "th": "เซิร์ฟเวอร์ MCP"
   },
   "MARKETPLACES$KIND_MCP_ONE": {
     "en": "MCP server",
@@ -52019,7 +52019,7 @@
     "tr": "MCP sunucusu",
     "uk": "MCP-сервер",
     "id": "Server MCP",
-    "th": "MCP server"
+    "th": "เซิร์ฟเวอร์ MCP"
   },
   "MARKETPLACES$KIND_PLUGIN": {
     "en": "Plugins",
@@ -52057,7 +52057,7 @@
     "tr": "Eklenti",
     "uk": "Плагін",
     "id": "Plugin",
-    "th": "Plugin"
+    "th": "ปลั๊กอิน"
   },
   "MARKETPLACES$KIND_SKILL": {
     "en": "Skills",
@@ -52076,7 +52076,7 @@
     "tr": "Beceriler",
     "uk": "Навички",
     "id": "Skill",
-    "th": "Skills"
+    "th": "สกิล"
   },
   "MARKETPLACES$KIND_SKILL_ONE": {
     "en": "Skill",
@@ -52095,7 +52095,7 @@
     "tr": "Beceri",
     "uk": "Навичка",
     "id": "Skill",
-    "th": "Skill"
+    "th": "สกิล"
   },
   "MARKETPLACES$NO_MATCH": {
     "en": "Nothing here matches your filters.",
@@ -52114,7 +52114,7 @@
     "tr": "Burada filtrelerinizle eşleşen bir şey yok.",
     "uk": "Нічого не відповідає вашим фільтрам.",
     "id": "Tidak ada yang cocok dengan filter Anda.",
-    "th": "Nothing here matches your filters."
+    "th": "ไม่มีรายการที่ตรงกับตัวกรองของคุณ"
   },
   "MARKETPLACES$PAGE_DESCRIPTION": {
     "en": "Browse the MCP servers, skills, plugins, Apps and automation templates from the extensions catalog in one place, then install or set them up.",
@@ -52152,7 +52152,7 @@
     "tr": "Gerekli: {{items}}",
     "uk": "Потребує: {{items}}",
     "id": "Membutuhkan: {{items}}",
-    "th": "Needs: {{items}}"
+    "th": "ต้องใช้: {{items}}"
   },
   "MARKETPLACES$RESULT_COUNT": {
     "en": "{{count}} result(s)",
@@ -52171,7 +52171,7 @@
     "tr": "{{count}} sonuç",
     "uk": "{{count}} результат(ів)",
     "id": "{{count}} hasil",
-    "th": "{{count}} result(s)"
+    "th": "{{count}} รายการ"
   },
   "MARKETPLACES$RUNS_CODE": {
     "en": "Runs code",
@@ -52190,7 +52190,7 @@
     "tr": "Kod çalıştırır",
     "uk": "Виконує код",
     "id": "Menjalankan kode",
-    "th": "Runs code"
+    "th": "รันโค้ด"
   },
   "MARKETPLACES$RUNS_CODE_HELP": {
     "en": "Installing this adds hooks, a bundle or a local command that runs on this machine by itself. A skill's scripts don't count: they run only when the agent uses the skill.",
@@ -52209,7 +52209,7 @@
     "tr": "Bunu kurmak, bu makinede kendi başına çalışan kancalar, bir paket veya yerel bir komut ekler. Bir becerinin betikleri sayılmaz: yalnızca ajan beceriyi kullandığında çalışır.",
     "uk": "Встановлення додає хуки, пакет або локальну команду, що самостійно виконується на цій машині. Скрипти навички не враховуються: вони виконуються лише тоді, коли агент використовує навичку.",
     "id": "Memasang ini menambahkan hook, bundel, atau perintah lokal yang berjalan sendiri di mesin ini. Skrip dalam skill tidak dihitung: skrip hanya berjalan saat agen menggunakan skill tersebut.",
-    "th": "Installing this adds hooks, a bundle or a local command that runs on this machine by itself. A skill's scripts don't count: they run only when the agent uses the skill."
+    "th": "การติดตั้งจะเพิ่มฮุก บันเดิล หรือคำสั่งในเครื่องที่รันเองบนเครื่องนี้ สคริปต์ของสกิลไม่นับ เพราะรันเฉพาะเมื่อเอเจนต์ใช้สกิลนั้น"
   },
   "MARKETPLACES$SEARCH_PLACEHOLDER": {
     "en": "Search this marketplace",
@@ -52228,7 +52228,7 @@
     "tr": "Bu pazar yerinde ara",
     "uk": "Пошук у цьому маркетплейсі",
     "id": "Cari di marketplace ini",
-    "th": "Search this marketplace"
+    "th": "ค้นหาในตลาดนี้"
   },
   "MARKETPLACES$STATUS_INSTALLED": {
     "en": "Installed",
@@ -52247,7 +52247,7 @@
     "tr": "Kurulu",
     "uk": "Встановлено",
     "id": "Terpasang",
-    "th": "Installed"
+    "th": "ติดตั้งแล้ว"
   },
   "MARKETPLACES$STATUS_NOT_INSTALLED": {
     "en": "Not installed",
@@ -52266,7 +52266,7 @@
     "tr": "Kurulu değil",
     "uk": "Не встановлено",
     "id": "Belum terpasang",
-    "th": "Not installed"
+    "th": "ยังไม่ติดตั้ง"
   },
   "MARKETPLACES$TITLE": {
     "en": "Marketplace",
@@ -52285,7 +52285,7 @@
     "tr": "Pazar yeri",
     "uk": "Маркетплейс",
     "id": "Marketplace",
-    "th": "Marketplace"
+    "th": "ตลาดส่วนเสริม"
   },
   "MARKETPLACES$ADD_BUTTON": {
     "en": "Add marketplace",
@@ -52304,7 +52304,7 @@
     "tr": "Pazar yeri ekle",
     "uk": "Додати маркетплейс",
     "id": "Tambah marketplace",
-    "th": "Add marketplace"
+    "th": "เพิ่มตลาด"
   },
   "MARKETPLACES$ADD_MODAL_INTRO": {
     "en": "Point novaagent at a repository laid out like OpenHands/extensions. Its catalog is fetched now and again whenever you refresh it.",
@@ -52323,7 +52323,7 @@
     "tr": "Canvas'ı OpenHands/extensions gibi düzenlenmiş bir depoya yönlendirin. Kataloğu şimdi ve her yenilediğinizde alınır.",
     "uk": "Вкажіть novaagent репозиторій, організований як OpenHands/extensions. Його каталог завантажується зараз і при кожному оновленні.",
     "id": "Arahkan novaagent ke repositori yang disusun seperti OpenHands/extensions. Katalognya diambil sekarang dan setiap kali Anda menyegarkannya.",
-    "th": "Point novaagent at a repository laid out like OpenHands/extensions. Its catalog is fetched now and again whenever you refresh it."
+    "th": "ชี้ novaagent ไปที่รีโพซิทอรีที่จัดวางแบบ OpenHands/extensions ระบบจะดึงแคตตาล็อกทันที และดึงใหม่เมื่อคุณรีเฟรช"
   },
   "MARKETPLACES$ADD_MODAL_TITLE": {
     "en": "Add a marketplace",
@@ -52342,7 +52342,7 @@
     "tr": "Pazar yeri ekle",
     "uk": "Додати маркетплейс",
     "id": "Tambahkan marketplace",
-    "th": "Add a marketplace"
+    "th": "เพิ่มตลาด"
   },
   "MARKETPLACES$ADDING": {
     "en": "Adding…",
@@ -52361,7 +52361,7 @@
     "tr": "Ekleniyor…",
     "uk": "Додавання…",
     "id": "Menambahkan…",
-    "th": "Adding…"
+    "th": "กำลังเพิ่ม…"
   },
   "MARKETPLACES$ALL_MARKETPLACES": {
     "en": "All marketplaces",
@@ -52380,7 +52380,7 @@
     "tr": "Tüm pazar yerleri",
     "uk": "Усі маркетплейси",
     "id": "Semua marketplace",
-    "th": "All marketplaces"
+    "th": "ทุกตลาด"
   },
   "MARKETPLACES$DEFAULT_BADGE": {
     "en": "Default",
@@ -52399,7 +52399,7 @@
     "tr": "Varsayılan",
     "uk": "Типовий",
     "id": "Bawaan",
-    "th": "Default"
+    "th": "ค่าเริ่มต้น"
   },
   "MARKETPLACES$ERRORS_COUNT": {
     "en": "{{count}} could not be read",
@@ -52418,7 +52418,7 @@
     "tr": "{{count}} okunamadı",
     "uk": "{{count}} не вдалося прочитати",
     "id": "{{count}} tidak dapat dibaca",
-    "th": "{{count}} could not be read"
+    "th": "อ่านไม่ได้ {{count}} รายการ"
   },
   "MARKETPLACES$ERRORS_TITLE": {
     "en": "{{count}} entries could not be read",
@@ -52437,7 +52437,7 @@
     "tr": "{{count}} öğe okunamadı",
     "uk": "{{count}} записів не вдалося прочитати",
     "id": "{{count}} entri tidak dapat dibaca",
-    "th": "{{count}} entries could not be read"
+    "th": "อ่านไม่ได้ {{count}} รายการ"
   },
   "MARKETPLACES$INSTALLED_TOAST": {
     "en": "Installed",
@@ -52456,7 +52456,7 @@
     "tr": "Yüklendi",
     "uk": "Встановлено",
     "id": "Terpasang",
-    "th": "Installed"
+    "th": "ติดตั้งแล้ว"
   },
   "MARKETPLACES$LAST_REFRESHED": {
     "en": "refreshed {{when}}",
@@ -52475,7 +52475,7 @@
     "tr": "{{when}} tarihinde yenilendi",
     "uk": "оновлено {{when}}",
     "id": "disegarkan {{when}}",
-    "th": "refreshed {{when}}"
+    "th": "รีเฟรช {{when}}"
   },
   "MARKETPLACES$NAME_LABEL": {
     "en": "Name",
@@ -52494,7 +52494,7 @@
     "tr": "Ad",
     "uk": "Назва",
     "id": "Nama",
-    "th": "Name"
+    "th": "ชื่อ"
   },
   "MARKETPLACES$NAME_PLACEHOLDER": {
     "en": "Taken from the repository when empty",
@@ -52513,7 +52513,7 @@
     "tr": "Boşsa depodan alınır",
     "uk": "Якщо порожньо, береться з репозиторію",
     "id": "Diambil dari repositori jika kosong",
-    "th": "Taken from the repository when empty"
+    "th": "เว้นว่างไว้จะใช้ชื่อจากรีโพซิทอรี"
   },
   "MARKETPLACES$PICKER_LABEL": {
     "en": "Marketplace",
@@ -52532,7 +52532,7 @@
     "tr": "Pazar yeri",
     "uk": "Маркетплейс",
     "id": "Marketplace",
-    "th": "Marketplace"
+    "th": "ตลาด"
   },
   "MARKETPLACES$REF_LABEL": {
     "en": "Branch, tag or commit",
@@ -52551,7 +52551,7 @@
     "tr": "Dal, etiket veya commit",
     "uk": "Гілка, тег або коміт",
     "id": "Branch, tag, atau commit",
-    "th": "Branch, tag or commit"
+    "th": "สาขา แท็ก หรือคอมมิต"
   },
   "MARKETPLACES$REMOVE": {
     "en": "Remove marketplace",
@@ -52570,7 +52570,7 @@
     "tr": "Pazar yerini kaldır",
     "uk": "Видалити маркетплейс",
     "id": "Hapus marketplace",
-    "th": "Remove marketplace"
+    "th": "ลบตลาด"
   },
   "MARKETPLACES$REMOVE_CONFIRM": {
     "en": "Remove marketplace {{name}}? Items installed from it stay installed.",
@@ -52589,7 +52589,7 @@
     "tr": "{{name}} pazar yeri kaldırılsın mı? Buradan yüklenen öğeler yüklü kalır.",
     "uk": "Вилучити маркетплейс {{name}}? Встановлені з нього елементи залишаться.",
     "id": "Hapus marketplace {{name}}? Item yang dipasang darinya tetap terpasang.",
-    "th": "Remove marketplace {{name}}? Items installed from it stay installed."
+    "th": "ลบตลาด {{name}} หรือไม่ รายการที่ติดตั้งจากตลาดนี้จะยังอยู่"
   },
   "MARKETPLACES$SCOPE_INSTANCE": {
     "en": "Instance",
@@ -52608,7 +52608,7 @@
     "tr": "Örnek",
     "uk": "Інстанс",
     "id": "Instans",
-    "th": "Instance"
+    "th": "ทั้งระบบ"
   },
   "MARKETPLACES$SCOPE_PERSONAL": {
     "en": "Personal",
@@ -52627,7 +52627,7 @@
     "tr": "Kişisel",
     "uk": "Особистий",
     "id": "Pribadi",
-    "th": "Personal"
+    "th": "ส่วนตัว"
   },
   "MARKETPLACES$SOURCE_LABEL": {
     "en": "Source",
@@ -52646,7 +52646,7 @@
     "tr": "Kaynak",
     "uk": "Джерело",
     "id": "Sumber",
-    "th": "Source"
+    "th": "ที่มา"
   },
   "MARKETPLACES$SOURCE_PLACEHOLDER": {
     "en": "github:owner/repo, a git URL or a local path",
@@ -52665,7 +52665,7 @@
     "tr": "github:owner/repo, bir git URL'si veya yerel yol",
     "uk": "github:owner/repo, git-URL або локальний шлях",
     "id": "github:owner/repo, URL git, atau path lokal",
-    "th": "github:owner/repo, a git URL or a local path"
+    "th": "github:owner/repo, URL ของ git หรือพาธในเครื่อง"
   },
   "MARKETPLACES$TEMPLATE_FROM_ADDED_REPO": {
     "en": "Templates from added marketplaces can be browsed but not set up yet.",
@@ -52684,7 +52684,7 @@
     "tr": "Eklenen pazar yerlerindeki şablonlara göz atılabilir ancak henüz kurulamaz.",
     "uk": "Шаблони з доданих маркетплейсів можна переглядати, але ще не можна налаштувати.",
     "id": "Templat dari marketplace yang ditambahkan dapat dijelajahi tetapi belum dapat disiapkan.",
-    "th": "Templates from added marketplaces can be browsed but not set up yet."
+    "th": "ดูเทมเพลตจากตลาดที่เพิ่มไว้ได้ แต่ยังตั้งค่าไม่ได้"
   },
   "MARKETPLACES$TOKEN_BADGE": {
     "en": "Token: {{secret}}",
@@ -52703,7 +52703,7 @@
     "tr": "Belirteç: {{secret}}",
     "uk": "Токен: {{secret}}",
     "id": "Token: {{secret}}",
-    "th": "Token: {{secret}}"
+    "th": "โทเคน: {{secret}}"
   },
   "MARKETPLACES$TOKEN_LABEL": {
     "en": "Access token secret (private repositories)",
@@ -52722,7 +52722,7 @@
     "tr": "Erişim belirteci gizli anahtarı (özel depolar)",
     "uk": "Секрет токена доступу (приватні репозиторії)",
     "id": "Rahasia token akses (repositori privat)",
-    "th": "Access token secret (private repositories)"
+    "th": "ซีเคร็ตของโทเคนเข้าถึง (รีโพซิทอรีส่วนตัว)"
   },
   "MARKETPLACES$TOKEN_PLACEHOLDER": {
     "en": "Name of a secret from Settings › Secrets",
@@ -52741,7 +52741,7 @@
     "tr": "Ayarlar › Gizli anahtarlar'daki bir gizli anahtarın adı",
     "uk": "Назва секрету з Налаштування › Секрети",
     "id": "Nama rahasia dari Pengaturan › Rahasia",
-    "th": "Name of a secret from Settings › Secrets"
+    "th": "ชื่อซีเคร็ตจาก ตั้งค่า › ซีเคร็ต"
   },
   "MARKETPLACES$TRUST_REQUIRED": {
     "en": "Mark this marketplace as trusted to install it.",
@@ -52760,7 +52760,7 @@
     "tr": "Bunu kurmak için bu pazar yerini güvenilir olarak işaretleyin.",
     "uk": "Позначте цей маркетплейс як довірений, щоб встановити.",
     "id": "Tandai marketplace ini sebagai tepercaya untuk memasangnya.",
-    "th": "Mark this marketplace as trusted to install it."
+    "th": "ทำเครื่องหมายตลาดนี้เป็นที่เชื่อถือได้เพื่อติดตั้ง"
   },
   "MARKETPLACES$TRUSTED_HELP": {
     "en": "Content that runs code (plugins with hooks, Apps, automation bundles, MCP servers started as a local command) can only be installed from a trusted source.",
@@ -52779,7 +52779,7 @@
     "tr": "Kod çalıştıran içerik (kancalı eklentiler, uygulamalar, otomasyon paketleri, yerel komut olarak başlatılan MCP sunucuları) yalnızca güvenilir bir kaynaktan kurulabilir.",
     "uk": "Вміст, що виконує код (плагіни з хуками, застосунки, пакети автоматизацій, MCP-сервери, що запускаються локальною командою), можна встановлювати лише з довіреного джерела.",
     "id": "Konten yang menjalankan kode (plugin dengan hook, Aplikasi, bundel otomatisasi, server MCP yang dijalankan sebagai perintah lokal) hanya dapat dipasang dari sumber tepercaya.",
-    "th": "Content that runs code (plugins with hooks, Apps, automation bundles, MCP servers started as a local command) can only be installed from a trusted source."
+    "th": "เนื้อหาที่รันโค้ด (ปลั๊กอินที่มีฮุก แอป ชุดอัตโนมัติ เซิร์ฟเวอร์ MCP ที่เริ่มเป็นคำสั่งในเครื่อง) ติดตั้งได้จากแหล่งที่เชื่อถือเท่านั้น"
   },
   "MARKETPLACES$TRUSTED_LABEL": {
     "en": "Trusted source",
@@ -52798,7 +52798,7 @@
     "tr": "Güvenilir kaynak",
     "uk": "Довірене джерело",
     "id": "Sumber tepercaya",
-    "th": "Trusted source"
+    "th": "แหล่งที่เชื่อถือได้"
   },
   "MARKETPLACES$TOKEN_INSTALL_UNSUPPORTED": {
     "en": "Installing from a marketplace that needs a token is not supported yet.",
@@ -52817,7 +52817,7 @@
     "tr": "Belirteç gerektiren bir pazar yerinden yükleme henüz desteklenmiyor.",
     "uk": "Встановлення з маркетплейсу, що потребує токена, поки не підтримується.",
     "id": "Memasang dari marketplace yang memerlukan token belum didukung.",
-    "th": "Installing from a marketplace that needs a token is not supported yet."
+    "th": "ยังไม่รองรับการติดตั้งจากตลาดที่ต้องใช้โทเคน"
   },
   "MARKETPLACES$RESULT_COUNT_one": {
     "en": "{{count}} result",
@@ -52836,7 +52836,7 @@
     "tr": "{{count}} sonuç",
     "uk": "{{count}} результат",
     "id": "{{count}} hasil",
-    "th": "{{count}} result"
+    "th": "{{count}} รายการ"
   },
   "MARKETPLACES$RESULT_COUNT_other": {
     "en": "{{count}} results",
@@ -52855,7 +52855,7 @@
     "tr": "{{count}} sonuç",
     "uk": "{{count}} результатів",
     "id": "{{count}} hasil",
-    "th": "{{count}} results"
+    "th": "{{count}} รายการ"
   },
   "MARKETPLACES$ERRORS_TITLE_one": {
     "en": "{{count}} entry could not be read",
@@ -52874,7 +52874,7 @@
     "tr": "{{count}} giriş okunamadı",
     "uk": "Не вдалося прочитати {{count}} запис",
     "id": "{{count}} entri tidak dapat dibaca",
-    "th": "{{count}} entry could not be read"
+    "th": "อ่านไม่ได้ {{count}} รายการ"
   },
   "MARKETPLACES$ERRORS_TITLE_other": {
     "en": "{{count}} entries could not be read",
@@ -52893,7 +52893,7 @@
     "tr": "{{count}} giriş okunamadı",
     "uk": "Не вдалося прочитати {{count}} записів",
     "id": "{{count}} entri tidak dapat dibaca",
-    "th": "{{count}} entries could not be read"
+    "th": "อ่านไม่ได้ {{count}} รายการ"
   },
   "MARKETPLACES$TRUST_CONFIRM": {
     "en": "Trust marketplace {{name}}? Its plugins, Apps, local MCP servers and templates run code on this machine with your access.",
@@ -52912,7 +52912,7 @@
     "tr": "{{name}} pazar yerine güvenilsin mi? Eklentileri, uygulamaları, yerel MCP sunucuları ve şablonları bu makinede sizin erişiminizle kod çalıştırır.",
     "uk": "Довіряти маркетплейсу {{name}}? Його плагіни, застосунки, локальні MCP-сервери та шаблони виконують код на цьому комп'ютері з вашим доступом.",
     "id": "Percayai marketplace {{name}}? Plugin, aplikasi, server MCP lokal, dan templatnya menjalankan kode di mesin ini dengan akses Anda.",
-    "th": "Trust marketplace {{name}}? Its plugins, Apps, local MCP servers and templates run code on this machine with your access."
+    "th": "เชื่อถือตลาด {{name}} หรือไม่ ปลั๊กอิน แอป เซิร์ฟเวอร์ MCP ในเครื่อง และเทมเพลตของตลาดนี้จะรันโค้ดบนเครื่องนี้ด้วยสิทธิ์ของคุณ"
   },
   "AUTOMATION_SETUP$ALL_EVENTS": {
     "en": "All events",
