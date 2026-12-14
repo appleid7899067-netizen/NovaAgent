@@ -4,6 +4,7 @@ import {
   LLM_PROFILES_QUERY_KEYS,
   PROVIDER_CONNECTIONS_QUERY_KEYS,
 } from "#/hooks/query/query-keys";
+import { invalidateLlmCatalogQueries } from "./invalidate-llm-catalog";
 
 export function useDeleteProviderConnection() {
   const queryClient = useQueryClient();
@@ -17,6 +18,7 @@ export function useDeleteProviderConnection() {
       await queryClient.invalidateQueries({
         queryKey: LLM_PROFILES_QUERY_KEYS.all,
       });
+      await invalidateLlmCatalogQueries(queryClient);
     },
     // Consumers handle errors with try-catch and manual toasts (e.g. the 409
     // returned when a profile still references the connection).

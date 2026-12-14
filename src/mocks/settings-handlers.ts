@@ -750,6 +750,58 @@ const MOCK_VERIFIED_MODELS_BY_PROVIDER = MOCK_MODELS.reduce<
   return acc;
 }, {});
 
+// Provider connections are the keys the server can actually verify, so the
+// mock keeps them in memory and derives the verified-model map from them:
+// adding a key for a provider is what makes that provider's models show up as
+// supported, exactly like the real agent-server.
+interface MockProviderConnection {
+  id: string;
+  display_name: string;
+  provider: string;
+  base_url: string | null;
+  created_at: number;
+  updated_at: number;
+  api_key_set: boolean;
+}
+
+const MOCK_PROVIDER_CONNECTIONS: MockProviderConnection[] = [
+  {
+    id: "pc-openhands",
+    display_name: "OpenHands",
+    provider: "openhands",
+    base_url: null,
+    created_at: 1_760_000_000,
+    updated_at: 1_760_000_000,
+    api_key_set: true,
+  },
+  {
+    id: "pc-anthropic",
+    display_name: "Anthropic",
+    provider: "anthropic",
+    base_url: null,
+    created_at: 1_760_000_100,
+    updated_at: 1_760_000_100,
+    api_key_set: true,
+  },
+];
+
+function verifiedModelsByProvider(): Record<string, string[]> {
+  const byProvider: Record<string, string[]> = {};
+  const add = (model: string) => {
+    const [provider, ...rest] = model.split("/");
+    if (!provider || rest.length === 0) return;
+    byProvider[provider] ??= [];
+    if (!byProvider[provider].includes(rest.join("/"))) {
+      byProvider[provider].push(rest.join("/"));
+    }
+  };
+  MOCK_VERIFIED_MODELS.forEach(add);
+  MOCK_PROVIDER_CONNECTIONS.filter((c) => c.api_key_set).forEach((c) => {
+    MOCK_MODELS.filter((m) => m.startsWith(`${c.provider}/`)).forEach(add);
+  });
+  return byProvider;
+}
+
 // Matches the pinned `@openhands/typescript-client`, so mock mode models a
 // server that actually ships this schema.
 const MOCK_AGENT_SERVER_VERSION = "1.64.0";
@@ -788,8 +840,63 @@ export const SETTINGS_HANDLERS = [
   ),
 
   http.get("*/api/llm/models/verified", async () =>
-    HttpResponse.json({ models: MOCK_VERIFIED_MODELS_BY_PROVIDER }),
+    HttpResponse.json({ models: verifiedModelsByProvider() }),
   ),
+
+  http.get("*/api/llm/provider-connections", async () =>
+    HttpResponse.json(MOCK_PROVIDER_CONNECTIONS),
+  ),
+
+  http.post("*/api/llm/provider-connections", async ({ request }) => {
+    const body = (await request.json()) as {
+      display_name?: string;
+      provider?: string;
+      api_key?: string;
+      base_url?: string | null;
+    };
+    const now = Math.floor(Date.now() / 1000);
+    const connection = {
+      id: `pc-${now}-${MOCK_PROVIDER_CONNECTIONS.length}`,
+      display_name: body.display_name ?? body.provider ?? "connection",
+      provider: body.provider ?? "custom",
+      base_url: body.base_url ?? null,
+      created_at: now,
+      updated_at: now,
+      api_key_set: Boolean(body.api_key),
+    };
+    MOCK_PROVIDER_CONNECTIONS.push(connection);
+    return HttpResponse.json(connection);
+  }),
+
+  http.patch(
+    "*/api/llm/provider-connections/:id",
+    async ({ params, request }) => {
+      const connection = MOCK_PROVIDER_CONNECTIONS.find(
+        (c) => c.id === params.id,
+      );
+      if (!connection) return new HttpResponse(null, { status: 404 });
+      const body = (await request.json()) as {
+        display_name?: string;
+        provider?: string;
+        api_key?: string;
+        base_url?: string | null;
+      };
+      if (body.display_name) connection.display_name = body.display_name;
+      if (body.provider) connection.provider = body.provider;
+      if (body.base_url !== undefined) connection.base_url = body.base_url;
+      if (body.api_key) connection.api_key_set = true;
+      connection.updated_at = Math.floor(Date.now() / 1000);
+      return HttpResponse.json(connection);
+    },
+  ),
+
+  http.delete("*/api/llm/provider-connections/:id", async ({ params }) => {
+    const index = MOCK_PROVIDER_CONNECTIONS.findIndex(
+      (c) => c.id === params.id,
+    );
+    if (index >= 0) MOCK_PROVIDER_CONNECTIONS.splice(index, 1);
+    return new HttpResponse(null, { status: 204 });
+  }),
 
   http.get("*/api/llm/providers", async () =>
     HttpResponse.json({ providers: MOCK_MODEL_PROVIDERS }),

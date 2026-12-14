@@ -6,6 +6,7 @@ import {
   LLM_PROFILES_QUERY_KEYS,
   PROVIDER_CONNECTIONS_QUERY_KEYS,
 } from "#/hooks/query/query-keys";
+import { invalidateLlmCatalogQueries } from "./invalidate-llm-catalog";
 
 interface UpdateProviderConnectionVariables {
   id: string;
@@ -27,6 +28,7 @@ export function useUpdateProviderConnection() {
       await queryClient.invalidateQueries({
         queryKey: LLM_PROFILES_QUERY_KEYS.all,
       });
+      await invalidateLlmCatalogQueries(queryClient);
     },
     // Consumers handle errors with try-catch and manual toasts.
     meta: { disableToast: true },

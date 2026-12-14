@@ -3,6 +3,7 @@ import ProviderConnectionsService, {
   type CreateProviderConnectionRequest,
 } from "#/api/provider-connections-service/provider-connections-service.api";
 import { PROVIDER_CONNECTIONS_QUERY_KEYS } from "#/hooks/query/query-keys";
+import { invalidateLlmCatalogQueries } from "./invalidate-llm-catalog";
 
 export function useCreateProviderConnection() {
   const queryClient = useQueryClient();
@@ -14,6 +15,7 @@ export function useCreateProviderConnection() {
       await queryClient.invalidateQueries({
         queryKey: PROVIDER_CONNECTIONS_QUERY_KEYS.all,
       });
+      await invalidateLlmCatalogQueries(queryClient);
     },
     // Consumers handle errors with try-catch and manual toasts.
     meta: { disableToast: true },
