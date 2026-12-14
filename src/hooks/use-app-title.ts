@@ -7,7 +7,7 @@ import {
   useCanvasExtensionsRuntime,
 } from "#/components/features/canvas-extensions/canvas-extensions-runtime";
 
-const APP_TITLE = "novaagent";
+const APP_TITLE = "Nova";
 
 export const useAppTitle = () => {
   const appRoute = useMatch("/extensions/:extensionName/*");

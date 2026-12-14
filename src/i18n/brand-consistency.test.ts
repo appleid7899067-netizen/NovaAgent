@@ -11,10 +11,11 @@ const catalog = JSON.parse(
 /**
  * Strings that legitimately name the upstream product because they describe
  * something outside this app: the hosted service, its licensing, its model
- * provider, or its extension catalog. Everything else speaks as novaagent.
+ * provider, or its extension catalog. Everything else speaks as Nova.
  */
 const EXTERNAL_PRODUCT_KEYS = new Set([
   "BACKEND$CHOOSER_DESCRIPTION",
+  "BRANDING$UPSTREAM_CREDIT",
   "BACKEND$CLOUD_DESCRIPTION",
   "BACKEND$CLOUD_OPTION_DESCRIPTION",
   "BACKEND$CLOUD_TITLE",

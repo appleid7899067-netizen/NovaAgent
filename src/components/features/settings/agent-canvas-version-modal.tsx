@@ -250,7 +250,7 @@ export function AgentCanvasVersionModal({
         ) : null}
 
         <p
-          data-testid="novaagent-upstream-credit"
+          data-testid="nova-upstream-credit"
           className="border-t border-border pt-4 text-xs leading-5 text-muted"
         >
           <a

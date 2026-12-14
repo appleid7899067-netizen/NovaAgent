@@ -384,7 +384,7 @@ async function launchCloudChild(
   const backend = pickCloudBackendForLaunch();
   if (!backend) {
     return failure(
-      "No hosted backend is connected in novaagent.",
+      "No hosted backend is connected in Nova.",
       'Ask the user to connect a hosted backend from the backend picker, then call this tool again — or relaunch now with target="local".',
     );
   }

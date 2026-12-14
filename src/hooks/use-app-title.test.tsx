@@ -39,7 +39,7 @@ describe("useAppTitle", () => {
   it("returns the OSS app title outside conversations", async () => {
     const { result } = renderAppTitleHook();
 
-    await waitFor(() => expect(result.current).toBe("novaagent"));
+    await waitFor(() => expect(result.current).toBe("Nova"));
   });
 
   it("returns the conversation title with the OSS app name", async () => {
@@ -51,9 +51,7 @@ describe("useAppTitle", () => {
 
     const { result } = renderAppTitleHook();
 
-    await waitFor(() =>
-      expect(result.current).toBe("My Conversation | novaagent"),
-    );
+    await waitFor(() => expect(result.current).toBe("My Conversation | Nova"));
   });
 
   it("returns the app name while conversation data is loading", async () => {
@@ -63,7 +61,7 @@ describe("useAppTitle", () => {
 
     const { result } = renderAppTitleHook();
 
-    await waitFor(() => expect(result.current).toBe("novaagent"));
+    await waitFor(() => expect(result.current).toBe("Nova"));
   });
 
   it.each([
@@ -87,7 +85,7 @@ describe("useAppTitle", () => {
       const { result } = renderAppTitleHook();
 
       await waitFor(() =>
-        expect(result.current).toBe(`${emoji} My Conversation | novaagent`),
+        expect(result.current).toBe(`${emoji} My Conversation | Nova`),
       );
     },
   );
@@ -105,7 +103,7 @@ describe("useAppTitle", () => {
     const { result } = renderAppTitleHook();
 
     await waitFor(() =>
-      expect(result.current).toBe("🟢 My Conversation | novaagent"),
+      expect(result.current).toBe("🟢 My Conversation | Nova"),
     );
   });
 
@@ -118,8 +116,6 @@ describe("useAppTitle", () => {
 
     const { result } = renderAppTitleHook();
 
-    await waitFor(() =>
-      expect(result.current).toBe("My Conversation | novaagent"),
-    );
+    await waitFor(() => expect(result.current).toBe("My Conversation | Nova"));
   });
 });

@@ -764,29 +764,15 @@ interface MockProviderConnection {
   api_key_set: boolean;
 }
 
-const MOCK_PROVIDER_CONNECTIONS: MockProviderConnection[] = [
-  {
-    id: "pc-openhands",
-    display_name: "OpenHands",
-    provider: "openhands",
-    base_url: null,
-    created_at: 1_760_000_000,
-    updated_at: 1_760_000_000,
-    api_key_set: true,
-  },
-  {
-    id: "pc-anthropic",
-    display_name: "Anthropic",
-    provider: "anthropic",
-    base_url: null,
-    created_at: 1_760_000_100,
-    updated_at: 1_760_000_100,
-    api_key_set: true,
-  },
-];
+const MOCK_PROVIDER_CONNECTIONS: MockProviderConnection[] = [];
 
 function verifiedModelsByProvider(): Record<string, string[]> {
   const byProvider: Record<string, string[]> = {};
+  Object.entries(MOCK_VERIFIED_MODELS_BY_PROVIDER).forEach(
+    ([provider, models]) => {
+      byProvider[provider] = [...models];
+    },
+  );
   const add = (model: string) => {
     const [provider, ...rest] = model.split("/");
     if (!provider || rest.length === 0) return;
@@ -795,7 +781,6 @@ function verifiedModelsByProvider(): Record<string, string[]> {
       byProvider[provider].push(rest.join("/"));
     }
   };
-  MOCK_VERIFIED_MODELS.forEach(add);
   MOCK_PROVIDER_CONNECTIONS.filter((c) => c.api_key_set).forEach((c) => {
     MOCK_MODELS.filter((m) => m.startsWith(`${c.provider}/`)).forEach(add);
   });

@@ -285,7 +285,7 @@ function AgentCanvasUpdateModal({
           ) : null}
 
           <a
-            data-testid="novaagent-upstream-credit"
+            data-testid="nova-upstream-credit"
             href="https://github.com/OpenHands/agent-canvas"
             target="_blank"
             rel="noopener noreferrer"

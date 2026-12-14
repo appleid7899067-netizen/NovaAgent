@@ -1558,7 +1558,7 @@
     "th": "URL"
   },
   "HOME$WHAT_TO_WORK_ON": {
-    "en": "What do you want to work on?",
+    "en": "What should Nova work on?",
     "ja": "何に取り組みますか？",
     "zh-CN": "你想处理什么工作？",
     "zh-TW": "你想處理什麼工作？",
@@ -1574,10 +1574,10 @@
     "uk": "Над чим ви хочете працювати?",
     "ca": "En què vols treballar?",
     "id": "Apa yang ingin Anda kerjakan?",
-    "th": "อยากทำอะไรดี?"
+    "th": "อยากให้ Nova ทำอะไรดี?"
   },
   "HOME$ENGINEERING_TASKS_SUBHEADER": {
-    "en": "Investigate, implement, debug, test, review, or automate work across your codebase.",
+    "en": "Nova investigates, implements, debugs, tests, reviews, or automates work across your codebase.",
     "ja": "コードベース全体で、調査、実装、デバッグ、テスト、レビュー、作業の自動化ができます。",
     "zh-CN": "在你的代码库中调查、实现、调试、测试、审查或自动化工作。",
     "zh-TW": "在你的程式碼庫中調查、實作、除錯、測試、審查或自動化工作。",
@@ -1593,7 +1593,7 @@
     "uk": "Досліджуйте, реалізуйте, налагоджуйте, тестуйте, переглядайте або автоматизуйте роботу у вашій кодовій базі.",
     "ca": "Investiga, implementa, depura, prova, revisa o automatitza el treball al teu codi base.",
     "id": "Selidiki, implementasikan, debug, uji, tinjau, atau otomatiskan pekerjaan di seluruh basis kode Anda.",
-    "th": "ตรวจสอบ พัฒนา ดีบัก ทดสอบ รีวิว หรือทำงานอัตโนมัติในโค้ดของคุณ"
+    "th": "Nova ตรวจสอบ พัฒนา ดีบัก ทดสอบ รีวิว หรือทำงานอัตโนมัติในโค้ดของคุณ"
   },
   "HOME$MODE_TOGGLE_LABEL": {
     "en": "Choose launcher mode",
@@ -2109,7 +2109,7 @@
     "th": "เลือกโปรไฟล์ LLM ให้เอเจนต์นี้"
   },
   "SETTINGS$AGENT_PROFILE_NO_LLM": {
-    "en": "Create an LLM profile first to define a novaagent agent.",
+    "en": "Create an LLM profile first to define a Nova agent.",
     "ja": "OpenHandsエージェントを定義するには、まずLLMプロファイルを作成してください。",
     "zh-CN": "请先创建一个LLM配置文件以定义OpenHands代理。",
     "zh-TW": "請先建立一個LLM設定檔以定義OpenHands代理。",
@@ -2125,7 +2125,7 @@
     "uk": "Спочатку створіть профіль LLM, щоб визначити агента OpenHands.",
     "ca": "Crea primer un perfil LLM per definir un agent OpenHands.",
     "id": "Buat profil LLM terlebih dahulu untuk mendefinisikan agen OpenHands.",
-    "th": "สร้างโปรไฟล์ LLM ก่อนเพื่อกำหนดเอเจนต์ novaagent"
+    "th": "สร้างโปรไฟล์ LLM ก่อนเพื่อกำหนดเอเจนต์ Nova"
   },
   "CHAT$AGENT_PROFILE_PLACEHOLDER": {
     "en": "Agent profile",
@@ -7695,7 +7695,7 @@
     "th": "Git Settings"
   },
   "SETTINGS$GIT_SETTINGS_DESCRIPTION": {
-    "en": "Configure the username and email that novaagent uses to commit changes.",
+    "en": "Configure the username and email that Nova uses to commit changes.",
     "ja": "OpenHandsがコミットに使用するユーザー名とメールを設定します。",
     "zh-CN": "配置OpenHands用于提交更改的用户名和电子邮件。",
     "zh-TW": "配置OpenHands用於提交更改的用戶名和電子郵件。",
@@ -7711,7 +7711,7 @@
     "uk": "Налаштуйте ім'я користувача та електронну пошту, які OpenHands використовує для фіксації змін.",
     "ca": "Configura el nom d'usuari i el correu electrònic que OpenHands utilitza per confirmar els canvis.",
     "id": "Konfigurasikan nama pengguna dan email yang digunakan OpenHands untuk melakukan commit perubahan.",
-    "th": "กำหนดชื่อผู้ใช้และอีเมลที่ novaagent ใช้ในการคอมมิตการเปลี่ยนแปลง"
+    "th": "กำหนดชื่อผู้ใช้และอีเมลที่ Nova ใช้ในการคอมมิตการเปลี่ยนแปลง"
   },
   "SETTINGS$AGENT_SERVER_URL_PLACEHOLDER": {
     "en": "https://agent.example.com",
@@ -7790,42 +7790,42 @@
     "th": "user avatar"
   },
   "BRANDING$OPENHANDS": {
-    "en": "novaagent",
-    "ja": "novaagent",
-    "zh-CN": "novaagent",
-    "zh-TW": "novaagent",
-    "ko-KR": "novaagent",
-    "de": "novaagent",
-    "no": "novaagent",
-    "it": "novaagent",
-    "pt": "novaagent",
-    "es": "novaagent",
-    "ar": "novaagent",
-    "fr": "novaagent",
-    "tr": "novaagent",
-    "uk": "novaagent",
-    "ca": "novaagent",
-    "id": "novaagent",
-    "th": "novaagent"
+    "en": "Nova",
+    "ja": "Nova",
+    "zh-CN": "Nova",
+    "zh-TW": "Nova",
+    "ko-KR": "Nova",
+    "de": "Nova",
+    "no": "Nova",
+    "it": "Nova",
+    "pt": "Nova",
+    "es": "Nova",
+    "ar": "Nova",
+    "fr": "Nova",
+    "tr": "Nova",
+    "uk": "Nova",
+    "ca": "Nova",
+    "id": "Nova",
+    "th": "Nova"
   },
   "BRANDING$OPENHANDS_LOGO": {
-    "en": "novaagent Logo",
-    "ja": "novaagentロゴ",
-    "zh-CN": "novaagent标志",
-    "zh-TW": "novaagent標誌",
-    "ko-KR": "novaagent 로고",
-    "de": "novaagent Logo",
-    "no": "novaagent Logo",
-    "it": "Logo novaagent",
-    "pt": "Logo novaagent",
-    "es": "Logo de novaagent",
-    "ar": "شعار novaagent",
-    "fr": "Logo novaagent",
-    "tr": "novaagent Logosu",
-    "uk": "novaagent лого",
-    "ca": "Logotip d'novaagent",
-    "id": "Logo novaagent",
-    "th": "novaagent Logo"
+    "en": "Nova Logo",
+    "ja": "Novaロゴ",
+    "zh-CN": "Nova标志",
+    "zh-TW": "Nova標誌",
+    "ko-KR": "Nova 로고",
+    "de": "Nova Logo",
+    "no": "Nova Logo",
+    "it": "Logo Nova",
+    "pt": "Logo Nova",
+    "es": "Logo de Nova",
+    "ar": "شعار Nova",
+    "fr": "Logo Nova",
+    "tr": "Nova Logosu",
+    "uk": "Nova лого",
+    "ca": "Logotip d'Nova",
+    "id": "Logo Nova",
+    "th": "Nova Logo"
   },
   "ERROR$GENERIC": {
     "en": "An error occurred",
@@ -9326,7 +9326,7 @@
     "uk": "Почнімо будувати!",
     "ca": "Comencem a construir!",
     "id": "Ayo mulai membangun!",
-    "th": "Let's start building!"
+    "th": "เริ่มสร้างกับ Nova"
   },
   "SUGGESTIONS$HELLO_WORLD": {
     "en": "Create a Hello World app",
@@ -10583,7 +10583,7 @@
     "th": "ส่งออก"
   },
   "AUTOMATIONS$IMPORT_EXPLAIN": {
-    "en": "Import a JSON file exported from novaagent. We'll add it as a disabled automation so you can review it before turning it on.",
+    "en": "Import a JSON file exported from Nova. We'll add it as a disabled automation so you can review it before turning it on.",
     "ja": "OpenHands からエクスポートした JSON ファイルをインポートします。トリガー、プロンプト、プラグインを確認して有効化するまで、無効な状態で追加されます。",
     "zh-CN": "导入从 OpenHands 导出的 JSON 文件。我们会以禁用状态添加该自动化，便于你在启用前检查触发器、提示词和插件。",
     "zh-TW": "匯入從 OpenHands 匯出的 JSON 檔案。我們會以停用狀態新增該自動化，方便你在啟用前檢查觸發條件、提示詞與外掛。",
@@ -10599,7 +10599,7 @@
     "uk": "Імпортуйте JSON-файл, експортований з OpenHands. Ми додамо його як вимкнену автоматизацію, щоб ви могли перевірити тригер, підказку та плагіни перед увімкненням.",
     "ca": "Importeu un fitxer JSON exportat d'OpenHands. L'afegirem com a automatització desactivada perquè en reviseu el disparador, el prompt i els connectors abans d'activar-la.",
     "id": "Impor file JSON yang diekspor dari OpenHands. Kami akan menambahkannya sebagai otomatisasi yang dinonaktifkan agar Anda dapat meninjau pemicu, prompt, dan plugin sebelum menyalakannya.",
-    "th": "นำเข้าไฟล์ JSON ที่ส่งออกจาก novaagent ระบบจะเพิ่มเป็นระบบอัตโนมัติที่ยังปิดอยู่ เพื่อให้คุณตรวจสอบก่อนเปิดใช้งาน"
+    "th": "นำเข้าไฟล์ JSON ที่ส่งออกจาก Nova ระบบจะเพิ่มเป็นระบบอัตโนมัติที่ยังปิดอยู่ เพื่อให้คุณตรวจสอบก่อนเปิดใช้งาน"
   },
   "AUTOMATIONS$IMPORT_DROPZONE": {
     "en": "Drop a .json file here",
@@ -10830,7 +10830,7 @@
     "th": "วิธีสร้างระบบอัตโนมัติ"
   },
   "AUTOMATIONS$EMPTY_OPTION_CONVERSATION_DESC": {
-    "en": "Start a new conversation and tell novaagent to <example><cmd>Create an automation</cmd><purpose>that reviews pull requests every morning</purpose></example>.",
+    "en": "Start a new conversation and tell Nova to <example><cmd>Create an automation</cmd><purpose>that reviews pull requests every morning</purpose></example>.",
     "ja": "新しい会話を開始し、OpenHands に <example><cmd>オートメーションを作成してください</cmd></example> と伝えてください。",
     "zh-CN": "开始新对话，告诉 OpenHands <example><cmd>创建一个自动化</cmd><punct>。</punct></example>",
     "zh-TW": "開始新對話，告訴 OpenHands <example><cmd>建立一個自動化</cmd><punct>。</punct></example>",
@@ -10846,7 +10846,7 @@
     "uk": "Розпочніть нову розмову та попросіть OpenHands <example><cmd>Створіть автоматизацію</cmd><punct>.</punct></example>",
     "ca": "Inicieu una nova conversa i digueu a OpenHands <example><cmd>Crea una automatització</cmd><punct>.</punct></example>",
     "id": "Mulai percakapan baru dan minta OpenHands untuk <example><cmd>Membuat otomatisasi</cmd><punct>.</punct></example>",
-    "th": "เริ่มบทสนทนาใหม่แล้วสั่ง novaagent ว่า <example><cmd>สร้างระบบอัตโนมัติ</cmd><purpose>ที่ตรวจพูลรีเควสทุกเช้า</purpose></example>"
+    "th": "เริ่มบทสนทนาใหม่แล้วสั่ง Nova ว่า <example><cmd>สร้างระบบอัตโนมัติ</cmd><purpose>ที่ตรวจพูลรีเควสทุกเช้า</purpose></example>"
   },
   "AUTOMATIONS$CREATE_INSTRUCTIONS_GUIDANCE": {
     "en": "Include what the automation should do, when it should run, and where to send the results. Be as specific as you would when giving instructions to a capable assistant—the agent handles the schedule and setup.",
@@ -12521,7 +12521,7 @@
     "th": "ดูบันทึก"
   },
   "AUTOMATIONS$DETAIL$DEBUG_WITH_OPENHANDS": {
-    "en": "Debug with novaagent",
+    "en": "Debug with Nova",
     "ja": "OpenHandsでデバッグ",
     "zh-CN": "使用 OpenHands 调试",
     "zh-TW": "使用 OpenHands 偵錯",
@@ -12537,7 +12537,7 @@
     "uk": "Налагодити за допомогою OpenHands",
     "ca": "Depura amb OpenHands",
     "id": "Debug dengan OpenHands",
-    "th": "ดีบักด้วย novaagent"
+    "th": "ดีบักด้วย Nova"
   },
   "AUTOMATIONS$DETAIL$LOGS_TITLE": {
     "en": "Logs",
@@ -15713,7 +15713,7 @@
     "th": "No URL loaded"
   },
   "BROWSER$NO_PAGE_LOADED": {
-    "en": "No page loaded yet. Ask novaagent to open a URL. Example: \"Open https://example.com\"",
+    "en": "No page loaded yet. Ask Nova to open a URL. Example: \"Open https://example.com\"",
     "ja": "まだページは読み込まれていません。OpenHandsにURLを開くよう指示してください。例: \"Open https://example.com\"",
     "zh-CN": "尚未加载页面。请使用OpenHands打开网址。示例：\"Open https://example.com\"",
     "zh-TW": "尚未載入頁面。請指示 OpenHands 開啟網址。範例：\"Open https://example.com\"",
@@ -15729,7 +15729,7 @@
     "uk": "Сторінка ще не завантажена. Попросіть OpenHands відкрити URL-адресу. Приклад: \"Open https://example.com\"",
     "ca": "Encara no s'ha carregat cap pàgina. Demaneu a OpenHands que obri una URL. Exemple: \"Obre https://example.com\"",
     "id": "Belum ada halaman yang dimuat. Minta OpenHands membuka URL. Contoh: \"Buka https://example.com\"",
-    "th": "ยังไม่มีหน้าเว็บที่โหลด สั่ง novaagent ให้เปิด URL ตัวอย่าง: \"เปิด https://example.com\""
+    "th": "ยังไม่มีหน้าเว็บที่โหลด สั่ง Nova ให้เปิด URL ตัวอย่าง: \"เปิด https://example.com\""
   },
   "USER$AVATAR_PLACEHOLDER": {
     "en": "user avatar placeholder",
@@ -17100,7 +17100,7 @@
     "th": "กำลังสร้างรันไทม์..."
   },
   "SUGGESTIONS$WHAT_TO_BUILD": {
-    "en": "What do you want to build?",
+    "en": "What should Nova build?",
     "ja": "何を開発しますか？",
     "zh-CN": "你想要构建什么？",
     "zh-TW": "你想要建構什麼？",
@@ -17116,7 +17116,7 @@
     "uk": "Що ви хочете побудувати?",
     "ca": "Què vols construir?",
     "id": "Apa yang ingin Anda bangun?",
-    "th": "คุณต้องการสร้างอะไร?"
+    "th": "อยากให้ Nova สร้างอะไร?"
   },
   "BUTTON$EXPORT_CONVERSATION": {
     "en": "Export Conversation",
@@ -18012,7 +18012,7 @@
     "th": "Agent Class:"
   },
   "SYSTEM_MESSAGE_MODAL$OPENHANDS_VERSION": {
-    "en": "novaagent Version:",
+    "en": "Nova Version:",
     "zh-CN": "OpenHands 版本：",
     "zh-TW": "OpenHands 版本：",
     "ko-KR": "OpenHands 버전:",
@@ -18028,7 +18028,7 @@
     "uk": "OpenHands версія:",
     "ca": "Versió d'OpenHands:",
     "id": "Versi OpenHands:",
-    "th": "เวอร์ชัน novaagent:"
+    "th": "เวอร์ชัน Nova:"
   },
   "SYSTEM_MESSAGE_MODAL$SYSTEM_MESSAGE_TAB": {
     "en": "System Message",
@@ -25574,7 +25574,7 @@
     "th": "OpenHands Cloud"
   },
   "BACKEND$CLOUD_DESCRIPTION": {
-    "en": "Connect instantly to OpenHands Cloud to use novaagent",
+    "en": "Connect instantly to OpenHands Cloud to use Nova",
     "ja": "セットアップをスキップ — OpenHands Cloud アカウントですぐに接続できます。",
     "zh-CN": "跳过设置 — 使用您的 OpenHands Cloud 帐户即时连接。",
     "zh-TW": "跳過設定 — 使用您的 OpenHands Cloud 帳戶即時連線。",
@@ -25589,8 +25589,8 @@
     "de": "Überspringen Sie die Einrichtung — verbinden Sie sich sofort mit Ihrem OpenHands Cloud-Konto.",
     "uk": "Пропустіть налаштування — підключіться миттєво за допомогою облікового запису OpenHands Cloud.",
     "ca": "Ometeu la configuració — connecteu-vos instantàniament amb el vostre compte d'OpenHands Cloud.",
-    "id": "Hubungkan segera ke OpenHands Cloud untuk menggunakan novaagent",
-    "th": "เชื่อมต่อ OpenHands Cloud เพื่อใช้งาน novaagent ได้ทันที"
+    "id": "Hubungkan segera ke OpenHands Cloud untuk menggunakan Nova",
+    "th": "เชื่อมต่อ OpenHands Cloud เพื่อใช้งาน Nova ได้ทันที"
   },
   "BACKEND$CONNECT": {
     "en": "Connect",
@@ -25764,7 +25764,7 @@
     "th": "ลองอีกครั้ง"
   },
   "TELEMETRY$CONSENT_TITLE": {
-    "en": "Help improve novaagent",
+    "en": "Help improve Nova",
     "ja": "OpenHandsの改善にご協力ください",
     "zh-CN": "帮助改进 OpenHands",
     "zh-TW": "幫助改進 OpenHands",
@@ -25780,7 +25780,7 @@
     "tr": "OpenHands'i geliştirmeye yardım edin",
     "uk": "Допоможіть покращити OpenHands",
     "id": "Bantu tingkatkan OpenHands",
-    "th": "ช่วยปรับปรุง novaagent"
+    "th": "ช่วยปรับปรุง Nova"
   },
   "TELEMETRY$CONSENT_DESCRIPTION": {
     "en": "We collect anonymous usage data to improve the product. No personal information is collected. You can change this setting anytime.",
@@ -27360,23 +27360,23 @@
     "th": "Collapse actions"
   },
   "ONBOARDING$TITLE": {
-    "en": "Welcome to novaagent",
-    "ja": "novaagent へようこそ",
-    "zh-CN": "欢迎使用 novaagent",
-    "zh-TW": "歡迎使用 novaagent",
-    "ko-KR": "novaagent에 오신 것을 환영합니다",
-    "no": "Velkommen til novaagent",
-    "ar": "مرحبًا بك في novaagent",
-    "de": "Willkommen bei novaagent",
-    "fr": "Bienvenue dans novaagent",
-    "it": "Benvenuto in novaagent",
-    "pt": "Bem-vindo ao novaagent",
-    "es": "Te damos la bienvenida a novaagent",
-    "ca": "Us donem la benvinguda a novaagent",
-    "tr": "novaagent'e hoş geldiniz",
-    "uk": "Ласкаво просимо до novaagent",
-    "id": "Selamat datang di novaagent",
-    "th": "Welcome to novaagent"
+    "en": "Welcome to Nova",
+    "ja": "Nova へようこそ",
+    "zh-CN": "欢迎使用 Nova",
+    "zh-TW": "歡迎使用 Nova",
+    "ko-KR": "Nova에 오신 것을 환영합니다",
+    "no": "Velkommen til Nova",
+    "ar": "مرحبًا بك في Nova",
+    "de": "Willkommen bei Nova",
+    "fr": "Bienvenue dans Nova",
+    "it": "Benvenuto in Nova",
+    "pt": "Bem-vindo ao Nova",
+    "es": "Te damos la bienvenida a Nova",
+    "ca": "Us donem la benvinguda a Nova",
+    "tr": "Nova'e hoş geldiniz",
+    "uk": "Ласкаво просимо до Nova",
+    "id": "Selamat datang di Nova",
+    "th": "Welcome to Nova"
   },
   "ONBOARDING$NEXT": {
     "en": "Next",
@@ -27474,7 +27474,7 @@
     "th": "Pick the agent that will drive your conversations. You can change this later."
   },
   "ONBOARDING$AGENT_OPENHANDS_DESCRIPTION": {
-    "en": "The default novaagent agent. Best for general-purpose coding and exploration.",
+    "en": "The default Nova agent. Best for general-purpose coding and exploration.",
     "ja": "デフォルトの OpenHands エージェント。汎用的なコーディングや探索に最適です。",
     "zh-CN": "默认的 OpenHands 智能体。最适合通用的编码和探索。",
     "zh-TW": "預設的 OpenHands 代理。最適合通用程式設計與探索。",
@@ -27490,7 +27490,7 @@
     "tr": "Varsayılan OpenHands aracı. Genel amaçlı kodlama ve keşif için idealdir.",
     "uk": "Стандартний агент OpenHands. Найкраще підходить для універсального програмування та дослідження.",
     "id": "Agen OpenHands default. Terbaik untuk coding dan penjelajahan serbaguna.",
-    "th": "เอเจนต์เริ่มต้นของ novaagent เหมาะกับงานเขียนโค้ดและสำรวจทั่วไป"
+    "th": "เอเจนต์เริ่มต้นของ Nova เหมาะกับงานเขียนโค้ดและสำรวจทั่วไป"
   },
   "ONBOARDING$AGENT_CLAUDE_CODE_DESCRIPTION": {
     "en": "Anthropic's Claude Code agent.",
@@ -27626,7 +27626,7 @@
     "th": "Login to cloud"
   },
   "ONBOARDING$BACKEND_SUBTITLE": {
-    "en": "novaagent talks to an agent server. Make sure the default backend is reachable.",
+    "en": "Nova talks to an agent server. Make sure the default backend is reachable.",
     "ja": "OpenHands はエージェントサーバーと通信します。デフォルトのバックエンドに接続できることを確認してください。",
     "zh-CN": "OpenHands 通过智能体服务器进行通信。请确认默认后端可访问。",
     "zh-TW": "OpenHands 透過代理伺服器溝通。請確認預設後端可連線。",
@@ -27642,7 +27642,7 @@
     "tr": "OpenHands bir aracı sunucusuyla iletişim kurar. Varsayılan sunucuya erişilebildiğinden emin olun.",
     "uk": "OpenHands взаємодіє з агент-сервером. Переконайтеся, що типовий бекенд доступний.",
     "id": "OpenHands berkomunikasi dengan server agen. Pastikan backend default dapat dijangkau.",
-    "th": "novaagent เชื่อมต่อกับเอเจนต์เซิร์ฟเวอร์ ตรวจสอบว่าแบ็กเอนด์เริ่มต้นใช้งานได้"
+    "th": "Nova เชื่อมต่อกับเอเจนต์เซิร์ฟเวอร์ ตรวจสอบว่าแบ็กเอนด์เริ่มต้นใช้งานได้"
   },
   "ONBOARDING$BACKEND_CONNECTED_TITLE": {
     "en": "You're connected! 🎉",
@@ -27892,7 +27892,7 @@
     "th": "Say hello 👋"
   },
   "ONBOARDING$HELLO_SUBTITLE": {
-    "en": "Send your first message to novaagent. We'll start a fresh conversation with no workspace.",
+    "en": "Send your first message to Nova. We'll start a fresh conversation with no workspace.",
     "ja": "OpenHands に最初のメッセージを送信しましょう。ワークスペースなしの新しい会話を開始します。",
     "zh-CN": "向 OpenHands 发送你的第一条消息。我们将启动一个无工作区的新对话。",
     "zh-TW": "向 OpenHands 傳送第一則訊息。我們會開始一個沒有工作區的新對話。",
@@ -27908,10 +27908,10 @@
     "tr": "OpenHands'e ilk mesajınızı gönderin. Çalışma alanı olmadan yeni bir sohbet başlatacağız.",
     "uk": "Надішліть перше повідомлення до OpenHands. Почнемо нову розмову без робочого простору.",
     "id": "Kirim pesan pertama Anda ke OpenHands. Kami akan memulai percakapan baru tanpa ruang kerja.",
-    "th": "ส่งข้อความแรกถึง novaagent ระบบจะเริ่มบทสนทนาใหม่โดยไม่ผูกกับเวิร์กสเปซ"
+    "th": "ส่งข้อความแรกถึง Nova ระบบจะเริ่มบทสนทนาใหม่โดยไม่ผูกกับเวิร์กสเปซ"
   },
   "ONBOARDING$HELLO_DEFAULT_MESSAGE": {
-    "en": "Create a basic webpage explaining what novaagent can do.",
+    "en": "Create a basic webpage explaining what Nova can do.",
     "ja": "OpenHands でできることを説明する簡単な Web ページを作成して。",
     "zh-CN": "创建一个简单的网页，说明 OpenHands 能做什么。",
     "zh-TW": "建立一個簡單的網頁，說明 OpenHands 能做什麼。",
@@ -27927,7 +27927,7 @@
     "tr": "OpenHands'in neler yapabileceğini anlatan basit bir web sayfası oluştur.",
     "uk": "Створи просту вебсторінку, що пояснює, на що здатний OpenHands.",
     "id": "Buat halaman web dasar yang menjelaskan apa yang bisa dilakukan OpenHands.",
-    "th": "สร้างหน้าเว็บง่าย ๆ อธิบายว่า novaagent ทำอะไรได้บ้าง"
+    "th": "สร้างหน้าเว็บง่าย ๆ อธิบายว่า Nova ทำอะไรได้บ้าง"
   },
   "ONBOARDING$HELLO_LAUNCHING": {
     "en": "Starting conversation…",
@@ -29469,23 +29469,23 @@
     "th": "ปรับแต่ง"
   },
   "SETTINGS$APPS_PAGE_TITLE": {
-    "en": "Apps for novaagent",
-    "ja": "novaagent 向けアプリ",
-    "zh-CN": "novaagent 应用",
-    "zh-TW": "novaagent 應用程式",
-    "ko-KR": "novaagent용 앱",
-    "no": "Apper for novaagent",
-    "ar": "تطبيقات novaagent",
-    "de": "Apps für novaagent",
-    "fr": "Applications pour novaagent",
-    "it": "App per novaagent",
-    "pt": "Aplicativos para o novaagent",
-    "es": "Aplicaciones para novaagent",
-    "tr": "novaagent Uygulamaları",
-    "uk": "Застосунки для novaagent",
-    "ca": "Aplicacions per a novaagent",
-    "id": "Aplikasi untuk novaagent",
-    "th": "Apps for novaagent"
+    "en": "Apps for Nova",
+    "ja": "Nova 向けアプリ",
+    "zh-CN": "Nova 应用",
+    "zh-TW": "Nova 應用程式",
+    "ko-KR": "Nova용 앱",
+    "no": "Apper for Nova",
+    "ar": "تطبيقات Nova",
+    "de": "Apps für Nova",
+    "fr": "Applications pour Nova",
+    "it": "App per Nova",
+    "pt": "Aplicativos para o Nova",
+    "es": "Aplicaciones para Nova",
+    "tr": "Nova Uygulamaları",
+    "uk": "Застосунки для Nova",
+    "ca": "Aplicacions per a Nova",
+    "id": "Aplikasi untuk Nova",
+    "th": "Apps for Nova"
   },
   "NAV$COMING_SOON": {
     "en": "Coming Soon",
@@ -30134,23 +30134,23 @@
     "th": "No apps are installed on this backend."
   },
   "SETTINGS$APPS_TRUST_NOTICE": {
-    "en": "This app runs trusted JavaScript inside novaagent and can make authenticated requests to the active Agent Server. Review its source and revision before enabling it.",
-    "ja": "このアプリは novaagent 内で信頼された JavaScript を実行し、アクティブな Agent Server に認証済みリクエストを送信できます。有効にする前に、ソースとリビジョンを確認してください。",
-    "zh-CN": "此应用会在 novaagent 中运行受信任的 JavaScript，并可向当前 Agent Server 发出经过身份验证的请求。启用前请检查其源代码和修订版本。",
-    "zh-TW": "此應用程式會在 novaagent 中執行受信任的 JavaScript，並可向目前的 Agent Server 發出經過驗證的請求。啟用前請檢查其原始碼和修訂版本。",
-    "ko-KR": "이 앱은 novaagent 내부에서 신뢰할 수 있는 JavaScript를 실행하며 활성 Agent Server에 인증된 요청을 보낼 수 있습니다. 활성화하기 전에 소스와 리비전을 검토하세요.",
-    "no": "Denne appen kjører klarert JavaScript i novaagent og kan sende autentiserte forespørsler til den aktive Agent Server. Se gjennom kilden og revisjonen før du aktiverer den.",
-    "ar": "يشغّل هذا التطبيق JavaScript موثوقًا داخل novaagent ويمكنه إرسال طلبات مصادَق عليها إلى Agent Server النشط. راجع مصدره ومراجعته قبل تمكينه.",
-    "de": "Diese App führt vertrauenswürdiges JavaScript in novaagent aus und kann authentifizierte Anfragen an den aktiven Agent Server senden. Prüfe Quelle und Revision, bevor du sie aktivierst.",
-    "fr": "Cette application exécute du JavaScript de confiance dans novaagent et peut envoyer des requêtes authentifiées à l’Agent Server actif. Vérifiez sa source et sa révision avant de l’activer.",
-    "it": "Questa app esegue JavaScript attendibile in novaagent e può inviare richieste autenticate all’Agent Server attivo. Esamina l’origine e la revisione prima di abilitarla.",
-    "pt": "Este aplicativo executa JavaScript confiável no novaagent e pode fazer solicitações autenticadas ao Agent Server ativo. Revise a origem e a revisão antes de habilitá-lo.",
-    "es": "Esta aplicación ejecuta JavaScript de confianza dentro de novaagent y puede realizar solicitudes autenticadas al Agent Server activo. Revisa su origen y revisión antes de habilitarla.",
-    "tr": "Bu uygulama novaagent içinde güvenilir JavaScript çalıştırır ve etkin Agent Server’a kimliği doğrulanmış istekler gönderebilir. Etkinleştirmeden önce kaynağını ve revizyonunu inceleyin.",
-    "uk": "Цей застосунок запускає довірений JavaScript в novaagent і може надсилати автентифіковані запити до активного Agent Server. Перевірте його джерело та ревізію перед увімкненням.",
-    "ca": "Aquesta aplicació executa JavaScript de confiança dins d’novaagent i pot fer sol·licituds autenticades a l’Agent Server actiu. Revisa’n l’origen i la revisió abans d’activar-la.",
-    "id": "Aplikasi ini menjalankan JavaScript tepercaya di dalam novaagent dan dapat membuat permintaan terautentikasi ke Agent Server yang aktif. Tinjau sumber dan revisinya sebelum mengaktifkannya.",
-    "th": "This app runs trusted JavaScript inside novaagent and can make authenticated requests to the active Agent Server. Review its source and revision before enabling it."
+    "en": "This app runs trusted JavaScript inside Nova and can make authenticated requests to the active Agent Server. Review its source and revision before enabling it.",
+    "ja": "このアプリは Nova 内で信頼された JavaScript を実行し、アクティブな Agent Server に認証済みリクエストを送信できます。有効にする前に、ソースとリビジョンを確認してください。",
+    "zh-CN": "此应用会在 Nova 中运行受信任的 JavaScript，并可向当前 Agent Server 发出经过身份验证的请求。启用前请检查其源代码和修订版本。",
+    "zh-TW": "此應用程式會在 Nova 中執行受信任的 JavaScript，並可向目前的 Agent Server 發出經過驗證的請求。啟用前請檢查其原始碼和修訂版本。",
+    "ko-KR": "이 앱은 Nova 내부에서 신뢰할 수 있는 JavaScript를 실행하며 활성 Agent Server에 인증된 요청을 보낼 수 있습니다. 활성화하기 전에 소스와 리비전을 검토하세요.",
+    "no": "Denne appen kjører klarert JavaScript i Nova og kan sende autentiserte forespørsler til den aktive Agent Server. Se gjennom kilden og revisjonen før du aktiverer den.",
+    "ar": "يشغّل هذا التطبيق JavaScript موثوقًا داخل Nova ويمكنه إرسال طلبات مصادَق عليها إلى Agent Server النشط. راجع مصدره ومراجعته قبل تمكينه.",
+    "de": "Diese App führt vertrauenswürdiges JavaScript in Nova aus und kann authentifizierte Anfragen an den aktiven Agent Server senden. Prüfe Quelle und Revision, bevor du sie aktivierst.",
+    "fr": "Cette application exécute du JavaScript de confiance dans Nova et peut envoyer des requêtes authentifiées à l’Agent Server actif. Vérifiez sa source et sa révision avant de l’activer.",
+    "it": "Questa app esegue JavaScript attendibile in Nova e può inviare richieste autenticate all’Agent Server attivo. Esamina l’origine e la revisione prima di abilitarla.",
+    "pt": "Este aplicativo executa JavaScript confiável no Nova e pode fazer solicitações autenticadas ao Agent Server ativo. Revise a origem e a revisão antes de habilitá-lo.",
+    "es": "Esta aplicación ejecuta JavaScript de confianza dentro de Nova y puede realizar solicitudes autenticadas al Agent Server activo. Revisa su origen y revisión antes de habilitarla.",
+    "tr": "Bu uygulama Nova içinde güvenilir JavaScript çalıştırır ve etkin Agent Server’a kimliği doğrulanmış istekler gönderebilir. Etkinleştirmeden önce kaynağını ve revizyonunu inceleyin.",
+    "uk": "Цей застосунок запускає довірений JavaScript в Nova і може надсилати автентифіковані запити до активного Agent Server. Перевірте його джерело та ревізію перед увімкненням.",
+    "ca": "Aquesta aplicació executa JavaScript de confiança dins d’Nova i pot fer sol·licituds autenticades a l’Agent Server actiu. Revisa’n l’origen i la revisió abans d’activar-la.",
+    "id": "Aplikasi ini menjalankan JavaScript tepercaya di dalam Nova dan dapat membuat permintaan terautentikasi ke Agent Server yang aktif. Tinjau sumber dan revisinya sebelum mengaktifkannya.",
+    "th": "This app runs trusted JavaScript inside Nova and can make authenticated requests to the active Agent Server. Review its source and revision before enabling it."
   },
   "SETTINGS$APPS_ENABLE_ACTION": {
     "en": "Enable trusted app",
@@ -30267,23 +30267,23 @@
     "th": "App uninstalled."
   },
   "SETTINGS$APPS_ENABLE_CONFIRM": {
-    "en": "This app runs trusted JavaScript inside novaagent and can make authenticated requests to the active Agent Server. Review its source and revision before enabling it.",
-    "ja": "このアプリは novaagent 内で信頼された JavaScript を実行し、アクティブな Agent Server に認証済みリクエストを送信できます。有効にする前に、ソースとリビジョンを確認してください。",
-    "zh-CN": "此应用会在 novaagent 中运行受信任的 JavaScript，并可向当前 Agent Server 发出经过身份验证的请求。启用前请检查其源代码和修订版本。",
-    "zh-TW": "此應用程式會在 novaagent 中執行受信任的 JavaScript，並可向目前的 Agent Server 發出經過驗證的請求。啟用前請檢查其原始碼和修訂版本。",
-    "ko-KR": "이 앱은 novaagent 내부에서 신뢰할 수 있는 JavaScript를 실행하며 활성 Agent Server에 인증된 요청을 보낼 수 있습니다. 활성화하기 전에 소스와 리비전을 검토하세요.",
-    "no": "Denne appen kjører klarert JavaScript i novaagent og kan sende autentiserte forespørsler til den aktive Agent Server. Se gjennom kilden og revisjonen før du aktiverer den.",
-    "ar": "يشغّل هذا التطبيق JavaScript موثوقًا داخل novaagent ويمكنه إرسال طلبات مصادَق عليها إلى Agent Server النشط. راجع مصدره ومراجعته قبل تمكينه.",
-    "de": "Diese App führt vertrauenswürdiges JavaScript in novaagent aus und kann authentifizierte Anfragen an den aktiven Agent Server senden. Prüfe Quelle und Revision, bevor du sie aktivierst.",
-    "fr": "Cette application exécute du JavaScript de confiance dans novaagent et peut envoyer des requêtes authentifiées à l’Agent Server actif. Vérifiez sa source et sa révision avant de l’activer.",
-    "it": "Questa app esegue JavaScript attendibile in novaagent e può inviare richieste autenticate all’Agent Server attivo. Esamina l’origine e la revisione prima di abilitarla.",
-    "pt": "Este aplicativo executa JavaScript confiável no novaagent e pode fazer solicitações autenticadas ao Agent Server ativo. Revise a origem e a revisão antes de habilitá-lo.",
-    "es": "Esta aplicación ejecuta JavaScript de confianza dentro de novaagent y puede realizar solicitudes autenticadas al Agent Server activo. Revisa su origen y revisión antes de habilitarla.",
-    "tr": "Bu uygulama novaagent içinde güvenilir JavaScript çalıştırır ve etkin Agent Server’a kimliği doğrulanmış istekler gönderebilir. Etkinleştirmeden önce kaynağını ve revizyonunu inceleyin.",
-    "uk": "Цей застосунок запускає довірений JavaScript в novaagent і може надсилати автентифіковані запити до активного Agent Server. Перевірте його джерело та ревізію перед увімкненням.",
-    "ca": "Aquesta aplicació executa JavaScript de confiança dins d’novaagent i pot fer sol·licituds autenticades a l’Agent Server actiu. Revisa’n l’origen i la revisió abans d’activar-la.",
-    "id": "Aplikasi ini menjalankan JavaScript tepercaya di dalam novaagent dan dapat membuat permintaan terautentikasi ke Agent Server yang aktif. Tinjau sumber dan revisinya sebelum mengaktifkannya.",
-    "th": "This app runs trusted JavaScript inside novaagent and can make authenticated requests to the active Agent Server. Review its source and revision before enabling it."
+    "en": "This app runs trusted JavaScript inside Nova and can make authenticated requests to the active Agent Server. Review its source and revision before enabling it.",
+    "ja": "このアプリは Nova 内で信頼された JavaScript を実行し、アクティブな Agent Server に認証済みリクエストを送信できます。有効にする前に、ソースとリビジョンを確認してください。",
+    "zh-CN": "此应用会在 Nova 中运行受信任的 JavaScript，并可向当前 Agent Server 发出经过身份验证的请求。启用前请检查其源代码和修订版本。",
+    "zh-TW": "此應用程式會在 Nova 中執行受信任的 JavaScript，並可向目前的 Agent Server 發出經過驗證的請求。啟用前請檢查其原始碼和修訂版本。",
+    "ko-KR": "이 앱은 Nova 내부에서 신뢰할 수 있는 JavaScript를 실행하며 활성 Agent Server에 인증된 요청을 보낼 수 있습니다. 활성화하기 전에 소스와 리비전을 검토하세요.",
+    "no": "Denne appen kjører klarert JavaScript i Nova og kan sende autentiserte forespørsler til den aktive Agent Server. Se gjennom kilden og revisjonen før du aktiverer den.",
+    "ar": "يشغّل هذا التطبيق JavaScript موثوقًا داخل Nova ويمكنه إرسال طلبات مصادَق عليها إلى Agent Server النشط. راجع مصدره ومراجعته قبل تمكينه.",
+    "de": "Diese App führt vertrauenswürdiges JavaScript in Nova aus und kann authentifizierte Anfragen an den aktiven Agent Server senden. Prüfe Quelle und Revision, bevor du sie aktivierst.",
+    "fr": "Cette application exécute du JavaScript de confiance dans Nova et peut envoyer des requêtes authentifiées à l’Agent Server actif. Vérifiez sa source et sa révision avant de l’activer.",
+    "it": "Questa app esegue JavaScript attendibile in Nova e può inviare richieste autenticate all’Agent Server attivo. Esamina l’origine e la revisione prima di abilitarla.",
+    "pt": "Este aplicativo executa JavaScript confiável no Nova e pode fazer solicitações autenticadas ao Agent Server ativo. Revise a origem e a revisão antes de habilitá-lo.",
+    "es": "Esta aplicación ejecuta JavaScript de confianza dentro de Nova y puede realizar solicitudes autenticadas al Agent Server activo. Revisa su origen y revisión antes de habilitarla.",
+    "tr": "Bu uygulama Nova içinde güvenilir JavaScript çalıştırır ve etkin Agent Server’a kimliği doğrulanmış istekler gönderebilir. Etkinleştirmeden önce kaynağını ve revizyonunu inceleyin.",
+    "uk": "Цей застосунок запускає довірений JavaScript в Nova і може надсилати автентифіковані запити до активного Agent Server. Перевірте його джерело та ревізію перед увімкненням.",
+    "ca": "Aquesta aplicació executa JavaScript de confiança dins d’Nova i pot fer sol·licituds autenticades a l’Agent Server actiu. Revisa’n l’origen i la revisió abans d’activar-la.",
+    "id": "Aplikasi ini menjalankan JavaScript tepercaya di dalam Nova dan dapat membuat permintaan terautentikasi ke Agent Server yang aktif. Tinjau sumber dan revisinya sebelum mengaktifkannya.",
+    "th": "This app runs trusted JavaScript inside Nova and can make authenticated requests to the active Agent Server. Review its source and revision before enabling it."
   },
   "SETTINGS$APPS_UNINSTALL_CONFIRM": {
     "en": "Uninstall {{name}} from this backend?",
@@ -30457,23 +30457,23 @@
     "th": "Add from a conversation"
   },
   "SETTINGS$SKILLS_ADD_MODAL_CHAT_BODY": {
-    "en": "In any chat, send the <cmd>/add-skill</cmd> command with a GitHub URL that points to the skill. OpenHands downloads the files into your workspace. New skills load when a conversation starts — novaagent will offer to start one for you.",
-    "ja": "任意のチャットで、スキルを指す GitHub URL を付けて <cmd>/add-skill</cmd> コマンドを送信します。OpenHands がファイルをワークスペースにダウンロードします。新しいスキルは会話の開始時に読み込まれます — novaagent が新しい会話の開始を提案します。",
-    "zh-CN": "在任何对话中，发送带有指向技能的 GitHub URL 的 <cmd>/add-skill</cmd> 命令。OpenHands 会将文件下载到您的工作区。新技能在会话开始时加载 — novaagent 会为您提供开始新会话的选项。",
-    "zh-TW": "在任何對話中，傳送带有指向技能的 GitHub URL 的 <cmd>/add-skill</cmd> 指令。OpenHands 會將檔案下載到您的工作區。新技能會在對話開始時載入 — novaagent 會為您提供開始新對話的選項。",
+    "en": "In any chat, send the <cmd>/add-skill</cmd> command with a GitHub URL that points to the skill. OpenHands downloads the files into your workspace. New skills load when a conversation starts — Nova will offer to start one for you.",
+    "ja": "任意のチャットで、スキルを指す GitHub URL を付けて <cmd>/add-skill</cmd> コマンドを送信します。OpenHands がファイルをワークスペースにダウンロードします。新しいスキルは会話の開始時に読み込まれます — Nova が新しい会話の開始を提案します。",
+    "zh-CN": "在任何对话中，发送带有指向技能的 GitHub URL 的 <cmd>/add-skill</cmd> 命令。OpenHands 会将文件下载到您的工作区。新技能在会话开始时加载 — Nova 会为您提供开始新会话的选项。",
+    "zh-TW": "在任何對話中，傳送带有指向技能的 GitHub URL 的 <cmd>/add-skill</cmd> 指令。OpenHands 會將檔案下載到您的工作區。新技能會在對話開始時載入 — Nova 會為您提供開始新對話的選項。",
     "ko-KR": "채팅에서 스킬을 가리키는 GitHub URL과 함께 <cmd>/add-skill</cmd> 명령을 보내세요. OpenHands가 파일을 워크스페이스에 다운로드합니다. 새 스킬은 대화가 시작될 때 로드되며, Canvas가 새 대화 시작을 제안합니다.",
-    "no": "I en hvilken som helst chat, send <cmd>/add-skill</cmd>-kommandoen med en GitHub-URL som peker til ferdigheten. OpenHands laster ned filene til arbeidsområdet ditt. Nye ferdigheter lastes når en samtale starter — novaagent tilbyr å starte en for deg.",
-    "ar": "في أي محادثة، أرسل أمر <cmd>/add-skill</cmd> مع عنوان URL على GitHub يشير إلى المهارة. يقوم OpenHands بتنزيل الملفات إلى مساحة عملك. يتم تحميل المهارات الجديدة عند بدء المحادثة — وسيعرض novaagent بدء محادثة جديدة لك.",
-    "de": "Senden Sie in jedem Chat den Befehl <cmd>/add-skill</cmd> mit einer GitHub-URL, die auf den Skill verweist. OpenHands lädt die Dateien in Ihren Workspace herunter. Neue Skills werden beim Start einer Konversation geladen — novaagent bietet Ihnen an, eine zu starten.",
-    "fr": "Dans n'importe quelle conversation, envoyez la commande <cmd>/add-skill</cmd> avec une URL GitHub pointant vers la compétence. OpenHands télécharge les fichiers dans votre espace de travail. Les nouvelles compétences se chargent au démarrage d'une conversation — novaagent vous proposera d'en démarrer une.",
-    "it": "In qualsiasi chat, invia il comando <cmd>/add-skill</cmd> con un URL GitHub che punta alla competenza. OpenHands scarica i file nel tuo workspace. Le nuove competenze vengono caricate all'avvio di una conversazione — novaagent ti proporrà di avviarne una.",
-    "pt": "Em qualquer conversa, envie o comando <cmd>/add-skill</cmd> com uma URL do GitHub que aponte para a habilidade. O OpenHands baixa os arquivos para seu workspace. Novas habilidades são carregadas quando uma conversa começa — o novaagent oferecerá iniciar uma para você.",
-    "es": "En cualquier chat, envíe el comando <cmd>/add-skill</cmd> con una URL de GitHub que apunte a la habilidad. OpenHands descarga los archivos en su espacio de trabajo. Las nuevas habilidades se cargan al iniciar una conversación — novaagent le ofrecerá iniciar una.",
-    "tr": "Herhangi bir sohbette, beceriyi işaret eden bir GitHub URL'si ile <cmd>/add-skill</cmd> komutunu gönderin. OpenHands dosyaları çalışma alanınıza indirir. Yeni beceriler bir sohbet başladığında yüklenir — novaagent sizin için yeni bir sohbet başlatmayı önerir.",
-    "uk": "У будь-якій розмові надішліть команду <cmd>/add-skill</cmd> з URL GitHub, що вказує на навичку. OpenHands завантажить файли у ваш робочий простір. Нові навички завантажуються під час початку розмови — novaagent запропонує почати нову.",
-    "ca": "En qualsevol conversa, envieu l'ordre <cmd>/add-skill</cmd> amb un URL de GitHub que apunti a l'habilitat. OpenHands baixa els fitxers al vostre espai de treball. Les habilitats noves es carreguen quan comença una conversa — novaagent us oferirà iniciar-ne una.",
-    "id": "Di chat mana pun, kirim perintah <cmd>/add-skill</cmd> dengan URL GitHub yang menunjuk ke skill tersebut. OpenHands mengunduh file ke ruang kerja Anda. Skill baru dimuat saat percakapan dimulai — novaagent akan menawarkan untuk memulai satu untuk Anda.",
-    "th": "In any chat, send the <cmd>/add-skill</cmd> command with a GitHub URL that points to the skill. OpenHands downloads the files into your workspace. New skills load when a conversation starts — novaagent will offer to start one for you."
+    "no": "I en hvilken som helst chat, send <cmd>/add-skill</cmd>-kommandoen med en GitHub-URL som peker til ferdigheten. OpenHands laster ned filene til arbeidsområdet ditt. Nye ferdigheter lastes når en samtale starter — Nova tilbyr å starte en for deg.",
+    "ar": "في أي محادثة، أرسل أمر <cmd>/add-skill</cmd> مع عنوان URL على GitHub يشير إلى المهارة. يقوم OpenHands بتنزيل الملفات إلى مساحة عملك. يتم تحميل المهارات الجديدة عند بدء المحادثة — وسيعرض Nova بدء محادثة جديدة لك.",
+    "de": "Senden Sie in jedem Chat den Befehl <cmd>/add-skill</cmd> mit einer GitHub-URL, die auf den Skill verweist. OpenHands lädt die Dateien in Ihren Workspace herunter. Neue Skills werden beim Start einer Konversation geladen — Nova bietet Ihnen an, eine zu starten.",
+    "fr": "Dans n'importe quelle conversation, envoyez la commande <cmd>/add-skill</cmd> avec une URL GitHub pointant vers la compétence. OpenHands télécharge les fichiers dans votre espace de travail. Les nouvelles compétences se chargent au démarrage d'une conversation — Nova vous proposera d'en démarrer une.",
+    "it": "In qualsiasi chat, invia il comando <cmd>/add-skill</cmd> con un URL GitHub che punta alla competenza. OpenHands scarica i file nel tuo workspace. Le nuove competenze vengono caricate all'avvio di una conversazione — Nova ti proporrà di avviarne una.",
+    "pt": "Em qualquer conversa, envie o comando <cmd>/add-skill</cmd> com uma URL do GitHub que aponte para a habilidade. O OpenHands baixa os arquivos para seu workspace. Novas habilidades são carregadas quando uma conversa começa — o Nova oferecerá iniciar uma para você.",
+    "es": "En cualquier chat, envíe el comando <cmd>/add-skill</cmd> con una URL de GitHub que apunte a la habilidad. OpenHands descarga los archivos en su espacio de trabajo. Las nuevas habilidades se cargan al iniciar una conversación — Nova le ofrecerá iniciar una.",
+    "tr": "Herhangi bir sohbette, beceriyi işaret eden bir GitHub URL'si ile <cmd>/add-skill</cmd> komutunu gönderin. OpenHands dosyaları çalışma alanınıza indirir. Yeni beceriler bir sohbet başladığında yüklenir — Nova sizin için yeni bir sohbet başlatmayı önerir.",
+    "uk": "У будь-якій розмові надішліть команду <cmd>/add-skill</cmd> з URL GitHub, що вказує на навичку. OpenHands завантажить файли у ваш робочий простір. Нові навички завантажуються під час початку розмови — Nova запропонує почати нову.",
+    "ca": "En qualsevol conversa, envieu l'ordre <cmd>/add-skill</cmd> amb un URL de GitHub que apunti a l'habilitat. OpenHands baixa els fitxers al vostre espai de treball. Les habilitats noves es carreguen quan comença una conversa — Nova us oferirà iniciar-ne una.",
+    "id": "Di chat mana pun, kirim perintah <cmd>/add-skill</cmd> dengan URL GitHub yang menunjuk ke skill tersebut. OpenHands mengunduh file ke ruang kerja Anda. Skill baru dimuat saat percakapan dimulai — Nova akan menawarkan untuk memulai satu untuk Anda.",
+    "th": "In any chat, send the <cmd>/add-skill</cmd> command with a GitHub URL that points to the skill. OpenHands downloads the files into your workspace. New skills load when a conversation starts — Nova will offer to start one for you."
   },
   "SETTINGS$SKILLS_ADD_MODAL_EXAMPLE_LABEL": {
     "en": "Example",
@@ -32379,7 +32379,7 @@
     "ar": "Start a fresh OpenHands conversation.",
     "ca": "Start a fresh OpenHands conversation.",
     "de": "Start a fresh OpenHands conversation.",
-    "en": "Start a fresh novaagent conversation.",
+    "en": "Start a fresh Nova conversation.",
     "es": "Start a fresh OpenHands conversation.",
     "fr": "Start a fresh OpenHands conversation.",
     "it": "Start a fresh OpenHands conversation.",
@@ -32392,7 +32392,7 @@
     "zh-CN": "Start a fresh OpenHands conversation.",
     "zh-TW": "Start a fresh OpenHands conversation.",
     "id": "Mulai percakapan OpenHands yang baru.",
-    "th": "เริ่มบทสนทนาใหม่ใน novaagent"
+    "th": "เริ่มบทสนทนาใหม่ใน Nova"
   },
   "COMMAND_MENU$NEW_CHAT_KEYWORDS": {
     "ar": "home conversation task prompt launch",
@@ -33367,7 +33367,7 @@
     "ar": "يمكنك استخدام OpenHands في {{name}} اليوم — إليك مثالاً:",
     "ca": "Ja pots utilitzar OpenHands a {{name}} — aquí tens un exemple:",
     "de": "Sie können OpenHands schon heute in {{name}} verwenden — hier ein Beispiel:",
-    "en": "You can use novaagent in {{name}} today — here's an example:",
+    "en": "You can use Nova in {{name}} today — here's an example:",
     "es": "Ya puedes usar OpenHands en {{name}} — aquí tienes un ejemplo:",
     "fr": "Vous pouvez utiliser OpenHands dans {{name}} dès aujourd'hui — voici un exemple :",
     "it": "Puoi già usare OpenHands in {{name}} — ecco un esempio:",
@@ -33380,7 +33380,7 @@
     "zh-CN": "你现在就可以在 {{name}} 中使用 OpenHands — 示例：",
     "zh-TW": "你現在就可以在 {{name}} 中使用 OpenHands — 範例：",
     "id": "Anda sudah bisa menggunakan OpenHands di {{name}} — berikut contohnya:",
-    "th": "คุณใช้ novaagent ใน {{name}} ได้แล้ววันนี้ ตัวอย่างเช่น"
+    "th": "คุณใช้ Nova ใน {{name}} ได้แล้ววันนี้ ตัวอย่างเช่น"
   },
   "AUTOMATION_SETUP_CHOICE$POLLING_TITLE": {
     "ar": "إعداد أتمتة الاستطلاع",
@@ -34485,23 +34485,23 @@
     "th": "No API key needed. The server handles the OAuth flow automatically."
   },
   "SETTINGS$APP_UPDATE_CARD_TITLE": {
-    "en": "novaagent",
-    "ja": "novaagent",
-    "zh-CN": "novaagent",
-    "zh-TW": "novaagent",
-    "ko-KR": "novaagent",
-    "no": "novaagent",
-    "it": "novaagent",
-    "pt": "novaagent",
-    "es": "novaagent",
-    "ar": "novaagent",
-    "fr": "novaagent",
-    "tr": "novaagent",
-    "de": "novaagent",
-    "uk": "novaagent",
-    "ca": "novaagent",
-    "id": "novaagent",
-    "th": "novaagent"
+    "en": "Nova",
+    "ja": "Nova",
+    "zh-CN": "Nova",
+    "zh-TW": "Nova",
+    "ko-KR": "Nova",
+    "no": "Nova",
+    "it": "Nova",
+    "pt": "Nova",
+    "es": "Nova",
+    "ar": "Nova",
+    "fr": "Nova",
+    "tr": "Nova",
+    "de": "Nova",
+    "uk": "Nova",
+    "ca": "Nova",
+    "id": "Nova",
+    "th": "Nova"
   },
   "SETTINGS$APP_UPDATE_VERSION_LABEL": {
     "en": "Version",
@@ -36632,23 +36632,23 @@
     "th": "เวอร์ชันที่กำลังทำงาน"
   },
   "SETTINGS$RUNNING_VERSIONS_DESCRIPTION": {
-    "en": "Versions reported by this novaagent and its connected OpenHands services.",
-    "ja": "この novaagent と接続された OpenHands サービスが報告するバージョンです。",
-    "zh-CN": "此 novaagent 及其连接的 OpenHands 服务报告的版本。",
-    "zh-TW": "此 novaagent 與其連線的 OpenHands 服務所回報的版本。",
+    "en": "Versions reported by this Nova and its connected OpenHands services.",
+    "ja": "この Nova と接続された OpenHands サービスが報告するバージョンです。",
+    "zh-CN": "此 Nova 及其连接的 OpenHands 服务报告的版本。",
+    "zh-TW": "此 Nova 與其連線的 OpenHands 服務所回報的版本。",
     "ko-KR": "이 Canvas와 연결된 OpenHands 서비스가 보고한 버전입니다.",
-    "no": "Versjoner rapportert av dette novaagent og tilkoblede OpenHands-tjenester.",
-    "it": "Versioni segnalate da questo novaagent e dai servizi OpenHands collegati.",
-    "pt": "Versões informadas por este novaagent e pelos serviços OpenHands conectados.",
-    "es": "Versiones informadas por este novaagent y los servicios de OpenHands conectados.",
-    "ar": "الإصدارات التي يبلّغ عنها novaagent هذا وخدمات OpenHands المتصلة به.",
-    "fr": "Versions signalées par ce novaagent et les services OpenHands connectés.",
-    "tr": "Bu novaagent ve bağlı OpenHands hizmetlerinin bildirdiği sürümler.",
-    "de": "Von diesem novaagent und verbundenen OpenHands-Diensten gemeldete Versionen.",
-    "uk": "Версії, про які повідомляють цей novaagent і підключені служби OpenHands.",
-    "ca": "Versions comunicades per aquest novaagent i pels serveis d’OpenHands connectats.",
-    "id": "Versi yang dilaporkan oleh novaagent ini dan layanan OpenHands yang terhubung.",
-    "th": "เวอร์ชันที่รายงานโดย novaagent นี้และบริการ OpenHands ที่เชื่อมต่ออยู่"
+    "no": "Versjoner rapportert av dette Nova og tilkoblede OpenHands-tjenester.",
+    "it": "Versioni segnalate da questo Nova e dai servizi OpenHands collegati.",
+    "pt": "Versões informadas por este Nova e pelos serviços OpenHands conectados.",
+    "es": "Versiones informadas por este Nova y los servicios de OpenHands conectados.",
+    "ar": "الإصدارات التي يبلّغ عنها Nova هذا وخدمات OpenHands المتصلة به.",
+    "fr": "Versions signalées par ce Nova et les services OpenHands connectés.",
+    "tr": "Bu Nova ve bağlı OpenHands hizmetlerinin bildirdiği sürümler.",
+    "de": "Von diesem Nova und verbundenen OpenHands-Diensten gemeldete Versionen.",
+    "uk": "Версії, про які повідомляють цей Nova і підключені служби OpenHands.",
+    "ca": "Versions comunicades per aquest Nova i pels serveis d’OpenHands connectats.",
+    "id": "Versi yang dilaporkan oleh Nova ini dan layanan OpenHands yang terhubung.",
+    "th": "เวอร์ชันที่รายงานโดย Nova นี้และบริการ OpenHands ที่เชื่อมต่ออยู่"
   },
   "SETTINGS$RUNNING_VERSIONS_CLOUD_SERVICE": {
     "en": "OpenHands Cloud service",
@@ -36784,23 +36784,23 @@
     "th": "มีอะไรใหม่"
   },
   "SETTINGS$VERSION_PRODUCT_NAME": {
-    "en": "novaagent",
-    "ja": "novaagent",
-    "zh-CN": "novaagent",
-    "zh-TW": "novaagent",
-    "ko-KR": "novaagent",
-    "no": "novaagent",
-    "it": "novaagent",
-    "pt": "novaagent",
-    "es": "novaagent",
-    "ar": "novaagent",
-    "fr": "novaagent",
-    "tr": "novaagent",
-    "de": "novaagent",
-    "uk": "novaagent",
-    "ca": "novaagent",
-    "id": "novaagent",
-    "th": "novaagent"
+    "en": "Nova",
+    "ja": "Nova",
+    "zh-CN": "Nova",
+    "zh-TW": "Nova",
+    "ko-KR": "Nova",
+    "no": "Nova",
+    "it": "Nova",
+    "pt": "Nova",
+    "es": "Nova",
+    "ar": "Nova",
+    "fr": "Nova",
+    "tr": "Nova",
+    "de": "Nova",
+    "uk": "Nova",
+    "ca": "Nova",
+    "id": "Nova",
+    "th": "Nova"
   },
   "SETTINGS$VERSION_TILE_NEW_VERSION": {
     "en": "New Version Available",
@@ -36822,42 +36822,42 @@
     "th": "มีเวอร์ชันใหม่"
   },
   "SETTINGS$VERSION_TILE_ARIA_LABEL": {
-    "en": "Open novaagent version details",
-    "ja": "novaagent のバージョン詳細を開く",
-    "zh-CN": "打开 novaagent 版本详情",
-    "zh-TW": "開啟 novaagent 版本詳細資訊",
-    "ko-KR": "novaagent 버전 세부 정보 열기",
-    "no": "Åpne versjonsdetaljer for novaagent",
-    "it": "Apri i dettagli della versione di novaagent",
-    "pt": "Abrir detalhes da versão do novaagent",
-    "es": "Abrir detalles de la versión de novaagent",
-    "ar": "فتح تفاصيل إصدار novaagent",
-    "fr": "Ouvrir les détails de version d'novaagent",
-    "tr": "novaagent sürüm ayrıntılarını aç",
-    "de": "Versionsdetails von novaagent öffnen",
-    "uk": "Відкрити відомості про версію novaagent",
-    "ca": "Obre els detalls de la versió d'novaagent",
-    "id": "Buka detail versi novaagent",
-    "th": "เปิดรายละเอียดเวอร์ชันของ novaagent"
+    "en": "Open Nova version details",
+    "ja": "Nova のバージョン詳細を開く",
+    "zh-CN": "打开 Nova 版本详情",
+    "zh-TW": "開啟 Nova 版本詳細資訊",
+    "ko-KR": "Nova 버전 세부 정보 열기",
+    "no": "Åpne versjonsdetaljer for Nova",
+    "it": "Apri i dettagli della versione di Nova",
+    "pt": "Abrir detalhes da versão do Nova",
+    "es": "Abrir detalles de la versión de Nova",
+    "ar": "فتح تفاصيل إصدار Nova",
+    "fr": "Ouvrir les détails de version d'Nova",
+    "tr": "Nova sürüm ayrıntılarını aç",
+    "de": "Versionsdetails von Nova öffnen",
+    "uk": "Відкрити відомості про версію Nova",
+    "ca": "Obre els detalls de la versió d'Nova",
+    "id": "Buka detail versi Nova",
+    "th": "เปิดรายละเอียดเวอร์ชันของ Nova"
   },
   "SETTINGS$VERSION_MODAL_ARIA_LABEL": {
-    "en": "novaagent version details",
-    "ja": "novaagent のバージョン詳細",
-    "zh-CN": "novaagent 版本详情",
-    "zh-TW": "novaagent 版本詳細資訊",
-    "ko-KR": "novaagent 버전 세부 정보",
-    "no": "Versjonsdetaljer for novaagent",
-    "it": "Dettagli della versione di novaagent",
-    "pt": "Detalhes da versão do novaagent",
-    "es": "Detalles de la versión de novaagent",
-    "ar": "تفاصيل إصدار novaagent",
-    "fr": "Détails de version d'novaagent",
-    "tr": "novaagent sürüm ayrıntıları",
-    "de": "Versionsdetails von novaagent",
-    "uk": "Відомості про версію novaagent",
-    "ca": "Detalls de la versió d'novaagent",
-    "id": "Detail versi novaagent",
-    "th": "รายละเอียดเวอร์ชันของ novaagent"
+    "en": "Nova version details",
+    "ja": "Nova のバージョン詳細",
+    "zh-CN": "Nova 版本详情",
+    "zh-TW": "Nova 版本詳細資訊",
+    "ko-KR": "Nova 버전 세부 정보",
+    "no": "Versjonsdetaljer for Nova",
+    "it": "Dettagli della versione di Nova",
+    "pt": "Detalhes da versão do Nova",
+    "es": "Detalles de la versión de Nova",
+    "ar": "تفاصيل إصدار Nova",
+    "fr": "Détails de version d'Nova",
+    "tr": "Nova sürüm ayrıntıları",
+    "de": "Versionsdetails von Nova",
+    "uk": "Відомості про версію Nova",
+    "ca": "Detalls de la versió d'Nova",
+    "id": "Detail versi Nova",
+    "th": "รายละเอียดเวอร์ชันของ Nova"
   },
   "SETTINGS$VERSION_UPDATE_AVAILABLE": {
     "en": "New version available",
@@ -36917,22 +36917,22 @@
     "th": "คุณใช้เวอร์ชัน {{version}}"
   },
   "SETTINGS$VERSION_UPDATE_MESSAGE": {
-    "en": "You're on {{installed}}. To update to {{latest}}, copy a command below, run it in your terminal, then restart novaagent.",
-    "ja": "現在は {{installed}} です。{{latest}} に更新するには、下のコマンドをコピーしてターミナルで実行し、novaagent を再起動してください。",
-    "zh-CN": "当前版本为 {{installed}}。要更新到 {{latest}}，请复制下方命令，在终端中运行，然后重启 novaagent。",
-    "zh-TW": "目前版本為 {{installed}}。若要更新到 {{latest}}，請複製下方指令，在終端機執行，然後重新啟動 novaagent。",
-    "ko-KR": "현재 버전은 {{installed}}입니다. {{latest}}(으)로 업데이트하려면 아래 명령을 복사해 터미널에서 실행한 다음 novaagent를 다시 시작하세요.",
-    "no": "Du er på {{installed}}. For å oppdatere til {{latest}}, kopier en kommando nedenfor, kjør den i terminalen, og start novaagent på nytt.",
-    "it": "Stai usando {{installed}}. Per aggiornare a {{latest}}, copia un comando qui sotto, eseguilo nel terminale, poi riavvia novaagent.",
-    "pt": "Você está na {{installed}}. Para atualizar para {{latest}}, copie um comando abaixo, execute-o no terminal e reinicie o novaagent.",
-    "es": "Estás en {{installed}}. Para actualizar a {{latest}}, copia un comando de abajo, ejecútalo en la terminal y reinicia novaagent.",
-    "ar": "إصدارك الحالي {{installed}}. للتحديث إلى {{latest}}، انسخ أحد الأوامر أدناه، ونفّذه في الطرفية، ثم أعد تشغيل novaagent.",
-    "fr": "Vous utilisez la {{installed}}. Pour passer à la {{latest}}, copiez une commande ci-dessous, exécutez-la dans votre terminal, puis redémarrez novaagent.",
-    "tr": "Sürümünüz {{installed}}. {{latest}} sürümüne güncellemek için aşağıdaki komutlardan birini kopyalayın, terminalde çalıştırın ve novaagent'ı yeniden başlatın.",
-    "de": "Du bist auf {{installed}}. Um auf {{latest}} zu aktualisieren, kopiere einen Befehl unten, führe ihn im Terminal aus und starte novaagent neu.",
-    "uk": "У вас версія {{installed}}. Щоб оновити до {{latest}}, скопіюйте команду нижче, виконайте її в терміналі, потім перезапустіть novaagent.",
-    "ca": "Estàs a la {{installed}}. Per actualitzar a la {{latest}}, copia una ordre de sota, executa-la al terminal i reinicia novaagent.",
-    "id": "Anda menggunakan {{installed}}. Untuk memperbarui ke {{latest}}, salin perintah di bawah, jalankan di terminal Anda, lalu mulai ulang novaagent.",
+    "en": "You're on {{installed}}. To update to {{latest}}, copy a command below, run it in your terminal, then restart Nova.",
+    "ja": "現在は {{installed}} です。{{latest}} に更新するには、下のコマンドをコピーしてターミナルで実行し、Nova を再起動してください。",
+    "zh-CN": "当前版本为 {{installed}}。要更新到 {{latest}}，请复制下方命令，在终端中运行，然后重启 Nova。",
+    "zh-TW": "目前版本為 {{installed}}。若要更新到 {{latest}}，請複製下方指令，在終端機執行，然後重新啟動 Nova。",
+    "ko-KR": "현재 버전은 {{installed}}입니다. {{latest}}(으)로 업데이트하려면 아래 명령을 복사해 터미널에서 실행한 다음 Nova를 다시 시작하세요.",
+    "no": "Du er på {{installed}}. For å oppdatere til {{latest}}, kopier en kommando nedenfor, kjør den i terminalen, og start Nova på nytt.",
+    "it": "Stai usando {{installed}}. Per aggiornare a {{latest}}, copia un comando qui sotto, eseguilo nel terminale, poi riavvia Nova.",
+    "pt": "Você está na {{installed}}. Para atualizar para {{latest}}, copie um comando abaixo, execute-o no terminal e reinicie o Nova.",
+    "es": "Estás en {{installed}}. Para actualizar a {{latest}}, copia un comando de abajo, ejecútalo en la terminal y reinicia Nova.",
+    "ar": "إصدارك الحالي {{installed}}. للتحديث إلى {{latest}}، انسخ أحد الأوامر أدناه، ونفّذه في الطرفية، ثم أعد تشغيل Nova.",
+    "fr": "Vous utilisez la {{installed}}. Pour passer à la {{latest}}, copiez une commande ci-dessous, exécutez-la dans votre terminal, puis redémarrez Nova.",
+    "tr": "Sürümünüz {{installed}}. {{latest}} sürümüne güncellemek için aşağıdaki komutlardan birini kopyalayın, terminalde çalıştırın ve Nova'ı yeniden başlatın.",
+    "de": "Du bist auf {{installed}}. Um auf {{latest}} zu aktualisieren, kopiere einen Befehl unten, führe ihn im Terminal aus und starte Nova neu.",
+    "uk": "У вас версія {{installed}}. Щоб оновити до {{latest}}, скопіюйте команду нижче, виконайте її в терміналі, потім перезапустіть Nova.",
+    "ca": "Estàs a la {{installed}}. Per actualitzar a la {{latest}}, copia una ordre de sota, executa-la al terminal i reinicia Nova.",
+    "id": "Anda menggunakan {{installed}}. Untuk memperbarui ke {{latest}}, salin perintah di bawah, jalankan di terminal Anda, lalu mulai ulang Nova.",
     "th": "คุณใช้ {{installed}} ถ้าต้องการอัปเดตเป็น {{latest}} ให้คัดลอกคำสั่งไปรัน"
   },
   "SETTINGS$VERSION_LATEST_MESSAGE": {
@@ -39862,7 +39862,7 @@
     "th": "Default + your instructions"
   },
   "SETTINGS$AGENT_PROFILE_SYSTEM_PROMPT_APPEND_HINT": {
-    "en": "Your instructions are added after the built-in novaagent instructions, which stay in place.",
+    "en": "Your instructions are added after the built-in Nova instructions, which stay in place.",
     "ja": "指示は OpenHands の組み込み指示の後に追加され、組み込み指示はそのまま残ります。",
     "zh-CN": "你的说明会添加在 OpenHands 内置说明之后，内置说明保持不变。",
     "zh-TW": "你的說明會加在 OpenHands 內建說明之後，內建說明保持不變。",
@@ -39878,7 +39878,7 @@
     "uk": "Ваші інструкції додаються після вбудованих інструкцій OpenHands, які залишаються без змін.",
     "ca": "Les teves instruccions s’afegeixen després de les instruccions integrades d’OpenHands, que es mantenen.",
     "id": "Instruksi Anda ditambahkan setelah instruksi bawaan OpenHands, yang tetap dipertahankan.",
-    "th": "คำสั่งของคุณจะถูกเพิ่มต่อจากคำสั่งมาตรฐานของ novaagent ซึ่งยังทำงานอยู่"
+    "th": "คำสั่งของคุณจะถูกเพิ่มต่อจากคำสั่งมาตรฐานของ Nova ซึ่งยังทำงานอยู่"
   },
   "SETTINGS$AGENT_PROFILE_SYSTEM_PROMPT_APPEND_PLACEHOLDER": {
     "en": "Instructions to add, e.g. how to answer or what to avoid.",
@@ -39919,7 +39919,7 @@
     "th": "Custom persona"
   },
   "SETTINGS$AGENT_PROFILE_SYSTEM_PROMPT_CUSTOM_HINT": {
-    "en": "Replaces novaagent's built-in persona and coding workflow. Memory, security and tool guidance, skills, repository instructions and runtime context are still included.",
+    "en": "Replaces Nova's built-in persona and coding workflow. Memory, security and tool guidance, skills, repository instructions and runtime context are still included.",
     "ja": "OpenHands の組み込みペルソナとコーディングのワークフローを置き換えます。メモリ、セキュリティ、ツールのガイダンス、スキル、リポジトリの指示、実行時のコンテキストは引き続き含まれます。",
     "zh-CN": "替换 OpenHands 内置的角色设定和编码工作流程。记忆、安全和工具指引、技能、仓库说明以及运行时上下文仍会保留。",
     "zh-TW": "取代 OpenHands 內建的角色設定與程式設計工作流程。記憶、安全性與工具指引、技能、存放庫說明以及執行階段內容仍會保留。",
@@ -39935,7 +39935,7 @@
     "uk": "Замінює вбудовану персону OpenHands і робочий процес програмування. Пам’ять, настанови з безпеки та інструментів, навички, інструкції репозиторію й контекст виконання й надалі включаються.",
     "ca": "Substitueix la persona integrada d’OpenHands i el flux de treball de programació. La memòria, les pautes de seguretat i d’eines, les habilitats, les instruccions del repositori i el context d’execució s’hi continuen incloent.",
     "id": "Menggantikan persona dan alur kerja coding bawaan OpenHands. Panduan memori, keamanan, dan alat, skill, instruksi repositori, serta konteks runtime tetap disertakan.",
-    "th": "แทนที่บุคลิกและขั้นตอนการเขียนโค้ดมาตรฐานของ novaagent แต่ยังคงหน่วยความจำ คำแนะนำด้านความปลอดภัยและการใช้เครื่องมือ สกิล คำสั่งของที่เก็บโค้ด และบริบทของรันไทม์ไว้"
+    "th": "แทนที่บุคลิกและขั้นตอนการเขียนโค้ดมาตรฐานของ Nova แต่ยังคงหน่วยความจำ คำแนะนำด้านความปลอดภัยและการใช้เครื่องมือ สกิล คำสั่งของที่เก็บโค้ด และบริบทของรันไทม์ไว้"
   },
   "SETTINGS$AGENT_PROFILE_SYSTEM_PROMPT_PLACEHOLDER": {
     "en": "Describe who this agent is and how it should work.",
@@ -39957,7 +39957,7 @@
     "th": "Describe who this agent is and how it should work."
   },
   "SETTINGS$AGENT_PROFILE_SYSTEM_PROMPT_REQUIRED": {
-    "en": "Enter the text, or switch back to the novaagent default.",
+    "en": "Enter the text, or switch back to the Nova default.",
     "ja": "テキストを入力するか、OpenHands のデフォルトに戻してください。",
     "zh-CN": "请输入文本，或切换回 OpenHands 默认值。",
     "zh-TW": "請輸入文字，或切換回 OpenHands 預設值。",
@@ -39973,10 +39973,10 @@
     "uk": "Введіть текст або поверніться до типового OpenHands.",
     "ca": "Introdueix el text o torna al predeterminat d’OpenHands.",
     "id": "Masukkan teksnya, atau beralih kembali ke default OpenHands.",
-    "th": "กรอกข้อความ หรือสลับกลับไปใช้ค่าเริ่มต้นของ novaagent"
+    "th": "กรอกข้อความ หรือสลับกลับไปใช้ค่าเริ่มต้นของ Nova"
   },
   "SETTINGS$AGENT_PROFILE_SYSTEM_PROMPT_STANDARD": {
-    "en": "novaagent default",
+    "en": "Nova default",
     "ja": "OpenHands のデフォルト",
     "zh-CN": "OpenHands 默认",
     "zh-TW": "OpenHands 預設",
@@ -39992,10 +39992,10 @@
     "uk": "Типовий OpenHands",
     "ca": "Predeterminat d’OpenHands",
     "id": "Default OpenHands",
-    "th": "ค่าเริ่มต้นของ novaagent"
+    "th": "ค่าเริ่มต้นของ Nova"
   },
   "SETTINGS$AGENT_PROFILE_SYSTEM_PROMPT_STANDARD_HINT": {
-    "en": "Uses the built-in novaagent instructions for coding, security and tool use.",
+    "en": "Uses the built-in Nova instructions for coding, security and tool use.",
     "ja": "コーディング、セキュリティ、ツールの使用に関する OpenHands の組み込み指示を使用します。",
     "zh-CN": "使用 OpenHands 内置的编码、安全和工具使用说明。",
     "zh-TW": "使用 OpenHands 內建的程式設計、安全性與工具使用說明。",
@@ -40011,7 +40011,7 @@
     "uk": "Використовує вбудовані інструкції OpenHands щодо програмування, безпеки та використання інструментів.",
     "ca": "Fa servir les instruccions integrades d’OpenHands per a programació, seguretat i ús d’eines.",
     "id": "Menggunakan instruksi bawaan OpenHands untuk coding, keamanan, dan penggunaan alat.",
-    "th": "ใช้คำสั่งมาตรฐานของ novaagent สำหรับการเขียนโค้ด ความปลอดภัย และการใช้เครื่องมือ"
+    "th": "ใช้คำสั่งมาตรฐานของ Nova สำหรับการเขียนโค้ด ความปลอดภัย และการใช้เครื่องมือ"
   },
   "SETTINGS$AGENT_PROFILE_SECRETS_CHOOSE_HINT": {
     "en": "This agent can use only the secrets you select — make sure it has everything it needs. An external agent needs its own provider credentials to sign in.",
@@ -40739,7 +40739,7 @@
     "ar": "وكلاء OpenHands",
     "ca": "Agents OpenHands",
     "de": "OpenHands-Agenten",
-    "en": "novaagent agents",
+    "en": "Nova agents",
     "es": "Agentes OpenHands",
     "fr": "Agents OpenHands",
     "it": "Agenti OpenHands",
@@ -40752,7 +40752,7 @@
     "zh-CN": "OpenHands 智能体",
     "zh-TW": "OpenHands 代理",
     "id": "Agen OpenHands",
-    "th": "เอเจนต์ novaagent"
+    "th": "เอเจนต์ Nova"
   },
   "DO_AGENTS$AGENT_CREATE_FAILED": {
     "ar": "تعذّر إنشاء الوكيل.",
@@ -40910,7 +40910,7 @@
     "ar": "لا تشغّل هذه الجلسة خادم وكيل OpenHands، لذا لا يمكن فتحها هنا. ابدأ جلسة جديدة من وكيل يستخدم قالب OpenHands.",
     "ca": "Aquesta sessió no executa un servidor d'agents d'OpenHands, així que no es pot obrir aquí. Inicia una sessió nova des d'un agent que utilitzi la plantilla d'OpenHands.",
     "de": "In dieser Sitzung läuft kein OpenHands-Agent-Server, daher kann sie hier nicht geöffnet werden. Starte eine neue Sitzung über einen Agenten, der die OpenHands-Vorlage verwendet.",
-    "en": "This session isn't running an agent server this build supports, so it can't be opened here. Start a new session from an agent that uses the novaagent template.",
+    "en": "This session isn't running an agent server this build supports, so it can't be opened here. Start a new session from an agent that uses the Nova template.",
     "es": "Esta sesión no ejecuta un servidor de agentes de OpenHands, por lo que no se puede abrir aquí. Inicia una sesión nueva desde un agente que use la plantilla de OpenHands.",
     "fr": "Cette session n'exécute pas de serveur d'agent OpenHands et ne peut donc pas être ouverte ici. Démarrez une nouvelle session depuis un agent qui utilise le modèle OpenHands.",
     "it": "Questa sessione non esegue un server agente OpenHands, quindi non può essere aperta qui. Avvia una nuova sessione da un agente che usa il modello OpenHands.",
@@ -40923,7 +40923,7 @@
     "zh-CN": "此会话未运行 OpenHands 代理服务器，因此无法在此打开。请从使用 OpenHands 模板的代理启动新会话。",
     "zh-TW": "此工作階段未執行 OpenHands 代理伺服器，因此無法在此開啟。請從使用 OpenHands 範本的代理啟動新的工作階段。",
     "id": "Sesi ini tidak menjalankan server agen OpenHands, jadi tidak dapat dibuka di sini. Mulai sesi baru dari agen yang menggunakan templat OpenHands.",
-    "th": "เซสชันนี้ไม่ได้รันบนเอเจนต์เซิร์ฟเวอร์ที่เวอร์ชันนี้รองรับ จึงเปิดที่นี่ไม่ได้ เริ่มเซสชันใหม่จากเอเจนต์ที่ใช้เทมเพลตของ novaagent"
+    "th": "เซสชันนี้ไม่ได้รันบนเอเจนต์เซิร์ฟเวอร์ที่เวอร์ชันนี้รองรับ จึงเปิดที่นี่ไม่ได้ เริ่มเซสชันใหม่จากเอเจนต์ที่ใช้เทมเพลตของ Nova"
   },
   "DO_AGENTS$ERROR_REFUSED": {
     "ar": "رفضت DigitalOcean الاتصال. سجّل الدخول مرة أخرى، أو تحقق من أن هذا الحساب يملك صلاحية الوصول إلى الوكلاء المُدارين.",
@@ -41990,23 +41990,23 @@
     "th": "Saved encrypted on {{host}} (no keychain here)"
   },
   "DO_AGENTS$NOT_SAVED": {
-    "en": "Not saved: you'll sign in again after novaagent restarts.",
-    "ja": "保存されていません。novaagent の再起動後にもう一度サインインが必要です。",
-    "zh-CN": "未保存：novaagent 重启后需要重新登录。",
-    "zh-TW": "未儲存：novaagent 重新啟動後需要重新登入。",
+    "en": "Not saved: you'll sign in again after Nova restarts.",
+    "ja": "保存されていません。Nova の再起動後にもう一度サインインが必要です。",
+    "zh-CN": "未保存：Nova 重启后需要重新登录。",
+    "zh-TW": "未儲存：Nova 重新啟動後需要重新登入。",
     "ko-KR": "저장되지 않음: Canvas를 다시 시작하면 다시 로그인해야 합니다.",
-    "no": "Ikke lagret: du må logge inn igjen når novaagent starter på nytt.",
-    "it": "Non salvato: dovrai accedere di nuovo dopo il riavvio di novaagent.",
-    "pt": "Não salvo: você precisará entrar novamente depois que o novaagent reiniciar.",
-    "es": "No guardado: tendrás que volver a iniciar sesión cuando novaagent se reinicie.",
-    "ar": "غير محفوظ: ستحتاج إلى تسجيل الدخول مرة أخرى بعد إعادة تشغيل novaagent.",
-    "fr": "Non enregistré : vous devrez vous reconnecter après le redémarrage de novaagent.",
-    "tr": "Kaydedilmedi: novaagent yeniden başladıktan sonra tekrar oturum açmanız gerekecek.",
-    "de": "Nicht gespeichert: Nach einem Neustart von novaagent müssen Sie sich erneut anmelden.",
-    "uk": "Не збережено: після перезапуску novaagent доведеться увійти знову.",
-    "ca": "No desat: hauràs de tornar a iniciar sessió quan novaagent es reiniciï.",
-    "id": "Tidak disimpan: Anda perlu masuk lagi setelah novaagent dimulai ulang.",
-    "th": "Not saved: you'll sign in again after novaagent restarts."
+    "no": "Ikke lagret: du må logge inn igjen når Nova starter på nytt.",
+    "it": "Non salvato: dovrai accedere di nuovo dopo il riavvio di Nova.",
+    "pt": "Não salvo: você precisará entrar novamente depois que o Nova reiniciar.",
+    "es": "No guardado: tendrás que volver a iniciar sesión cuando Nova se reinicie.",
+    "ar": "غير محفوظ: ستحتاج إلى تسجيل الدخول مرة أخرى بعد إعادة تشغيل Nova.",
+    "fr": "Non enregistré : vous devrez vous reconnecter après le redémarrage de Nova.",
+    "tr": "Kaydedilmedi: Nova yeniden başladıktan sonra tekrar oturum açmanız gerekecek.",
+    "de": "Nicht gespeichert: Nach einem Neustart von Nova müssen Sie sich erneut anmelden.",
+    "uk": "Не збережено: після перезапуску Nova доведеться увійти знову.",
+    "ca": "No desat: hauràs de tornar a iniciar sessió quan Nova es reiniciï.",
+    "id": "Tidak disimpan: Anda perlu masuk lagi setelah Nova dimulai ulang.",
+    "th": "Not saved: you'll sign in again after Nova restarts."
   },
   "DO_AGENTS$USE_TOKEN_INSTEAD": {
     "en": "Use a personal access token instead",
@@ -43263,7 +43263,7 @@
     "th": "This automation uses an existing bundle. To edit the code, ask the agent to download the tarball, make changes, and update the automation bundle."
   },
   "AUTOMATION_SETUP$FILLED_BY_OPENHANDS": {
-    "en": "✦ Filled by novaagent",
+    "en": "✦ Filled by Nova",
     "ja": "✦ OpenHands が入力",
     "zh-CN": "✦ 由 OpenHands 填写",
     "zh-TW": "✦ 由 OpenHands 填寫",
@@ -43279,7 +43279,7 @@
     "uk": "✦ Заповнено OpenHands",
     "ca": "✦ Emplenat per OpenHands",
     "id": "✦ Diisi oleh OpenHands",
-    "th": "✦ กรอกโดย novaagent"
+    "th": "✦ กรอกโดย Nova"
   },
   "AUTOMATION_SETUP$DRAFT_STATUS_TITLE": {
     "ar": "تم حفظ المسودة",
@@ -43890,7 +43890,7 @@
     "th": "Register this as a custom webhook source"
   },
   "AUTOMATION_SETUP$CUSTOM_WEBHOOK_DESCRIPTION": {
-    "en": "Use this when the event source is not already listed. novaagent creates a webhook URL for the source before saving or testing the automation.",
+    "en": "Use this when the event source is not already listed. Nova creates a webhook URL for the source before saving or testing the automation.",
     "ja": "イベントソースが一覧にない場合に使用します。OpenHands は保存またはテストの前に Webhook URL を作成します。",
     "zh-CN": "Use this when the event source is not already listed. OpenHands will create a webhook URL for the source before saving or testing the automation.",
     "zh-TW": "Use this when the event source is not already listed. OpenHands will create a webhook URL for the source before saving or testing the automation.",
@@ -43906,7 +43906,7 @@
     "tr": "Use this when the event source is not already listed. OpenHands will create a webhook URL for the source before saving or testing the automation.",
     "uk": "Use this when the event source is not already listed. OpenHands will create a webhook URL for the source before saving or testing the automation.",
     "id": "Gunakan ini saat sumber peristiwa belum terdaftar. OpenHands akan membuat URL webhook untuk sumber tersebut sebelum menyimpan atau menguji otomatisasi.",
-    "th": "ใช้ตัวเลือกนี้เมื่อยังไม่มีแหล่งเหตุการณ์ในรายการ novaagent จะสร้าง URL ของเว็บฮุกให้ก่อนบันทึกหรือทดสอบระบบอัตโนมัติ"
+    "th": "ใช้ตัวเลือกนี้เมื่อยังไม่มีแหล่งเหตุการณ์ในรายการ Nova จะสร้าง URL ของเว็บฮุกให้ก่อนบันทึกหรือทดสอบระบบอัตโนมัติ"
   },
   "AUTOMATION_SETUP$CUSTOM_WEBHOOK_NAME": {
     "en": "Webhook name",
@@ -44099,7 +44099,7 @@
     "th": "Leave blank to generate one"
   },
   "AUTOMATION_SETUP$CUSTOM_WEBHOOK_SECRET_HELP": {
-    "en": "If the external service already gave you a signing secret, paste it here. Otherwise novaagent generates one and shows it once after registration.",
+    "en": "If the external service already gave you a signing secret, paste it here. Otherwise Nova generates one and shows it once after registration.",
     "ja": "外部サービスから署名シークレットが提供されている場合はここに貼り付けます。ない場合は OpenHands が生成し、登録後に一度だけ表示します。",
     "zh-CN": "If the external service already gave you a signing secret, paste it here. Otherwise OpenHands generates one and shows it once after registration.",
     "zh-TW": "If the external service already gave you a signing secret, paste it here. Otherwise OpenHands generates one and shows it once after registration.",
@@ -44115,7 +44115,7 @@
     "tr": "If the external service already gave you a signing secret, paste it here. Otherwise OpenHands generates one and shows it once after registration.",
     "uk": "If the external service already gave you a signing secret, paste it here. Otherwise OpenHands generates one and shows it once after registration.",
     "id": "Jika layanan eksternal sudah memberi Anda rahasia penandatanganan, tempelkan di sini. Jika tidak, OpenHands akan membuatnya dan menampilkannya sekali setelah pendaftaran.",
-    "th": "ถ้าบริการภายนอกให้ signing secret มาแล้ว วางที่นี่ มิฉะนั้น novaagent จะสร้างให้และแสดงเพียงครั้งเดียวหลังลงทะเบียน"
+    "th": "ถ้าบริการภายนอกให้ signing secret มาแล้ว วางที่นี่ มิฉะนั้น Nova จะสร้างให้และแสดงเพียงครั้งเดียวหลังลงทะเบียน"
   },
   "AUTOMATION_SETUP$CUSTOM_WEBHOOK_CREATED": {
     "en": "Custom webhook source registered.",
@@ -45315,7 +45315,7 @@
     "th": "Your feedback and any email you provide are sent to PostHog when you submit. This does not enable analytics."
   },
   "FEEDBACK$QUESTION": {
-    "en": "Suggest an idea, report a bug, or share what’s working well with novaagent",
+    "en": "Suggest an idea, report a bug, or share what’s working well with Nova",
     "ja": "アイデアの提案、バグの報告、または OpenHands の良い点をお聞かせください",
     "zh-CN": "提出想法、报告错误，或分享 OpenHands 中运作良好的方面",
     "zh-TW": "提出想法、回報錯誤，或分享 OpenHands 中運作良好的地方",
@@ -45331,7 +45331,7 @@
     "tr": "Bir fikir önerin, bir hata bildirin veya OpenHands’te nelerin iyi çalıştığını paylaşın",
     "uk": "Запропонуйте ідею, повідомте про помилку або розкажіть, що добре працює в OpenHands",
     "id": "Sarankan ide, laporkan bug, atau bagikan hal yang berjalan baik di OpenHands",
-    "th": "เสนอไอเดีย แจ้งปัญหา หรือเล่าสิ่งที่ novaagent ทำได้ดี"
+    "th": "เสนอไอเดีย แจ้งปัญหา หรือเล่าสิ่งที่ Nova ทำได้ดี"
   },
   "FEEDBACK$EMAIL": {
     "en": "Email",
@@ -49704,7 +49704,7 @@
     "th": "Approve secret access"
   },
   "SETTINGS$AGENT_PROFILE_SYSTEM_PROMPT_DEFAULT_PROFILE": {
-    "en": "The default profile always uses the novaagent system prompt. Create a named profile to customize it.",
+    "en": "The default profile always uses the Nova system prompt. Create a named profile to customize it.",
     "ja": "デフォルトのプロファイルでは常に OpenHands のシステムプロンプトが使われます。カスタマイズするには、名前付きのプロファイルを作成してください。",
     "zh-CN": "默认配置文件始终使用 OpenHands 系统提示词。如需自定义，请创建一个命名配置文件。",
     "zh-TW": "預設設定檔一律使用 OpenHands 系統提示詞。若要自訂，請建立具名設定檔。",
@@ -49720,7 +49720,7 @@
     "uk": "Типовий профіль завжди використовує системний промпт OpenHands. Щоб налаштувати його, створіть іменований профіль.",
     "ca": "El perfil predeterminat sempre fa servir la indicació del sistema d’OpenHands. Crea un perfil amb nom per personalitzar-la.",
     "id": "Profil default selalu menggunakan prompt sistem OpenHands. Buat profil bernama untuk menyesuaikannya.",
-    "th": "โปรไฟล์เริ่มต้นใช้คำสั่งระบบของ novaagent เสมอ สร้างโปรไฟล์ใหม่เพื่อปรับแต่งเอง"
+    "th": "โปรไฟล์เริ่มต้นใช้คำสั่งระบบของ Nova เสมอ สร้างโปรไฟล์ใหม่เพื่อปรับแต่งเอง"
   },
   "SETTINGS$GLOBAL_TOOLS_CUSTOM": {
     "en": "Conversations started without an agent profile use a custom tool list: {{names}}.",
@@ -52307,23 +52307,23 @@
     "th": "เพิ่มตลาด"
   },
   "MARKETPLACES$ADD_MODAL_INTRO": {
-    "en": "Point novaagent at a repository laid out like OpenHands/extensions. Its catalog is fetched now and again whenever you refresh it.",
+    "en": "Point Nova at a repository laid out like OpenHands/extensions. Its catalog is fetched now and again whenever you refresh it.",
     "ja": "OpenHands/extensions と同じ構成のリポジトリを指定します。カタログは今すぐ取得され、更新するたびに再取得されます。",
     "zh-CN": "指向一个与 OpenHands/extensions 布局相同的仓库。其目录会立即获取，之后每次刷新时再次获取。",
     "zh-TW": "指向與 OpenHands/extensions 相同配置的儲存庫。其目錄會立即取得，之後每次重新整理時再次取得。",
     "ko-KR": "OpenHands/extensions와 같은 구조의 저장소를 지정하세요. 카탈로그는 지금 가져오며 새로 고칠 때마다 다시 가져옵니다.",
-    "no": "Pek novaagent mot et repositorium som er bygd opp som OpenHands/extensions. Katalogen hentes nå og hver gang du oppdaterer den.",
-    "ar": "وجّه novaagent إلى مستودع مرتّب مثل OpenHands/extensions. يُجلب فهرسه الآن ثم في كل مرة تحدّثه فيها.",
-    "de": "Verweisen Sie novaagent auf ein Repository mit demselben Aufbau wie OpenHands/extensions. Der Katalog wird jetzt abgerufen und bei jeder Aktualisierung erneut.",
-    "fr": "Indiquez à novaagent un dépôt organisé comme OpenHands/extensions. Son catalogue est récupéré maintenant, puis à chaque actualisation.",
-    "it": "Indica a novaagent un repository strutturato come OpenHands/extensions. Il catalogo viene recuperato ora e a ogni aggiornamento.",
-    "pt": "Aponte o novaagent para um repositório organizado como OpenHands/extensions. O catálogo é obtido agora e sempre que o atualizar.",
-    "es": "Indica a novaagent un repositorio organizado como OpenHands/extensions. Su catálogo se obtiene ahora y cada vez que lo actualices.",
-    "ca": "Indica a novaagent un repositori organitzat com OpenHands/extensions. El catàleg s'obté ara i cada vegada que l'actualitzis.",
+    "no": "Pek Nova mot et repositorium som er bygd opp som OpenHands/extensions. Katalogen hentes nå og hver gang du oppdaterer den.",
+    "ar": "وجّه Nova إلى مستودع مرتّب مثل OpenHands/extensions. يُجلب فهرسه الآن ثم في كل مرة تحدّثه فيها.",
+    "de": "Verweisen Sie Nova auf ein Repository mit demselben Aufbau wie OpenHands/extensions. Der Katalog wird jetzt abgerufen und bei jeder Aktualisierung erneut.",
+    "fr": "Indiquez à Nova un dépôt organisé comme OpenHands/extensions. Son catalogue est récupéré maintenant, puis à chaque actualisation.",
+    "it": "Indica a Nova un repository strutturato come OpenHands/extensions. Il catalogo viene recuperato ora e a ogni aggiornamento.",
+    "pt": "Aponte o Nova para um repositório organizado como OpenHands/extensions. O catálogo é obtido agora e sempre que o atualizar.",
+    "es": "Indica a Nova un repositorio organizado como OpenHands/extensions. Su catálogo se obtiene ahora y cada vez que lo actualices.",
+    "ca": "Indica a Nova un repositori organitzat com OpenHands/extensions. El catàleg s'obté ara i cada vegada que l'actualitzis.",
     "tr": "Canvas'ı OpenHands/extensions gibi düzenlenmiş bir depoya yönlendirin. Kataloğu şimdi ve her yenilediğinizde alınır.",
-    "uk": "Вкажіть novaagent репозиторій, організований як OpenHands/extensions. Його каталог завантажується зараз і при кожному оновленні.",
-    "id": "Arahkan novaagent ke repositori yang disusun seperti OpenHands/extensions. Katalognya diambil sekarang dan setiap kali Anda menyegarkannya.",
-    "th": "ชี้ novaagent ไปที่รีโพซิทอรีที่จัดวางแบบ OpenHands/extensions ระบบจะดึงแคตตาล็อกทันที และดึงใหม่เมื่อคุณรีเฟรช"
+    "uk": "Вкажіть Nova репозиторій, організований як OpenHands/extensions. Його каталог завантажується зараз і при кожному оновленні.",
+    "id": "Arahkan Nova ke repositori yang disusun seperti OpenHands/extensions. Katalognya diambil sekarang dan setiap kali Anda menyegarkannya.",
+    "th": "ชี้ Nova ไปที่รีโพซิทอรีที่จัดวางแบบ OpenHands/extensions ระบบจะดึงแคตตาล็อกทันที และดึงใหม่เมื่อคุณรีเฟรช"
   },
   "MARKETPLACES$ADD_MODAL_TITLE": {
     "en": "Add a marketplace",
@@ -53447,23 +53447,23 @@
     "th": "กรุณาใส่ URL ของภาพให้ถูกต้อง"
   },
   "BRANDING$NOVAAGENT_NAME": {
-    "en": "novaagent",
-    "th": "novaagent",
-    "ja": "novaagent",
-    "zh-CN": "novaagent",
-    "zh-TW": "novaagent",
-    "ko-KR": "novaagent",
-    "no": "novaagent",
-    "ar": "novaagent",
-    "de": "novaagent",
-    "fr": "novaagent",
-    "it": "novaagent",
-    "pt": "novaagent",
-    "es": "novaagent",
-    "ca": "novaagent",
-    "tr": "novaagent",
-    "uk": "novaagent",
-    "id": "novaagent"
+    "en": "Nova",
+    "th": "Nova",
+    "ja": "Nova",
+    "zh-CN": "Nova",
+    "zh-TW": "Nova",
+    "ko-KR": "Nova",
+    "no": "Nova",
+    "ar": "Nova",
+    "de": "Nova",
+    "fr": "Nova",
+    "it": "Nova",
+    "pt": "Nova",
+    "es": "Nova",
+    "ca": "Nova",
+    "tr": "Nova",
+    "uk": "Nova",
+    "id": "Nova"
   },
   "HOME$STARTER_PROMPT_WEB_PAGE": {
     "en": "Build me a portfolio page",
@@ -53694,23 +53694,23 @@
     "id": "URL gambar khusus…"
   },
   "BRANDING$NOVAAGENT_LOGO": {
-    "en": "novaagent",
-    "th": "novaagent",
-    "ja": "novaagent",
-    "zh-CN": "novaagent",
-    "zh-TW": "novaagent",
-    "ko-KR": "novaagent",
-    "no": "novaagent",
-    "ar": "novaagent",
-    "de": "novaagent",
-    "fr": "novaagent",
-    "it": "novaagent",
-    "pt": "novaagent",
-    "es": "novaagent",
-    "ca": "novaagent",
-    "tr": "novaagent",
-    "uk": "novaagent",
-    "id": "novaagent"
+    "en": "Nova",
+    "th": "Nova",
+    "ja": "Nova",
+    "zh-CN": "Nova",
+    "zh-TW": "Nova",
+    "ko-KR": "Nova",
+    "no": "Nova",
+    "ar": "Nova",
+    "de": "Nova",
+    "fr": "Nova",
+    "it": "Nova",
+    "pt": "Nova",
+    "es": "Nova",
+    "ca": "Nova",
+    "tr": "Nova",
+    "uk": "Nova",
+    "id": "Nova"
   },
   "BRANDING$TAGLINE": {
     "en": "Hands on. Not just answers.",
@@ -53732,22 +53732,22 @@
     "id": "Hands on. Not just answers."
   },
   "BRANDING$UPSTREAM_CREDIT": {
-    "en": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "th": "novaagent สร้างบน OpenHands Agent Canvas · Apache-2.0",
-    "ja": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "zh-CN": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "zh-TW": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "ko-KR": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "no": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "ar": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "de": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "fr": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "it": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "pt": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "es": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "ca": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "tr": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "uk": "novaagent is built on OpenHands Agent Canvas · Apache-2.0",
-    "id": "novaagent is built on OpenHands Agent Canvas · Apache-2.0"
+    "en": "Nova is built on OpenHands · MIT",
+    "th": "Nova สร้างบน OpenHands · สัญญาอนุญาต MIT",
+    "ja": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "zh-CN": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "zh-TW": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "ko-KR": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "no": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "ar": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "de": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "fr": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "it": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "pt": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "es": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "ca": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "tr": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "uk": "Nova is built on OpenHands Agent Canvas · Apache-2.0",
+    "id": "Nova is built on OpenHands Agent Canvas · Apache-2.0"
   }
 }
