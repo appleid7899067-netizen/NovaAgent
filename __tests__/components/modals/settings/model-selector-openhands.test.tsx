@@ -132,16 +132,23 @@ describe("ModelSelector — OpenHands provider display", () => {
     );
   });
 
-  it("lists each section's providers by their shown name, OpenHands first", async () => {
-    // Arrange: neither the backend order nor the provider ids follow the
-    // names the picker shows (e.g. "bedrock" is shown as "AWS Bedrock").
+  it("groups providers into recommended, all providers, and other models", async () => {
+    // Arrange: mistral is verified but outside the recommended set, and the
+    // provider ids do not match the names the picker shows ("bedrock" renders
+    // as "AWS Bedrock").
     server.use(
       http.get("*/api/llm/providers", () =>
         HttpResponse.json({ providers: ["mistral", "azure", "bedrock"] }),
       ),
       http.get("*/api/llm/models/verified", () =>
         HttpResponse.json({
-          models: { openai: [], openhands: [], deepseek: [], anthropic: [] },
+          models: {
+            openai: [],
+            openhands: [],
+            deepseek: [],
+            anthropic: [],
+            mistral: [],
+          },
         }),
       ),
     );
@@ -151,18 +158,26 @@ describe("ModelSelector — OpenHands provider display", () => {
     // Act
     await user.click(screen.getByLabelText("LLM$PROVIDER"));
 
-    // Assert
+    // Assert: recommended providers keep their curated priority order, while
+    // the remaining verified and unverified providers are grouped separately.
     await waitFor(() => {
+      expect(
+        screen.getByText("MODEL_SELECTOR$RECOMMENDED"),
+      ).toBeInTheDocument();
+      expect(
+        screen.getByText("MODEL_SELECTOR$ALL_PROVIDERS"),
+      ).toBeInTheDocument();
+      expect(screen.getByText("MODEL_SELECTOR$OTHERS")).toBeInTheDocument();
       expect(
         screen.getAllByRole("option").map((option) => option.textContent),
       ).toEqual([
         "OpenHands",
         "Anthropic",
-        "deepseek",
         "OpenAI",
+        "deepseek",
+        "Mistral AI",
         "AWS Bedrock",
         "Azure",
-        "Mistral AI",
       ]);
     });
   });
