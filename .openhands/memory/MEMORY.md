@@ -11,3 +11,6 @@
   `background-color: var(--oh-color-base) !important`; anything painted behind the
   shell must beat that with its own `!important` rule.
 - Details and the wallpaper bug: see 2026-12-13.md.
+- `node_modules` is a tracked symlink to `/workspace/openhands2/node_modules`.
+  A fresh snapshot leaves it dangling; run `npm ci`, move the tree to that
+  target, and recreate the symlink so `git status` stays clean.
