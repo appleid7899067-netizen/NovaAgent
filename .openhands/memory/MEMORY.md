@@ -39,12 +39,30 @@
   must use `workflow_run` from main (see pr-label.yml, pr-artifacts-comment.yml,
   dependabot-auto-merge.yml). Those workflows must never check out PR code.
 
+## Appearance and i18n (2026-12-15)
+- `src/themes/color-theme/appearance.ts` owns Dark/Light/System:
+  `openhands-appearance` stores the mode, `openhands-color-theme.<appearance>`
+  remembers the palette per side, and the legacy `openhands-color-theme` is read
+  so existing users keep their palette. The boot script resolves `system` before
+  paint; `startAppearanceSync` follows the media query.
+- A palette picker must be controlled (`useColorTheme()` + `selectedKey`), or it
+  keeps showing the palette from mount after an appearance switch.
+- Wallpaper presets carry a dark base colour; pass the active appearance to
+  `resolveWallpaperBackground` so light palettes paint `var(--oh-color-base)`.
+- `check-translation-completeness` fails any key whose non-English values all
+  equal English. New keys need real translations in all 17 locales.
+- Settings pages need four touch points: route, `OSS_NAV_ITEMS`, command-menu
+  item (+ its tests), and i18n keys.
+
 ## GitHub access and fork state (verified 2026-12-15)
 - GitHub write access comes from a repository deploy key ("Novanow",
   SHA256:aueSUZOx2r0cUvOOOtj6Hsaud2m+tHrgEASOFWphXCg, read/write) held at
   ~/.ssh/github_novaagent_ed25519, installed after `apt-get install
-  openssh-client` (the image ships no ssh at all). `ssh -T git@github.com`
-  authenticates as the repo, so branch pushes work.
+  openssh-client` (the image ships no ssh at all). The key does NOT survive a
+  container restart; when it is missing, ask the user for a fine-grained PAT
+  (Contents: read/write) and push with
+  `git push https://x-access-token:$TOKEN@github.com/... main`, then fetch the
+  same URL into `refs/remotes/origin/main` so the tracking ref is current.
 - A deploy key cannot call the API: `gh` is unauthenticated, there is no
   `GITHUB_TOKEN`, and the `create_pr` tool fails with `Illegal header value
   b'Bearer '`. PRs must be opened by the user from the compare link.
