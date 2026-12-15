@@ -446,6 +446,7 @@ export function ConversationMain({ children }: { children?: ReactNode } = {}) {
           >
             <div className="flex h-full w-full flex-col">
               <div
+                data-testid="chat-panel"
                 className={cn(
                   "relative flex flex-col flex-1 min-h-0 bg-surface overflow-hidden",
                   !(isAutomationSetupMode && isAutomationAgentHidden) &&
