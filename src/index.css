@@ -329,6 +329,37 @@ html[data-nova-streaming="glow"]
   }
 }
 
+/* ── novaagent: the chat room is painted from the colour theme ─────────── */
+/* --nova-accent is referenced by the focus ring but was never defined; it now
+   follows the accent of whichever colour theme is active. :root is rewritten
+   to [data-agent-server-ui], so the value is resolved per element against the
+   theme's own override. */
+:root {
+  --nova-accent: var(--oh-accent, #c9b974);
+}
+
+/* Inside the transcript the neutral surfaces are mixed from the accent, so
+   switching the colour theme repaints the bubbles, tool cards and dividers
+   with it. The scroll-fade utility reads --oh-color-tertiary, so wide tables
+   keep blending into the bubble they sit in. */
+[data-agent-server-ui] [data-testid="chat-interface"] {
+  --oh-color-tertiary: color-mix(
+    in srgb,
+    var(--nova-accent) 14%,
+    var(--oh-color-base-secondary)
+  );
+}
+
+/* A wash of the accent behind the transcript so the room reads as part of the
+   theme instead of a flat panel. */
+[data-agent-server-ui] [data-testid="chat-scroll-container"] {
+  background-image: radial-gradient(
+    120% 55% at 50% 0%,
+    color-mix(in srgb, var(--nova-accent) 7%, transparent),
+    transparent 72%
+  );
+}
+
 /* ── novaagent polish: softer surfaces, quieter chrome ────────────────── */
 :root {
   --oh-radius: 12px;
