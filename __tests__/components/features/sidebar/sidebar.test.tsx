@@ -810,14 +810,39 @@ describe("Sidebar", () => {
     renderSidebar("/conversations");
 
     for (const testId of [
+      "sidebar-dashboard-link",
       "sidebar-conversations-link",
       "sidebar-agents-link",
+      "sidebar-models-link",
+      "sidebar-skills-nav-link",
+      "sidebar-tools-link",
       "sidebar-automations-link",
       "sidebar-skills-link",
     ]) {
       const link = screen.getByTestId(testId);
       expect(link.querySelector("svg")).not.toBeNull();
     }
+  });
+
+  it("sends Models, Skills and Tools to pages that exist", () => {
+    renderSidebar("/conversations");
+
+    expect(screen.getByTestId("sidebar-dashboard-link")).toHaveAttribute(
+      "href",
+      "/dashboard",
+    );
+    expect(screen.getByTestId("sidebar-models-link")).toHaveAttribute(
+      "href",
+      "/settings/llm",
+    );
+    expect(screen.getByTestId("sidebar-skills-nav-link")).toHaveAttribute(
+      "href",
+      "/skills",
+    );
+    expect(screen.getByTestId("sidebar-tools-link")).toHaveAttribute(
+      "href",
+      "/mcp",
+    );
   });
 
   it("shows Agents beside Customize in desktop and mobile navigation", () => {

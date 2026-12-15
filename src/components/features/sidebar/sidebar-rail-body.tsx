@@ -3,11 +3,14 @@ import { useTranslation } from "react-i18next";
 import {
   ChevronLeft,
   ChevronRight,
+  Cpu,
   Factory,
   LayoutDashboard,
   Plus,
   Server,
   Settings,
+  Sparkles,
+  Wrench,
 } from "lucide-react";
 import { NovaMarkButton } from "#/components/shared/buttons/nova-mark-button";
 import { NavigationLink } from "#/components/shared/navigation-link";
@@ -334,6 +337,39 @@ export function SidebarRailBody({
                   <path d="M12 13.5V8" />
                 </svg>
               }
+            />
+            <SidebarNavLink
+              to="/settings/llm"
+              label={t(I18nKey.NAV$MODELS)}
+              testId="sidebar-models-link"
+              collapsed={collapsed}
+              icon={<Cpu width={ICON_SIZE} height={ICON_SIZE} />}
+              pinAction={buildPinAction(
+                "/settings/llm",
+                "sidebar-pin-home-toggle-models",
+              )}
+            />
+            <SidebarNavLink
+              to="/skills"
+              label={t(I18nKey.NAV$SKILLS)}
+              testId="sidebar-skills-nav-link"
+              collapsed={collapsed}
+              icon={<Sparkles width={ICON_SIZE} height={ICON_SIZE} />}
+              pinAction={buildPinAction(
+                "/skills",
+                "sidebar-pin-home-toggle-skills",
+              )}
+            />
+            <SidebarNavLink
+              to="/mcp"
+              label={t(I18nKey.NAV$TOOLS)}
+              testId="sidebar-tools-link"
+              collapsed={collapsed}
+              icon={<Wrench width={ICON_SIZE} height={ICON_SIZE} />}
+              pinAction={buildPinAction(
+                "/mcp",
+                "sidebar-pin-home-toggle-tools",
+              )}
             />
             {/* The interface manifest owns this entry's label, so an absent
               manifest leaves the rail without it rather than with host copy. */}
