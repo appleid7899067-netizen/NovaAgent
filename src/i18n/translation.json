@@ -16,7 +16,7 @@
     "uk": "Надіслати відповідь",
     "ca": "Envia la resposta",
     "id": "Kirim jawaban",
-    "th": "Send answer"
+    "th": "ส่งคำตอบ"
   },
   "ASK_USER$RECOMMENDED": {
     "en": "Recommended",
@@ -35,7 +35,7 @@
     "uk": "Рекомендовано",
     "ca": "Recomanat",
     "id": "Disarankan",
-    "th": "Recommended"
+    "th": "แนะนำ"
   },
   "ASK_USER$YOUR_WORDS": {
     "en": "Answer in your own words, or add a note (optional)",
@@ -54,7 +54,7 @@
     "uk": "Дайте відповідь своїми словами або додайте примітку (необов’язково)",
     "ca": "Respon amb les teves paraules o afegeix una nota (opcional)",
     "id": "Jawab dengan kata-kata sendiri atau tambahkan catatan (opsional)",
-    "th": "Answer in your own words, or add a note (optional)"
+    "th": "พิมพ์คำตอบด้วยตัวเอง หรือเพิ่มหมายเหตุ (ไม่บังคับ)"
   },
   "ASK_USER$ANSWERED": {
     "en": "Answered",
@@ -73,7 +73,7 @@
     "uk": "Відповідь надано",
     "ca": "Respost",
     "id": "Terjawab",
-    "th": "Answered"
+    "th": "ตอบแล้ว"
   },
   "ASK_USER$ANSWERED_IN_CHAT": {
     "en": "Answered in chat",
@@ -92,7 +92,7 @@
     "uk": "Відповідь надано в чаті",
     "ca": "Respost al xat",
     "id": "Dijawab di obrolan",
-    "th": "Answered in chat"
+    "th": "ตอบในแชทแล้ว"
   },
   "ASK_USER$SUPERSEDED": {
     "en": "This question is no longer pending.",
@@ -111,7 +111,7 @@
     "uk": "Це запитання більше не очікує відповіді.",
     "ca": "Aquesta pregunta ja no està pendent.",
     "id": "Pertanyaan ini tidak lagi menunggu jawaban.",
-    "th": "This question is no longer pending."
+    "th": "คำถามนี้ไม่รอคำตอบแล้ว"
   },
   "ASK_USER$DISABLED": {
     "en": "Decision cards are off. You can still answer in chat.",
@@ -130,7 +130,7 @@
     "uk": "Картки рішень вимкнено. Ви можете відповісти в чаті.",
     "ca": "Les targetes de decisió estan desactivades. Pots respondre al xat.",
     "id": "Kartu keputusan dinonaktifkan. Anda tetap dapat menjawab di obrolan.",
-    "th": "Decision cards are off. You can still answer in chat."
+    "th": "ปิดการ์ดตัดสินใจอยู่ แต่ยังตอบในแชทได้"
   },
   "ASK_USER$WAITING": {
     "en": "Waiting for an answer.",
@@ -149,7 +149,7 @@
     "uk": "Очікує на відповідь.",
     "ca": "Esperant una resposta.",
     "id": "Menunggu jawaban.",
-    "th": "Waiting for an answer."
+    "th": "กำลังรอคำตอบ"
   },
   "ASK_USER$PLANNER": {
     "en": "This question belongs to the planning conversation.",
@@ -168,7 +168,7 @@
     "uk": "Це запитання належить до розмови планування.",
     "ca": "Aquesta pregunta pertany a la conversa de planificació.",
     "id": "Pertanyaan ini milik percakapan perencanaan.",
-    "th": "This question belongs to the planning conversation."
+    "th": "คำถามนี้อยู่ในบทสนทนาวางแผน"
   },
   "ASK_USER$SEND_FAILED": {
     "en": "Could not send your answer. Check the chat before trying again, or reply there.",
@@ -187,7 +187,7 @@
     "uk": "Не вдалося надіслати відповідь. Перевірте чат перед повторною спробою або дайте відповідь там.",
     "ca": "No s’ha pogut enviar la resposta. Revisa el xat abans de tornar-ho a provar o respon-hi.",
     "id": "Jawaban gagal dikirim. Periksa obrolan sebelum mencoba lagi, atau jawab di sana.",
-    "th": "Could not send your answer. Check the chat before trying again, or reply there."
+    "th": "ส่งคำตอบไม่สำเร็จ ตรวจสอบแชทก่อนลองอีกครั้ง หรือตอบในแชทแทน"
   },
   "ASK_USER$SAVED_NOT_RUNNING": {
     "en": "Your answer was saved, but the server is busy. Resume the conversation when capacity is available; do not send the answer again.",
@@ -206,7 +206,7 @@
     "uk": "Відповідь збережено, але сервер зайнятий. Відновіть розмову, коли з’явиться вільна потужність. Не надсилайте відповідь знову.",
     "ca": "La resposta s’ha desat, però el servidor està ocupat. Reprèn la conversa quan hi hagi capacitat. No tornis a enviar la resposta.",
     "id": "Jawaban tersimpan, tetapi server sibuk. Lanjutkan percakapan saat kapasitas tersedia; jangan kirim jawaban lagi.",
-    "th": "Your answer was saved, but the server is busy. Resume the conversation when capacity is available; do not send the answer again."
+    "th": "บันทึกคำตอบของคุณแล้ว แต่เซิร์ฟเวอร์ยังไม่ว่าง เมื่อมีทรัพยากรว่างให้ทำงานต่อ อย่าส่งคำตอบซ้ำ"
   },
   "CHAT_INTERFACE$TIMESTAMP_JUST_NOW": {
     "en": "Just now",
@@ -567,7 +567,7 @@
     "zh-CN": "退出 {{code}}",
     "zh-TW": "退出 {{code}}",
     "id": "keluar {{code}}",
-    "th": "exit {{code}}"
+    "th": "ออกด้วยรหัส {{code}}"
   },
   "ACTION_MESSAGE$TASK": {
     "en": "Running subagent <cmd>{{name}}</cmd>",
@@ -776,7 +776,7 @@
     "uk": "Підагент:",
     "ca": "Subagent:",
     "id": "Sub-agen:",
-    "th": "Subagent:"
+    "th": "เอเจนต์ย่อย:"
   },
   "TASK$TASK_ID": {
     "en": "Task ID:",
@@ -795,7 +795,7 @@
     "uk": "ID завдання:",
     "ca": "ID de tasca:",
     "id": "ID Tugas:",
-    "th": "Task ID:"
+    "th": "ID งาน:"
   },
   "TASK$RESULT": {
     "en": "Result",
@@ -814,7 +814,7 @@
     "uk": "Результат",
     "ca": "Resultat",
     "id": "Hasil",
-    "th": "Result"
+    "th": "ผลลัพธ์"
   },
   "TASK$QUERY": {
     "en": "Query",
@@ -833,7 +833,7 @@
     "uk": "Запит",
     "ca": "Consulta",
     "id": "Kueri",
-    "th": "Query"
+    "th": "คำถาม"
   },
   "OBSERVATION_MESSAGE$CANVAS_UI": {
     "en": "Updated the workspace view",
@@ -947,7 +947,7 @@
     "uk": "Планове технічне обслуговування розпочнеться о {{time}}",
     "ca": "El manteniment programat començarà a les {{time}}",
     "id": "Pemeliharaan terjadwal akan dimulai pada {{time}}",
-    "th": "Scheduled maintenance will begin at {{time}}"
+    "th": "จะเริ่มปิดปรับปรุงตามกำหนดเวลาเมื่อ {{time}}"
   },
   "ALERT$FAULTY_MODELS_MESSAGE": {
     "en": "The following models are currently reporting errors:",
@@ -966,7 +966,7 @@
     "uk": "Наступні моделі наразі повідомляють про помилки:",
     "ca": "Els models següents estan informant d'errors actualment:",
     "id": "Model berikut saat ini melaporkan kesalahan:",
-    "th": "The following models are currently reporting errors:"
+    "th": "โมเดลต่อไปนี้กำลังรายงานข้อผิดพลาด:"
   },
   "STATUS$WEBSOCKET_CLOSED": {
     "en": "The WebSocket connection was closed.",
@@ -1042,7 +1042,7 @@
     "uk": "Недійсний ключ API. Перевірте ключ і спробуйте ще раз.",
     "ca": "Clau d'API no vàlida. Comproveu la clau i torneu-ho a provar.",
     "id": "Kunci API tidak valid. Silakan periksa kunci dan coba lagi.",
-    "th": "Invalid API key. Please check the key and try again."
+    "th": "คีย์ API ไม่ถูกต้อง ตรวจสอบคีย์แล้วลองอีกครั้ง"
   },
   "AUTH$CONNECTION_FAILED": {
     "en": "Connection failed",
@@ -1061,7 +1061,7 @@
     "uk": "Помилка з'єднання",
     "ca": "Error de connexió",
     "id": "Koneksi gagal",
-    "th": "Connection failed"
+    "th": "เชื่อมต่อไม่สำเร็จ"
   },
   "SECURITY$LOW_RISK": {
     "en": "Risk: Low",
@@ -1080,7 +1080,7 @@
     "uk": "Ризик: Низький",
     "ca": "Risc: Baix",
     "id": "Risiko: Rendah",
-    "th": "Risk: Low"
+    "th": "ความเสี่ยง: ต่ำ"
   },
   "SECURITY$MEDIUM_RISK": {
     "en": "Risk: Medium",
@@ -1099,7 +1099,7 @@
     "uk": "Ризик: Середній",
     "ca": "Risc: Mitjà",
     "id": "Risiko: Sedang",
-    "th": "Risk: Medium"
+    "th": "ความเสี่ยง: ปานกลาง"
   },
   "SECURITY$HIGH_RISK": {
     "en": "Risk: High",
@@ -1118,7 +1118,7 @@
     "uk": "Ризик: Високий",
     "ca": "Risc: Alt",
     "id": "Risiko: Tinggi",
-    "th": "Risk: High"
+    "th": "ความเสี่ยง: สูง"
   },
   "SECURITY$UNKNOWN_RISK": {
     "en": "Risk: Unknown",
@@ -1137,7 +1137,7 @@
     "uk": "Ризик: Невідомий",
     "ca": "Risc: Desconegut",
     "id": "Risiko: Tidak Diketahui",
-    "th": "Risk: Unknown"
+    "th": "ความเสี่ยง: ไม่ทราบ"
   },
   "EVENT$UNKNOWN_EVENT": {
     "en": "Unknown event",
@@ -1156,7 +1156,7 @@
     "uk": "Невідома подія",
     "ca": "Esdeveniment desconegut",
     "id": "Peristiwa tidak diketahui",
-    "th": "Unknown event"
+    "th": "เหตุการณ์ที่ไม่รู้จัก"
   },
   "EVENT$REJECTED": {
     "en": "Rejected",
@@ -1175,7 +1175,7 @@
     "uk": "Відхилено",
     "ca": "Rebutjada",
     "id": "Ditolak",
-    "th": "Rejected"
+    "th": "ถูกปฏิเสธ"
   },
   "OBSERVATION$COMMAND_NO_OUTPUT": {
     "en": "[Command finished execution with no output]",
@@ -1194,7 +1194,7 @@
     "uk": "[Команда завершила виконання без виводу]",
     "ca": "[La comanda ha finalitzat l'execució sense cap sortida]",
     "id": "[Perintah selesai dijalankan tanpa keluaran]",
-    "th": "[Command finished execution with no output]"
+    "th": "[คำสั่งทำงานเสร็จโดยไม่มีเอาต์พุต]"
   },
   "TASK_TRACKING_OBSERVATION$TASK_NOTES": {
     "en": "Notes",
@@ -1213,7 +1213,7 @@
     "uk": "Примітки",
     "ca": "Notes",
     "id": "Catatan",
-    "th": "Notes"
+    "th": "บันทึก"
   },
   "SECRETS$SHOW_VALUE": {
     "en": "Show secret",
@@ -7521,7 +7521,7 @@
     "uk": "Робочий простір",
     "ca": "Espai de treball",
     "id": "Ruang Kerja",
-    "th": "Workspace"
+    "th": "พื้นที่ทำงาน"
   },
   "SETTINGS$LLM_SETTINGS": {
     "en": "LLM Settings",
@@ -7787,7 +7787,7 @@
     "uk": "аватар користувача",
     "ca": "avatar d'usuari",
     "id": "avatar pengguna",
-    "th": "user avatar"
+    "th": "รูปโปรไฟล์ผู้ใช้"
   },
   "BRANDING$OPENHANDS": {
     "en": "Nova",
@@ -7863,7 +7863,7 @@
     "uk": "Потрібна автентифікація",
     "ca": "Cal autenticació",
     "id": "Autentikasi diperlukan",
-    "th": "Authentication required"
+    "th": "ต้องยืนยันตัวตน"
   },
   "ERROR$ACP_UPDATE_CREDENTIALS": {
     "en": "Update credentials",
@@ -7882,7 +7882,7 @@
     "uk": "Оновити облікові дані",
     "ca": "Actualitza les credencials",
     "id": "Perbarui kredensial",
-    "th": "Update credentials"
+    "th": "อัปเดตข้อมูลรับรอง"
   },
   "ERROR$ACP_UPDATE_CREDENTIALS_CLOUD_HINT": {
     "en": "Update the agent credentials on the Agent settings page of {{host}}.",
@@ -7901,7 +7901,7 @@
     "uk": "Оновіть облікові дані агента на сторінці налаштувань агента на {{host}}.",
     "ca": "Actualitza les credencials de l'agent a la pàgina de configuració de l'agent de {{host}}.",
     "id": "Perbarui kredensial agen di halaman pengaturan Agen pada {{host}}.",
-    "th": "Update the agent credentials on the Agent settings page of {{host}}."
+    "th": "อัปเดตข้อมูลรับรองของเอเจนต์ได้ที่หน้าการตั้งค่าเอเจนต์ของ {{host}}"
   },
   "ERROR$BUDGET_USER_LIMIT_REACHED": {
     "en": "You've reached your monthly user budget of {{limit}}.",
@@ -7920,7 +7920,7 @@
     "uk": "Ви досягли свого місячного бюджету користувача в розмірі {{limit}}.",
     "ca": "Has arribat al teu pressupost mensual d’usuari de {{limit}}.",
     "id": "Anda telah mencapai anggaran pengguna bulanan sebesar {{limit}}.",
-    "th": "You've reached your monthly user budget of {{limit}}."
+    "th": "คุณใช้งบประมาณรายเดือนของตนเอง {{limit}} ครบแล้ว"
   },
   "ERROR$BUDGET_ORG_LIMIT_REACHED": {
     "en": "Your organization has reached its monthly budget of {{limit}}.",
@@ -7939,7 +7939,7 @@
     "uk": "Ваша організація досягла свого місячного бюджету в розмірі {{limit}}.",
     "ca": "La teva organització ha arribat al seu pressupost mensual de {{limit}}.",
     "id": "Organisasi Anda telah mencapai anggaran bulanan sebesar {{limit}}.",
-    "th": "Your organization has reached its monthly budget of {{limit}}."
+    "th": "องค์กรของคุณใช้งบประมาณรายเดือน {{limit}} ครบแล้ว"
   },
   "ERROR$BUDGET_VIEW_YOUR_BUDGET": {
     "en": "View your budget",
@@ -7958,7 +7958,7 @@
     "uk": "Переглянути свій бюджет",
     "ca": "Mostra el teu pressupost",
     "id": "Lihat anggaran Anda",
-    "th": "View your budget"
+    "th": "ดูงบประมาณของคุณ"
   },
   "ERROR$CORS_OR_NETWORK": {
     "en": "Disconnected (check URL or network). Check that the backend URL is correct and the backend server is reachable. If the backend is on another origin, check that it allows this frontend origin.",
@@ -7977,7 +7977,7 @@
     "uk": "Від’єднано (перевірте URL або мережу). Переконайтеся, що URL бекенду правильний і сервер бекенду доступний. Якщо бекенд розміщено на іншому origin, також перевірте, чи він дозволяє цей origin фронтенду.",
     "ca": "Desconnectat (comproveu l'URL o la xarxa). Comproveu que l'URL del backend sigui correcta i que el servidor backend sigui accessible. Si el backend és en un altre origen, comproveu també que permeti aquest origen del frontend.",
     "id": "Terputus (periksa URL atau jaringan). Pastikan URL backend benar dan server backend dapat dijangkau. Jika backend berada di origin lain, periksa apakah backend mengizinkan origin frontend ini.",
-    "th": "Disconnected (check URL or network). Check that the backend URL is correct and the backend server is reachable. If the backend is on another origin, check that it allows this frontend origin."
+    "th": "ขาดการเชื่อมต่อ (ตรวจสอบ URL หรือเครือข่าย) ตรวจสอบว่า URL ของแบ็กเอนด์ถูกต้องและเซิร์ฟเวอร์เข้าถึงได้ หากแบ็กเอนด์อยู่อีกโดเมน ตรวจสอบว่าเปิดให้ฟรอนต์เอนด์นี้เข้าถึง"
   },
   "ERROR$BACKEND_REQUEST_TIMEOUT": {
     "en": "Disconnected (request timed out). Check that the backend URL is correct and reachable.",
@@ -7996,7 +7996,7 @@
     "uk": "Від’єднано (час очікування запиту минув). Переконайтеся, що URL бекенду правильний і доступний.",
     "ca": "Desconnectat (la sol·licitud ha esgotat el temps). Comproveu que l'URL del backend sigui correcta i accessible.",
     "id": "Terputus (permintaan kehabisan waktu). Pastikan URL backend benar dan dapat dijangkau.",
-    "th": "Disconnected (request timed out). Check that the backend URL is correct and reachable."
+    "th": "ขาดการเชื่อมต่อ (คำขอหมดเวลา) ตรวจสอบว่า URL ของแบ็กเอนด์ถูกต้องและเข้าถึงได้"
   },
   "GITHUB$AUTH_SCOPE": {
     "en": "openid email profile",
@@ -8034,7 +8034,7 @@
     "uk": "Відкрити у VS Code",
     "ca": "Obre a VS Code",
     "id": "Buka di VS Code",
-    "th": "Open in VS Code"
+    "th": "เปิดใน VS Code"
   },
   "VSCODE$TITLE": {
     "en": "VS Code",
@@ -8072,7 +8072,7 @@
     "uk": "VS Code URL недоступний",
     "ca": "URL de VS Code no disponible",
     "id": "URL VS Code tidak tersedia",
-    "th": "VS Code URL not available"
+    "th": "ไม่มี URL ของ VS Code"
   },
   "INCREASE_TEST_COVERAGE": {
     "en": "Increase test coverage",
@@ -8091,7 +8091,7 @@
     "uk": "Збільшення охоплення тестами",
     "ca": "Augmenta la cobertura de proves",
     "id": "Tingkatkan cakupan pengujian",
-    "th": "Increase test coverage"
+    "th": "เพิ่มความครอบคลุมของเทสต์"
   },
   "AUTO_MERGE_PRS": {
     "en": "Auto-merge PRs",
@@ -8110,7 +8110,7 @@
     "uk": "Автоматично поєднувати PRs",
     "ca": "Fusió automàtica de PRs",
     "id": "Gabungkan otomatis PR",
-    "th": "Auto-merge PRs"
+    "th": "รวม PR อัตโนมัติ"
   },
   "FIX_README": {
     "en": "Fix README",
@@ -8129,7 +8129,7 @@
     "uk": "Виправити README",
     "ca": "Corregeix el README",
     "id": "Perbaiki README",
-    "th": "Fix README"
+    "th": "แก้ README"
   },
   "CLEAN_DEPENDENCIES": {
     "en": "Clean dependencies",
@@ -8148,7 +8148,7 @@
     "uk": "Почистити залкжності",
     "ca": "Neteja les dependències",
     "id": "Bersihkan dependensi",
-    "th": "Clean dependencies"
+    "th": "ล้างไลบรารีที่ติดตั้ง"
   },
   "LLM$PROVIDER": {
     "en": "LLM Provider",
@@ -8167,7 +8167,7 @@
     "uk": "LLM Постачальник",
     "ca": "Proveïdor de LLM",
     "id": "Penyedia LLM",
-    "th": "LLM Provider"
+    "th": "ผู้ให้บริการ LLM"
   },
   "API$KEY": {
     "en": "API Key",
@@ -8186,7 +8186,7 @@
     "uk": "API ключ",
     "ca": "Clau d'API",
     "id": "Kunci API",
-    "th": "API Key"
+    "th": "คีย์ API"
   },
   "API$DONT_KNOW_KEY": {
     "en": "Don't know your API key?",
@@ -8205,7 +8205,7 @@
     "uk": "Не знаєте свого API-ключа?",
     "ca": "No coneixeu la vostra clau d'API?",
     "id": "Tidak tahu kunci API Anda?",
-    "th": "Don't know your API key?"
+    "th": "ไม่ทราบคีย์ API ของคุณ?"
   },
   "BUTTON$SAVE": {
     "en": "Save",
@@ -8262,7 +8262,7 @@
     "uk": "Закінчити сеанс",
     "ca": "Finalitza la sessió",
     "id": "Akhiri Sesi",
-    "th": "End Session"
+    "th": "จบเซสชัน"
   },
   "MODAL$END_SESSION_MESSAGE": {
     "en": "Changing workspace settings will end the current session",
@@ -8281,7 +8281,7 @@
     "uk": "Зміна налаштувань робочого простору завершить поточний сеанс",
     "ca": "Canviar la configuració de l'espai de treball finalitzarà la sessió actual",
     "id": "Mengubah pengaturan ruang kerja akan mengakhiri sesi saat ini",
-    "th": "Changing workspace settings will end the current session"
+    "th": "การเปลี่ยนการตั้งค่าพื้นที่ทำงานจะจบเซสชันปัจจุบัน"
   },
   "BUTTON$END_SESSION": {
     "en": "End Session",
@@ -8395,7 +8395,7 @@
     "uk": "Виберіть модель",
     "ca": "Selecciona un model",
     "id": "Pilih model",
-    "th": "Select a model"
+    "th": "เลือกโมเดล"
   },
   "LLM$MODEL": {
     "en": "LLM Model",
@@ -8414,7 +8414,7 @@
     "uk": "LLM модель",
     "ca": "Model de LLM",
     "id": "Model LLM",
-    "th": "LLM Model"
+    "th": "โมเดล LLM"
   },
   "STATUS$CONNECTED_TO_SERVER": {
     "en": "Connected to server",
@@ -8452,7 +8452,7 @@
     "uk": "Не вдалося отримати моделі та агентів",
     "ca": "No s'han pogut obtenir els models i agents",
     "id": "Gagal mengambil model dan agen",
-    "th": "Failed to fetch models and agents"
+    "th": "ดึงรายการโมเดลและเอเจนต์ไม่สำเร็จ"
   },
   "CHAT_INTERFACE$BTW_PREFIX": {
     "en": "BTW:",
@@ -8984,7 +8984,7 @@
     "tr": "Kullanılabilir profiller ({{count}})",
     "uk": "Доступні профілі ({{count}})",
     "id": "Profil yang tersedia ({{count}})",
-    "th": "Available profiles ({{count}})"
+    "th": "โปรไฟล์ที่ใช้ได้ ({{count}})"
   },
   "MODEL$AVAILABLE_MODELS": {
     "en": "Available models",
@@ -9003,7 +9003,7 @@
     "tr": "Kullanılabilir modeller",
     "uk": "Доступні моделі",
     "id": "Model yang tersedia",
-    "th": "Available models"
+    "th": "โมเดลที่ใช้ได้"
   },
   "MODEL$NO_SAVED_PROFILES": {
     "en": "No saved profiles",
@@ -9022,7 +9022,7 @@
     "tr": "Kaydedilmiş profil yok",
     "uk": "Немає збережених профілів",
     "id": "Tidak ada profil tersimpan",
-    "th": "No saved profiles"
+    "th": "ยังไม่มีโปรไฟล์ที่บันทึกไว้"
   },
   "MODEL$NO_PROFILES_HINT": {
     "en": "Use the LLM settings page to create a profile, then run /model <name> to switch.",
@@ -9041,7 +9041,7 @@
     "tr": "Bir profil oluşturmak için LLM ayarları sayfasını kullanın, ardından geçiş yapmak için /model <name> çalıştırın.",
     "uk": "Скористайтеся сторінкою налаштувань LLM, щоб створити профіль, а потім виконайте /model <name> для перемикання.",
     "id": "Gunakan halaman pengaturan LLM untuk membuat profil, lalu jalankan /model <name> untuk beralih.",
-    "th": "Use the LLM settings page to create a profile, then run /model <name> to switch."
+    "th": "สร้างโปรไฟล์ได้ที่หน้าการตั้งค่า LLM แล้วรัน /model <name> เพื่อสลับ"
   },
   "MODEL$USER_SWITCHED": {
     "en": "You switched models to <cmd>{{name}}</cmd>",
@@ -9060,7 +9060,7 @@
     "tr": "Modeli değiştirdiniz: <cmd>{{name}}</cmd>",
     "uk": "Ви змінили модель на <cmd>{{name}}</cmd>",
     "id": "Anda mengganti model ke <cmd>{{name}}</cmd>",
-    "th": "You switched models to <cmd>{{name}}</cmd>"
+    "th": "คุณเปลี่ยนโมเดลเป็น <cmd>{{name}}</cmd>"
   },
   "MODEL$AGENT_SWITCHED": {
     "en": "Agent switched models to <cmd>{{name}}</cmd>",
@@ -9079,7 +9079,7 @@
     "tr": "Ajan modeli değiştirdi: <cmd>{{name}}</cmd>",
     "uk": "Агент змінив модель на <cmd>{{name}}</cmd>",
     "id": "Agen mengganti model ke <cmd>{{name}}</cmd>",
-    "th": "Agent switched models to <cmd>{{name}}</cmd>"
+    "th": "เอเจนต์เปลี่ยนโมเดลเป็น <cmd>{{name}}</cmd>"
   },
   "MODEL$ROUTER_SWITCHED": {
     "en": "Model router switched models to <cmd>{{name}}</cmd>",
@@ -9098,7 +9098,7 @@
     "tr": "Model yönlendirici modeli değiştirdi: <cmd>{{name}}</cmd>",
     "uk": "Маршрутизатор змінив модель на <cmd>{{name}}</cmd>",
     "id": "Router model mengganti model ke <cmd>{{name}}</cmd>",
-    "th": "Model router switched models to <cmd>{{name}}</cmd>"
+    "th": "ตัวจัดเส้นทางโมเดลเปลี่ยนโมเดลเป็น <cmd>{{name}}</cmd>"
   },
   "MODEL$AGENT_SWITCH_REASON": {
     "en": "Agent’s reason:",
@@ -9117,7 +9117,7 @@
     "tr": "Ajanın gerekçesi:",
     "uk": "Причина агента:",
     "id": "Alasan agen:",
-    "th": "Agent’s reason:"
+    "th": "เหตุผลของเอเจนต์:"
   },
   "MODEL$ROUTER_SWITCH_REASON": {
     "en": "Model router’s reason:",
@@ -9136,7 +9136,7 @@
     "tr": "Model yönlendiricisinin gerekçesi:",
     "uk": "Причина маршрутизатора моделей:",
     "id": "Alasan router model:",
-    "th": "Model router’s reason:"
+    "th": "เหตุผลของตัวจัดเส้นทางโมเดล:"
   },
   "MODEL$SWITCHED_TO_PROFILE": {
     "en": "Switched to profile <cmd>{{name}}</cmd>",
@@ -9155,7 +9155,7 @@
     "tr": "<cmd>{{name}}</cmd> profiline geçildi",
     "uk": "Перемкнено на профіль <cmd>{{name}}</cmd>",
     "id": "Beralih ke profil <cmd>{{name}}</cmd>",
-    "th": "Switched to profile <cmd>{{name}}</cmd>"
+    "th": "สลับไปยังโปรไฟล์ <cmd>{{name}}</cmd> แล้ว"
   },
   "MODEL$LIST_FAILED": {
     "en": "Failed to list LLM profiles",
@@ -9174,7 +9174,7 @@
     "tr": "LLM profilleri listelenemedi",
     "uk": "Не вдалося отримати список профілів LLM",
     "id": "Gagal mendaftar profil LLM",
-    "th": "Failed to list LLM profiles"
+    "th": "ดึงรายการโปรไฟล์ LLM ไม่สำเร็จ"
   },
   "MODEL$SWITCH_FAILED": {
     "en": "Failed to switch to profile '{{name}}'",
@@ -9193,7 +9193,7 @@
     "tr": "'{{name}}' profiline geçilemedi",
     "uk": "Не вдалося перемкнутися на профіль '{{name}}'",
     "id": "Gagal beralih ke profil '{{name}}'",
-    "th": "Failed to switch to profile '{{name}}'"
+    "th": "สลับไปยังโปรไฟล์ '{{name}}' ไม่สำเร็จ"
   },
   "CHAT_INTERFACE$CONNECTING": {
     "en": "Connecting",
@@ -9402,7 +9402,7 @@
     "tr": "Sonuç bulunamadı.",
     "ca": "No s'han trobat resultats.",
     "id": "Tidak ada hasil yang ditemukan.",
-    "th": "No results found."
+    "th": "ไม่พบผลลัพธ์"
   },
   "ACTION$CONFIRM": {
     "en": "Confirm action",
@@ -9421,7 +9421,7 @@
     "uk": "Підтвердити дію",
     "ca": "Confirma l'acció",
     "id": "Konfirmasi tindakan",
-    "th": "Confirm action"
+    "th": "ยืนยันการกระทำ"
   },
   "ACTION$REJECT": {
     "en": "Reject action",
@@ -9440,7 +9440,7 @@
     "uk": "Відхилити дію",
     "ca": "Rebutja l'acció",
     "id": "Tolak tindakan",
-    "th": "Reject action"
+    "th": "ปฏิเสธการกระทำ"
   },
   "BADGE$BETA": {
     "en": "Beta",
@@ -9459,7 +9459,7 @@
     "uk": "Бета",
     "ca": "Beta",
     "id": "Beta",
-    "th": "Beta"
+    "th": "เบต้า"
   },
   "AGENT$RESUME_TASK": {
     "en": "Resume the agent task",
@@ -9478,7 +9478,7 @@
     "uk": "Відновити завдання агента",
     "ca": "Reprèn la tasca de l'agent",
     "id": "Lanjutkan tugas agen",
-    "th": "Resume the agent task"
+    "th": "ทำงานของเอเจนต์ต่อ"
   },
   "BUTTON$STOP": {
     "en": "Stop",
@@ -9744,7 +9744,7 @@
     "uk": "Або",
     "ca": "O",
     "id": "Atau",
-    "th": "Or"
+    "th": "หรือ"
   },
   "CHAT_INTERFACE$AGENT_FINISHED_MESSAGE": {
     "en": "Done",
@@ -10409,7 +10409,7 @@
     "tr": "Bu alan zorunludur",
     "ca": "Aquest camp és obligatori",
     "id": "Kolom ini wajib diisi",
-    "th": "This field is required"
+    "th": "ต้องกรอกช่องนี้"
   },
   "PLANNER$EMPTY_MESSAGE": {
     "en": "There is currently no plan for this repo",
@@ -10428,7 +10428,7 @@
     "tr": "Şu anda bu depo için bir plan yok",
     "ca": "Actualment no hi ha cap pla per a aquest repositori",
     "id": "Saat ini tidak ada rencana untuk repo ini",
-    "th": "There is currently no plan for this repo"
+    "th": "ตอนนี้ยังไม่มีแผนสำหรับรีโปนี้"
   },
   "SIDEBAR$NAVIGATION_LABEL": {
     "en": "Sidebar navigation",
@@ -15064,7 +15064,7 @@
     "uk": "Агент спробував виконати невірну дію.",
     "ca": "L'agent ha intentat executar una acció mal formada.",
     "id": "Agen mencoba menjalankan tindakan yang cacat.",
-    "th": "Agent tried to execute a malformed action."
+    "th": "เอเจนต์พยายามเรียกใช้การกระทำที่ผิดรูปแบบ"
   },
   "AGENT_ERROR$ACTION_TIMEOUT": {
     "en": "Action timed out.",
@@ -15083,7 +15083,7 @@
     "uk": "Час дії вичерпано.",
     "ca": "L'acció ha superat el temps d'espera.",
     "id": "Tindakan kehabisan waktu.",
-    "th": "Action timed out."
+    "th": "การกระทำหมดเวลา"
   },
   "AGENT_ERROR$TOO_MANY_CONVERSATIONS": {
     "en": "Too many conversations at once.",
@@ -15102,7 +15102,7 @@
     "tr": "Aynı anda çok fazla konuşma var.",
     "ca": "Hi ha massa converses alhora.",
     "id": "Terlalu banyak percakapan sekaligus.",
-    "th": "Too many conversations at once."
+    "th": "มีบทสนทนาพร้อมกันมากเกินไป"
   },
   "BROWSER$SCREENSHOT_ALT": {
     "en": "Browser Screenshot",
@@ -15121,7 +15121,7 @@
     "uk": "Знімок екрана браузера",
     "ca": "Captura de pantalla del navegador",
     "id": "Tangkapan Layar Peramban",
-    "th": "Browser Screenshot"
+    "th": "ภาพหน้าจอเบราว์เซอร์"
   },
   "ERROR_TOAST$CLOSE_BUTTON_LABEL": {
     "en": "Close",
@@ -15140,7 +15140,7 @@
     "uk": "Закрити",
     "ca": "Tanca",
     "id": "Tutup",
-    "th": "Close"
+    "th": "ปิด"
   },
   "ACTION_MESSAGE$RUN": {
     "en": "Running <cmd>{{command}}</cmd>",
@@ -15596,7 +15596,7 @@
     "uk": "Конфігурація постачальника ШІ",
     "ca": "Configuració del proveïdor d'IA",
     "id": "Konfigurasi Penyedia AI",
-    "th": "AI Provider Configuration"
+    "th": "การตั้งค่าผู้ให้บริการ AI"
   },
   "SETTINGS$DESCRIPTION": {
     "en": "To continue, connect an OpenAI, Anthropic, or other LLM account",
@@ -15710,7 +15710,7 @@
     "uk": "URL не завантажено",
     "ca": "No s'ha carregat cap URL",
     "id": "Tidak ada URL yang dimuat",
-    "th": "No URL loaded"
+    "th": "ยังไม่มี URL"
   },
   "BROWSER$NO_PAGE_LOADED": {
     "en": "No page loaded yet. Ask Nova to open a URL. Example: \"Open https://example.com\"",
@@ -15748,7 +15748,7 @@
     "uk": "заповнювач аватара користувача",
     "ca": "marcador de posició de l'avatar de l'usuari",
     "id": "placeholder avatar pengguna",
-    "th": "user avatar placeholder"
+    "th": "ช่องรูปโปรไฟล์ผู้ใช้"
   },
   "CONVERSATION$NO_CONVERSATIONS": {
     "en": "No conversations found",
@@ -17192,7 +17192,7 @@
     "uk": "Експортувати розмову",
     "ca": "Exporta la conversa",
     "id": "Ekspor percakapan",
-    "th": "Export conversation"
+    "th": "ส่งออกบทสนทนา"
   },
   "TRANSCRIPT_EXPORT$DESCRIPTION": {
     "en": "Download a shareable transcript without sending conversation data anywhere.",
@@ -17211,7 +17211,7 @@
     "uk": "Завантажте стенограму для поширення, не надсилаючи дані розмови назовні.",
     "ca": "Baixa una transcripció compartible sense enviar les dades de la conversa enlloc.",
     "id": "Unduh transkrip yang dapat dibagikan tanpa mengirim data percakapan ke mana pun.",
-    "th": "Download a shareable transcript without sending conversation data anywhere."
+    "th": "ดาวน์โหลดบันทึกบทสนทนาที่แชร์ได้ โดยไม่ส่งข้อมูลออกไปที่ใด"
   },
   "TRANSCRIPT_EXPORT$FORMAT": {
     "en": "Format",
@@ -17230,7 +17230,7 @@
     "uk": "Формат",
     "ca": "Format",
     "id": "Format",
-    "th": "Format"
+    "th": "รูปแบบ"
   },
   "TRANSCRIPT_EXPORT$MARKDOWN": {
     "en": "Markdown document (.md)",
@@ -17249,7 +17249,7 @@
     "uk": "Документ Markdown (.md)",
     "ca": "Document Markdown (.md)",
     "id": "Dokumen Markdown (.md)",
-    "th": "Markdown document (.md)"
+    "th": "เอกสาร Markdown (.md)"
   },
   "TRANSCRIPT_EXPORT$HTML": {
     "en": "Standalone web page (.html)",
@@ -17268,7 +17268,7 @@
     "uk": "Автономна вебсторінка (.html)",
     "ca": "Pàgina web autònoma (.html)",
     "id": "Halaman web mandiri (.html)",
-    "th": "Standalone web page (.html)"
+    "th": "หน้าเว็บเดี่ยว (.html)"
   },
   "TRANSCRIPT_EXPORT$INCLUDE_TOOL_DETAILS": {
     "en": "Include tool call details",
@@ -17287,7 +17287,7 @@
     "uk": "Додати подробиці викликів інструментів",
     "ca": "Inclou els detalls de les crides d’eines",
     "id": "Sertakan detail pemanggilan alat",
-    "th": "Include tool call details"
+    "th": "รวมรายละเอียดการเรียกเครื่องมือ"
   },
   "TRANSCRIPT_EXPORT$INCLUDE_TIMESTAMPS": {
     "en": "Include timestamps",
@@ -17306,7 +17306,7 @@
     "uk": "Додати часові позначки",
     "ca": "Inclou les marques de temps",
     "id": "Sertakan stempel waktu",
-    "th": "Include timestamps"
+    "th": "รวมเวลา"
   },
   "TRANSCRIPT_EXPORT$DEFAULT_TITLE": {
     "en": "Conversation transcript",
@@ -17325,7 +17325,7 @@
     "uk": "Стенограма розмови",
     "ca": "Transcripció de la conversa",
     "id": "Transkrip percakapan",
-    "th": "Conversation transcript"
+    "th": "บันทึกบทสนทนา"
   },
   "TRANSCRIPT_EXPORT$MODEL": {
     "en": "Model",
@@ -17344,7 +17344,7 @@
     "uk": "Модель",
     "ca": "Model",
     "id": "Model",
-    "th": "Model"
+    "th": "โมเดล"
   },
   "TRANSCRIPT_EXPORT$REASON": {
     "en": "Reason",
@@ -17363,7 +17363,7 @@
     "uk": "Причина",
     "ca": "Motiu",
     "id": "Alasan",
-    "th": "Reason"
+    "th": "เหตุผล"
   },
   "TRANSCRIPT_EXPORT$USER": {
     "en": "User",
@@ -17382,7 +17382,7 @@
     "uk": "Користувач",
     "ca": "Usuari",
     "id": "Pengguna",
-    "th": "User"
+    "th": "ผู้ใช้"
   },
   "TRANSCRIPT_EXPORT$TOOL": {
     "en": "Tool",
@@ -17401,7 +17401,7 @@
     "uk": "Інструмент",
     "ca": "Eina",
     "id": "Alat",
-    "th": "Tool"
+    "th": "เครื่องมือ"
   },
   "TRANSCRIPT_EXPORT$HOOK": {
     "en": "Hook: {{command}}",
@@ -17420,7 +17420,7 @@
     "uk": "Гук: {{command}}",
     "ca": "Hook: {{command}}",
     "id": "Hook: {{command}}",
-    "th": "Hook: {{command}}"
+    "th": "ฮุก: {{command}}"
   },
   "CONVERSATION$NO_METRICS": {
     "en": "No metrics data available",
@@ -17648,7 +17648,7 @@
     "uk": "Ой! Сталася помилка!",
     "ca": "Vaja! S'ha produït un error!",
     "id": "Ups! Terjadi kesalahan!",
-    "th": "Oops! An error occurred!"
+    "th": "อุ๊ปส์! เกิดข้อผิดพลาด!"
   },
   "ERROR$UNKNOWN": {
     "en": "Uh oh, an unknown error occurred!",
@@ -17667,7 +17667,7 @@
     "uk": "Ой, сталася невідома помилка!",
     "ca": "Vaja, s'ha produït un error desconegut!",
     "id": "Uh oh, terjadi kesalahan tak dikenal!",
-    "th": "Uh oh, an unknown error occurred!"
+    "th": "เกิดข้อผิดพลาดที่ไม่รู้จัก"
   },
   "SETTINGS$FOR_OTHER_OPTIONS": {
     "en": "For other options",
@@ -17705,7 +17705,7 @@
     "uk": "API ключ",
     "ca": "Clau d'API",
     "id": "Kunci API",
-    "th": "API Key"
+    "th": "คีย์ API"
   },
   "CONVERSATION$DELETE_WARNING": {
     "en": "Are you sure you want to delete this conversation? This action cannot be undone.",
@@ -17762,7 +17762,7 @@
     "uk": "Перевірені моделі",
     "ca": "Models verificats",
     "id": "Model Terverifikasi",
-    "th": "Verified Models"
+    "th": "โมเดลที่ยืนยันแล้ว"
   },
   "MODEL_SELECTOR$RECOMMENDED": {
     "en": "Recommended",
@@ -17819,7 +17819,7 @@
     "uk": "Інші моделі",
     "ca": "Altres models",
     "id": "Model Lainnya",
-    "th": "Other Models"
+    "th": "โมเดลอื่น ๆ"
   },
   "AGENT_ERROR$ERROR_ACTION_NOT_EXECUTED_STOPPED": {
     "en": "Pause button pressed. Agent is stopped. The action has not been executed.",
@@ -17838,7 +17838,7 @@
     "uk": "Натиснуто кнопку паузи. Агент зупинений. Дію не виконано.",
     "ca": "S'ha premut el botó de pausa. L'agent s'ha aturat. L'acció no s'ha executat.",
     "id": "Tombol jeda ditekan. Agen dihentikan. Tindakan belum dijalankan.",
-    "th": "Pause button pressed. Agent is stopped. The action has not been executed."
+    "th": "มีการกดปุ่มหยุด เอเจนต์หยุดทำงานแล้ว การกระทำนี้จึงยังไม่ถูกเรียกใช้"
   },
   "AGENT_ERROR$ERROR_ACTION_NOT_EXECUTED_ERROR": {
     "en": "The action has not been executed due to a runtime error. The runtime system may have crashed and restarted due to resource constraints. Any previously established system state, dependencies, or environment variables may have been lost.",
@@ -17857,7 +17857,7 @@
     "uk": "Дію не виконано через помилку виконання. Система виконання могла зазнати збою та перезапуститися через обмеження ресурсів. Можливо, було втрачено будь-який раніше встановлений стан системи, залежності або змінні середовища.",
     "ca": "L'acció no s'ha executat a causa d'un error de l'entorn d'execució. El sistema de l'entorn d'execució pot haver fallat i reiniciat a causa de restriccions de recursos. Qualsevol estat del sistema, dependències o variables d'entorn establerts anteriorment poden haver-se perdut.",
     "id": "Tindakan tidak dijalankan karena kesalahan runtime. Sistem runtime mungkin telah crash dan dimulai ulang karena keterbatasan sumber daya. Status sistem, dependensi, atau variabel lingkungan yang sebelumnya ditetapkan mungkin telah hilang.",
-    "th": "The action has not been executed due to a runtime error. The runtime system may have crashed and restarted due to resource constraints. Any previously established system state, dependencies, or environment variables may have been lost."
+    "th": "การกระทำนี้ยังไม่ถูกเรียกใช้เพราะเกิดข้อผิดพลาดขณะรัน ระบบรันไทม์อาจล่มและเริ่มใหม่เพราะทรัพยากรไม่พอ สถานะระบบ ไลบรารีที่ติดตั้งไว้ หรือตัวแปรสภาพแวดล้อมที่ตั้งไว้ก่อนหน้าอาจหายไป"
   },
   "DIFF_VIEWER$LOADING": {
     "en": "Loading changes...",
@@ -17876,7 +17876,7 @@
     "uk": "Завантаження змін...",
     "ca": "Carregant els canvis...",
     "id": "Memuat perubahan...",
-    "th": "Loading changes..."
+    "th": "กำลังโหลดการเปลี่ยนแปลง..."
   },
   "DIFF_VIEWER$FILE_DELETED": {
     "en": "This file was deleted. Its previous contents are no longer available for preview.",
@@ -17895,7 +17895,7 @@
     "uk": "Цей файл було видалено. Його попередній вміст більше недоступний для перегляду.",
     "ca": "Aquest fitxer s'ha eliminat. El seu contingut anterior ja no està disponible per a la previsualització.",
     "id": "File ini telah dihapus. Isi sebelumnya tidak lagi tersedia untuk pratinjau.",
-    "th": "This file was deleted. Its previous contents are no longer available for preview."
+    "th": "ไฟล์นี้ถูกลบแล้ว เนื้อหาเดิมจึงดูตัวอย่างไม่ได้"
   },
   "DIFF_VIEWER$VIEW_MODE_OLD": {
     "en": "Old version",
@@ -17914,7 +17914,7 @@
     "uk": "Стара версія",
     "ca": "Versió antiga",
     "id": "Versi lama",
-    "th": "Old version"
+    "th": "เวอร์ชันเก่า"
   },
   "DIFF_VIEWER$VIEW_MODE_NEW": {
     "en": "New version",
@@ -17933,7 +17933,7 @@
     "uk": "Нова версія",
     "ca": "Versió nova",
     "id": "Versi baru",
-    "th": "New version"
+    "th": "เวอร์ชันใหม่"
   },
   "DIFF_VIEWER$WAITING_FOR_RUNTIME": {
     "en": "Waiting for runtime to start...",
@@ -17952,7 +17952,7 @@
     "uk": "Очікування початку виконання...",
     "ca": "Esperant que l'entorn d'execució s'iniciï...",
     "id": "Menunggu runtime dimulai...",
-    "th": "Waiting for runtime to start..."
+    "th": "กำลังรอรันไทม์เริ่มทำงาน..."
   },
   "DIFF_VIEWER$COMMITS": {
     "en": "Commits",
@@ -17971,7 +17971,7 @@
     "uk": "Коміти",
     "ca": "Commits",
     "id": "Commit",
-    "th": "Commits"
+    "th": "คอมมิต"
   },
   "DIFF_VIEWER$NO_COMMITS": {
     "en": "No commits yet",
@@ -17990,7 +17990,7 @@
     "uk": "Ще немає комітів",
     "ca": "Encara no hi ha commits",
     "id": "Belum ada commit",
-    "th": "No commits yet"
+    "th": "ยังไม่มีคอมมิต"
   },
   "DIFF_VIEWER$COMMITS_CAP": {
     "en": "Showing the latest {{count}} commits",
@@ -18009,7 +18009,7 @@
     "uk": "Показано останні {{count}} комітів",
     "ca": "Es mostren els darrers {{count}} commits",
     "id": "Menampilkan {{count}} commit terbaru",
-    "th": "Showing the latest {{count}} commits"
+    "th": "แสดง {{count}} คอมมิตล่าสุด"
   },
   "SYSTEM_MESSAGE_MODAL$TITLE": {
     "en": "Agent Tools & Metadata",
@@ -18028,7 +18028,7 @@
     "uk": "Інструменти та метадані агента",
     "ca": "Eines i metadades de l'agent",
     "id": "Alat & Metadata Agen",
-    "th": "Agent Tools & Metadata"
+    "th": "เครื่องมือและข้อมูลเมตาของเอเจนต์"
   },
   "SYSTEM_MESSAGE_MODAL$AGENT_CLASS": {
     "en": "Agent Class:",
@@ -18047,7 +18047,7 @@
     "uk": "Клас агента:",
     "ca": "Classe de l'agent:",
     "id": "Kelas Agen:",
-    "th": "Agent Class:"
+    "th": "คลาสเอเจนต์:"
   },
   "SYSTEM_MESSAGE_MODAL$OPENHANDS_VERSION": {
     "en": "Nova Version:",
@@ -18085,7 +18085,7 @@
     "uk": "Системне повідомлення",
     "ca": "Missatge del sistema",
     "id": "Pesan Sistem",
-    "th": "System Message"
+    "th": "ข้อความระบบ"
   },
   "SYSTEM_MESSAGE_MODAL$TOOLS_TAB": {
     "en": "Available Tools",
@@ -18104,7 +18104,7 @@
     "uk": "Доступні інструменти",
     "ca": "Eines disponibles",
     "id": "Alat yang Tersedia",
-    "th": "Available Tools"
+    "th": "เครื่องมือที่ใช้ได้"
   },
   "SYSTEM_MESSAGE_MODAL$PARAMETERS": {
     "en": "Parameters:",
@@ -18123,7 +18123,7 @@
     "uk": "Параметри:",
     "ca": "Paràmetres:",
     "id": "Parameter:",
-    "th": "Parameters:"
+    "th": "พารามิเตอร์:"
   },
   "SYSTEM_MESSAGE_MODAL$NO_TOOLS": {
     "en": "No tools available for this agent",
@@ -18142,7 +18142,7 @@
     "uk": "Для цього агента немає доступних інструментів",
     "ca": "No hi ha eines disponibles per a aquest agent",
     "id": "Tidak ada alat yang tersedia untuk agen ini",
-    "th": "No tools available for this agent"
+    "th": "เอเจนต์นี้ไม่มีเครื่องมือที่ใช้ได้"
   },
   "CONVERSATION$NO_SKILLS": {
     "en": "No available skills found for this conversation.",
@@ -18218,7 +18218,7 @@
     "uk": "Якщо ви оновите навички, вам потрібно буде зупинити розмову, а потім натиснути кнопку оновлення, щоб побачити зміни.",
     "ca": "Si actualitzeu les habilitats, haureu d'aturar la conversa i fer clic al botó d'actualització per veure els canvis.",
     "id": "Jika Anda memperbarui skill, Anda perlu menghentikan percakapan lalu mengklik tombol segarkan untuk melihat perubahannya.",
-    "th": "If you update the skills, you will need to stop the conversation and then click on the refresh button to see the changes."
+    "th": "ถ้าอัปเดตสกิล ต้องหยุดบทสนทนาแล้วกดปุ่มรีเฟรชเพื่อดูการเปลี่ยนแปลง"
   },
   "COMMON$TRIGGERS": {
     "en": "Triggers",
@@ -18275,7 +18275,7 @@
     "uk": "Знання активованих навичок:",
     "ca": "Coneixement d'habilitats activades:",
     "id": "Pengetahuan Skill yang Dipicu:",
-    "th": "Triggered Skill Knowledge:"
+    "th": "ความรู้จากสกิลที่ถูกกระตุ้น:"
   },
   "SKILLS$INVOKED_SKILL_KNOWLEDGE": {
     "en": "Invoked Skill Knowledge:",
@@ -18294,7 +18294,7 @@
     "uk": "Знання викликаних навичок:",
     "ca": "Coneixement d'habilitats invocades:",
     "id": "Pengetahuan Skill yang Dipanggil:",
-    "th": "Invoked Skill Knowledge:"
+    "th": "ความรู้จากสกิลที่ถูกเรียกใช้:"
   },
   "SKILLS$INSTALL_BANNER_MESSAGE": {
     "en": "Installed to this workspace: {{skills}}. Skills load when a conversation starts, so this conversation can't use them yet.",
@@ -18313,7 +18313,7 @@
     "uk": "Встановлено в цьому робочому просторі: {{skills}}. Навички завантажуються під час початку розмови, тому ця розмова ще не може їх використовувати.",
     "ca": "Instal·lat en aquest espai de treball: {{skills}}. Les habilitats es carreguen quan comença una conversa, per la qual cosa aquesta conversa encara no les pot utilitzar.",
     "id": "Terinstal ke ruang kerja ini: {{skills}}. Skill dimuat saat percakapan dimulai, jadi percakapan ini belum dapat menggunakannya.",
-    "th": "Installed to this workspace: {{skills}}. Skills load when a conversation starts, so this conversation can't use them yet."
+    "th": "ติดตั้งในพื้นที่ทำงานนี้แล้ว: {{skills}} สกิลจะโหลดเมื่อเริ่มบทสนทนา บทสนทนานี้จึงยังใช้ไม่ได้"
   },
   "SKILLS$INSTALL_BANNER_ACTION": {
     "en": "Start new conversation with this skill",
@@ -18332,7 +18332,7 @@
     "uk": "Почати нову розмову з цією навичкою",
     "ca": "Inicia una conversa nova amb aquesta habilitat",
     "id": "Mulai percakapan baru dengan skill ini",
-    "th": "Start new conversation with this skill"
+    "th": "เริ่มบทสนทนาใหม่ด้วยสกิลนี้"
   },
   "COMMON$CONTENT": {
     "en": "Content",
@@ -18370,7 +18370,7 @@
     "uk": "У навички немає вмісту",
     "ca": "L'habilitat no té contingut",
     "id": "Skill tidak memiliki konten",
-    "th": "Skill has no content"
+    "th": "สกิลนี้ไม่มีเนื้อหา"
   },
   "COMMON$FETCH_ERROR": {
     "en": "Failed to fetch skills. Please try again later.",
@@ -19016,7 +19016,7 @@
     "uk": "Значення",
     "ca": "Valor",
     "id": "Nilai",
-    "th": "Value"
+    "th": "ค่า"
   },
   "FORM$DESCRIPTION": {
     "en": "Description",
@@ -19035,7 +19035,7 @@
     "uk": "Опис",
     "ca": "Descripció",
     "id": "Deskripsi",
-    "th": "Description"
+    "th": "คำอธิบาย"
   },
   "COMMON$OPTIONAL": {
     "en": "Optional",
@@ -19073,7 +19073,7 @@
     "uk": "Немає доступного API-ключа",
     "ca": "No hi ha cap clau d'API disponible",
     "id": "Tidak ada kunci API yang tersedia",
-    "th": "No API key available"
+    "th": "ยังไม่มีคีย์ API"
   },
   "COMMON$ENABLE": {
     "en": "Enable",
@@ -20308,7 +20308,7 @@
     "uk": "Підтвердити видалення",
     "ca": "Confirma l'eliminació",
     "id": "Konfirmasi Hapus",
-    "th": "Confirm Delete"
+    "th": "ยืนยันการลบ"
   },
   "ACTION$CONFIRM_CLOSE": {
     "en": "Confirm Close",
@@ -20327,7 +20327,7 @@
     "uk": "Підтвердити закриття",
     "ca": "Confirma el tancament",
     "id": "Konfirmasi Tutup",
-    "th": "Confirm Close"
+    "th": "ยืนยันการปิด"
   },
   "AGENT_STATUS$AGENT_STOPPED": {
     "en": "Agent stopped",
@@ -20346,7 +20346,7 @@
     "uk": "Агент зупинився.",
     "ca": "Agent aturat",
     "id": "Agen dihentikan",
-    "th": "Agent stopped"
+    "th": "เอเจนต์หยุดแล้ว"
   },
   "AGENT_STATUS$ERROR_OCCURRED": {
     "en": "Error",
@@ -20365,7 +20365,7 @@
     "uk": "Помилка",
     "ca": "Error",
     "id": "Kesalahan",
-    "th": "Error"
+    "th": "เกิดข้อผิดพลาด"
   },
   "AGENT_STATUS$INITIALIZING": {
     "en": "Initializing agent...",
@@ -20384,7 +20384,7 @@
     "uk": "Ініціалізація агента.",
     "ca": "Inicialitzant l'agent...",
     "id": "Menginisialisasi agen...",
-    "th": "Initializing agent..."
+    "th": "กำลังเริ่มต้นเอเจนต์..."
   },
   "AGENT_STATUS$RUNNING_TASK": {
     "en": "Running",
@@ -20403,7 +20403,7 @@
     "uk": "Виконується",
     "ca": "Executant",
     "id": "Berjalan",
-    "th": "Running"
+    "th": "กำลังทำงาน"
   },
   "AGENT_STATUS$WAITING_FOR_TASK": {
     "en": "Ready",
@@ -20422,7 +20422,7 @@
     "uk": "Готовий",
     "ca": "Preparat",
     "id": "Siap",
-    "th": "Ready"
+    "th": "พร้อม"
   },
   "BUTTON$RENAME": {
     "en": "Rename",
@@ -20992,7 +20992,7 @@
     "uk": "Git Pull",
     "ca": "Git Pull",
     "id": "Git Pull",
-    "th": "Git Pull"
+    "th": "ดึงข้อมูล (Git Pull)"
   },
   "COMMON$GIT_PUSH": {
     "en": "Git Push",
@@ -21011,7 +21011,7 @@
     "uk": "Git Push",
     "ca": "Git Push",
     "id": "Git Push",
-    "th": "Git Push"
+    "th": "ผลักข้อมูล (Git Push)"
   },
   "COMMON$GIT_TOOLS": {
     "en": "Git Tools",
@@ -21182,7 +21182,7 @@
     "uk": "Робоче дерево",
     "ca": "Worktree",
     "id": "Worktree",
-    "th": "Worktree"
+    "th": "เวิร์กทรี"
   },
   "COMMON$WORKSPACE_MODE_DOCKER_CONTAINER": {
     "en": "Docker",
@@ -21714,7 +21714,7 @@
     "uk": "Виводу термінала ще немає. Команди, які виконує агент, з’являться тут.",
     "ca": "Encara no hi ha sortida de terminal. Les ordres executades per l'agent apareixeran aquí.",
     "id": "Belum ada keluaran terminal. Perintah yang dijalankan agen akan muncul di sini.",
-    "th": "No terminal output yet. Commands run by the agent will appear here."
+    "th": "ยังไม่มีเอาต์พุตเทอร์มินัล คำสั่งที่เอเจนต์รันจะแสดงที่นี่"
   },
   "COMMON$STOP_RUNTIME": {
     "en": "Stop Runtime",
@@ -21980,7 +21980,7 @@
     "uk": "Потрібен користувач",
     "ca": "Es requereix usuari",
     "id": "Diperlukan pengguna",
-    "th": "User needed"
+    "th": "ต้องการคุณ"
   },
   "COMMON$MORE_OPTIONS": {
     "en": "More options",
@@ -22132,7 +22132,7 @@
     "uk": "Plan.md",
     "ca": "Pla.md",
     "id": "Plan.md",
-    "th": "Plan.md"
+    "th": "ไฟล์ Plan.md"
   },
   "COMMON$READ_MORE": {
     "en": "Read more",
@@ -22265,7 +22265,7 @@
     "uk": "Режим агента можна змінити після початку розмови",
     "ca": "El mode d'agent es pot canviar després que comenci una conversa",
     "id": "Mode agen dapat diganti setelah percakapan dimulai",
-    "th": "Agent mode can be switched after a conversation begins"
+    "th": "เปลี่ยนโหมดเอเจนต์ได้หลังเริ่มบทสนทนาแล้ว"
   },
   "PLANNING_AGENTT$PLANNING_AGENT_INITIALIZED": {
     "en": "Planning agent initialized",
@@ -22284,7 +22284,7 @@
     "uk": "Агент планування ініціалізовано",
     "ca": "Agent de planificació inicialitzat",
     "id": "Agen perencana diinisialisasi",
-    "th": "Planning agent initialized"
+    "th": "เริ่มต้นเอเจนต์วางแผนแล้ว"
   },
   "OBSERVATION_MESSAGE$SKILL_READY": {
     "en": "Skill Ready",
@@ -22360,7 +22360,7 @@
     "uk": "Доступні навички",
     "ca": "Habilitats disponibles",
     "id": "Skill yang Tersedia",
-    "th": "Available Skills"
+    "th": "สกิลที่ใช้ได้"
   },
   "SKILLS_MODAL$SECTION_PROJECT": {
     "en": "Project skills",
@@ -22379,7 +22379,7 @@
     "uk": "Навички проєкту",
     "ca": "Habilitats del projecte",
     "id": "Skill proyek",
-    "th": "Project skills"
+    "th": "สกิลของโปรเจกต์"
   },
   "SKILLS_MODAL$SECTION_USER": {
     "en": "User skills",
@@ -22398,7 +22398,7 @@
     "uk": "Навички користувача",
     "ca": "Habilitats de l'usuari",
     "id": "Skill pengguna",
-    "th": "User skills"
+    "th": "สกิลของผู้ใช้"
   },
   "SKILLS_MODAL$SECTION_PUBLIC": {
     "en": "Public skills",
@@ -22417,7 +22417,7 @@
     "uk": "Загальнодоступні навички",
     "ca": "Habilitats públiques",
     "id": "Skill publik",
-    "th": "Public skills"
+    "th": "สกิลสาธารณะ"
   },
   "CONVERSATION$SHARE_PUBLICLY": {
     "en": "Public Share",
@@ -23747,7 +23747,7 @@
     "uk": "Хук",
     "ca": "Hook",
     "id": "Hook",
-    "th": "Hook"
+    "th": "ฮุก"
   },
   "HOOK$COMMAND": {
     "en": "Command",
@@ -23766,7 +23766,7 @@
     "uk": "Команда",
     "ca": "Comanda",
     "id": "Perintah",
-    "th": "Command"
+    "th": "คำสั่ง"
   },
   "HOOK$EXIT_CODE": {
     "en": "Exit code",
@@ -23785,7 +23785,7 @@
     "uk": "Код виходу",
     "ca": "Codi de sortida",
     "id": "Kode keluar",
-    "th": "Exit code"
+    "th": "รหัสออก"
   },
   "HOOK$BLOCKED_REASON": {
     "en": "Blocked reason",
@@ -23804,7 +23804,7 @@
     "uk": "Причина блокування",
     "ca": "Motiu de bloqueig",
     "id": "Alasan diblokir",
-    "th": "Blocked reason"
+    "th": "เหตุผลที่ถูกบล็อก"
   },
   "HOOK$CONTEXT": {
     "en": "Context",
@@ -23823,7 +23823,7 @@
     "uk": "Контекст",
     "ca": "Context",
     "id": "Konteks",
-    "th": "Context"
+    "th": "บริบท"
   },
   "HOOK$ERROR": {
     "en": "Error",
@@ -23842,7 +23842,7 @@
     "uk": "Помилка",
     "ca": "Error",
     "id": "Kesalahan",
-    "th": "Error"
+    "th": "ข้อผิดพลาด"
   },
   "HOOK$OUTPUT": {
     "en": "Output",
@@ -23861,7 +23861,7 @@
     "uk": "Вивід",
     "ca": "Sortida",
     "id": "Keluaran",
-    "th": "Output"
+    "th": "เอาต์พุต"
   },
   "HOOK$STDERR": {
     "en": "Stderr",
@@ -23880,7 +23880,7 @@
     "uk": "Стандартна помилка",
     "ca": "Stderr",
     "id": "Stderr",
-    "th": "Stderr"
+    "th": "ข้อผิดพลาดมาตรฐาน (stderr)"
   },
   "ACTION_MESSAGE$ACP_RUN": {
     "en": "Running <cmd>{{title}}</cmd>",
@@ -24507,7 +24507,7 @@
     "uk": "Дізнатися більше",
     "ca": "Més informació",
     "id": "Pelajari lebih lanjut",
-    "th": "Learn more"
+    "th": "ดูเพิ่มเติม"
   },
   "COMMON$BACK": {
     "en": "Back",
@@ -28098,7 +28098,7 @@
     "tr": "Mevcut profil yüklenemedi. Lütfen tekrar deneyin.",
     "uk": "Не вдалося завантажити існуючий профіль. Будь ласка, спробуйте ще раз.",
     "id": "Gagal memuat profil yang ada. Silakan coba lagi.",
-    "th": "Failed to load existing profile. Please try again."
+    "th": "โหลดโปรไฟล์เดิมไม่สำเร็จ ลองอีกครั้ง"
   },
   "BUTTON$EDIT": {
     "en": "Edit",
@@ -29466,7 +29466,7 @@
     "uk": "Мислення",
     "ca": "Pensament",
     "id": "Berpikir",
-    "th": "Thinking"
+    "th": "กำลังคิด"
   },
   "THINKING$EXPAND": {
     "en": "Expand thinking",
@@ -29485,7 +29485,7 @@
     "uk": "Розгорнути мислення",
     "ca": "Expandir pensament",
     "id": "Bentangkan pemikiran",
-    "th": "Expand thinking"
+    "th": "ขยายกระบวนการคิด"
   },
   "THINKING$COLLAPSE": {
     "en": "Collapse thinking",
@@ -29504,7 +29504,7 @@
     "uk": "Згорнути мислення",
     "ca": "Plegar pensament",
     "id": "Ciutkan pemikiran",
-    "th": "Collapse thinking"
+    "th": "ย่อกระบวนการคิด"
   },
   "MCP$LIBRARY_TITLE": {
     "en": "Library",
@@ -31936,7 +31936,7 @@
     "uk": "Критик: ймовірність успіху агента",
     "ca": "Crític: probabilitat d'èxit de l'agent",
     "id": "Critic: kemungkinan keberhasilan agen",
-    "th": "Critic: agent success likelihood"
+    "th": "Critic: โอกาสที่เอเจนต์จะทำงานสำเร็จ"
   },
   "CRITIC$ITERATIVE_REFINEMENT_HINT": {
     "en": "Want the agent to automatically fix potential issues? Enable iterative refinement in settings.",
@@ -31955,7 +31955,7 @@
     "uk": "Хочете, щоб агент автоматично виправляв можливі проблеми? Увімкніть ітеративне вдосконалення в налаштуваннях.",
     "ca": "Vols que l'agent corregeixi automàticament possibles problemes? Activa el refinament iteratiu a la configuració.",
     "id": "Ingin agen memperbaiki potensi masalah secara otomatis? Aktifkan penyempurnaan iteratif di pengaturan.",
-    "th": "Want the agent to automatically fix potential issues? Enable iterative refinement in settings."
+    "th": "อยากให้เอเจนต์แก้ปัญหาให้อัตโนมัติไหม เปิดการปรับปรุงซ้ำได้ในการตั้งค่า"
   },
   "CRITIC$POTENTIAL_ISSUES": {
     "en": "Potential Issues:",
@@ -31974,7 +31974,7 @@
     "uk": "Потенційні проблеми:",
     "ca": "Problemes potencials:",
     "id": "Potensi Masalah:",
-    "th": "Potential Issues:"
+    "th": "ปัญหาที่อาจเกิดขึ้น:"
   },
   "CRITIC$INFRASTRUCTURE": {
     "en": "Infrastructure:",
@@ -31993,7 +31993,7 @@
     "uk": "Інфраструктура:",
     "ca": "Infraestructura:",
     "id": "Infrastruktur:",
-    "th": "Infrastructure:"
+    "th": "โครงสร้างพื้นฐาน:"
   },
   "CRITIC$LIKELY_FOLLOWUP": {
     "en": "Likely Follow-up:",
@@ -32012,7 +32012,7 @@
     "uk": "Ймовірне продовження:",
     "ca": "Probable seguiment:",
     "id": "Tindak Lanjut yang Mungkin:",
-    "th": "Likely Follow-up:"
+    "th": "สิ่งที่อาจต้องทำต่อ:"
   },
   "CRITIC$OTHER": {
     "en": "Other:",
@@ -32031,7 +32031,7 @@
     "uk": "Інше:",
     "ca": "Altres:",
     "id": "Lainnya:",
-    "th": "Other:"
+    "th": "อื่น ๆ:"
   },
   "COMMON$SELECT_PROVIDER_PLACEHOLDER": {
     "en": "Select Provider",
@@ -33171,7 +33171,7 @@
     "zh-CN": "选择响应程序的运行方式",
     "zh-TW": "選擇回應程式的執行方式",
     "id": "Pilih cara responder Anda harus berjalan",
-    "th": "Choose how your responder should run"
+    "th": "เลือกวิธีรันตัวตอบกลับของคุณ"
   },
   "RESPONDER_DEPLOYMENT$DESCRIPTION": {
     "ar": "تعمل مُستجيبات Slack وGitHub على أفضل وجه عندما تتمكن من الاستماع إلى الأحداث باستمرار. يمكنك تشغيل المُستجيب محليًا، أو الاتصال بـ OpenHands Cloud حتى يتمكن من مواصلة الاستجابة حتى عندما يكون حاسوبك المحمول مغلقًا.",
@@ -33190,7 +33190,7 @@
     "zh-CN": "当能够持续监听事件时，Slack 和 GitHub 响应程序的效果最佳。你可以在本地运行响应程序，或连接 OpenHands Cloud，这样即使合上笔记本电脑它也能继续响应。",
     "zh-TW": "當能夠持續監聽事件時，Slack 與 GitHub 回應程式的效果最佳。你可以在本機執行回應程式，或連接 OpenHands Cloud，這樣即使闔上筆記型電腦也能持續回應。",
     "id": "Responder Slack dan GitHub bekerja paling baik saat dapat mendengarkan peristiwa secara terus-menerus. Anda dapat menjalankan responder secara lokal, atau menghubungkan OpenHands Cloud agar tetap merespons bahkan saat laptop Anda tertutup.",
-    "th": "Slack and GitHub responders work best when they can listen for events continuously. You can run the responder locally, or connect OpenHands Cloud so it can keep responding even when your laptop is closed."
+    "th": "ตัวตอบกลับของ Slack และ GitHub ทำงานได้ดีที่สุดเมื่อเฝ้าฟังเหตุการณ์ตลอดเวลา คุณจะรันในเครื่องหรือเชื่อมต่อ OpenHands Cloud เพื่อให้ตอบกลับได้แม้ปิดแล็ปท็อป"
   },
   "RESPONDER_DEPLOYMENT$LOCAL_TITLE": {
     "ar": "الاستقصاء محليًا على حاسوبك المحمول",
@@ -33209,7 +33209,7 @@
     "zh-CN": "在你的笔记本电脑上本地轮询",
     "zh-TW": "在你的筆記型電腦上本機輪詢",
     "id": "Polling secara lokal di laptop Anda",
-    "th": "Poll locally on your laptop"
+    "th": "ตรวจสอบในเครื่องของคุณ"
   },
   "RESPONDER_DEPLOYMENT$LOCAL_DESCRIPTION": {
     "ar": "يُبقي كل شيء على جهازك، لكنه يتوقف عن الاستقصاء عند إيقاف تشغيل حاسوبك المحمول.",
@@ -33228,7 +33228,7 @@
     "zh-CN": "将所有内容保留在你的设备上，但当笔记本电脑关闭时会停止轮询。",
     "zh-TW": "將所有內容保留在你的裝置上，但當筆記型電腦關閉時會停止輪詢。",
     "id": "Menyimpan semuanya di mesin Anda, tetapi berhenti melakukan polling saat laptop Anda mati.",
-    "th": "Keeps everything on your machine, but stops polling when your laptop is off."
+    "th": "เก็บทุกอย่างไว้ในเครื่อง แต่จะหยุดตรวจสอบเมื่อปิดแล็ปท็อป"
   },
   "RESPONDER_DEPLOYMENT$LOCAL_ACTION": {
     "ar": "المتابعة بالإعداد المحلي",
@@ -33247,7 +33247,7 @@
     "zh-CN": "继续本地设置",
     "zh-TW": "繼續本機設定",
     "id": "Lanjutkan dengan penyiapan lokal",
-    "th": "Continue with local setup"
+    "th": "ตั้งค่าในเครื่องต่อ"
   },
   "RESPONDER_DEPLOYMENT$OPENHANDS_CLOUD_TITLE": {
     "ar": "استخدام OpenHands Cloud",
@@ -33266,7 +33266,7 @@
     "zh-CN": "使用 OpenHands Cloud",
     "zh-TW": "使用 OpenHands Cloud",
     "id": "Gunakan OpenHands Cloud",
-    "th": "Use OpenHands Cloud"
+    "th": "ใช้ OpenHands Cloud"
   },
   "RESPONDER_DEPLOYMENT$OPENHANDS_CLOUD_DESCRIPTION": {
     "ar": "يستجيب دائمًا حتى عندما يكون حاسوبك المحمول مغلقًا.",
@@ -33285,7 +33285,7 @@
     "zh-CN": "即使合上笔记本电脑也始终响应。",
     "zh-TW": "即使闔上筆記型電腦也始終回應。",
     "id": "Selalu merespons bahkan saat laptop Anda tertutup.",
-    "th": "Always responds even when your laptop is closed."
+    "th": "ตอบกลับได้เสมอแม้ปิดแล็ปท็อป"
   },
   "RESPONDER_DEPLOYMENT$OPENHANDS_CLOUD_ACTION": {
     "ar": "فتح تكاملات OpenHands Cloud",
@@ -33304,7 +33304,7 @@
     "zh-CN": "打开 OpenHands Cloud 集成",
     "zh-TW": "開啟 OpenHands Cloud 整合",
     "id": "Buka integrasi OpenHands Cloud",
-    "th": "Open OpenHands Cloud integrations"
+    "th": "เปิดการเชื่อมต่อ OpenHands Cloud"
   },
   "AUTOMATION_SETUP_CHOICE$TITLE": {
     "ar": "اختر طريقة الإعداد",
@@ -34843,7 +34843,7 @@
     "uk": "Архівувати",
     "ca": "Arxiva",
     "id": "Arsipkan",
-    "th": "Archive"
+    "th": "เก็บถาวร"
   },
   "COMMON$ARCHIVE_CONVERSATION": {
     "en": "Archive Conversation",
@@ -35299,7 +35299,7 @@
     "uk": "Незакомічені",
     "ca": "Sense commit",
     "id": "Belum di-commit",
-    "th": "Uncommitted"
+    "th": "ยังไม่คอมมิต"
   },
   "DIFF_VIEWER$UNCOMMITTED_FILE_COUNT_one": {
     "en": "{{count}} file",
@@ -35318,7 +35318,7 @@
     "uk": "{{count}} файл",
     "ca": "{{count}} fitxer",
     "id": "{{count}} file",
-    "th": "{{count}} file"
+    "th": "{{count}} ไฟล์"
   },
   "DIFF_VIEWER$UNCOMMITTED_FILE_COUNT_other": {
     "en": "{{count}} files",
@@ -35337,7 +35337,7 @@
     "uk": "{{count}} файлів",
     "ca": "{{count}} fitxers",
     "id": "{{count}} file",
-    "th": "{{count}} files"
+    "th": "{{count}} ไฟล์"
   },
   "FILES$CLOSE_TAB": {
     "en": "Close {{path}}",
@@ -37085,7 +37085,7 @@
     "uk": "Запущено локальну дочірню розмову",
     "ca": "S'ha iniciat una conversa filla local",
     "id": "Meluncurkan percakapan anak lokal",
-    "th": "Launched a local child conversation"
+    "th": "เปิดบทสนทนาย่อยในเครื่องแล้ว"
   },
   "CHILD_CONVERSATION$LAUNCHED_CLOUD": {
     "en": "Launched a Cloud child conversation",
@@ -37104,7 +37104,7 @@
     "uk": "Запущено хмарну дочірню розмову",
     "ca": "S'ha iniciat una conversa filla al núvol",
     "id": "Meluncurkan percakapan anak Cloud",
-    "th": "Launched a Cloud child conversation"
+    "th": "เปิดบทสนทนาย่อยบนคลาวด์แล้ว"
   },
   "CHILD_CONVERSATION$OPEN": {
     "en": "Open",
@@ -37123,7 +37123,7 @@
     "uk": "Відкрити",
     "ca": "Obre",
     "id": "Buka",
-    "th": "Open"
+    "th": "เปิด"
   },
   "CHILD_CONVERSATION$LAUNCH_FAILED": {
     "en": "Could not launch the child conversation: {{error}}",
@@ -37142,7 +37142,7 @@
     "uk": "Не вдалося запустити дочірню розмову: {{error}}",
     "ca": "No s'ha pogut iniciar la conversa filla: {{error}}",
     "id": "Tidak dapat memulai percakapan anak: {{error}}",
-    "th": "Could not launch the child conversation: {{error}}"
+    "th": "เปิดบทสนทนาย่อยไม่สำเร็จ: {{error}}"
   },
   "ACTION_MESSAGE$LAUNCH_CHILD_CONVERSATION": {
     "en": "Launching a child conversation",
@@ -39783,7 +39783,7 @@
     "zh-CN": "原始尺寸图片预览",
     "zh-TW": "原始尺寸圖片預覽",
     "id": "Pratinjau gambar ukuran penuh",
-    "th": "Full-size image preview"
+    "th": "ดูภาพขนาดเต็ม"
   },
   "HOME$ISOLATED_WORKSPACE_NOTICE": {
     "en": "This backend uses isolated workspaces. Host folders and projects cannot be attached.",
@@ -41911,7 +41911,7 @@
     "uk": "Сторінку не знайдено",
     "ca": "No s'ha trobat la pàgina",
     "id": "Halaman tidak ditemukan",
-    "th": "Page not found"
+    "th": "ไม่พบหน้านี้"
   },
   "NOT_FOUND$MESSAGE": {
     "en": "This address does not match any page. Check the URL, or go back to the home page.",
@@ -41930,7 +41930,7 @@
     "uk": "Ця адреса не відповідає жодній сторінці. Перевірте URL або поверніться на головну сторінку.",
     "ca": "Aquesta adreça no correspon a cap pàgina. Comprova l'URL o torna a la pàgina d'inici.",
     "id": "Alamat ini tidak cocok dengan halaman mana pun. Periksa URL, atau kembali ke halaman utama.",
-    "th": "This address does not match any page. Check the URL, or go back to the home page."
+    "th": "ที่อยู่นี้ไม่ตรงกับหน้าใดเลย ตรวจสอบ URL หรือกลับไปหน้าแรก"
   },
   "DO_AGENTS$STOP": {
     "ar": "إيقاف الجلسة",
@@ -45369,7 +45369,7 @@
     "tr": "Geri bildirim",
     "uk": "Відгук",
     "id": "Masukan",
-    "th": "Feedback"
+    "th": "ข้อคิดเห็น"
   },
   "FEEDBACK$CONSENT": {
     "en": "Your feedback and any email you provide are sent to PostHog when you submit. This does not enable analytics.",
@@ -45388,7 +45388,7 @@
     "tr": "Gönderdiğinizde geri bildiriminiz ve sağladığınız e-posta adresi PostHog’a iletilir. Bu, analizleri etkinleştirmez.",
     "uk": "Після надсилання ваш відгук і вказана вами електронна адреса надсилаються до PostHog. Це не вмикає аналітику.",
     "id": "Masukan Anda dan alamat email apa pun yang Anda berikan dikirim ke PostHog saat Anda mengirimkannya. Ini tidak mengaktifkan analitik.",
-    "th": "Your feedback and any email you provide are sent to PostHog when you submit. This does not enable analytics."
+    "th": "เมื่อคุณส่ง ข้อคิดเห็นและอีเมลที่ให้ไว้จะถูกส่งไปยัง PostHog การดำเนินการนี้ไม่ได้เปิดการวิเคราะห์การใช้งาน"
   },
   "FEEDBACK$QUESTION": {
     "en": "Suggest an idea, report a bug, or share what’s working well with Nova",
@@ -45426,7 +45426,7 @@
     "tr": "E-posta",
     "uk": "Електронна пошта",
     "id": "Email",
-    "th": "Email"
+    "th": "อีเมล"
   },
   "FEEDBACK$PRIVACY": {
     "en": "Do not include passwords, API keys, or sensitive content. If provided, your email address is sent with your feedback to PostHog.",
@@ -45445,7 +45445,7 @@
     "tr": "Parola, API anahtarı veya hassas içerik eklemeyin. Bir e-posta adresi sağlarsanız, geri bildiriminizle birlikte PostHog’a gönderilir.",
     "uk": "Не додавайте паролі, ключі API або конфіденційний вміст. Якщо ви вкажете електронну адресу, її буде надіслано до PostHog разом із відгуком.",
     "id": "Jangan sertakan kata sandi, kunci API, atau konten sensitif. Jika Anda memberikan alamat email, alamat tersebut dikirim ke PostHog bersama masukan Anda.",
-    "th": "Do not include passwords, API keys, or sensitive content. If provided, your email address is sent with your feedback to PostHog."
+    "th": "อย่าใส่รหัสผ่าน คีย์ API หรือข้อมูลอ่อนไหว หากให้ไว้ อีเมลของคุณจะถูกส่งไปพร้อมข้อคิดเห็นไปยัง PostHog"
   },
   "FEEDBACK$SUBMIT_HINT": {
     "en": "Enter feedback to enable Send. Email is optional, but must be valid if provided.",
@@ -45464,7 +45464,7 @@
     "tr": "Göndermeyi etkinleştirmek için geri bildirim girin. E-posta isteğe bağlıdır, ancak girilirse geçerli olmalıdır.",
     "uk": "Введіть відгук, щоб увімкнути надсилання. Електронна адреса необов’язкова, але якщо її вказано, вона має бути дійсною.",
     "id": "Masukkan masukan untuk mengaktifkan tombol Kirim. Email bersifat opsional, tetapi harus valid jika diisi.",
-    "th": "Enter feedback to enable Send. Email is optional, but must be valid if provided."
+    "th": "พิมพ์ข้อคิดเห็นเพื่อเปิดปุ่มส่ง อีเมลไม่บังคับ แต่ถ้ากรอกต้องถูกต้อง"
   },
   "FEEDBACK$SEND": {
     "en": "Send feedback",
@@ -45483,7 +45483,7 @@
     "tr": "Geri bildirim gönder",
     "uk": "Надіслати відгук",
     "id": "Kirim masukan",
-    "th": "Send feedback"
+    "th": "ส่งข้อคิดเห็น"
   },
   "FEEDBACK$ERROR": {
     "en": "Could not send feedback. Please try again.",
@@ -45502,7 +45502,7 @@
     "tr": "Geri bildirim gönderilemedi. Tekrar deneyin.",
     "uk": "Не вдалося надіслати відгук. Спробуйте ще раз.",
     "id": "Masukan gagal dikirim. Silakan coba lagi.",
-    "th": "Could not send feedback. Please try again."
+    "th": "ส่งข้อคิดเห็นไม่สำเร็จ ลองอีกครั้ง"
   },
   "FEEDBACK$SUCCESS": {
     "en": "Feedback sent. Thank you!",
@@ -45521,7 +45521,7 @@
     "tr": "Geri bildirim gönderildi. Teşekkürler!",
     "uk": "Відгук надіслано. Дякуємо!",
     "id": "Masukan terkirim. Terima kasih!",
-    "th": "Feedback sent. Thank you!"
+    "th": "ส่งข้อคิดเห็นแล้ว ขอบคุณ!"
   },
   "AUTOMATIONS$EVENTS$ADD": {
     "en": "Add event source",
@@ -49264,7 +49264,7 @@
     "uk": "Ліцензійний ключ OpenHands Enterprise не задано. Задайте OPENHANDS_LICENSE_KEY, щоб активувати цю інсталяцію.",
     "ca": "No s'ha definit cap clau de llicència d'OpenHands Enterprise. Definiu OPENHANDS_LICENSE_KEY per activar aquesta instal·lació.",
     "id": "Kunci lisensi OpenHands Enterprise belum diatur. Atur OPENHANDS_LICENSE_KEY untuk mengaktifkan instalasi ini.",
-    "th": "No OpenHands Enterprise license key is set. Set OPENHANDS_LICENSE_KEY to activate this install."
+    "th": "ยังไม่ได้ตั้งคีย์ใบอนุญาต OpenHands Enterprise ตั้งค่า OPENHANDS_LICENSE_KEY เพื่อเปิดใช้งานการติดตั้งนี้"
   },
   "LICENSE$INVALID_KEY": {
     "en": "The OpenHands Enterprise license key is not valid.",
@@ -49283,7 +49283,7 @@
     "uk": "Ліцензійний ключ OpenHands Enterprise недійсний.",
     "ca": "La clau de llicència d'OpenHands Enterprise no és vàlida.",
     "id": "Kunci lisensi OpenHands Enterprise tidak valid.",
-    "th": "The OpenHands Enterprise license key is not valid."
+    "th": "คีย์ใบอนุญาต OpenHands Enterprise ไม่ถูกต้อง"
   },
   "LICENSE$INVALID_FILE": {
     "en": "The OpenHands Enterprise license file is not valid.",
@@ -49302,7 +49302,7 @@
     "uk": "Файл ліцензії OpenHands Enterprise недійсний.",
     "ca": "El fitxer de llicència d'OpenHands Enterprise no és vàlid.",
     "id": "File lisensi OpenHands Enterprise tidak valid.",
-    "th": "The OpenHands Enterprise license file is not valid."
+    "th": "ไฟล์ใบอนุญาต OpenHands Enterprise ไม่ถูกต้อง"
   },
   "LICENSE$EXPIRED": {
     "en": "Your OpenHands Enterprise license has expired.",
@@ -49321,7 +49321,7 @@
     "uk": "Термін дії ліцензії OpenHands Enterprise закінчився.",
     "ca": "La llicència d'OpenHands Enterprise ha caducat.",
     "id": "Lisensi OpenHands Enterprise Anda telah kedaluwarsa.",
-    "th": "Your OpenHands Enterprise license has expired."
+    "th": "ใบอนุญาต OpenHands Enterprise ของคุณหมดอายุแล้ว"
   },
   "LICENSE$EXPIRED_ON": {
     "en": "Your OpenHands Enterprise license expired on {{date}}.",
@@ -49340,7 +49340,7 @@
     "uk": "Термін дії ліцензії OpenHands Enterprise закінчився {{date}}.",
     "ca": "La llicència d'OpenHands Enterprise va caducar el {{date}}.",
     "id": "Lisensi OpenHands Enterprise Anda kedaluwarsa pada {{date}}.",
-    "th": "Your OpenHands Enterprise license expired on {{date}}."
+    "th": "ใบอนุญาต OpenHands Enterprise ของคุณหมดอายุเมื่อ {{date}}"
   },
   "LICENSE$UNVERIFIED": {
     "en": "OpenHands could not verify the license with Customer Center.",
@@ -49359,7 +49359,7 @@
     "uk": "OpenHands не вдалося перевірити ліцензію в Customer Center.",
     "ca": "OpenHands no ha pogut verificar la llicència amb Customer Center.",
     "id": "OpenHands tidak dapat memverifikasi lisensi dengan Customer Center.",
-    "th": "OpenHands could not verify the license with Customer Center."
+    "th": "OpenHands ไม่สามารถตรวจสอบใบอนุญาตกับ Customer Center ได้"
   },
   "LICENSE$OFFLINE_ENDS_SOON": {
     "en": "Your OpenHands Enterprise license ends on {{date}}. Download a new license file from Customer Center.",
@@ -49378,7 +49378,7 @@
     "uk": "Ліцензія OpenHands Enterprise закінчується {{date}}. Завантажте новий файл ліцензії з Customer Center.",
     "ca": "La llicència d'OpenHands Enterprise acaba el {{date}}. Baixeu un fitxer de llicència nou des de Customer Center.",
     "id": "Lisensi OpenHands Enterprise Anda berakhir pada {{date}}. Unduh file lisensi baru dari Customer Center.",
-    "th": "Your OpenHands Enterprise license ends on {{date}}. Download a new license file from Customer Center."
+    "th": "ใบอนุญาต OpenHands Enterprise ของคุณจะสิ้นสุดเมื่อ {{date}} ดาวน์โหลดไฟล์ใบอนุญาตใหม่ได้จาก Customer Center"
   },
   "LICENSE$TRIAL_ENDS": {
     "en": "Your OpenHands Enterprise trial ends on {{date}}.",
@@ -49397,7 +49397,7 @@
     "uk": "Пробний період OpenHands Enterprise закінчується {{date}}.",
     "ca": "La prova d'OpenHands Enterprise acaba el {{date}}.",
     "id": "Masa uji coba OpenHands Enterprise Anda berakhir pada {{date}}.",
-    "th": "Your OpenHands Enterprise trial ends on {{date}}."
+    "th": "ช่วงทดลองใช้ OpenHands Enterprise ของคุณจะสิ้นสุดเมื่อ {{date}}"
   },
   "LICENSE$OPEN_CUSTOMER_CENTER": {
     "en": "Open Customer Center",
@@ -49416,7 +49416,7 @@
     "uk": "Відкрити Customer Center",
     "ca": "Obre Customer Center",
     "id": "Buka Customer Center",
-    "th": "Open Customer Center"
+    "th": "เปิด Customer Center"
   },
   "CHAT_INTERFACE$CONVERSATIONS": {
     "en": "Conversations",
@@ -50727,7 +50727,7 @@
     "uk": "Робочі журнали",
     "ca": "Registres de treball",
     "id": "Worklog",
-    "th": "Worklogs"
+    "th": "บันทึกงาน"
   },
   "WORKLOGS$UNSUPPORTED": {
     "en": "Worklogs are not available on this deployment.",
@@ -50746,7 +50746,7 @@
     "uk": "Робочі журнали недоступні в цьому розгортанні.",
     "ca": "Els registres de treball no estan disponibles en aquest desplegament.",
     "id": "Worklog tidak tersedia pada deployment ini.",
-    "th": "Worklogs are not available on this deployment."
+    "th": "การติดตั้งนี้ไม่มีบันทึกงาน"
   },
   "WORKLOGS$UNAVAILABLE": {
     "en": "Worklogs are unavailable. Your license may not include them, or the service can't be reached.",
@@ -50765,7 +50765,7 @@
     "uk": "Робочі журнали недоступні. Можливо, вони не входять до вашої ліцензії, або сервіс недоступний.",
     "ca": "Els registres de treball no estan disponibles. Pot ser que la vostra llicència no els inclogui o que no es pugui accedir al servei.",
     "id": "Worklog tidak tersedia. Lisensi Anda mungkin tidak menyertakannya, atau layanan tidak dapat dijangkau.",
-    "th": "Worklogs are unavailable. Your license may not include them, or the service can't be reached."
+    "th": "บันทึกงานใช้ไม่ได้ ใบอนุญาตของคุณอาจไม่รวมบริการนี้ หรือติดต่อบริการไม่ได้"
   },
   "WORKLOGS$LOAD_ERROR": {
     "en": "Couldn't load the worklog",
@@ -50784,7 +50784,7 @@
     "uk": "Не вдалося завантажити робочий журнал",
     "ca": "No s'ha pogut carregar el registre de treball",
     "id": "Tidak dapat memuat worklog",
-    "th": "Couldn't load the worklog"
+    "th": "โหลดบันทึกงานไม่สำเร็จ"
   },
   "WORKLOGS$NONE": {
     "en": "No worklogs yet",
@@ -50803,7 +50803,7 @@
     "uk": "Робочих журналів ще немає",
     "ca": "Encara no hi ha registres de treball",
     "id": "Belum ada worklog",
-    "th": "No worklogs yet"
+    "th": "ยังไม่มีบันทึกงาน"
   },
   "WORKLOGS$EMPTY": {
     "en": "No entries yet",
@@ -50822,7 +50822,7 @@
     "uk": "Записів ще немає",
     "ca": "Encara no hi ha entrades",
     "id": "Belum ada entri",
-    "th": "No entries yet"
+    "th": "ยังไม่มีรายการ"
   },
   "WORKLOGS$ENTRIES_LABEL": {
     "en": "Worklog entries",
@@ -50841,7 +50841,7 @@
     "uk": "Записи робочого журналу",
     "ca": "Entrades del registre de treball",
     "id": "Entri worklog",
-    "th": "Worklog entries"
+    "th": "รายการบันทึกงาน"
   },
   "WORKLOGS$SHOW_JSON": {
     "en": "Show JSON entries ({{count}} hidden)",
@@ -50860,7 +50860,7 @@
     "uk": "Показати записи JSON (приховано: {{count}})",
     "ca": "Mostra les entrades JSON ({{count}} amagades)",
     "id": "Tampilkan entri JSON ({{count}} disembunyikan)",
-    "th": "Show JSON entries ({{count}} hidden)"
+    "th": "แสดงรายการ JSON (ซ่อนอยู่ {{count}} รายการ)"
   },
   "WORKLOGS$HIDE_JSON": {
     "en": "Hide JSON entries",
@@ -50879,7 +50879,7 @@
     "uk": "Сховати записи JSON",
     "ca": "Amaga les entrades JSON",
     "id": "Sembunyikan entri JSON",
-    "th": "Hide JSON entries"
+    "th": "ซ่อนรายการ JSON"
   },
   "WORKLOGS$LOAD_MORE": {
     "en": "Load older entries",
@@ -50898,7 +50898,7 @@
     "uk": "Завантажити старіші записи",
     "ca": "Carrega entrades més antigues",
     "id": "Muat entri lebih lama",
-    "th": "Load older entries"
+    "th": "โหลดรายการเก่ากว่า"
   },
   "WORKLOGS$AUTHOR_USER": {
     "en": "Team member",
@@ -50917,7 +50917,7 @@
     "uk": "Учасник команди",
     "ca": "Membre de l'equip",
     "id": "Anggota tim",
-    "th": "Team member"
+    "th": "สมาชิกทีม"
   },
   "WORKLOGS$AUTHOR_AUTOMATION": {
     "en": "Automation",
@@ -50936,7 +50936,7 @@
     "uk": "Автоматизація",
     "ca": "Automatització",
     "id": "Otomatisasi",
-    "th": "Automation"
+    "th": "ระบบอัตโนมัติ"
   },
   "PROJECTS$PROJECT_TAB": {
     "en": "Project",
