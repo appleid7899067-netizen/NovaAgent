@@ -244,7 +244,7 @@
     "tr": "Dosya keşfi",
     "uk": "Пошук файлів",
     "id": "Penemuan file",
-    "th": "File discovery"
+    "th": "การค้นหาไฟล์"
   },
   "FILES$DISCOVERY_SCOPE": {
     "en": "Applies to this workspace on this backend, including other conversations using it.",
@@ -263,7 +263,7 @@
     "tr": "Bu arka uçta aynı çalışma alanını kullanan diğer konuşmalar için de geçerlidir.",
     "uk": "Застосовується до цього робочого простору на цьому сервері, зокрема до інших розмов у ньому.",
     "id": "Berlaku untuk ruang kerja ini pada backend ini, termasuk percakapan lain yang menggunakannya.",
-    "th": "Applies to this workspace on this backend, including other conversations using it."
+    "th": "ใช้กับพื้นที่ทำงานนี้บนแบ็กเอนด์นี้ รวมถึงบทสนทนาอื่นที่ใช้พื้นที่เดียวกัน"
   },
   "FILES$DISCOVERY_EXCLUSIONS": {
     "en": "Excluded directories",
@@ -282,7 +282,7 @@
     "tr": "Hariç tutulan dizinler",
     "uk": "Виключені каталоги",
     "id": "Direktori yang dikecualikan",
-    "th": "Excluded directories"
+    "th": "ไดเรกทอรีที่ยกเว้น"
   },
   "FILES$DISCOVERY_PATTERN_HELP": {
     "en": "One pattern per line. Names match anywhere; paths are relative to the workspace. Use */bin to exclude nested bin directories while keeping the root bin.",
@@ -301,7 +301,7 @@
     "tr": "Her satıra bir desen yazın. Adlar her yerde eşleşir; yollar çalışma alanına göredir. */bin kökteki bin dizinini koruyup iç içe bin dizinlerini hariç tutar.",
     "uk": "Один шаблон на рядок. Назви зіставляються всюди; шляхи відносні до робочого простору. */bin виключає вкладені каталоги bin, зберігаючи bin у корені.",
     "id": "Satu pola per baris. Nama cocok di mana saja; jalur relatif terhadap ruang kerja. Gunakan */bin untuk mengecualikan direktori bin bersarang sambil mempertahankan bin di akar.",
-    "th": "One pattern per line. Names match anywhere; paths are relative to the workspace. Use */bin to exclude nested bin directories while keeping the root bin."
+    "th": "บรรทัดละหนึ่งแพตเทิร์น ชื่อจะจับคู่ทุกตำแหน่ง ส่วนพาธอ้างอิงจากพื้นที่ทำงาน ใช้ */bin เพื่อยกเว้นไดเรกทอรี bin ที่ซ้อนอยู่แต่ยังคง bin ที่ระดับบนสุด"
   },
   "FILES$DISCOVERY_LIMIT": {
     "en": "Maximum files (0 for unlimited)",
@@ -320,7 +320,7 @@
     "tr": "En fazla dosya (sınırsız için 0)",
     "uk": "Максимум файлів (0 — без обмежень)",
     "id": "Jumlah maksimum file (0 untuk tanpa batas)",
-    "th": "Maximum files (0 for unlimited)"
+    "th": "จำนวนไฟล์สูงสุด (0 = ไม่จำกัด)"
   },
   "FILES$DISCOVERY_SYMLINKS": {
     "en": "Include symbolic links to files",
@@ -339,7 +339,7 @@
     "tr": "Dosyalara sembolik bağlantıları dahil et",
     "uk": "Включати символічні посилання на файли",
     "id": "Sertakan tautan simbolik ke file",
-    "th": "Include symbolic links to files"
+    "th": "รวมลิงก์สัญลักษณ์ที่ชี้ไปยังไฟล์"
   },
   "FILES$DISCOVERY_SAVE_ERROR": {
     "en": "Could not save file discovery settings. Try again.",
@@ -358,7 +358,7 @@
     "tr": "Dosya keşfi ayarları kaydedilemedi. Tekrar deneyin.",
     "uk": "Не вдалося зберегти налаштування пошуку файлів. Спробуйте ще раз.",
     "id": "Tidak dapat menyimpan pengaturan penemuan file. Coba lagi.",
-    "th": "Could not save file discovery settings. Try again."
+    "th": "บันทึกการตั้งค่าการค้นหาไฟล์ไม่สำเร็จ ลองอีกครั้ง"
   },
   "FILES$DISCOVERY_RESET": {
     "en": "Restore defaults",
@@ -377,7 +377,7 @@
     "tr": "Varsayılanları geri yükle",
     "uk": "Відновити типові значення",
     "id": "Pulihkan default",
-    "th": "Restore defaults"
+    "th": "คืนค่าเริ่มต้น"
   },
   "FILES$DISCOVERY_TRUNCATED": {
     "en": "Showing the first {{count}} files. This tree is incomplete. Adjust File discovery to see more.",
@@ -396,7 +396,7 @@
     "tr": "İlk {{count}} dosya gösteriliyor. Bu ağaç eksik. Daha fazlası için Dosya keşfi ayarlarını değiştirin.",
     "uk": "Показано перші {{count}} файлів. Це дерево неповне. Налаштуйте пошук файлів, щоб побачити більше.",
     "id": "Menampilkan {{count}} file pertama. Pohon ini tidak lengkap. Sesuaikan Penemuan file untuk melihat lebih banyak.",
-    "th": "Showing the first {{count}} files. This tree is incomplete. Adjust File discovery to see more."
+    "th": "แสดง {{count}} ไฟล์แรก ต้นไม้นี้ยังไม่ครบ ปรับการค้นหาไฟล์เพื่อดูเพิ่ม"
   },
   "HOME$ISOLATED_WORKSPACE_NEW": {
     "en": "New isolated workspace",
@@ -586,7 +586,7 @@
     "uk": "Запуск підагента <cmd>{{name}}</cmd>",
     "ca": "S'està executant el subagent <cmd>{{name}}</cmd>",
     "id": "Menjalankan sub-agen <cmd>{{name}}</cmd>",
-    "th": "Running subagent <cmd>{{name}}</cmd>"
+    "th": "กำลังรันเอเจนต์ย่อย <cmd>{{name}}</cmd>"
   },
   "OBSERVATION_MESSAGE$TASK": {
     "en": "Ran subagent <cmd>{{name}}</cmd>",
@@ -605,7 +605,7 @@
     "uk": "Запущено підагент <cmd>{{name}}</cmd>",
     "ca": "S'ha executat el subagent <cmd>{{name}}</cmd>",
     "id": "Telah menjalankan sub-agen <cmd>{{name}}</cmd>",
-    "th": "Ran subagent <cmd>{{name}}</cmd>"
+    "th": "รันเอเจนต์ย่อย <cmd>{{name}}</cmd> แล้ว"
   },
   "SETTINGS$AGENT_PROFILE_TOOLS": {
     "en": "Tools",
@@ -852,7 +852,7 @@
     "uk": "Оновлено вигляд робочої області",
     "ca": "S'ha actualitzat la vista de l'espai de treball",
     "id": "Telah memperbarui tampilan ruang kerja",
-    "th": "Updated the workspace view"
+    "th": "อัปเดตมุมมองพื้นที่ทำงานแล้ว"
   },
   "ONBOARDING$ACP_SECRETS_SUBSCRIPTION_NOTE": {
     "ar": "هل سجّلت الدخول بالفعل باشتراك أو حساب؟ اترك هذه الحقول فارغة — لا حاجة لمفتاح API.",
@@ -1232,7 +1232,7 @@
     "uk": "Показати секрет",
     "ca": "Mostra el secret",
     "id": "Tampilkan rahasia",
-    "th": "Show secret"
+    "th": "แสดงความลับ"
   },
   "SECRETS$HIDE_VALUE": {
     "en": "Hide secret",
@@ -1251,7 +1251,7 @@
     "uk": "Приховати секрет",
     "ca": "Amaga el secret",
     "id": "Sembunyikan rahasia",
-    "th": "Hide secret"
+    "th": "ซ่อนความลับ"
   },
   "SECRETS$SECRET_VALUE_REQUIRED": {
     "en": "Secret value is required",
@@ -1270,7 +1270,7 @@
     "uk": "Значення секрету є обов'язковим",
     "ca": "El valor del secret és obligatori",
     "id": "Nilai rahasia wajib diisi",
-    "th": "Secret value is required"
+    "th": "ต้องกรอกค่าความลับ"
   },
   "SECRETS$SECRET_VALUE_LEAVE_BLANK": {
     "en": "Secret Value (leave blank to preserve the existing value)",
@@ -1289,7 +1289,7 @@
     "uk": "Значення секрету (залиште порожнім, щоб зберегти наявне значення)",
     "ca": "Valor del secret (deixa-ho en blanc per mantenir el valor existent)",
     "id": "Nilai Rahasia (biarkan kosong untuk mempertahankan nilai yang ada)",
-    "th": "Secret Value (leave blank to preserve the existing value)"
+    "th": "ค่าความลับ (เว้นว่างเพื่อเก็บค่าเดิม)"
   },
   "SECRETS$ADD_SECRET": {
     "en": "Add secret",
@@ -1308,7 +1308,7 @@
     "uk": "Додати секрет",
     "ca": "Afegeix un secret",
     "id": "Tambah rahasia",
-    "th": "Add secret"
+    "th": "เพิ่มความลับ"
   },
   "SECRETS$REQUEST_TITLE": {
     "en": "The agent needs a secret",
@@ -1327,7 +1327,7 @@
     "uk": "Агенту потрібен секрет",
     "ca": "L'agent necessita un secret",
     "id": "Agen membutuhkan secret",
-    "th": "The agent needs a secret"
+    "th": "เอเจนต์ต้องการความลับ"
   },
   "SECRETS$EDIT_SECRET": {
     "en": "Edit secret",
@@ -1346,7 +1346,7 @@
     "uk": "Редагувати секрет",
     "ca": "Edita el secret",
     "id": "Edit rahasia",
-    "th": "Edit secret"
+    "th": "แก้ไขความลับ"
   },
   "SECRETS$ADD_NEW_SECRET": {
     "en": "Add a new secret",
@@ -1365,7 +1365,7 @@
     "uk": "Додати новий секрет",
     "ca": "Afegeix un nou secret",
     "id": "Tambah rahasia baru",
-    "th": "Add a new secret"
+    "th": "เพิ่มความลับใหม่"
   },
   "SECRETS$ADD_A_SECRET": {
     "en": "Add a Secret",
@@ -1384,7 +1384,7 @@
     "uk": "Додати секрет",
     "ca": "Afegeix un secret",
     "id": "Tambah Rahasia",
-    "th": "Add a Secret"
+    "th": "เพิ่มความลับ"
   },
   "SECRETS$EDIT_A_SECRET": {
     "en": "Edit a Secret",
@@ -1403,7 +1403,7 @@
     "uk": "Редагувати секрет",
     "ca": "Edita un secret",
     "id": "Edit Rahasia",
-    "th": "Edit a Secret"
+    "th": "แก้ไขความลับ"
   },
   "SECRETS$CONFIRM_DELETE_KEY": {
     "en": "Are you sure you want to delete this key?",
@@ -1422,7 +1422,7 @@
     "uk": "Ви впевнені, що хочете видалити цей ключ?",
     "ca": "Esteu segur que voleu eliminar aquesta clau?",
     "id": "Yakin ingin menghapus kunci ini?",
-    "th": "Are you sure you want to delete this key?"
+    "th": "ยืนยันการลบคีย์นี้?"
   },
   "SECRETS$EMPTY": {
     "en": "No secrets saved yet.",
@@ -1441,7 +1441,7 @@
     "uk": "Ще немає збережених секретів.",
     "ca": "Encara no hi ha secrets desats.",
     "id": "Belum ada rahasia yang disimpan.",
-    "th": "No secrets saved yet."
+    "th": "ยังไม่มีความลับที่บันทึกไว้"
   },
   "SETTINGS$MCP_TITLE": {
     "en": "Model Context Protocol (MCP)",
@@ -8547,7 +8547,7 @@
     "uk": "Ціль:",
     "ca": "Objectiu:",
     "id": "Tujuan:",
-    "th": "Goal:"
+    "th": "เป้าหมาย:"
   },
   "GOAL$ROUND": {
     "en": "Round {{iteration}}/{{max}}",
@@ -8566,7 +8566,7 @@
     "uk": "Раунд {{iteration}}/{{max}}",
     "ca": "Ronda {{iteration}}/{{max}}",
     "id": "Putaran {{iteration}}/{{max}}",
-    "th": "Round {{iteration}}/{{max}}"
+    "th": "รอบที่ {{iteration}}/{{max}}"
   },
   "GOAL$STATUS_RUNNING": {
     "en": "running",
@@ -8585,7 +8585,7 @@
     "uk": "виконується",
     "ca": "en execució",
     "id": "berjalan",
-    "th": "running"
+    "th": "กำลังทำงาน"
   },
   "GOAL$STATUS_COMPLETE": {
     "en": "complete",
@@ -8604,7 +8604,7 @@
     "uk": "завершено",
     "ca": "completat",
     "id": "selesai",
-    "th": "complete"
+    "th": "เสร็จสมบูรณ์"
   },
   "GOAL$STATUS_CAPPED": {
     "en": "capped",
@@ -8623,7 +8623,7 @@
     "uk": "досягнуто ліміту",
     "ca": "límit assolit",
     "id": "dibatasi",
-    "th": "capped"
+    "th": "ถึงขีดจำกัด"
   },
   "GOAL$STATUS_INTERRUPTED": {
     "en": "interrupted",
@@ -8642,7 +8642,7 @@
     "uk": "перервано",
     "ca": "interromput",
     "id": "terputus",
-    "th": "interrupted"
+    "th": "ถูกขัดจังหวะ"
   },
   "GOAL$SCORE": {
     "en": "score {{score}}%",
@@ -8661,7 +8661,7 @@
     "uk": "оцінка {{score}}%",
     "ca": "puntuació {{score}}%",
     "id": "skor {{score}}%",
-    "th": "score {{score}}%"
+    "th": "คะแนน {{score}}%"
   },
   "GOAL$MISSING": {
     "en": "Missing: {{missing}}",
@@ -8680,7 +8680,7 @@
     "uk": "Бракує: {{missing}}",
     "ca": "Falta: {{missing}}",
     "id": "Hilang: {{missing}}",
-    "th": "Missing: {{missing}}"
+    "th": "ที่ยังขาด: {{missing}}"
   },
   "GOAL$STOP": {
     "en": "Stop",
@@ -8699,7 +8699,7 @@
     "uk": "Зупинити",
     "ca": "Atura",
     "id": "Hentikan",
-    "th": "Stop"
+    "th": "หยุด"
   },
   "GOAL$STOP_FAILED": {
     "en": "Failed to stop the goal loop",
@@ -8718,7 +8718,7 @@
     "uk": "Не вдалося зупинити цикл цілі",
     "ca": "No s'ha pogut aturar el cicle d'objectiu",
     "id": "Gagal menghentikan loop tujuan",
-    "th": "Failed to stop the goal loop"
+    "th": "หยุดลูปเป้าหมายไม่สำเร็จ"
   },
   "GOAL$RESUME": {
     "en": "Resume",
@@ -8737,7 +8737,7 @@
     "uk": "Відновити",
     "ca": "Reprèn",
     "id": "Lanjutkan",
-    "th": "Resume"
+    "th": "ทำต่อ"
   },
   "GOAL$RESUME_FAILED": {
     "en": "Failed to resume the goal loop",
@@ -8756,7 +8756,7 @@
     "uk": "Не вдалося відновити цикл цілі",
     "ca": "No s'ha pogut reprendre el cicle d'objectiu",
     "id": "Gagal melanjutkan loop tujuan",
-    "th": "Failed to resume the goal loop"
+    "th": "ทำงานลูปเป้าหมายต่อไม่สำเร็จ"
   },
   "GOAL$OBJECTIVE_REQUIRED": {
     "en": "Please provide an objective — e.g. /goal <objective>",
@@ -8775,7 +8775,7 @@
     "uk": "Вкажіть ціль, наприклад /goal <objective>",
     "ca": "Proporciona un objectiu, p. ex. /goal <objective>",
     "id": "Silakan berikan tujuan — mis. /goal <objective>",
-    "th": "Please provide an objective — e.g. /goal <objective>"
+    "th": "กรุณาระบุเป้าหมาย เช่น /goal <objective>"
   },
   "GOAL$START_FAILED": {
     "en": "Failed to start the goal loop",
@@ -8794,7 +8794,7 @@
     "uk": "Не вдалося запустити цикл цілі",
     "ca": "No s'ha pogut iniciar el cicle d'objectiu",
     "id": "Gagal memulai loop tujuan",
-    "th": "Failed to start the goal loop"
+    "th": "เริ่มลูปเป้าหมายไม่สำเร็จ"
   },
   "CHAT_INTERFACE$RESUMING_SANDBOX": {
     "en": "Resuming sandbox...",
@@ -10276,7 +10276,7 @@
     "tr": "Açıklama",
     "ca": "Descripció",
     "id": "Deskripsi",
-    "th": "Description"
+    "th": "คำอธิบาย"
   },
   "SETTINGS$ACTIONS": {
     "en": "Actions",
@@ -15159,7 +15159,7 @@
     "uk": "Виконую <cmd>{{command}}</cmd>",
     "ca": "S'executa <cmd>{{command}}</cmd>",
     "id": "Menjalankan <cmd>{{command}}</cmd>",
-    "th": "Running <cmd>{{command}}</cmd>"
+    "th": "กำลังรัน <cmd>{{command}}</cmd>"
   },
   "ACTION_MESSAGE$CALL_TOOL_MCP": {
     "en": "Calling MCP Tool: {{mcp_tool_name}}",
@@ -15178,7 +15178,7 @@
     "uk": "Викликаю інструмент MCP: {{mcp_tool_name}}",
     "ca": "S'invoca l'eina MCP: {{mcp_tool_name}}",
     "id": "Memanggil Alat MCP: {{mcp_tool_name}}",
-    "th": "Calling MCP Tool: {{mcp_tool_name}}"
+    "th": "กำลังเรียกเครื่องมือ MCP: {{mcp_tool_name}}"
   },
   "ACTION_MESSAGE$READ": {
     "en": "Reading <path>{{path}}</path>",
@@ -15197,7 +15197,7 @@
     "uk": "Читаю <path>{{path}}</path>",
     "ca": "S'llegeix <path>{{path}}</path>",
     "id": "Membaca <path>{{path}}</path>",
-    "th": "Reading <path>{{path}}</path>"
+    "th": "กำลังอ่าน <path>{{path}}</path>"
   },
   "ACTION_MESSAGE$EDIT": {
     "en": "Editing <path>{{path}}</path>",
@@ -15216,7 +15216,7 @@
     "uk": "Редагую <path>{{path}}</path>",
     "ca": "S'edita <path>{{path}}</path>",
     "id": "Mengedit <path>{{path}}</path>",
-    "th": "Editing <path>{{path}}</path>"
+    "th": "กำลังแก้ไข <path>{{path}}</path>"
   },
   "ACTION_MESSAGE$WRITE": {
     "en": "Writing to <path>{{path}}</path>",
@@ -15235,7 +15235,7 @@
     "uk": "Записую в <path>{{path}}</path>",
     "ca": "S'escriu a <path>{{path}}</path>",
     "id": "Menulis ke <path>{{path}}</path>",
-    "th": "Writing to <path>{{path}}</path>"
+    "th": "กำลังเขียนไปยัง <path>{{path}}</path>"
   },
   "ACTION_MESSAGE$BROWSE": {
     "en": "Browsing the web",
@@ -15254,7 +15254,7 @@
     "uk": "Перегляд веб-сторінок",
     "ca": "Navegant per la web",
     "id": "Menjelajahi web",
-    "th": "Browsing the web"
+    "th": "กำลังท่องเว็บ"
   },
   "ACTION_MESSAGE$THINK": {
     "en": "Thinking",
@@ -15273,7 +15273,7 @@
     "uk": "Розмірковую",
     "ca": "Pensant",
     "id": "Berpikir",
-    "th": "Thinking"
+    "th": "กำลังคิด"
   },
   "ACTION_MESSAGE$TASK_TRACKING": {
     "en": "Managing tasks",
@@ -15292,7 +15292,7 @@
     "uk": "Керування завданнями",
     "ca": "Gestionant tasques",
     "id": "Mengelola tugas",
-    "th": "Managing tasks"
+    "th": "กำลังจัดการงาน"
   },
   "ACTION_MESSAGE$GREP": {
     "en": "Search in files: <cmd>{{pattern}}</cmd>",
@@ -15311,7 +15311,7 @@
     "uk": "Пошук у файлах: <cmd>{{pattern}}</cmd>",
     "ca": "Cerca als fitxers: <cmd>{{pattern}}</cmd>",
     "id": "Cari di file: <cmd>{{pattern}}</cmd>",
-    "th": "Search in files: <cmd>{{pattern}}</cmd>"
+    "th": "ค้นหาในไฟล์: <cmd>{{pattern}}</cmd>"
   },
   "ACTION_MESSAGE$GLOB": {
     "en": "Search files: <cmd>{{pattern}}</cmd>",
@@ -15330,7 +15330,7 @@
     "uk": "Пошук файлів: <cmd>{{pattern}}</cmd>",
     "ca": "Cerca fitxers: <cmd>{{pattern}}</cmd>",
     "id": "Cari file: <cmd>{{pattern}}</cmd>",
-    "th": "Search files: <cmd>{{pattern}}</cmd>"
+    "th": "ค้นหาไฟล์: <cmd>{{pattern}}</cmd>"
   },
   "ACTION_MESSAGE$INVOKE_SKILL": {
     "en": "Invoking skill <cmd>{{name}}</cmd>",
@@ -15349,7 +15349,7 @@
     "uk": "Виклик навички <cmd>{{name}}</cmd>",
     "ca": "Invocant skill <cmd>{{name}}</cmd>",
     "id": "Memanggil skill <cmd>{{name}}</cmd>",
-    "th": "Invoking skill <cmd>{{name}}</cmd>"
+    "th": "กำลังเรียกสกิล <cmd>{{name}}</cmd>"
   },
   "OBSERVATION_MESSAGE$INVOKE_SKILL": {
     "en": "Invoked skill <cmd>{{name}}</cmd>",
@@ -15368,7 +15368,7 @@
     "uk": "Навичку викликано <cmd>{{name}}</cmd>",
     "ca": "Skill invocada <cmd>{{name}}</cmd>",
     "id": "Telah memanggil skill <cmd>{{name}}</cmd>",
-    "th": "Invoked skill <cmd>{{name}}</cmd>"
+    "th": "เรียกสกิล <cmd>{{name}}</cmd> แล้ว"
   },
   "OBSERVATION_MESSAGE$RUN": {
     "en": "Ran <cmd>{{command}}</cmd>",
@@ -15387,7 +15387,7 @@
     "uk": "Запустив <cmd>{{command}}</cmd>",
     "ca": "S'ha executat <cmd>{{command}}</cmd>",
     "id": "Telah menjalankan <cmd>{{command}}</cmd>",
-    "th": "Ran <cmd>{{command}}</cmd>"
+    "th": "รัน <cmd>{{command}}</cmd> แล้ว"
   },
   "OBSERVATION_MESSAGE$READ": {
     "en": "Read <path>{{path}}</path>",
@@ -15406,7 +15406,7 @@
     "uk": "Прочитав <path>{{path}}</path>",
     "ca": "S'ha llegit <path>{{path}}</path>",
     "id": "Telah membaca <path>{{path}}</path>",
-    "th": "Read <path>{{path}}</path>"
+    "th": "อ่าน <path>{{path}}</path> แล้ว"
   },
   "OBSERVATION_MESSAGE$EDIT": {
     "en": "Edited <path>{{path}}</path>",
@@ -15425,7 +15425,7 @@
     "uk": "Відредагував <path>{{path}}</path>",
     "ca": "S'ha editat <path>{{path}}</path>",
     "id": "Telah mengedit <path>{{path}}</path>",
-    "th": "Edited <path>{{path}}</path>"
+    "th": "แก้ไข <path>{{path}}</path> แล้ว"
   },
   "OBSERVATION_MESSAGE$WRITE": {
     "en": "Wrote to <path>{{path}}</path>",
@@ -15444,7 +15444,7 @@
     "uk": "Записав на <path>{{path}}</path>",
     "ca": "S'ha escrit a <path>{{path}}</path>",
     "id": "Telah menulis ke <path>{{path}}</path>",
-    "th": "Wrote to <path>{{path}}</path>"
+    "th": "เขียนไปยัง <path>{{path}}</path> แล้ว"
   },
   "OBSERVATION_MESSAGE$BROWSE": {
     "en": "Browsing completed",
@@ -15463,7 +15463,7 @@
     "uk": "Перегляд завершено",
     "ca": "Navegació completada",
     "id": "Penjelajahan selesai",
-    "th": "Browsing completed"
+    "th": "ท่องเว็บเสร็จแล้ว"
   },
   "OBSERVATION_MESSAGE$MCP": {
     "en": "MCP Tool Result: {{mcp_tool_name}}",
@@ -15482,7 +15482,7 @@
     "uk": "Результат інструменту MCP: {{mcp_tool_name}}",
     "ca": "Resultat de l'eina MCP: {{mcp_tool_name}}",
     "id": "Hasil Alat MCP: {{mcp_tool_name}}",
-    "th": "MCP Tool Result: {{mcp_tool_name}}"
+    "th": "ผลลัพธ์จากเครื่องมือ MCP: {{mcp_tool_name}}"
   },
   "OBSERVATION_MESSAGE$THINK": {
     "en": "Thought",
@@ -15501,7 +15501,7 @@
     "uk": "Думка",
     "ca": "Pensament",
     "id": "Pemikiran",
-    "th": "Thought"
+    "th": "คิดแล้ว"
   },
   "OBSERVATION_MESSAGE$GLOB": {
     "en": "Search files: <cmd>{{pattern}}</cmd>",
@@ -15520,7 +15520,7 @@
     "uk": "Пошук файлів: <cmd>{{pattern}}</cmd>",
     "ca": "Cerca fitxers: <cmd>{{pattern}}</cmd>",
     "id": "Cari file: <cmd>{{pattern}}</cmd>",
-    "th": "Search files: <cmd>{{pattern}}</cmd>"
+    "th": "ค้นหาไฟล์: <cmd>{{pattern}}</cmd>"
   },
   "OBSERVATION_MESSAGE$GREP": {
     "en": "Search in files: <cmd>{{pattern}}</cmd>",
@@ -15539,7 +15539,7 @@
     "uk": "Пошук у файлах: <cmd>{{pattern}}</cmd>",
     "ca": "Cerca als fitxers: <cmd>{{pattern}}</cmd>",
     "id": "Cari di file: <cmd>{{pattern}}</cmd>",
-    "th": "Search in files: <cmd>{{pattern}}</cmd>"
+    "th": "ค้นหาในไฟล์: <cmd>{{pattern}}</cmd>"
   },
   "OBSERVATION_MESSAGE$TASK_TRACKING_PLAN": {
     "en": "Agent updated the plan",
@@ -15558,7 +15558,7 @@
     "uk": "Агент оновив план",
     "ca": "L'agent ha actualitzat el pla",
     "id": "Agen memperbarui rencana",
-    "th": "Agent updated the plan"
+    "th": "เอเจนต์อัปเดตแผนแล้ว"
   },
   "OBSERVATION_MESSAGE$TASK_TRACKING_VIEW": {
     "en": "Agent checked the current plan",
@@ -15577,7 +15577,7 @@
     "uk": "Агент перевірив поточний план",
     "ca": "L'agent ha consultat el pla actual",
     "id": "Agen memeriksa rencana saat ini",
-    "th": "Agent checked the current plan"
+    "th": "เอเจนต์ตรวจสอบแผนปัจจุบันแล้ว"
   },
   "AI_SETTINGS$TITLE": {
     "en": "AI Provider Configuration",
@@ -18864,7 +18864,7 @@
     "uk": "Секрет вже існує",
     "ca": "El secret ja existeix",
     "id": "Rahasia sudah ada",
-    "th": "Secret already exists"
+    "th": "มีความลับนี้อยู่แล้ว"
   },
   "SECRETS$API_KEY_EXAMPLE": {
     "en": "e.g. OpenAI_API_Key",
@@ -18883,7 +18883,7 @@
     "uk": "наприклад OpenAI_API_Key",
     "ca": "p. ex. OpenAI_API_Key",
     "id": "mis. OpenAI_API_Key",
-    "th": "e.g. OpenAI_API_Key"
+    "th": "เช่น OpenAI_API_Key"
   },
   "API$TAVILY_KEY_EXAMPLE": {
     "en": "tvly-dev-...",
@@ -20498,7 +20498,7 @@
     "uk": "Diff",
     "ca": "Diff",
     "id": "Diff",
-    "th": "Diff"
+    "th": "ดิฟ"
   },
   "FILES$RICH": {
     "en": "Rich",
@@ -20517,7 +20517,7 @@
     "uk": "Повний",
     "ca": "Enriquit",
     "id": "Kaya",
-    "th": "Rich"
+    "th": "แบบเต็มรูปแบบ"
   },
   "FILES$PLAIN": {
     "en": "Plain",
@@ -20536,7 +20536,7 @@
     "uk": "Простий",
     "ca": "Pla",
     "id": "Biasa",
-    "th": "Plain"
+    "th": "แบบข้อความล้วน"
   },
   "FILES$DOWNLOAD": {
     "en": "Download",
@@ -20555,7 +20555,7 @@
     "uk": "Завантажити",
     "ca": "Descarrega",
     "id": "Unduh",
-    "th": "Download"
+    "th": "ดาวน์โหลด"
   },
   "FILES$DOWNLOAD_ERROR": {
     "en": "Could not download this file",
@@ -20574,7 +20574,7 @@
     "uk": "Не вдалося завантажити цей файл",
     "ca": "No s'ha pogut descarregar aquest fitxer",
     "id": "Tidak dapat mengunduh file ini",
-    "th": "Could not download this file"
+    "th": "ดาวน์โหลดไฟล์นี้ไม่สำเร็จ"
   },
   "FILES$OPEN_IN_NEW_WINDOW": {
     "en": "Open in new window",
@@ -20593,7 +20593,7 @@
     "uk": "Відкрити в новому вікні",
     "ca": "Obre en una finestra nova",
     "id": "Buka di jendela baru",
-    "th": "Open in new window"
+    "th": "เปิดในหน้าต่างใหม่"
   },
   "FILES$VSCODE": {
     "en": "VSCode",
@@ -20631,7 +20631,7 @@
     "uk": "Оновити файли",
     "ca": "Actualitza els fitxers",
     "id": "Segarkan file",
-    "th": "Refresh files"
+    "th": "รีเฟรชไฟล์"
   },
   "FILES$NO_FILE_SELECTED": {
     "en": "Select a file to view its contents",
@@ -20650,7 +20650,7 @@
     "uk": "Виберіть файл, щоб переглянути його вміст",
     "ca": "Selecciona un fitxer per veure'n el contingut",
     "id": "Pilih file untuk melihat isinya",
-    "th": "Select a file to view its contents"
+    "th": "เลือกไฟล์เพื่อดูเนื้อหา"
   },
   "FILES$LOAD_ERROR": {
     "en": "Could not load this file",
@@ -20669,7 +20669,7 @@
     "uk": "Не вдалося завантажити цей файл",
     "ca": "No s'ha pogut carregar aquest fitxer",
     "id": "Tidak dapat memuat file ini",
-    "th": "Could not load this file"
+    "th": "โหลดไฟล์นี้ไม่สำเร็จ"
   },
   "FILES$BINARY_FALLBACK": {
     "en": "Binary file – preview not available",
@@ -20688,7 +20688,7 @@
     "uk": "Двійковий файл – попередній перегляд недоступний",
     "ca": "Fitxer binari – previsualització no disponible",
     "id": "File biner – pratinjau tidak tersedia",
-    "th": "Binary file – preview not available"
+    "th": "ไฟล์ไบนารี – ดูตัวอย่างไม่ได้"
   },
   "FILES$UNSUPPORTED_DOCUMENT": {
     "en": "Preview isn't available for {{type}} files.",
@@ -20707,7 +20707,7 @@
     "uk": "Попередній перегляд недоступний для файлів {{type}}.",
     "ca": "La previsualització no està disponible per als fitxers {{type}}.",
     "id": "Pratinjau tidak tersedia untuk file {{type}}.",
-    "th": "Preview isn't available for {{type}} files."
+    "th": "ไฟล์ {{type}} ดูตัวอย่างไม่ได้"
   },
   "FILES$LOADING_FILES": {
     "en": "Loading files…",
@@ -20726,7 +20726,7 @@
     "uk": "Завантаження файлів…",
     "ca": "S'estan carregant els fitxers…",
     "id": "Memuat file…",
-    "th": "Loading files…"
+    "th": "กำลังโหลดไฟล์…"
   },
   "FILES$NO_FILES": {
     "en": "No files in workspace",
@@ -20745,7 +20745,7 @@
     "uk": "У робочій області немає файлів",
     "ca": "No hi ha fitxers a l'espai de treball",
     "id": "Tidak ada file di ruang kerja",
-    "th": "No files in workspace"
+    "th": "ไม่มีไฟล์ในพื้นที่ทำงาน"
   },
   "FILES$SHOW_FILE_TREE": {
     "en": "Show file tree",
@@ -20764,7 +20764,7 @@
     "uk": "Показати дерево файлів",
     "ca": "Mostra l'arbre de fitxers",
     "id": "Tampilkan pohon file",
-    "th": "Show file tree"
+    "th": "แสดงต้นไม้ไฟล์"
   },
   "FILES$HIDE_FILE_TREE": {
     "en": "Hide file tree",
@@ -20783,7 +20783,7 @@
     "uk": "Сховати дерево файлів",
     "ca": "Amaga l'arbre de fitxers",
     "id": "Sembunyikan pohon file",
-    "th": "Hide file tree"
+    "th": "ซ่อนต้นไม้ไฟล์"
   },
   "COMMON$PLANNER": {
     "en": "Planner",
@@ -22303,7 +22303,7 @@
     "uk": "Навичка готова",
     "ca": "Habilitat preparada",
     "id": "Skill Siap",
-    "th": "Skill Ready"
+    "th": "สกิลพร้อม"
   },
   "CONVERSATION$SHOW_SKILLS": {
     "en": "Show Available Skills",
@@ -23443,7 +23443,7 @@
     "uk": "Доступні хуки",
     "ca": "Hooks disponibles",
     "id": "Hook yang Tersedia",
-    "th": "Available Hooks"
+    "th": "ฮุกที่ใช้ได้"
   },
   "HOOKS_MODAL$WARNING": {
     "en": "Hooks are loaded from .openhands/hooks.json in your workspace and from your user hooks file, ~/.openhands/hooks.json. This view refreshes on demand and may differ from the hooks that were active when the conversation started. Stop and restart the conversation to apply changes.",
@@ -23462,7 +23462,7 @@
     "uk": "Хуки завантажуються з .openhands/hooks.json у вашому робочому просторі та з вашого файлу користувацьких хуків ~/.openhands/hooks.json. Це подання оновлюється на вимогу й може відрізнятися від хуків, які були активні під час запуску розмови. Щоб застосувати зміни, зупиніть і перезапустіть розмову.",
     "ca": "Els hooks es carreguen des de .openhands/hooks.json al vostre espai de treball i des del vostre fitxer de hooks d'usuari, ~/.openhands/hooks.json. Aquesta vista s'actualitza a demanda i pot diferir dels hooks que estaven actius quan va començar la conversa. Atureu i reinicieu la conversa per aplicar els canvis.",
     "id": "Hook dimuat dari .openhands/hooks.json di ruang kerja Anda dan dari file hook pengguna Anda, ~/.openhands/hooks.json. Tampilan ini menyegarkan sesuai permintaan dan mungkin berbeda dari hook yang aktif saat percakapan dimulai. Hentikan dan mulai ulang percakapan untuk menerapkan perubahan.",
-    "th": "Hooks are loaded from .openhands/hooks.json in your workspace and from your user hooks file, ~/.openhands/hooks.json. This view refreshes on demand and may differ from the hooks that were active when the conversation started. Stop and restart the conversation to apply changes."
+    "th": "ฮุกโหลดจาก .openhands/hooks.json ในพื้นที่ทำงานของคุณ และจากไฟล์ฮุกของผู้ใช้ ~/.openhands/hooks.json มุมมองนี้รีเฟรชเมื่อขอ และอาจต่างจากฮุกที่ทำงานตอนเริ่มบทสนทนา หยุดและเริ่มบทสนทนาใหม่เพื่อใช้การเปลี่ยนแปลง"
   },
   "HOOKS_MODAL$MATCHER": {
     "en": "Matcher",
@@ -23481,7 +23481,7 @@
     "uk": "Матчер",
     "ca": "Coincidència",
     "id": "Pencocok",
-    "th": "Matcher"
+    "th": "ตัวจับคู่"
   },
   "HOOKS_MODAL$COMMANDS": {
     "en": "Commands",
@@ -23500,7 +23500,7 @@
     "uk": "Команди",
     "ca": "Comandes",
     "id": "Perintah",
-    "th": "Commands"
+    "th": "คำสั่ง"
   },
   "HOOKS_MODAL$HOOK_COUNT_one": {
     "en": "{{count}} hook",
@@ -23519,7 +23519,7 @@
     "uk": "{{count}} хук",
     "ca": "{{count}} hook",
     "id": "{{count}} hook",
-    "th": "{{count}} hook"
+    "th": "{{count}} ฮุก"
   },
   "HOOKS_MODAL$HOOK_COUNT_other": {
     "en": "{{count}} hooks",
@@ -23538,7 +23538,7 @@
     "uk": "{{count}} хуків",
     "ca": "{{count}} hooks",
     "id": "{{count}} hook",
-    "th": "{{count}} hooks"
+    "th": "{{count}} ฮุก"
   },
   "HOOKS_MODAL$TYPE": {
     "en": "Type: {{type}}",
@@ -23557,7 +23557,7 @@
     "uk": "Тип: {{type}}",
     "ca": "Tipus: {{type}}",
     "id": "Tipe: {{type}}",
-    "th": "Type: {{type}}"
+    "th": "ชนิด: {{type}}"
   },
   "HOOKS_MODAL$TIMEOUT": {
     "en": "Timeout: {{timeout}}s",
@@ -23576,7 +23576,7 @@
     "uk": "Таймаут: {{timeout}}с",
     "ca": "Temps d'espera: {{timeout}}s",
     "id": "Batas waktu: {{timeout}}d",
-    "th": "Timeout: {{timeout}}s"
+    "th": "หมดเวลา: {{timeout}} วินาที"
   },
   "HOOKS_MODAL$ASYNC": {
     "en": "Async",
@@ -23595,7 +23595,7 @@
     "uk": "Асинхронний",
     "ca": "Asíncron",
     "id": "Asinkron",
-    "th": "Async"
+    "th": "ไม่ซิงโครนัส"
   },
   "HOOKS_MODAL$EVENT_PRE_TOOL_USE": {
     "en": "Pre Tool Use",
@@ -23614,7 +23614,7 @@
     "uk": "Перед використанням інструменту",
     "ca": "Abans d'usar l'eina",
     "id": "Sebelum Penggunaan Alat",
-    "th": "Pre Tool Use"
+    "th": "ก่อนใช้เครื่องมือ"
   },
   "HOOKS_MODAL$EVENT_POST_TOOL_USE": {
     "en": "Post Tool Use",
@@ -23633,7 +23633,7 @@
     "uk": "Після використання інструменту",
     "ca": "Després d'usar l'eina",
     "id": "Setelah Penggunaan Alat",
-    "th": "Post Tool Use"
+    "th": "หลังใช้เครื่องมือ"
   },
   "HOOKS_MODAL$EVENT_USER_PROMPT_SUBMIT": {
     "en": "User Prompt Submit",
@@ -23652,7 +23652,7 @@
     "uk": "Надсилання запиту користувача",
     "ca": "Enviament del missatge de l'usuari",
     "id": "Pengiriman Prompt Pengguna",
-    "th": "User Prompt Submit"
+    "th": "ผู้ใช้ส่งพรอมต์"
   },
   "HOOKS_MODAL$EVENT_SESSION_START": {
     "en": "Session Start",
@@ -23671,7 +23671,7 @@
     "uk": "Початок сесії",
     "ca": "Inici de sessió",
     "id": "Mulai Sesi",
-    "th": "Session Start"
+    "th": "เริ่มเซสชัน"
   },
   "HOOKS_MODAL$EVENT_SESSION_END": {
     "en": "Session End",
@@ -23690,7 +23690,7 @@
     "uk": "Кінець сесії",
     "ca": "Fi de sessió",
     "id": "Akhir Sesi",
-    "th": "Session End"
+    "th": "จบเซสชัน"
   },
   "HOOKS_MODAL$EVENT_STOP": {
     "en": "Stop",
@@ -23709,7 +23709,7 @@
     "uk": "Зупинка",
     "ca": "Atura",
     "id": "Hentikan",
-    "th": "Stop"
+    "th": "หยุด"
   },
   "HOOKS_MODAL$FETCH_ERROR": {
     "en": "Failed to fetch hooks. Please try again later.",
@@ -23728,7 +23728,7 @@
     "uk": "Не вдалося отримати хуки. Будь ласка, спробуйте пізніше.",
     "ca": "No s'han pogut obtenir els hooks. Torneu-ho a intentar més tard.",
     "id": "Gagal mengambil hook. Silakan coba lagi nanti.",
-    "th": "Failed to fetch hooks. Please try again later."
+    "th": "ดึงฮุกไม่สำเร็จ ลองอีกครั้งภายหลัง"
   },
   "HOOK$HOOK_LABEL": {
     "en": "Hook",
@@ -23899,7 +23899,7 @@
     "uk": "Виконується <cmd>{{title}}</cmd>",
     "ca": "Executant <cmd>{{title}}</cmd>",
     "id": "Menjalankan <cmd>{{title}}</cmd>",
-    "th": "Running <cmd>{{title}}</cmd>"
+    "th": "กำลังรัน <cmd>{{title}}</cmd>"
   },
   "ACTION_MESSAGE$ACP_EDIT": {
     "en": "Editing <cmd>{{title}}</cmd>",
@@ -23918,7 +23918,7 @@
     "uk": "Редагується <cmd>{{title}}</cmd>",
     "ca": "Editant <cmd>{{title}}</cmd>",
     "id": "Mengedit <cmd>{{title}}</cmd>",
-    "th": "Editing <cmd>{{title}}</cmd>"
+    "th": "กำลังแก้ไข <cmd>{{title}}</cmd>"
   },
   "ACTION_MESSAGE$ACP_READ": {
     "en": "Reading <cmd>{{title}}</cmd>",
@@ -23937,7 +23937,7 @@
     "uk": "Читається <cmd>{{title}}</cmd>",
     "ca": "Llegint <cmd>{{title}}</cmd>",
     "id": "Membaca <cmd>{{title}}</cmd>",
-    "th": "Reading <cmd>{{title}}</cmd>"
+    "th": "กำลังอ่าน <cmd>{{title}}</cmd>"
   },
   "ACTION_MESSAGE$ACP_FETCH": {
     "en": "Fetching <cmd>{{title}}</cmd>",
@@ -23956,7 +23956,7 @@
     "uk": "Завантажується <cmd>{{title}}</cmd>",
     "ca": "Obtenint <cmd>{{title}}</cmd>",
     "id": "Mengambil <cmd>{{title}}</cmd>",
-    "th": "Fetching <cmd>{{title}}</cmd>"
+    "th": "กำลังดึง <cmd>{{title}}</cmd>"
   },
   "ACTION_MESSAGE$ACP_TOOL": {
     "en": "<cmd>{{title}}</cmd>",
@@ -24108,7 +24108,7 @@
     "uk": "Успіх!",
     "ca": "Correcte!",
     "id": "Berhasil!",
-    "th": "Success!"
+    "th": "สำเร็จ!"
   },
   "DEVICE$ERROR_TITLE": {
     "en": "Error",
@@ -24127,7 +24127,7 @@
     "uk": "Помилка",
     "ca": "Error",
     "id": "Kesalahan",
-    "th": "Error"
+    "th": "ข้อผิดพลาด"
   },
   "DEVICE$SUCCESS_MESSAGE": {
     "en": "Device authorized successfully! You can now return to your CLI and close this window.",
@@ -24146,7 +24146,7 @@
     "uk": "Пристрій успішно авторизовано! Тепер ви можете повернутися до CLI та закрити це вікно.",
     "ca": "Dispositiu autoritzat correctament. Ja podeu tornar a la vostra CLI i tancar aquesta finestra.",
     "id": "Perangkat berhasil diotorisasi! Anda sekarang dapat kembali ke CLI Anda dan menutup jendela ini.",
-    "th": "Device authorized successfully! You can now return to your CLI and close this window."
+    "th": "อนุญาตอุปกรณ์สำเร็จแล้ว กลับไปที่ CLI และปิดหน้าต่างนี้ได้"
   },
   "DEVICE$ERROR_FAILED": {
     "en": "Failed to authorize device. Please try again.",
@@ -24165,7 +24165,7 @@
     "uk": "Не вдалося авторизувати пристрій. Будь ласка, спробуйте ще раз.",
     "ca": "No s'ha pogut autoritzar el dispositiu. Torneu-ho a intentar.",
     "id": "Gagal mengotorisasi perangkat. Silakan coba lagi.",
-    "th": "Failed to authorize device. Please try again."
+    "th": "อนุญาตอุปกรณ์ไม่สำเร็จ ลองอีกครั้ง"
   },
   "DEVICE$ERROR_OCCURRED": {
     "en": "An error occurred while authorizing the device. Please try again.",
@@ -24184,7 +24184,7 @@
     "uk": "Під час авторизації пристрою сталася помилка. Будь ласка, спробуйте ще раз.",
     "ca": "S'ha produït un error en autoritzar el dispositiu. Torneu-ho a intentar.",
     "id": "Terjadi kesalahan saat mengotorisasi perangkat. Silakan coba lagi.",
-    "th": "An error occurred while authorizing the device. Please try again."
+    "th": "เกิดข้อผิดพลาดขณะอนุญาตอุปกรณ์ ลองอีกครั้ง"
   },
   "DEVICE$TRY_AGAIN": {
     "en": "Try Again",
@@ -24203,7 +24203,7 @@
     "uk": "Спробувати ще раз",
     "ca": "Torna-ho a intentar",
     "id": "Coba Lagi",
-    "th": "Try Again"
+    "th": "ลองอีกครั้ง"
   },
   "DEVICE$PROCESSING": {
     "en": "Processing device verification...",
@@ -24222,7 +24222,7 @@
     "uk": "Обробка перевірки пристрою...",
     "ca": "S'està processant la verificació del dispositiu...",
     "id": "Memproses verifikasi perangkat...",
-    "th": "Processing device verification..."
+    "th": "กำลังตรวจสอบอุปกรณ์..."
   },
   "DEVICE$AUTHORIZATION_REQUEST": {
     "en": "Device Authorization Request",
@@ -24241,7 +24241,7 @@
     "uk": "Запит на авторизацію пристрою",
     "ca": "Sol·licitud d'autorització del dispositiu",
     "id": "Permintaan Otorisasi Perangkat",
-    "th": "Device Authorization Request"
+    "th": "คำขออนุญาตอุปกรณ์"
   },
   "DEVICE$CODE_LABEL": {
     "en": "DEVICE CODE",
@@ -24260,7 +24260,7 @@
     "uk": "КОД ПРИСТРОЮ",
     "ca": "CODI DEL DISPOSITIU",
     "id": "KODE PERANGKAT",
-    "th": "DEVICE CODE"
+    "th": "รหัสอุปกรณ์"
   },
   "DEVICE$SECURITY_NOTICE": {
     "en": "Security Notice",
@@ -24279,7 +24279,7 @@
     "uk": "Повідомлення про безпеку",
     "ca": "Avís de seguretat",
     "id": "Pemberitahuan Keamanan",
-    "th": "Security Notice"
+    "th": "ประกาศด้านความปลอดภัย"
   },
   "DEVICE$SECURITY_WARNING": {
     "en": "Only authorize this device if you initiated this request from your CLI or application.",
@@ -24298,7 +24298,7 @@
     "uk": "Авторизуйте цей пристрій лише якщо ви ініціювали цей запит з вашого CLI або додатку.",
     "ca": "Només autoritzi aquest dispositiu si vau iniciar aquesta sol·licitud des de la vostra CLI o aplicació.",
     "id": "Hanya otorisasi perangkat ini jika Anda memulai permintaan ini dari CLI atau aplikasi Anda.",
-    "th": "Only authorize this device if you initiated this request from your CLI or application."
+    "th": "อนุญาตอุปกรณ์นี้เฉพาะเมื่อคุณเป็นผู้เริ่มคำขอนี้จาก CLI หรือแอปของคุณ"
   },
   "DEVICE$CONFIRM_PROMPT": {
     "en": "Do you want to authorize this device to access your OpenHands account?",
@@ -24317,7 +24317,7 @@
     "uk": "Бажаєте авторизувати цей пристрій для доступу до вашого облікового запису OpenHands?",
     "ca": "Voleu autoritzar aquest dispositiu per accedir al vostre compte d'OpenHands?",
     "id": "Apakah Anda ingin mengotorisasi perangkat ini untuk mengakses akun OpenHands Anda?",
-    "th": "Do you want to authorize this device to access your OpenHands account?"
+    "th": "ต้องการอนุญาตให้อุปกรณ์นี้เข้าถึงบัญชี OpenHands ของคุณหรือไม่?"
   },
   "DEVICE$CANCEL": {
     "en": "Cancel",
@@ -24336,7 +24336,7 @@
     "uk": "Скасувати",
     "ca": "Cancel·la",
     "id": "Batal",
-    "th": "Cancel"
+    "th": "ยกเลิก"
   },
   "DEVICE$AUTHORIZE": {
     "en": "Authorize Device",
@@ -24355,7 +24355,7 @@
     "uk": "Авторизувати пристрій",
     "ca": "Autoritza el dispositiu",
     "id": "Otorisasi Perangkat",
-    "th": "Authorize Device"
+    "th": "อนุญาตอุปกรณ์"
   },
   "DEVICE$AUTHORIZATION_TITLE": {
     "en": "Device Authorization",
@@ -24374,7 +24374,7 @@
     "uk": "Авторизація пристрою",
     "ca": "Autorització del dispositiu",
     "id": "Otorisasi Perangkat",
-    "th": "Device Authorization"
+    "th": "การอนุญาตอุปกรณ์"
   },
   "DEVICE$ENTER_CODE_PROMPT": {
     "en": "Enter the code displayed on your device:",
@@ -24393,7 +24393,7 @@
     "uk": "Введіть код, відображений на вашому пристрої:",
     "ca": "Introduïu el codi que es mostra al vostre dispositiu:",
     "id": "Masukkan kode yang ditampilkan di perangkat Anda:",
-    "th": "Enter the code displayed on your device:"
+    "th": "กรอกรหัสที่แสดงบนอุปกรณ์ของคุณ:"
   },
   "DEVICE$CODE_INPUT_LABEL": {
     "en": "Device Code:",
@@ -24412,7 +24412,7 @@
     "uk": "Код пристрою:",
     "ca": "Codi del dispositiu:",
     "id": "Kode Perangkat:",
-    "th": "Device Code:"
+    "th": "รหัสอุปกรณ์:"
   },
   "DEVICE$CODE_PLACEHOLDER": {
     "en": "Enter your device code",
@@ -24431,7 +24431,7 @@
     "uk": "Введіть код вашого пристрою",
     "ca": "Introduïu el codi del dispositiu",
     "id": "Masukkan kode perangkat Anda",
-    "th": "Enter your device code"
+    "th": "กรอกรหัสอุปกรณ์"
   },
   "DEVICE$CONTINUE": {
     "en": "Continue",
@@ -24450,7 +24450,7 @@
     "uk": "Продовжити",
     "ca": "Continua",
     "id": "Lanjutkan",
-    "th": "Continue"
+    "th": "ดำเนินการต่อ"
   },
   "DEVICE$AUTH_REQUIRED": {
     "en": "Authentication Required",
@@ -24469,7 +24469,7 @@
     "uk": "Потрібна автентифікація",
     "ca": "Cal autenticació",
     "id": "Autentikasi Diperlukan",
-    "th": "Authentication Required"
+    "th": "ต้องยืนยันตัวตน"
   },
   "DEVICE$SIGN_IN_PROMPT": {
     "en": "Please sign in to authorize your device.",
@@ -24488,7 +24488,7 @@
     "uk": "Будь ласка, увійдіть, щоб авторизувати свій пристрій.",
     "ca": "Inicieu sessió per autoritzar el vostre dispositiu.",
     "id": "Silakan masuk untuk mengotorisasi perangkat Anda.",
-    "th": "Please sign in to authorize your device."
+    "th": "กรุณาเข้าสู่ระบบเพื่ออนุญาตอุปกรณ์ของคุณ"
   },
   "CTA$LEARN_MORE": {
     "en": "Learn more",
@@ -26008,7 +26008,7 @@
     "uk": "Виконано {{count}} команд",
     "ca": "Ha executat {{count}} ordres",
     "id": "Menjalankan {{count}} perintah",
-    "th": "Ran {{count}} commands"
+    "th": "รัน {{count}} คำสั่ง"
   },
   "EVENT_GROUP$RAN_COMMANDS_continuation_zero": {
     "en": "ran {{count}} commands",
@@ -26027,7 +26027,7 @@
     "uk": "виконано {{count}} команд",
     "ca": "ha executat {{count}} ordres",
     "id": "menjalankan {{count}} perintah",
-    "th": "ran {{count}} commands"
+    "th": "รัน {{count}} คำสั่ง"
   },
   "EVENT_GROUP$RAN_COMMANDS_one": {
     "en": "Ran {{count}} command",
@@ -26046,7 +26046,7 @@
     "uk": "Виконано {{count}} команду",
     "ca": "Ha executat {{count}} ordre",
     "id": "Menjalankan {{count}} perintah",
-    "th": "Ran {{count}} command"
+    "th": "รัน {{count}} คำสั่ง"
   },
   "EVENT_GROUP$RAN_COMMANDS_continuation_one": {
     "en": "ran {{count}} command",
@@ -26065,7 +26065,7 @@
     "uk": "виконано {{count}} команду",
     "ca": "ha executat {{count}} ordre",
     "id": "menjalankan {{count}} perintah",
-    "th": "ran {{count}} command"
+    "th": "รัน {{count}} คำสั่ง"
   },
   "EVENT_GROUP$RAN_COMMANDS_two": {
     "en": "Ran {{count}} commands",
@@ -26084,7 +26084,7 @@
     "uk": "Виконано команд: {{count}}",
     "ca": "Ha executat {{count}} ordres",
     "id": "Menjalankan {{count}} perintah",
-    "th": "Ran {{count}} commands"
+    "th": "รัน {{count}} คำสั่ง"
   },
   "EVENT_GROUP$RAN_COMMANDS_continuation_two": {
     "en": "ran {{count}} commands",
@@ -26103,7 +26103,7 @@
     "uk": "виконано команд: {{count}}",
     "ca": "ha executat {{count}} ordres",
     "id": "menjalankan {{count}} perintah",
-    "th": "ran {{count}} commands"
+    "th": "รัน {{count}} คำสั่ง"
   },
   "EVENT_GROUP$RAN_COMMANDS_few": {
     "en": "Ran {{count}} commands",
@@ -26122,7 +26122,7 @@
     "uk": "Виконано {{count}} команди",
     "ca": "Ha executat {{count}} ordres",
     "id": "Menjalankan {{count}} perintah",
-    "th": "Ran {{count}} commands"
+    "th": "รัน {{count}} คำสั่ง"
   },
   "EVENT_GROUP$RAN_COMMANDS_continuation_few": {
     "en": "ran {{count}} commands",
@@ -26141,7 +26141,7 @@
     "uk": "виконано {{count}} команди",
     "ca": "ha executat {{count}} ordres",
     "id": "menjalankan {{count}} perintah",
-    "th": "ran {{count}} commands"
+    "th": "รัน {{count}} คำสั่ง"
   },
   "EVENT_GROUP$RAN_COMMANDS_many": {
     "en": "Ran {{count}} commands",
@@ -26160,7 +26160,7 @@
     "uk": "Виконано {{count}} команд",
     "ca": "Ha executat {{count}} ordres",
     "id": "Menjalankan {{count}} perintah",
-    "th": "Ran {{count}} commands"
+    "th": "รัน {{count}} คำสั่ง"
   },
   "EVENT_GROUP$RAN_COMMANDS_continuation_many": {
     "en": "ran {{count}} commands",
@@ -26179,7 +26179,7 @@
     "uk": "виконано {{count}} команд",
     "ca": "ha executat {{count}} ordres",
     "id": "menjalankan {{count}} perintah",
-    "th": "ran {{count}} commands"
+    "th": "รัน {{count}} คำสั่ง"
   },
   "EVENT_GROUP$RAN_COMMANDS_other": {
     "en": "Ran {{count}} commands",
@@ -26198,7 +26198,7 @@
     "uk": "Виконано команд: {{count}}",
     "ca": "Ha executat {{count}} ordres",
     "id": "Menjalankan {{count}} perintah",
-    "th": "Ran {{count}} commands"
+    "th": "รัน {{count}} คำสั่ง"
   },
   "EVENT_GROUP$RAN_COMMANDS_continuation_other": {
     "en": "ran {{count}} commands",
@@ -26217,7 +26217,7 @@
     "uk": "виконано команд: {{count}}",
     "ca": "ha executat {{count}} ordres",
     "id": "menjalankan {{count}} perintah",
-    "th": "ran {{count}} commands"
+    "th": "รัน {{count}} คำสั่ง"
   },
   "EVENT_GROUP$READ_FILES_zero": {
     "en": "Read {{count}} files",
@@ -26236,7 +26236,7 @@
     "uk": "Прочитано {{count}} файлів",
     "ca": "Ha llegit {{count}} fitxers",
     "id": "Membaca {{count}} file",
-    "th": "Read {{count}} files"
+    "th": "อ่าน {{count}} ไฟล์"
   },
   "EVENT_GROUP$READ_FILES_continuation_zero": {
     "en": "read {{count}} files",
@@ -26255,7 +26255,7 @@
     "uk": "прочитано {{count}} файлів",
     "ca": "ha llegit {{count}} fitxers",
     "id": "membaca {{count}} file",
-    "th": "read {{count}} files"
+    "th": "อ่าน {{count}} ไฟล์"
   },
   "EVENT_GROUP$READ_FILES_one": {
     "en": "Read {{count}} file",
@@ -26274,7 +26274,7 @@
     "uk": "Прочитано {{count}} файл",
     "ca": "Ha llegit {{count}} fitxer",
     "id": "Membaca {{count}} file",
-    "th": "Read {{count}} file"
+    "th": "อ่าน {{count}} ไฟล์"
   },
   "EVENT_GROUP$READ_FILES_continuation_one": {
     "en": "read {{count}} file",
@@ -26293,7 +26293,7 @@
     "uk": "прочитано {{count}} файл",
     "ca": "ha llegit {{count}} fitxer",
     "id": "membaca {{count}} file",
-    "th": "read {{count}} file"
+    "th": "อ่าน {{count}} ไฟล์"
   },
   "EVENT_GROUP$READ_FILES_two": {
     "en": "Read {{count}} files",
@@ -26312,7 +26312,7 @@
     "uk": "Прочитано файлів: {{count}}",
     "ca": "Ha llegit {{count}} fitxers",
     "id": "Membaca {{count}} file",
-    "th": "Read {{count}} files"
+    "th": "อ่าน {{count}} ไฟล์"
   },
   "EVENT_GROUP$READ_FILES_continuation_two": {
     "en": "read {{count}} files",
@@ -26331,7 +26331,7 @@
     "uk": "прочитано файлів: {{count}}",
     "ca": "ha llegit {{count}} fitxers",
     "id": "membaca {{count}} file",
-    "th": "read {{count}} files"
+    "th": "อ่าน {{count}} ไฟล์"
   },
   "EVENT_GROUP$READ_FILES_few": {
     "en": "Read {{count}} files",
@@ -26350,7 +26350,7 @@
     "uk": "Прочитано {{count}} файли",
     "ca": "Ha llegit {{count}} fitxers",
     "id": "Membaca {{count}} file",
-    "th": "Read {{count}} files"
+    "th": "อ่าน {{count}} ไฟล์"
   },
   "EVENT_GROUP$READ_FILES_continuation_few": {
     "en": "read {{count}} files",
@@ -26369,7 +26369,7 @@
     "uk": "прочитано {{count}} файли",
     "ca": "ha llegit {{count}} fitxers",
     "id": "membaca {{count}} file",
-    "th": "read {{count}} files"
+    "th": "อ่าน {{count}} ไฟล์"
   },
   "EVENT_GROUP$READ_FILES_many": {
     "en": "Read {{count}} files",
@@ -26388,7 +26388,7 @@
     "uk": "Прочитано {{count}} файлів",
     "ca": "Ha llegit {{count}} fitxers",
     "id": "Membaca {{count}} file",
-    "th": "Read {{count}} files"
+    "th": "อ่าน {{count}} ไฟล์"
   },
   "EVENT_GROUP$READ_FILES_continuation_many": {
     "en": "read {{count}} files",
@@ -26407,7 +26407,7 @@
     "uk": "прочитано {{count}} файлів",
     "ca": "ha llegit {{count}} fitxers",
     "id": "membaca {{count}} file",
-    "th": "read {{count}} files"
+    "th": "อ่าน {{count}} ไฟล์"
   },
   "EVENT_GROUP$READ_FILES_other": {
     "en": "Read {{count}} files",
@@ -26426,7 +26426,7 @@
     "uk": "Прочитано файлів: {{count}}",
     "ca": "Ha llegit {{count}} fitxers",
     "id": "Membaca {{count}} file",
-    "th": "Read {{count}} files"
+    "th": "อ่าน {{count}} ไฟล์"
   },
   "EVENT_GROUP$READ_FILES_continuation_other": {
     "en": "read {{count}} files",
@@ -26445,7 +26445,7 @@
     "uk": "прочитано файлів: {{count}}",
     "ca": "ha llegit {{count}} fitxers",
     "id": "membaca {{count}} file",
-    "th": "read {{count}} files"
+    "th": "อ่าน {{count}} ไฟล์"
   },
   "EVENT_GROUP$MADE_EDITS_zero": {
     "en": "Made {{count}} edits",
@@ -26464,7 +26464,7 @@
     "uk": "Внесено {{count}} змін",
     "ca": "Ha fet {{count}} edicions",
     "id": "Membuat {{count}} suntingan",
-    "th": "Made {{count}} edits"
+    "th": "แก้ไข {{count}} ครั้ง"
   },
   "EVENT_GROUP$MADE_EDITS_continuation_zero": {
     "en": "made {{count}} edits",
@@ -26483,7 +26483,7 @@
     "uk": "внесено {{count}} змін",
     "ca": "ha fet {{count}} edicions",
     "id": "membuat {{count}} suntingan",
-    "th": "made {{count}} edits"
+    "th": "แก้ไข {{count}} ครั้ง"
   },
   "EVENT_GROUP$MADE_EDITS_one": {
     "en": "Made {{count}} edit",
@@ -26502,7 +26502,7 @@
     "uk": "Внесено {{count}} зміну",
     "ca": "Ha fet {{count}} edició",
     "id": "Membuat {{count}} suntingan",
-    "th": "Made {{count}} edit"
+    "th": "แก้ไข {{count}} ครั้ง"
   },
   "EVENT_GROUP$MADE_EDITS_continuation_one": {
     "en": "made {{count}} edit",
@@ -26521,7 +26521,7 @@
     "uk": "внесено {{count}} зміну",
     "ca": "ha fet {{count}} edició",
     "id": "membuat {{count}} suntingan",
-    "th": "made {{count}} edit"
+    "th": "แก้ไข {{count}} ครั้ง"
   },
   "EVENT_GROUP$MADE_EDITS_two": {
     "en": "Made {{count}} edits",
@@ -26540,7 +26540,7 @@
     "uk": "Внесено змін: {{count}}",
     "ca": "Ha fet {{count}} edicions",
     "id": "Membuat {{count}} suntingan",
-    "th": "Made {{count}} edits"
+    "th": "แก้ไข {{count}} ครั้ง"
   },
   "EVENT_GROUP$MADE_EDITS_continuation_two": {
     "en": "made {{count}} edits",
@@ -26559,7 +26559,7 @@
     "uk": "внесено змін: {{count}}",
     "ca": "ha fet {{count}} edicions",
     "id": "membuat {{count}} suntingan",
-    "th": "made {{count}} edits"
+    "th": "แก้ไข {{count}} ครั้ง"
   },
   "EVENT_GROUP$MADE_EDITS_few": {
     "en": "Made {{count}} edits",
@@ -26578,7 +26578,7 @@
     "uk": "Внесено {{count}} зміни",
     "ca": "Ha fet {{count}} edicions",
     "id": "Membuat {{count}} suntingan",
-    "th": "Made {{count}} edits"
+    "th": "แก้ไข {{count}} ครั้ง"
   },
   "EVENT_GROUP$MADE_EDITS_continuation_few": {
     "en": "made {{count}} edits",
@@ -26597,7 +26597,7 @@
     "uk": "внесено {{count}} зміни",
     "ca": "ha fet {{count}} edicions",
     "id": "membuat {{count}} suntingan",
-    "th": "made {{count}} edits"
+    "th": "แก้ไข {{count}} ครั้ง"
   },
   "EVENT_GROUP$MADE_EDITS_many": {
     "en": "Made {{count}} edits",
@@ -26616,7 +26616,7 @@
     "uk": "Внесено {{count}} змін",
     "ca": "Ha fet {{count}} edicions",
     "id": "Membuat {{count}} suntingan",
-    "th": "Made {{count}} edits"
+    "th": "แก้ไข {{count}} ครั้ง"
   },
   "EVENT_GROUP$MADE_EDITS_continuation_many": {
     "en": "made {{count}} edits",
@@ -26635,7 +26635,7 @@
     "uk": "внесено {{count}} змін",
     "ca": "ha fet {{count}} edicions",
     "id": "membuat {{count}} suntingan",
-    "th": "made {{count}} edits"
+    "th": "แก้ไข {{count}} ครั้ง"
   },
   "EVENT_GROUP$MADE_EDITS_other": {
     "en": "Made {{count}} edits",
@@ -26654,7 +26654,7 @@
     "uk": "Внесено змін: {{count}}",
     "ca": "Ha fet {{count}} edicions",
     "id": "Membuat {{count}} suntingan",
-    "th": "Made {{count}} edits"
+    "th": "แก้ไข {{count}} ครั้ง"
   },
   "EVENT_GROUP$MADE_EDITS_continuation_other": {
     "en": "made {{count}} edits",
@@ -26673,7 +26673,7 @@
     "uk": "внесено змін: {{count}}",
     "ca": "ha fet {{count}} edicions",
     "id": "membuat {{count}} suntingan",
-    "th": "made {{count}} edits"
+    "th": "แก้ไข {{count}} ครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_zero": {
     "en": "Ran {{count}} searches",
@@ -26692,7 +26692,7 @@
     "uk": "Виконано {{count}} пошуків",
     "ca": "Ha fet {{count}} cerques",
     "id": "Menjalankan {{count}} pencarian",
-    "th": "Ran {{count}} searches"
+    "th": "ค้นหา {{count}} ครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_continuation_zero": {
     "en": "ran {{count}} searches",
@@ -26711,7 +26711,7 @@
     "uk": "виконано {{count}} пошуків",
     "ca": "ha fet {{count}} cerques",
     "id": "menjalankan {{count}} pencarian",
-    "th": "ran {{count}} searches"
+    "th": "ค้นหา {{count}} ครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_one": {
     "en": "Ran {{count}} search",
@@ -26730,7 +26730,7 @@
     "uk": "Виконано {{count}} пошук",
     "ca": "Ha fet {{count}} cerca",
     "id": "Menjalankan {{count}} pencarian",
-    "th": "Ran {{count}} search"
+    "th": "ค้นหา {{count}} ครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_continuation_one": {
     "en": "ran {{count}} search",
@@ -26749,7 +26749,7 @@
     "uk": "виконано {{count}} пошук",
     "ca": "ha fet {{count}} cerca",
     "id": "menjalankan {{count}} pencarian",
-    "th": "ran {{count}} search"
+    "th": "ค้นหา {{count}} ครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_two": {
     "en": "Ran {{count}} searches",
@@ -26768,7 +26768,7 @@
     "uk": "Виконано пошуків: {{count}}",
     "ca": "Ha fet {{count}} cerques",
     "id": "Menjalankan {{count}} pencarian",
-    "th": "Ran {{count}} searches"
+    "th": "ค้นหา {{count}} ครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_continuation_two": {
     "en": "ran {{count}} searches",
@@ -26787,7 +26787,7 @@
     "uk": "виконано пошуків: {{count}}",
     "ca": "ha fet {{count}} cerques",
     "id": "menjalankan {{count}} pencarian",
-    "th": "ran {{count}} searches"
+    "th": "ค้นหา {{count}} ครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_few": {
     "en": "Ran {{count}} searches",
@@ -26806,7 +26806,7 @@
     "uk": "Виконано {{count}} пошуки",
     "ca": "Ha fet {{count}} cerques",
     "id": "Menjalankan {{count}} pencarian",
-    "th": "Ran {{count}} searches"
+    "th": "ค้นหา {{count}} ครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_continuation_few": {
     "en": "ran {{count}} searches",
@@ -26825,7 +26825,7 @@
     "uk": "виконано {{count}} пошуки",
     "ca": "ha fet {{count}} cerques",
     "id": "menjalankan {{count}} pencarian",
-    "th": "ran {{count}} searches"
+    "th": "ค้นหา {{count}} ครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_many": {
     "en": "Ran {{count}} searches",
@@ -26844,7 +26844,7 @@
     "uk": "Виконано {{count}} пошуків",
     "ca": "Ha fet {{count}} cerques",
     "id": "Menjalankan {{count}} pencarian",
-    "th": "Ran {{count}} searches"
+    "th": "ค้นหา {{count}} ครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_continuation_many": {
     "en": "ran {{count}} searches",
@@ -26863,7 +26863,7 @@
     "uk": "виконано {{count}} пошуків",
     "ca": "ha fet {{count}} cerques",
     "id": "menjalankan {{count}} pencarian",
-    "th": "ran {{count}} searches"
+    "th": "ค้นหา {{count}} ครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_other": {
     "en": "Ran {{count}} searches",
@@ -26882,7 +26882,7 @@
     "uk": "Виконано пошуків: {{count}}",
     "ca": "Ha fet {{count}} cerques",
     "id": "Menjalankan {{count}} pencarian",
-    "th": "Ran {{count}} searches"
+    "th": "ค้นหา {{count}} ครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_continuation_other": {
     "en": "ran {{count}} searches",
@@ -26901,7 +26901,7 @@
     "uk": "виконано пошуків: {{count}}",
     "ca": "ha fet {{count}} cerques",
     "id": "menjalankan {{count}} pencarian",
-    "th": "ran {{count}} searches"
+    "th": "ค้นหา {{count}} ครั้ง"
   },
   "EVENT_GROUP$RAN_HOOKS_zero": {
     "en": "Ran {{count}} hooks",
@@ -26920,7 +26920,7 @@
     "uk": "Виконано {{count}} хуків",
     "ca": "Ha executat {{count}} hooks",
     "id": "Menjalankan {{count}} hook",
-    "th": "Ran {{count}} hooks"
+    "th": "รันฮุก {{count}} รายการ"
   },
   "EVENT_GROUP$RAN_HOOKS_continuation_zero": {
     "en": "ran {{count}} hooks",
@@ -26939,7 +26939,7 @@
     "uk": "виконано {{count}} хуків",
     "ca": "ha executat {{count}} hooks",
     "id": "menjalankan {{count}} hook",
-    "th": "ran {{count}} hooks"
+    "th": "รันฮุก {{count}} รายการ"
   },
   "EVENT_GROUP$RAN_HOOKS_one": {
     "en": "Ran {{count}} hook",
@@ -26958,7 +26958,7 @@
     "uk": "Виконано {{count}} хук",
     "ca": "Ha executat {{count}} hook",
     "id": "Menjalankan {{count}} hook",
-    "th": "Ran {{count}} hook"
+    "th": "รันฮุก {{count}} รายการ"
   },
   "EVENT_GROUP$RAN_HOOKS_continuation_one": {
     "en": "ran {{count}} hook",
@@ -26977,7 +26977,7 @@
     "uk": "виконано {{count}} хук",
     "ca": "ha executat {{count}} hook",
     "id": "menjalankan {{count}} hook",
-    "th": "ran {{count}} hook"
+    "th": "รันฮุก {{count}} รายการ"
   },
   "EVENT_GROUP$RAN_HOOKS_two": {
     "en": "Ran {{count}} hooks",
@@ -26996,7 +26996,7 @@
     "uk": "Виконано хуків: {{count}}",
     "ca": "Ha executat {{count}} hooks",
     "id": "Menjalankan {{count}} hook",
-    "th": "Ran {{count}} hooks"
+    "th": "รันฮุก {{count}} รายการ"
   },
   "EVENT_GROUP$RAN_HOOKS_continuation_two": {
     "en": "ran {{count}} hooks",
@@ -27015,7 +27015,7 @@
     "uk": "виконано хуків: {{count}}",
     "ca": "ha executat {{count}} hooks",
     "id": "menjalankan {{count}} hook",
-    "th": "ran {{count}} hooks"
+    "th": "รันฮุก {{count}} รายการ"
   },
   "EVENT_GROUP$RAN_HOOKS_few": {
     "en": "Ran {{count}} hooks",
@@ -27034,7 +27034,7 @@
     "uk": "Виконано {{count}} хуки",
     "ca": "Ha executat {{count}} hooks",
     "id": "Menjalankan {{count}} hook",
-    "th": "Ran {{count}} hooks"
+    "th": "รันฮุก {{count}} รายการ"
   },
   "EVENT_GROUP$RAN_HOOKS_continuation_few": {
     "en": "ran {{count}} hooks",
@@ -27053,7 +27053,7 @@
     "uk": "виконано {{count}} хуки",
     "ca": "ha executat {{count}} hooks",
     "id": "menjalankan {{count}} hook",
-    "th": "ran {{count}} hooks"
+    "th": "รันฮุก {{count}} รายการ"
   },
   "EVENT_GROUP$RAN_HOOKS_many": {
     "en": "Ran {{count}} hooks",
@@ -27072,7 +27072,7 @@
     "uk": "Виконано {{count}} хуків",
     "ca": "Ha executat {{count}} hooks",
     "id": "Menjalankan {{count}} hook",
-    "th": "Ran {{count}} hooks"
+    "th": "รันฮุก {{count}} รายการ"
   },
   "EVENT_GROUP$RAN_HOOKS_continuation_many": {
     "en": "ran {{count}} hooks",
@@ -27091,7 +27091,7 @@
     "uk": "виконано {{count}} хуків",
     "ca": "ha executat {{count}} hooks",
     "id": "menjalankan {{count}} hook",
-    "th": "ran {{count}} hooks"
+    "th": "รันฮุก {{count}} รายการ"
   },
   "EVENT_GROUP$RAN_HOOKS_other": {
     "en": "Ran {{count}} hooks",
@@ -27110,7 +27110,7 @@
     "uk": "Виконано хуків: {{count}}",
     "ca": "Ha executat {{count}} hooks",
     "id": "Menjalankan {{count}} hook",
-    "th": "Ran {{count}} hooks"
+    "th": "รันฮุก {{count}} รายการ"
   },
   "EVENT_GROUP$RAN_HOOKS_continuation_other": {
     "en": "ran {{count}} hooks",
@@ -27129,7 +27129,7 @@
     "uk": "виконано хуків: {{count}}",
     "ca": "ha executat {{count}} hooks",
     "id": "menjalankan {{count}} hook",
-    "th": "ran {{count}} hooks"
+    "th": "รันฮุก {{count}} รายการ"
   },
   "EVENT_GROUP$USED_TOOLS_zero": {
     "en": "Used {{count}} tools",
@@ -27148,7 +27148,7 @@
     "uk": "Використано {{count}} інструментів",
     "ca": "Ha fet servir {{count}} eines",
     "id": "Menggunakan {{count}} alat",
-    "th": "Used {{count}} tools"
+    "th": "ใช้เครื่องมือ {{count}} รายการ"
   },
   "EVENT_GROUP$USED_TOOLS_continuation_zero": {
     "en": "used {{count}} tools",
@@ -27167,7 +27167,7 @@
     "uk": "використано {{count}} інструментів",
     "ca": "ha fet servir {{count}} eines",
     "id": "menggunakan {{count}} alat",
-    "th": "used {{count}} tools"
+    "th": "ใช้เครื่องมือ {{count}} รายการ"
   },
   "EVENT_GROUP$USED_TOOLS_one": {
     "en": "Used {{count}} tool",
@@ -27186,7 +27186,7 @@
     "uk": "Використано {{count}} інструмент",
     "ca": "Ha fet servir {{count}} eina",
     "id": "Menggunakan {{count}} alat",
-    "th": "Used {{count}} tool"
+    "th": "ใช้เครื่องมือ {{count}} รายการ"
   },
   "EVENT_GROUP$USED_TOOLS_continuation_one": {
     "en": "used {{count}} tool",
@@ -27205,7 +27205,7 @@
     "uk": "використано {{count}} інструмент",
     "ca": "ha fet servir {{count}} eina",
     "id": "menggunakan {{count}} alat",
-    "th": "used {{count}} tool"
+    "th": "ใช้เครื่องมือ {{count}} รายการ"
   },
   "EVENT_GROUP$USED_TOOLS_two": {
     "en": "Used {{count}} tools",
@@ -27224,7 +27224,7 @@
     "uk": "Використано інструментів: {{count}}",
     "ca": "Ha fet servir {{count}} eines",
     "id": "Menggunakan {{count}} alat",
-    "th": "Used {{count}} tools"
+    "th": "ใช้เครื่องมือ {{count}} รายการ"
   },
   "EVENT_GROUP$USED_TOOLS_continuation_two": {
     "en": "used {{count}} tools",
@@ -27243,7 +27243,7 @@
     "uk": "використано інструментів: {{count}}",
     "ca": "ha fet servir {{count}} eines",
     "id": "menggunakan {{count}} alat",
-    "th": "used {{count}} tools"
+    "th": "ใช้เครื่องมือ {{count}} รายการ"
   },
   "EVENT_GROUP$USED_TOOLS_few": {
     "en": "Used {{count}} tools",
@@ -27262,7 +27262,7 @@
     "uk": "Використано {{count}} інструменти",
     "ca": "Ha fet servir {{count}} eines",
     "id": "Menggunakan {{count}} alat",
-    "th": "Used {{count}} tools"
+    "th": "ใช้เครื่องมือ {{count}} รายการ"
   },
   "EVENT_GROUP$USED_TOOLS_continuation_few": {
     "en": "used {{count}} tools",
@@ -27281,7 +27281,7 @@
     "uk": "використано {{count}} інструменти",
     "ca": "ha fet servir {{count}} eines",
     "id": "menggunakan {{count}} alat",
-    "th": "used {{count}} tools"
+    "th": "ใช้เครื่องมือ {{count}} รายการ"
   },
   "EVENT_GROUP$USED_TOOLS_many": {
     "en": "Used {{count}} tools",
@@ -27300,7 +27300,7 @@
     "uk": "Використано {{count}} інструментів",
     "ca": "Ha fet servir {{count}} eines",
     "id": "Menggunakan {{count}} alat",
-    "th": "Used {{count}} tools"
+    "th": "ใช้เครื่องมือ {{count}} รายการ"
   },
   "EVENT_GROUP$USED_TOOLS_continuation_many": {
     "en": "used {{count}} tools",
@@ -27319,7 +27319,7 @@
     "uk": "використано {{count}} інструментів",
     "ca": "ha fet servir {{count}} eines",
     "id": "menggunakan {{count}} alat",
-    "th": "used {{count}} tools"
+    "th": "ใช้เครื่องมือ {{count}} รายการ"
   },
   "EVENT_GROUP$USED_TOOLS_other": {
     "en": "Used {{count}} tools",
@@ -27338,7 +27338,7 @@
     "uk": "Використано інструментів: {{count}}",
     "ca": "Ha fet servir {{count}} eines",
     "id": "Menggunakan {{count}} alat",
-    "th": "Used {{count}} tools"
+    "th": "ใช้เครื่องมือ {{count}} รายการ"
   },
   "EVENT_GROUP$USED_TOOLS_continuation_other": {
     "en": "used {{count}} tools",
@@ -27357,7 +27357,7 @@
     "uk": "використано інструментів: {{count}}",
     "ca": "ha fet servir {{count}} eines",
     "id": "menggunakan {{count}} alat",
-    "th": "used {{count}} tools"
+    "th": "ใช้เครื่องมือ {{count}} รายการ"
   },
   "EVENT_GROUP$EXPAND": {
     "en": "Expand actions",
@@ -27376,7 +27376,7 @@
     "uk": "Розгорнути дії",
     "ca": "Desplega les accions",
     "id": "Bentangkan tindakan",
-    "th": "Expand actions"
+    "th": "ขยายการกระทำ"
   },
   "EVENT_GROUP$COLLAPSE": {
     "en": "Collapse actions",
@@ -27395,7 +27395,7 @@
     "uk": "Згорнути дії",
     "ca": "Replega les accions",
     "id": "Ciutkan tindakan",
-    "th": "Collapse actions"
+    "th": "ย่อการกระทำ"
   },
   "ONBOARDING$TITLE": {
     "en": "Welcome to Nova",
@@ -31917,7 +31917,7 @@
     "uk": "{{count}} хук",
     "ca": "{{count}} hook(s)",
     "id": "{{count}} hook",
-    "th": "{{count}} hook(s)"
+    "th": "{{count}} ฮุก"
   },
   "CRITIC$SUCCESS_LIKELIHOOD_LABEL": {
     "en": "Critic: agent success likelihood",
@@ -33323,7 +33323,7 @@
     "zh-CN": "选择设置方式",
     "zh-TW": "選擇設定方式",
     "id": "Pilih penyiapan Anda",
-    "th": "Choose your setup"
+    "th": "เลือกวิธีตั้งค่า"
   },
   "AUTOMATION_SETUP_CHOICE$DESCRIPTION": {
     "ar": "تعمل مُستجيبات {{name}} على أفضل وجه عندما تتمكن من الاستماع إلى الأحداث باستمرار. اختر الإعداد الذي يناسب احتياجاتك.",
@@ -33342,7 +33342,7 @@
     "zh-CN": "当能够持续监听事件时，{{name}} 响应程序的效果最佳。请选择符合你需求的设置方式。",
     "zh-TW": "當能夠持續監聽事件時，{{name}} 回應程式的效果最佳。請選擇符合你需求的設定方式。",
     "id": "Responder {{name}} bekerja paling baik saat dapat memantau peristiwa secara terus-menerus. Pilih penyiapan yang sesuai dengan kebutuhan Anda.",
-    "th": "{{name}} responders work best when they can listen for events continuously. Choose the setup that works for your needs."
+    "th": "ตัวตอบกลับ {{name}} ทำงานได้ดีที่สุดเมื่อเฝ้าฟังเหตุการณ์ตลอดเวลา เลือกวิธีที่เหมาะกับความต้องการของคุณ"
   },
   "AUTOMATION_SETUP_CHOICE$BUILT_IN_DESCRIPTION": {
     "ar": "الطريقة الأسرع والأبسط لإعداد مُستجيب {{name}}.",
@@ -33380,7 +33380,7 @@
     "zh-CN": "连接后即可立即使用",
     "zh-TW": "連線後即可立即使用",
     "id": "Siap digunakan segera setelah menghubungkan",
-    "th": "Ready to use immediately after connecting"
+    "th": "พร้อมใช้ทันทีหลังเชื่อมต่อ"
   },
   "AUTOMATION_SETUP_CHOICE$BUILT_IN_FEATURE_EVENT_DRIVEN": {
     "ar": "يعتمد على الأحداث لأسرع أوقات استجابة",
@@ -33418,7 +33418,7 @@
     "zh-CN": "开箱即用的工作流",
     "zh-TW": "開箱即用的工作流程",
     "id": "Alur kerja siap pakai",
-    "th": "Out-of-the-box workflow"
+    "th": "เวิร์กโฟลว์พร้อมใช้"
   },
   "AUTOMATION_SETUP_CHOICE$CONNECT_ACTION": {
     "ar": "الاتصال بـ {{name}}",
@@ -33437,7 +33437,7 @@
     "zh-CN": "连接到 {{name}}",
     "zh-TW": "連接到 {{name}}",
     "id": "Hubungkan ke {{name}}",
-    "th": "Connect to {{name}}"
+    "th": "เชื่อมต่อกับ {{name}}"
   },
   "AUTOMATION_SETUP_CHOICE$CONNECTED_DESCRIPTION": {
     "ar": "يمكنك استخدام OpenHands في {{name}} اليوم — إليك مثالاً:",
@@ -33475,7 +33475,7 @@
     "zh-CN": "设置轮询自动化",
     "zh-TW": "設定輪詢自動化",
     "id": "Siapkan Otomatisasi Polling",
-    "th": "Setup Polling Automation"
+    "th": "ตั้งระบบอัตโนมัติแบบตรวจสอบเป็นระยะ"
   },
   "AUTOMATION_SETUP_CHOICE$POLLING_DESCRIPTION": {
     "ar": "استخدم اتصال MCP لـ {{name}} وأنشئ أتمتة مخصصة تعمل وفق جدول زمني.",
@@ -33494,7 +33494,7 @@
     "zh-CN": "使用 {{name}} MCP 连接，创建按计划运行的自定义自动化。",
     "zh-TW": "使用 {{name}} MCP 連線，建立依排程執行的自訂自動化。",
     "id": "Gunakan koneksi MCP {{name}} dan buat otomatisasi khusus yang berjalan sesuai jadwal.",
-    "th": "Use a {{name}} MCP connection and create a custom automation that runs on a schedule."
+    "th": "ใช้การเชื่อมต่อ MCP ของ {{name}} แล้วสร้างระบบอัตโนมัติที่รันตามกำหนดเวลา"
   },
   "AUTOMATION_SETUP_CHOICE$POLLING_FEATURE_MCP": {
     "ar": "يستخدم اتصال MCP لـ {{name}}",
@@ -33513,7 +33513,7 @@
     "zh-CN": "使用 {{name}} MCP 连接",
     "zh-TW": "使用 {{name}} MCP 連線",
     "id": "Menggunakan koneksi MCP {{name}}",
-    "th": "Uses {{name}} MCP connection"
+    "th": "ใช้การเชื่อมต่อ MCP ของ {{name}}"
   },
   "AUTOMATION_SETUP_CHOICE$POLLING_FEATURE_SCHEDULE": {
     "ar": "يعتمد على الاستطلاع (يعمل كل بضع دقائق)",
@@ -33532,7 +33532,7 @@
     "zh-CN": "基于轮询（每隔几分钟运行一次）",
     "zh-TW": "以輪詢為基礎（每隔幾分鐘執行一次）",
     "id": "Berbasis polling (berjalan setiap beberapa menit)",
-    "th": "Polling based (runs every few minutes)"
+    "th": "ตรวจสอบเป็นระยะ (รันทุกไม่กี่นาที)"
   },
   "AUTOMATION_SETUP_CHOICE$POLLING_FEATURE_CUSTOMIZE": {
     "ar": "يتطلب منك التخصيص",
@@ -33551,7 +33551,7 @@
     "zh-CN": "需要你自行定制",
     "zh-TW": "需要你自行自訂",
     "id": "Memerlukan penyesuaian dari Anda",
-    "th": "Requires you to customize"
+    "th": "ต้องปรับแต่งเอง"
   },
   "AUTOMATION_SETUP_CHOICE$POLLING_ACTION": {
     "ar": "المتابعة بإعداد الاستطلاع",
@@ -33570,7 +33570,7 @@
     "zh-CN": "继续轮询设置",
     "zh-TW": "繼續輪詢設定",
     "id": "Lanjutkan dengan penyiapan polling",
-    "th": "Continue with polling setup"
+    "th": "ตั้งค่าแบบตรวจสอบเป็นระยะต่อ"
   },
   "BUTTON$COLLAPSE_DETAILS": {
     "en": "Collapse details",
@@ -34919,7 +34919,7 @@
     "uk": "Перш ніж почати",
     "ca": "Abans de començar",
     "id": "Sebelum Anda mulai",
-    "th": "Before you start"
+    "th": "ก่อนเริ่ม"
   },
   "SETUP$MANAGE_INTEGRATIONS": {
     "en": "Manage integrations",
@@ -34938,7 +34938,7 @@
     "uk": "Керувати інтеграціями",
     "ca": "Gestiona les integracions",
     "id": "Kelola integrasi",
-    "th": "Manage integrations"
+    "th": "จัดการการเชื่อมต่อ"
   },
   "SETUP$UNAVAILABLE_TITLE": {
     "en": "Not available",
@@ -34957,7 +34957,7 @@
     "uk": "Недоступно",
     "ca": "No disponible",
     "id": "Tidak tersedia",
-    "th": "Not available"
+    "th": "ใช้ไม่ได้"
   },
   "SETUP$SUBMIT_FAILED": {
     "en": "Something went wrong. Nothing was created.",
@@ -34976,7 +34976,7 @@
     "uk": "Щось пішло не так. Нічого не створено.",
     "ca": "Alguna cosa ha anat malament. No s'ha creat res.",
     "id": "Terjadi kesalahan. Tidak ada yang dibuat.",
-    "th": "Something went wrong. Nothing was created."
+    "th": "เกิดข้อผิดพลาด ไม่มีอะไรถูกสร้าง"
   },
   "SETUP$VALIDATION_REQUIRED": {
     "en": "This field is required.",
@@ -34995,7 +34995,7 @@
     "uk": "Це поле обов'язкове.",
     "ca": "Aquest camp és obligatori.",
     "id": "Kolom ini wajib diisi.",
-    "th": "This field is required."
+    "th": "ต้องกรอกช่องนี้"
   },
   "SETUP$VALIDATION_MIN_LENGTH": {
     "en": "Must be at least {{length}} characters.",
@@ -35014,7 +35014,7 @@
     "uk": "Має містити щонайменше {{length}} символів.",
     "ca": "Ha de tenir com a mínim {{length}} caràcters.",
     "id": "Harus minimal {{length}} karakter.",
-    "th": "Must be at least {{length}} characters."
+    "th": "ต้องมีอย่างน้อย {{length}} ตัวอักษร"
   },
   "SETUP$VALIDATION_MAX_LENGTH": {
     "en": "Must be at most {{length}} characters.",
@@ -35033,7 +35033,7 @@
     "uk": "Має містити не більше {{length}} символів.",
     "ca": "Ha de tenir com a màxim {{length}} caràcters.",
     "id": "Harus maksimal {{length}} karakter.",
-    "th": "Must be at most {{length}} characters."
+    "th": "ต้องมีไม่เกิน {{length}} ตัวอักษร"
   },
   "SETUP$VALIDATION_INVALID_OPTION": {
     "en": "Choose one of the available options.",
@@ -35052,7 +35052,7 @@
     "uk": "Виберіть один із доступних варіантів.",
     "ca": "Trieu una de les opcions disponibles.",
     "id": "Pilih salah satu opsi yang tersedia.",
-    "th": "Choose one of the available options."
+    "th": "เลือกจากตัวเลือกที่มี"
   },
   "SETUP$VALIDATION_UNSAFE_VALUE": {
     "en": "Quotes and backslashes are not allowed.",
@@ -35071,7 +35071,7 @@
     "uk": "Лапки та зворотні скісні риски заборонені.",
     "ca": "No es permeten cometes ni barres invertides.",
     "id": "Tanda kutip dan garis miring terbalik tidak diizinkan.",
-    "th": "Quotes and backslashes are not allowed."
+    "th": "ไม่อนุญาตให้ใช้เครื่องหมายคำพูดและแบ็กสแลช"
   },
   "SETUP$REVIEW_TITLE": {
     "en": "Review",
@@ -35090,7 +35090,7 @@
     "uk": "Перевірка",
     "ca": "Revisa",
     "id": "Tinjau",
-    "th": "Review"
+    "th": "ตรวจสอบ"
   },
   "SETUP$ACTION_LABEL": {
     "en": "Action",
@@ -35109,7 +35109,7 @@
     "uk": "Дія",
     "ca": "Acció",
     "id": "Tindakan",
-    "th": "Action"
+    "th": "การกระทำ"
   },
   "SETUP$TRIGGER_LABEL": {
     "en": "Trigger",
@@ -35128,7 +35128,7 @@
     "uk": "Тригер",
     "ca": "Activador",
     "id": "Pemicu",
-    "th": "Trigger"
+    "th": "ตัวกระตุ้น"
   },
   "SETUP$TRIGGER_HELP": {
     "en": "Choose whether the automation runs on a schedule or when an event arrives.",
@@ -35147,7 +35147,7 @@
     "uk": "Виберіть, чи автоматизація запускатиметься за розкладом, чи коли надходить подія.",
     "ca": "Trieu si l'automatització s'executa segons una planificació o quan arriba un esdeveniment.",
     "id": "Pilih apakah otomatisasi berjalan sesuai jadwal atau saat peristiwa datang.",
-    "th": "Choose whether the automation runs on a schedule or when an event arrives."
+    "th": "เลือกว่าจะให้ระบบอัตโนมัติรันตามกำหนดเวลาหรือเมื่อมีเหตุการณ์เข้ามา"
   },
   "SETUP$CONFIRM": {
     "en": "Confirm and create",
@@ -35166,7 +35166,7 @@
     "uk": "Підтвердити та створити",
     "ca": "Confirma i crea",
     "id": "Konfirmasi dan buat",
-    "th": "Confirm and create"
+    "th": "ยืนยันและสร้าง"
   },
   "SETUP$FALLBACK_CONVERSATION": {
     "en": "Set up in a conversation",
@@ -35185,7 +35185,7 @@
     "uk": "Налаштувати в розмові",
     "ca": "Configura en una conversa",
     "id": "Siapkan dalam percakapan",
-    "th": "Set up in a conversation"
+    "th": "ตั้งค่าในบทสนทนา"
   },
   "SETUP$EMPTY_VALUE": {
     "en": "Not set",
@@ -35204,7 +35204,7 @@
     "uk": "Не задано",
     "ca": "Sense definir",
     "id": "Tidak diatur",
-    "th": "Not set"
+    "th": "ยังไม่ได้ตั้ง"
   },
   "SETUP$UNSUPPORTED_MESSAGE": {
     "en": "This deployment does not support everything this automation needs.",
@@ -35223,7 +35223,7 @@
     "uk": "Це середовище підтримує не все, що потрібно цій автоматизації.",
     "ca": "Aquest desplegament no admet tot el que necessita aquesta automatització.",
     "id": "Deployment ini tidak mendukung semua yang dibutuhkan otomatisasi ini.",
-    "th": "This deployment does not support everything this automation needs."
+    "th": "การติดตั้งนี้ไม่รองรับทุกอย่างที่ระบบอัตโนมัตินี้ต้องใช้"
   },
   "SETUP$REPOSITORY_PLACEHOLDER": {
     "en": "owner/repo",
@@ -35356,7 +35356,7 @@
     "uk": "Закрити {{path}}",
     "ca": "Tanca {{path}}",
     "id": "Tutup {{path}}",
-    "th": "Close {{path}}"
+    "th": "ปิด {{path}}"
   },
   "AUTOMATE$SECTION_TITLE": {
     "en": "Automate",
@@ -35774,7 +35774,7 @@
     "uk": "{{total}} репозиторіїв",
     "ca": "{{total}} repositoris",
     "id": "{{total}} repositori",
-    "th": "{{total}} repositories"
+    "th": "{{total}} รีโป"
   },
   "FEATURED_AUTOMATIONS$PIN": {
     "en": "Pin to dashboard",
@@ -37161,7 +37161,7 @@
     "uk": "Запуск дочірньої розмови",
     "ca": "S'està iniciant una conversa filla",
     "id": "Meluncurkan percakapan anak",
-    "th": "Launching a child conversation"
+    "th": "กำลังเปิดบทสนทนาย่อย"
   },
   "ACTION_MESSAGE$REQUEST_SECRET": {
     "en": "Requesting secret <cmd>{{name}}</cmd>",
@@ -37180,7 +37180,7 @@
     "uk": "Запит секрету <cmd>{{name}}</cmd>",
     "ca": "S'està sol·licitant el secret <cmd>{{name}}</cmd>",
     "id": "Meminta secret <cmd>{{name}}</cmd>",
-    "th": "Requesting secret <cmd>{{name}}</cmd>"
+    "th": "กำลังขอความลับ <cmd>{{name}}</cmd>"
   },
   "OBSERVATION_MESSAGE$LAUNCH_CHILD_CONVERSATION": {
     "en": "Requested a child conversation",
@@ -37199,7 +37199,7 @@
     "uk": "Запитано дочірню розмову",
     "ca": "S'ha sol·licitat una conversa filla",
     "id": "Telah meminta percakapan anak",
-    "th": "Requested a child conversation"
+    "th": "ขอบทสนทนาย่อยแล้ว"
   },
   "OBSERVATION_MESSAGE$REQUEST_SECRET": {
     "en": "Requested a secret",
@@ -37218,7 +37218,7 @@
     "uk": "Запитано секрет",
     "ca": "S'ha sol·licitat un secret",
     "id": "Secret diminta",
-    "th": "Requested a secret"
+    "th": "ขอความลับแล้ว"
   },
   "SIDEBAR$ONBOARDING_CHECKLIST_TITLE": {
     "en": "Getting started",
@@ -45236,7 +45236,7 @@
     "uk": "Нативна інтеграція",
     "ca": "Integració nativa",
     "id": "Integrasi Bawaan",
-    "th": "Native Integration"
+    "th": "การเชื่อมต่อแบบเนทีฟ"
   },
   "AUTOMATION_SETUP_CHOICE$MCP_TAB": {
     "en": "MCP Server",
@@ -45255,7 +45255,7 @@
     "uk": "Сервер MCP",
     "ca": "Servidor MCP",
     "id": "Server MCP",
-    "th": "MCP Server"
+    "th": "เซิร์ฟเวอร์ MCP"
   },
   "CONVERSATION$NEW_CONVERSATION": {
     "en": "New Conversation",
@@ -46148,7 +46148,7 @@
     "uk": "Сеанс ініціалізовано",
     "ca": "Sessió inicialitzada",
     "id": "Sesi diinisialisasi",
-    "th": "Initialized session"
+    "th": "เริ่มเซสชันแล้ว"
   },
   "EVENT_GROUP$SESSION_INITIALIZING": {
     "en": "Initializing session",
@@ -46167,7 +46167,7 @@
     "uk": "Ініціалізація сеансу",
     "ca": "Inicialitzant la sessió",
     "id": "Menginisialisasi sesi",
-    "th": "Initializing session"
+    "th": "กำลังเริ่มเซสชัน"
   },
   "EVENT_GROUP$SESSION_RESUMED": {
     "en": "Resumed session",
@@ -46186,7 +46186,7 @@
     "uk": "Сеанс відновлено",
     "ca": "Sessió represa",
     "id": "Sesi dilanjutkan",
-    "th": "Resumed session"
+    "th": "ทำงานเซสชันต่อแล้ว"
   },
   "EVENT_GROUP$SESSION_RESUMING": {
     "en": "Resuming session",
@@ -46205,7 +46205,7 @@
     "uk": "Відновлення сеансу",
     "ca": "Reprenent la sessió",
     "id": "Melanjutkan sesi",
-    "th": "Resuming session"
+    "th": "กำลังทำงานเซสชันต่อ"
   },
   "EVENT_GROUP$PREPARING_WORKSPACE": {
     "en": "Preparing workspace",
@@ -46224,7 +46224,7 @@
     "uk": "Підготовка робочого простору",
     "ca": "Preparant l’espai de treball",
     "id": "Menyiapkan ruang kerja",
-    "th": "Preparing workspace"
+    "th": "กำลังเตรียมพื้นที่ทำงาน"
   },
   "EVENT_GROUP$CHECKING_SETUP_SCRIPT": {
     "en": "Checking setup script",
@@ -46243,7 +46243,7 @@
     "uk": "Перевірка сценарію налаштування",
     "ca": "Comprovant l’script de configuració",
     "id": "Memeriksa skrip penyiapan",
-    "th": "Checking setup script"
+    "th": "กำลังตรวจสอบสคริปต์ตั้งค่า"
   },
   "EVENT_GROUP$CONNECTING_AGENT": {
     "en": "Connecting to agent",
@@ -46262,7 +46262,7 @@
     "uk": "Підключення до агента",
     "ca": "Connectant amb l’agent",
     "id": "Menghubungkan ke agen",
-    "th": "Connecting to agent"
+    "th": "กำลังเชื่อมต่อกับเอเจนต์"
   },
   "EVENT_GROUP$SANDBOX_CONNECTION": {
     "en": "Sandbox connection",
@@ -46281,7 +46281,7 @@
     "uk": "Підключення до пісочниці",
     "ca": "Connexió amb el sandbox",
     "id": "Koneksi sandbox",
-    "th": "Sandbox connection"
+    "th": "การเชื่อมต่อแซนด์บ็อกซ์"
   },
   "EVENT_GROUP$WORKSPACE_PREPARATION": {
     "en": "Workspace preparation",
@@ -46300,7 +46300,7 @@
     "uk": "Підготовка робочого простору",
     "ca": "Preparació de l’espai de treball",
     "id": "Persiapan ruang kerja",
-    "th": "Workspace preparation"
+    "th": "การเตรียมพื้นที่ทำงาน"
   },
   "EVENT_GROUP$SETUP_SCRIPT_CHECK": {
     "en": "Setup script check",
@@ -46319,7 +46319,7 @@
     "uk": "Перевірка сценарію налаштування",
     "ca": "Comprovació de l’script de configuració",
     "id": "Pemeriksaan skrip penyiapan",
-    "th": "Setup script check"
+    "th": "การตรวจสอบสคริปต์ตั้งค่า"
   },
   "EVENT_GROUP$GIT_HOOKS": {
     "en": "Git hooks",
@@ -46338,7 +46338,7 @@
     "uk": "Хуки Git",
     "ca": "Hooks de Git",
     "id": "Hook Git",
-    "th": "Git hooks"
+    "th": "ฮุก Git"
   },
   "EVENT_GROUP$SKILLS": {
     "en": "Skills",
@@ -46357,7 +46357,7 @@
     "uk": "Навички",
     "ca": "Habilitats",
     "id": "Keterampilan",
-    "th": "Skills"
+    "th": "สกิล"
   },
   "EVENT_GROUP$AGENT_CONNECTION": {
     "en": "Agent connection",
@@ -46376,7 +46376,7 @@
     "uk": "Підключення до агента",
     "ca": "Connexió amb l’agent",
     "id": "Koneksi agen",
-    "th": "Agent connection"
+    "th": "การเชื่อมต่อเอเจนต์"
   },
   "EVENT_GROUP$ALLOCATING_WARM_SANDBOX": {
     "en": "Allocating warm sandbox",
@@ -46395,7 +46395,7 @@
     "uk": "Виділення попередньо запущеної пісочниці",
     "ca": "Assignant un sandbox preescalfat",
     "id": "Mengalokasikan sandbox siap pakai",
-    "th": "Allocating warm sandbox"
+    "th": "กำลังจัดสรรแซนด์บ็อกซ์ที่พร้อมใช้"
   },
   "EVENT_GROUP$STARTING_NEW_SANDBOX": {
     "en": "Starting new sandbox",
@@ -46414,7 +46414,7 @@
     "uk": "Запуск нової пісочниці",
     "ca": "Iniciant un sandbox nou",
     "id": "Memulai sandbox baru",
-    "th": "Starting new sandbox"
+    "th": "กำลังเริ่มแซนด์บ็อกซ์ใหม่"
   },
   "EVENT_GROUP$WARM_SANDBOX_ALLOCATION": {
     "en": "Warm sandbox allocation",
@@ -46433,7 +46433,7 @@
     "uk": "Виділення попередньо запущеної пісочниці",
     "ca": "Assignació d’un sandbox preescalfat",
     "id": "Alokasi sandbox siap pakai",
-    "th": "Warm sandbox allocation"
+    "th": "การจัดสรรแซนด์บ็อกซ์ที่พร้อมใช้"
   },
   "EVENT_GROUP$NEW_SANDBOX_STARTUP": {
     "en": "New sandbox startup",
@@ -46452,7 +46452,7 @@
     "uk": "Запуск нової пісочниці",
     "ca": "Inici d’un sandbox nou",
     "id": "Pengaktifan sandbox baru",
-    "th": "New sandbox startup"
+    "th": "การเริ่มแซนด์บ็อกซ์ใหม่"
   },
   "EVENT_GROUP$SUMMARY_SEPARATOR": {
     "en": ", ",
@@ -46490,7 +46490,7 @@
     "uk": "Виконано 1 команду",
     "ca": "Ha executat 1 ordre",
     "id": "Menjalankan 1 perintah",
-    "th": "Ran a command"
+    "th": "รันหนึ่งคำสั่ง"
   },
   "EVENT_GROUP$RAN_COMMANDS_single_continuation": {
     "en": "ran a command",
@@ -46509,7 +46509,7 @@
     "uk": "виконано 1 команду",
     "ca": "ha executat 1 ordre",
     "id": "menjalankan 1 perintah",
-    "th": "ran a command"
+    "th": "รันหนึ่งคำสั่ง"
   },
   "EVENT_GROUP$READ_FILES_single": {
     "en": "Read a file",
@@ -46528,7 +46528,7 @@
     "uk": "Прочитано 1 файл",
     "ca": "Ha llegit 1 fitxer",
     "id": "Membaca 1 file",
-    "th": "Read a file"
+    "th": "อ่านหนึ่งไฟล์"
   },
   "EVENT_GROUP$READ_FILES_single_continuation": {
     "en": "read a file",
@@ -46547,7 +46547,7 @@
     "uk": "прочитано 1 файл",
     "ca": "ha llegit 1 fitxer",
     "id": "membaca 1 file",
-    "th": "read a file"
+    "th": "อ่านหนึ่งไฟล์"
   },
   "EVENT_GROUP$MADE_EDITS_single": {
     "en": "Made an edit",
@@ -46566,7 +46566,7 @@
     "uk": "Внесено 1 зміну",
     "ca": "Ha fet 1 edició",
     "id": "Membuat 1 suntingan",
-    "th": "Made an edit"
+    "th": "แก้ไขหนึ่งครั้ง"
   },
   "EVENT_GROUP$MADE_EDITS_single_continuation": {
     "en": "made an edit",
@@ -46585,7 +46585,7 @@
     "uk": "внесено 1 зміну",
     "ca": "ha fet 1 edició",
     "id": "membuat 1 suntingan",
-    "th": "made an edit"
+    "th": "แก้ไขหนึ่งครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_single": {
     "en": "Ran a search",
@@ -46604,7 +46604,7 @@
     "uk": "Виконано 1 пошук",
     "ca": "Ha fet 1 cerca",
     "id": "Menjalankan 1 pencarian",
-    "th": "Ran a search"
+    "th": "ค้นหาหนึ่งครั้ง"
   },
   "EVENT_GROUP$RAN_SEARCHES_single_continuation": {
     "en": "ran a search",
@@ -46623,7 +46623,7 @@
     "uk": "виконано 1 пошук",
     "ca": "ha fet 1 cerca",
     "id": "menjalankan 1 pencarian",
-    "th": "ran a search"
+    "th": "ค้นหาหนึ่งครั้ง"
   },
   "EVENT_GROUP$RAN_HOOKS_single": {
     "en": "Ran a hook",
@@ -46642,7 +46642,7 @@
     "uk": "Виконано 1 хук",
     "ca": "Ha executat 1 hook",
     "id": "Menjalankan 1 hook",
-    "th": "Ran a hook"
+    "th": "รันหนึ่งฮุก"
   },
   "EVENT_GROUP$RAN_HOOKS_single_continuation": {
     "en": "ran a hook",
@@ -46661,7 +46661,7 @@
     "uk": "виконано 1 хук",
     "ca": "ha executat 1 hook",
     "id": "menjalankan 1 hook",
-    "th": "ran a hook"
+    "th": "รันหนึ่งฮุก"
   },
   "EVENT_GROUP$USED_TOOLS_single": {
     "en": "Used a tool",
@@ -46680,7 +46680,7 @@
     "uk": "Використано 1 інструмент",
     "ca": "Ha fet servir 1 eina",
     "id": "Menggunakan 1 alat",
-    "th": "Used a tool"
+    "th": "ใช้หนึ่งเครื่องมือ"
   },
   "EVENT_GROUP$USED_TOOLS_single_continuation": {
     "en": "used a tool",
@@ -46699,7 +46699,7 @@
     "uk": "використано 1 інструмент",
     "ca": "ha fet servir 1 eina",
     "id": "menggunakan 1 alat",
-    "th": "used a tool"
+    "th": "ใช้หนึ่งเครื่องมือ"
   },
   "AUTOMATIONS$SCHEDULE$EVERY_MINUTE": {
     "en": "Every minute",
@@ -49606,7 +49606,7 @@
     "zh-CN": "使用 {{name}} 集成",
     "zh-TW": "使用 {{name}} 整合",
     "id": "Gunakan Integrasi {{name}}",
-    "th": "Use {{name}} Integration"
+    "th": "ใช้การเชื่อมต่อ {{name}}"
   },
   "SETTINGS$APPS_BACKEND_REVOKE": {
     "en": "Revoke secret access and stop",
@@ -49720,7 +49720,7 @@
     "uk": "Виконано дій: {{completed}}/{{total}}",
     "ca": "{{completed}}/{{total}} accions completades",
     "id": "{{completed}}/{{total}} tindakan selesai",
-    "th": "{{completed}}/{{total}} actions completed"
+    "th": "ทำเสร็จ {{completed}}/{{total}} การกระทำ"
   },
   "EVENT_GROUP$ACTIONS_COMPLETED": {
     "en": "{{count}} actions completed",
@@ -49739,7 +49739,7 @@
     "uk": "Виконано дій: {{count}}",
     "ca": "{{count}} accions completades",
     "id": "{{count}} tindakan selesai",
-    "th": "{{count}} actions completed"
+    "th": "ทำเสร็จ {{count}} การกระทำ"
   },
   "SETTINGS$APPS_BACKEND_STOP": {
     "en": "Stop backend",
