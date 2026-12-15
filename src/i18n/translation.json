@@ -55022,5 +55022,24 @@
     "ca": "Tools",
     "id": "Tools",
     "th": "เครื่องมือ"
+  },
+  "COMMAND_MENU$DESIGN_SETTINGS_KEYWORDS": {
+    "en": "design system tokens colour color typography spacing radius theme",
+    "ja": "design system tokens colour color typography spacing radius theme",
+    "zh-CN": "design system tokens colour color typography spacing radius theme",
+    "zh-TW": "design system tokens colour color typography spacing radius theme",
+    "ko-KR": "design system tokens colour color typography spacing radius theme",
+    "no": "design system tokens colour color typography spacing radius theme",
+    "it": "design system tokens colour color typography spacing radius theme",
+    "pt": "design system tokens colour color typography spacing radius theme",
+    "es": "design system tokens colour color typography spacing radius theme",
+    "ar": "design system tokens colour color typography spacing radius theme",
+    "fr": "design system tokens colour color typography spacing radius theme",
+    "tr": "design system tokens colour color typography spacing radius theme",
+    "de": "design system tokens colour color typography spacing radius theme",
+    "uk": "design system tokens colour color typography spacing radius theme",
+    "ca": "design system tokens colour color typography spacing radius theme",
+    "id": "design system tokens colour color typography spacing radius theme",
+    "th": "design system tokens colour color typography spacing radius theme"
   }
 }

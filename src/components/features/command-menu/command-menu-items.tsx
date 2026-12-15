@@ -9,6 +9,7 @@ import {
   Keyboard,
   ListTodo,
   FlaskConical,
+  Palette,
   PanelsTopLeft,
   Route,
   Settings,
@@ -47,6 +48,7 @@ export const COMMAND_MENU_ROUTE = {
   runtimeSettings: "/settings/runtime",
   appSettings: "/settings/app",
   experimentalSettings: "/settings/experimental",
+  designSettings: "/settings/design",
 } as const;
 
 export type CommandMenuGroupId = "navigation" | "settings" | "actions";
@@ -64,6 +66,7 @@ export type CommandMenuItemId =
   | "runtime-settings"
   | "app-settings"
   | "experimental-settings"
+  | "design-settings"
   | "toggle-sidebar"
   | "turn-into-project";
 
@@ -265,6 +268,15 @@ export const createCommandMenuItems = ({
       keywordsKey: I18nKey.COMMAND_MENU$EXPERIMENTAL_SETTINGS_KEYWORDS,
       icon: <FlaskConical size={ICON_SIZE} />,
       to: COMMAND_MENU_ROUTE.experimentalSettings,
+    },
+    {
+      id: "design-settings",
+      group: "settings",
+      titleKey: I18nKey.SETTINGS$NAV_DESIGN,
+      descriptionKey: I18nKey.SETTINGS$PAGE_DESIGN_SUBLINE,
+      keywordsKey: I18nKey.COMMAND_MENU$DESIGN_SETTINGS_KEYWORDS,
+      icon: <Palette size={ICON_SIZE} />,
+      to: COMMAND_MENU_ROUTE.designSettings,
     },
     ...(includeDesktopSidebarToggle ? [desktopSidebarToggleItem] : []),
     ...(turnIntoProject

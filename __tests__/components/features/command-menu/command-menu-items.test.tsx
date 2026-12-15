@@ -69,6 +69,7 @@ describe("the command menu settings group", () => {
       "runtime-settings",
       "app-settings",
       "experimental-settings",
+      "design-settings",
     ]);
   });
 
