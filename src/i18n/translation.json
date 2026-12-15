@@ -225,7 +225,7 @@
     "uk": "Щойно",
     "ca": "Ara mateix",
     "id": "Baru saja",
-    "th": "Just now"
+    "th": "เมื่อสักครู่"
   },
   "FILES$DISCOVERY_SETTINGS": {
     "en": "File discovery",
@@ -8471,7 +8471,7 @@
     "uk": "До речі:",
     "ca": "Per cert:",
     "id": "Ngomong-ngomong:",
-    "th": "BTW:"
+    "th": "เสริม:"
   },
   "CHAT_INTERFACE$BTW_GOT_IT": {
     "en": "Got it",
@@ -8490,7 +8490,7 @@
     "uk": "Зрозуміло",
     "ca": "Entès",
     "id": "Mengerti",
-    "th": "Got it"
+    "th": "เข้าใจแล้ว"
   },
   "CHAT_INTERFACE$BTW_WAITING_FOR_ANSWER": {
     "en": "Waiting for the agent's answer…",
@@ -8509,7 +8509,7 @@
     "uk": "Очікування відповіді агента…",
     "ca": "Esperant la resposta de l'agent…",
     "id": "Menunggu jawaban agen…",
-    "th": "Waiting for the agent's answer…"
+    "th": "กำลังรอคำตอบจากเอเจนต์…"
   },
   "CHAT_INTERFACE$BTW_QUESTION_REQUIRED": {
     "en": "Please provide a question — e.g. /btw <question>",
@@ -8528,7 +8528,7 @@
     "uk": "Вкажіть запитання, наприклад /btw <question>",
     "ca": "Proporciona una pregunta, p. ex. /btw <question>",
     "id": "Harap berikan pertanyaan — misalnya /btw <question>",
-    "th": "Please provide a question — e.g. /btw <question>"
+    "th": "กรุณาพิมพ์คำถาม เช่น /btw <question>"
   },
   "GOAL$PREFIX": {
     "en": "Goal:",
@@ -8813,7 +8813,7 @@
     "tr": "Korumalı alan sürdürülüyor...",
     "uk": "Відновлення пісочниці...",
     "id": "Melanjutkan sandbox...",
-    "th": "Resuming sandbox..."
+    "th": "กำลังกลับมาใช้งานแซนด์บ็อกซ์..."
   },
   "CHAT_INTERFACE$MESSAGE_SENDING": {
     "en": "Sending...",
@@ -8832,7 +8832,7 @@
     "uk": "Надсилання...",
     "ca": "Enviant...",
     "id": "Mengirim...",
-    "th": "Sending..."
+    "th": "กำลังส่ง..."
   },
   "CHAT_INTERFACE$MESSAGE_SEND_FAILED": {
     "en": "Failed to send",
@@ -8851,7 +8851,7 @@
     "uk": "Не вдалося надіслати",
     "ca": "Error en enviar",
     "id": "Gagal mengirim",
-    "th": "Failed to send"
+    "th": "ส่งไม่สำเร็จ"
   },
   "CHAT_INTERFACE$BRANCH_FROM_HERE": {
     "en": "Branch from here",
@@ -8870,7 +8870,7 @@
     "uk": "Відгалузити звідси",
     "ca": "Ramifica des d'aquí",
     "id": "Cabang dari sini",
-    "th": "Branch from here"
+    "th": "แตกสาขาจากตรงนี้"
   },
   "CHAT_INTERFACE$MESSAGE_RETRY": {
     "en": "Retry",
@@ -8889,7 +8889,7 @@
     "uk": "Повторити",
     "ca": "Torna-ho a provar",
     "id": "Coba lagi",
-    "th": "Retry"
+    "th": "ลองอีกครั้ง"
   },
   "CHAT_INTERFACE$MESSAGE_DISMISS": {
     "en": "Dismiss",
@@ -8908,7 +8908,7 @@
     "uk": "Закрити",
     "ca": "Tanca",
     "id": "Abaikan",
-    "th": "Dismiss"
+    "th": "ปิด"
   },
   "CHAT_INTERFACE$AUGMENTED_PROMPT_FILES_TITLE": {
     "en": "NEW FILES ADDED",
@@ -8927,7 +8927,7 @@
     "uk": "ДОДАНО НОВІ ФАЙЛИ",
     "ca": "FITXERS NOUS AFEGITS",
     "id": "FILE BARU DITAMBAHKAN",
-    "th": "NEW FILES ADDED"
+    "th": "ไฟล์ใหม่ที่เพิ่มเข้ามา"
   },
   "CHAT_INTERFACE$DISCONNECTED": {
     "en": "Disconnected",
@@ -8946,7 +8946,7 @@
     "uk": "Від'єднано",
     "ca": "Desconnectat",
     "id": "Terputus",
-    "th": "Disconnected"
+    "th": "ขาดการเชื่อมต่อ"
   },
   "CHAT_INTERFACE$COMMANDS": {
     "en": "Commands",
@@ -8965,7 +8965,7 @@
     "uk": "Команди",
     "ca": "Comandes",
     "id": "Perintah",
-    "th": "Commands"
+    "th": "คำสั่ง"
   },
   "MODEL$AVAILABLE_PROFILES": {
     "en": "Available profiles ({{count}})",
@@ -9212,7 +9212,7 @@
     "uk": "З'єднання",
     "ca": "Connectant",
     "id": "Menghubungkan",
-    "th": "Connecting"
+    "th": "กำลังเชื่อมต่อ"
   },
   "CHAT_INTERFACE$RECONNECTING": {
     "en": "Reconnecting...",
@@ -9231,7 +9231,7 @@
     "uk": "Повторне з'єднання...",
     "ca": "Reconnectant...",
     "id": "Menghubungkan kembali...",
-    "th": "Reconnecting..."
+    "th": "กำลังเชื่อมต่อใหม่..."
   },
   "CHAT_INTERFACE$STILL_RECONNECTING": {
     "en": "Still reconnecting. Your agent may still be running.",
@@ -9250,7 +9250,7 @@
     "uk": "Повторне підключення триває. Ваш агент може ще працювати.",
     "ca": "Encara s’està reconnectant. El teu agent podria continuar executant-se.",
     "id": "Masih menghubungkan kembali. Agen Anda mungkin masih berjalan.",
-    "th": "Still reconnecting. Your agent may still be running."
+    "th": "ยังเชื่อมต่อใหม่ไม่สำเร็จ เอเจนต์ของคุณอาจยังทำงานอยู่"
   },
   "CHAT_INTERFACE$STOPPED": {
     "en": "Stopped",
@@ -9269,7 +9269,7 @@
     "uk": "Зупинено",
     "ca": "Aturat",
     "id": "Dihentikan",
-    "th": "Stopped"
+    "th": "หยุดแล้ว"
   },
   "CHAT_INTERFACE$DELETING": {
     "en": "Deleting",
@@ -9288,7 +9288,7 @@
     "uk": "Видалення",
     "ca": "S'està eliminant",
     "id": "Menghapus",
-    "th": "Deleting"
+    "th": "กำลังลบ"
   },
   "CHAT_INTERFACE$AGENT_RATE_LIMITED_STOPPED_MESSAGE": {
     "en": "Agent is rate-limited. Stopped.",
@@ -9307,7 +9307,7 @@
     "uk": "Агента обмежено кількістю запитів. Зупинено.",
     "ca": "L'agent ha superat el límit de velocitat. Aturat.",
     "id": "Agen dibatasi lajunya. Dihentikan.",
-    "th": "Agent is rate-limited. Stopped."
+    "th": "เอเจนต์ถูกจำกัดอัตราการเรียกใช้ หยุดแล้ว"
   },
   "LANDING$TITLE": {
     "en": "Let's start building!",
@@ -9763,7 +9763,7 @@
     "uk": "Готово",
     "ca": "Fet",
     "id": "Selesai",
-    "th": "Done"
+    "th": "เสร็จแล้ว"
   },
   "CHAT_INTERFACE$AGENT_ERROR_MESSAGE": {
     "en": "Agent error",
@@ -9782,7 +9782,7 @@
     "uk": "Помилка агента",
     "ca": "Error de l'agent",
     "id": "Kesalahan agen",
-    "th": "Agent error"
+    "th": "เอเจนต์เกิดข้อผิดพลาด"
   },
   "CHAT_INTERFACE$INPUT_CONTINUE_MESSAGE": {
     "en": "Continue",
@@ -9801,7 +9801,7 @@
     "uk": "Продовжити",
     "ca": "Continua",
     "id": "Lanjutkan",
-    "th": "Continue"
+    "th": "ทำต่อ"
   },
   "CHAT_INTERFACE$USER_ASK_CONFIRMATION": {
     "en": "Do you want to continue with this action?",
@@ -9820,7 +9820,7 @@
     "uk": "Ви хочете продовжити цю дію?",
     "ca": "Voleu continuar amb aquesta acció?",
     "id": "Apakah Anda ingin melanjutkan tindakan ini?",
-    "th": "Do you want to continue with this action?"
+    "th": "ต้องการทำการกระทำนี้ต่อหรือไม่?"
   },
   "CHAT_INTERFACE$HIGH_RISK_WARNING": {
     "en": "Review carefully before proceeding.",
@@ -9839,7 +9839,7 @@
     "uk": "Уважно перевірте перед продовженням.",
     "ca": "Reviseu-ho amb cura abans de continuar.",
     "id": "Tinjau dengan saksama sebelum melanjutkan.",
-    "th": "Review carefully before proceeding."
+    "th": "ตรวจสอบอย่างละเอียดก่อนดำเนินการ"
   },
   "CHAT_INTERFACE$USER_CONFIRMED": {
     "en": "Confirm the requested action",
@@ -9858,7 +9858,7 @@
     "uk": "Підтвердьте запитувану дію",
     "ca": "Confirma l'acció sol·licitada",
     "id": "Konfirmasi tindakan yang diminta",
-    "th": "Confirm the requested action"
+    "th": "ยืนยันการกระทำที่ขอ"
   },
   "CHAT_INTERFACE$USER_REJECTED": {
     "en": "Reject the requested action",
@@ -9877,7 +9877,7 @@
     "uk": "Відхилити запитувану дію",
     "ca": "Rebutja l'acció sol·licitada",
     "id": "Tolak tindakan yang diminta",
-    "th": "Reject the requested action"
+    "th": "ปฏิเสธการกระทำที่ขอ"
   },
   "CHAT_INTERFACE$CHAT_MESSAGE_COPY_FAILED": {
     "en": "Failed to copy message to clipboard",
@@ -9896,7 +9896,7 @@
     "uk": "Не вдалося скопіювати повідомлення в буфер обміну",
     "ca": "No s'ha pogut copiar el missatge al porta-retalls",
     "id": "Gagal menyalin pesan ke papan klip",
-    "th": "Failed to copy message to clipboard"
+    "th": "คัดลอกข้อความไปยังคลิปบอร์ดไม่สำเร็จ"
   },
   "CHAT_INTERFACE$TOOLTIP_SEND_MESSAGE": {
     "en": "Send message",
@@ -9915,7 +9915,7 @@
     "uk": "Надіслати повідомлення",
     "ca": "Envia el missatge",
     "id": "Kirim pesan",
-    "th": "Send message"
+    "th": "ส่งข้อความ"
   },
   "CHAT_INTERFACE$REMOVE_FILE": {
     "en": "Remove {{fileName}}",
@@ -9934,7 +9934,7 @@
     "uk": "Видалити {{fileName}}",
     "ca": "Elimina {{fileName}}",
     "id": "Hapus {{fileName}}",
-    "th": "Remove {{fileName}}"
+    "th": "นำ {{fileName}} ออก"
   },
   "CHAT_INTERFACE$UPLOAD_IMAGES_AS_FILES": {
     "en": "Upload as file",
@@ -9953,7 +9953,7 @@
     "tr": "dosya olarak yükle",
     "uk": "завантажити як файл",
     "id": "Unggah sebagai file",
-    "th": "Upload as file"
+    "th": "อัปโหลดเป็นไฟล์"
   },
   "CHAT_INTERFACE$DO_NOT_UPLOAD_AS_FILE": {
     "en": "Do not upload as file",
@@ -9972,7 +9972,7 @@
     "tr": "dosya olarak yükleme",
     "uk": "не завантажувати як файл",
     "id": "Jangan unggah sebagai file",
-    "th": "Do not upload as file"
+    "th": "ไม่อัปโหลดเป็นไฟล์"
   },
   "CHAT_INTERFACE$ADD_FILES_AND_IMAGES": {
     "en": "Add Files and Images",
@@ -9991,7 +9991,7 @@
     "uk": "Додати файли та зображення",
     "ca": "Afegeix fitxers i imatges",
     "id": "Tambah File dan Gambar",
-    "th": "Add Files and Images"
+    "th": "เพิ่มไฟล์และรูปภาพ"
   },
   "CHAT_INTERFACE$PLUS_MENU": {
     "en": "More actions",
@@ -10010,7 +10010,7 @@
     "uk": "Більше дій",
     "ca": "Més accions",
     "id": "Tindakan lainnya",
-    "th": "More actions"
+    "th": "การกระทำเพิ่มเติม"
   },
   "CHAT_INTERFACE$ASSISTANT": {
     "en": "Assistant",
@@ -10029,7 +10029,7 @@
     "uk": "Помічник",
     "ca": "Assistent",
     "id": "Asisten",
-    "th": "Assistant"
+    "th": "ผู้ช่วย"
   },
   "SETTINGS$DONT_KNOW_API_KEY": {
     "en": "Don't know your API key?",
@@ -13620,7 +13620,7 @@
     "uk": "Додайте сервери Model Context Protocol, щоб розширити можливості вашого агента. Натисніть будь-який сервер нижче, щоб встановити його.",
     "ca": "Afegeix servidors Model Context Protocol per ampliar el que el teu agent pot fer. Fes clic a qualsevol servidor a continuació per instal·lar-lo.",
     "id": "Tambahkan server Model Context Protocol untuk memperluas kemampuan agen Anda. Klik server mana pun di bawah ini untuk menginstalnya.",
-    "th": "Add Model Context Protocol servers to expand what your agent can do. Click any server below to install it."
+    "th": "เพิ่มเซิร์ฟเวอร์ Model Context Protocol เพื่อขยายสิ่งที่เอเจนต์ทำได้ คลิกเซิร์ฟเวอร์ด้านล่างเพื่อติดตั้ง"
   },
   "MCP$MANAGED_IN_SETTINGS_TITLE": {
     "en": "MCP servers are managed in Settings",
@@ -13639,7 +13639,7 @@
     "uk": "MCP-сервери керуються в налаштуваннях",
     "ca": "Els servidors MCP es gestionen a Configuració",
     "id": "Server MCP dikelola di Pengaturan",
-    "th": "MCP servers are managed in Settings"
+    "th": "จัดการเซิร์ฟเวอร์ MCP ได้ในการตั้งค่า"
   },
   "MCP$MANAGED_IN_SETTINGS_DESCRIPTION": {
     "en": "Add your own MCP servers and see your organization's on the MCP settings page.",
@@ -13658,7 +13658,7 @@
     "uk": "Додавайте власні MCP-сервери та переглядайте сервери вашої організації на сторінці налаштувань MCP.",
     "ca": "Afegeix els teus propis servidors MCP i consulta els de la teva organització a la pàgina de configuració de MCP.",
     "id": "Tambahkan server MCP Anda sendiri dan lihat server MCP organisasi Anda di halaman pengaturan MCP.",
-    "th": "Add your own MCP servers and see your organization's on the MCP settings page."
+    "th": "เพิ่มเซิร์ฟเวอร์ MCP ของคุณเอง และดูขององค์กรได้ที่หน้าการตั้งค่า MCP"
   },
   "MCP$OPEN_MCP_SETTINGS": {
     "en": "Open MCP settings",
@@ -13677,7 +13677,7 @@
     "uk": "Відкрити налаштування MCP",
     "ca": "Obre la configuració de MCP",
     "id": "Buka pengaturan MCP",
-    "th": "Open MCP settings"
+    "th": "เปิดการตั้งค่า MCP"
   },
   "MCP$INSTALLED_TITLE": {
     "en": "Installed",
@@ -13715,7 +13715,7 @@
     "uk": "Жодного сервера MCP ще не встановлено.",
     "ca": "Encara no hi ha cap servidor MCP instal·lat.",
     "id": "Belum ada server MCP yang terinstal.",
-    "th": "No MCP servers installed yet."
+    "th": "ยังไม่ได้ติดตั้งเซิร์ฟเวอร์ MCP"
   },
   "MCP$INSTALLED_EMPTY_HINT": {
     "en": "Pick one from the marketplace below to get started.",
@@ -13734,7 +13734,7 @@
     "uk": "Виберіть один із маркетплейсу нижче, щоб почати.",
     "ca": "Tria'n un del marketplace de sota per començar.",
     "id": "Pilih satu dari marketplace di bawah untuk memulai.",
-    "th": "Pick one from the marketplace below to get started."
+    "th": "เลือกจากมาร์เก็ตเพลสด้านล่างเพื่อเริ่มต้น"
   },
   "MCP$SEARCH_PLACEHOLDER": {
     "en": "Search MCP servers",
@@ -13753,7 +13753,7 @@
     "uk": "Пошук серверів MCP",
     "ca": "Cerca servidors MCP",
     "id": "Cari server MCP",
-    "th": "Search MCP servers"
+    "th": "ค้นหาเซิร์ฟเวอร์ MCP"
   },
   "MCP$SEARCH_CLEAR": {
     "en": "Clear search",
@@ -13772,7 +13772,7 @@
     "uk": "Очистити пошук",
     "ca": "Esborra la cerca",
     "id": "Hapus pencarian",
-    "th": "Clear search"
+    "th": "ล้างการค้นหา"
   },
   "MCP$SECTION_FILTER_ALL": {
     "en": "All",
@@ -13791,7 +13791,7 @@
     "uk": "Усі",
     "ca": "Tot",
     "id": "Semua",
-    "th": "All"
+    "th": "ทั้งหมด"
   },
   "MCP$SECTION_FILTER_LABEL": {
     "en": "Filter MCP servers",
@@ -13810,7 +13810,7 @@
     "uk": "Фільтрувати сервери MCP",
     "ca": "Filtra servidors MCP",
     "id": "Filter server MCP",
-    "th": "Filter MCP servers"
+    "th": "กรองเซิร์ฟเวอร์ MCP"
   },
   "MCP$SEARCH_EMPTY": {
     "en": "No matches for your search.",
@@ -13829,7 +13829,7 @@
     "uk": "Немає збігів для вашого пошуку.",
     "ca": "No hi ha coincidències per a la teva cerca.",
     "id": "Tidak ada hasil untuk pencarian Anda.",
-    "th": "No matches for your search."
+    "th": "ไม่พบผลลัพธ์ที่ตรงกับคำค้น"
   },
   "MCP$TOGGLE_ADD_SERVER": {
     "en": "Install server",
@@ -13848,7 +13848,7 @@
     "uk": "Встановити сервер",
     "ca": "Instal·la el servidor",
     "id": "Instal server",
-    "th": "Install server"
+    "th": "ติดตั้งเซิร์ฟเวอร์"
   },
   "MCP$TOGGLE_ENABLE_SERVER": {
     "en": "Enable server",
@@ -13867,7 +13867,7 @@
     "uk": "Увімкнути сервер",
     "ca": "Activa el servidor",
     "id": "Aktifkan server",
-    "th": "Enable server"
+    "th": "เปิดใช้เซิร์ฟเวอร์"
   },
   "MCP$TOGGLE_DISABLE_SERVER": {
     "en": "Disable server",
@@ -13886,7 +13886,7 @@
     "uk": "Вимкнути сервер",
     "ca": "Desactiva el servidor",
     "id": "Nonaktifkan server",
-    "th": "Disable server"
+    "th": "ปิดใช้เซิร์ฟเวอร์"
   },
   "MCP$INSTALL_BUTTON": {
     "en": "Install",
@@ -13905,7 +13905,7 @@
     "uk": "Встановити",
     "ca": "Instal·la",
     "id": "Instal",
-    "th": "Install"
+    "th": "ติดตั้ง"
   },
   "MCP$VIEW_DOCS": {
     "en": "View documentation →",
@@ -13924,7 +13924,7 @@
     "uk": "Переглянути документацію →",
     "ca": "Veure la documentació →",
     "id": "Lihat dokumentasi →",
-    "th": "View documentation →"
+    "th": "ดูเอกสาร →"
   },
   "MCP$NATIVE_TAB": {
     "en": "{{name}} Native",
@@ -13943,7 +13943,7 @@
     "uk": "{{name}} нативна",
     "ca": "{{name}} natiu",
     "id": "{{name}} Bawaan",
-    "th": "{{name}} Native"
+    "th": "{{name}} แบบเนทีฟ"
   },
   "MCP$MCP_TAB": {
     "en": "{{name}} MCP",
@@ -13981,7 +13981,7 @@
     "uk": "Спосіб підключення",
     "ca": "Mètode de connexió",
     "id": "Metode koneksi",
-    "th": "Connection method"
+    "th": "วิธีเชื่อมต่อ"
   },
   "MCP$OPTION_OAUTH": {
     "en": "OAuth sign-in",
@@ -14000,7 +14000,7 @@
     "uk": "Вхід через OAuth",
     "ca": "Inici de sessió OAuth",
     "id": "Masuk dengan OAuth",
-    "th": "OAuth sign-in"
+    "th": "เข้าสู่ระบบด้วย OAuth"
   },
   "MCP$OPTION_API_KEY": {
     "en": "API key or token",
@@ -14019,7 +14019,7 @@
     "uk": "Ключ API або токен",
     "ca": "Clau d'API o testimoni",
     "id": "Kunci API atau token",
-    "th": "API key or token"
+    "th": "คีย์ API หรือโทเคน"
   },
   "MCP$OPTION_REMOTE": {
     "en": "Remote server",
@@ -14038,7 +14038,7 @@
     "uk": "Віддалений сервер",
     "ca": "Servidor remot",
     "id": "Server jarak jauh",
-    "th": "Remote server"
+    "th": "เซิร์ฟเวอร์ระยะไกล"
   },
   "MCP$OPTION_LOCAL": {
     "en": "Local server",
@@ -14057,7 +14057,7 @@
     "uk": "Локальний сервер",
     "ca": "Servidor local",
     "id": "Server lokal",
-    "th": "Local server"
+    "th": "เซิร์ฟเวอร์ในเครื่อง"
   },
   "MCP$NATIVE_DESCRIPTION": {
     "en": "The recommended way to connect. Provides a more seamless, native {{name}} experience with full access to your repositories, issues, and pull requests.",
@@ -14076,7 +14076,7 @@
     "uk": "Рекомендований спосіб підключення. Забезпечує зручнішу нативну роботу з {{name}} і повний доступ до ваших репозиторіїв, задач і запитів на злиття.",
     "ca": "La manera recomanada de connectar-se. Ofereix una experiència nativa de {{name}} més fluida, amb accés complet als vostres repositoris, incidències i pull requests.",
     "id": "Cara yang direkomendasikan untuk terhubung. Memberikan pengalaman {{name}} bawaan yang lebih mulus dengan akses penuh ke repositori, issue, dan pull request Anda.",
-    "th": "The recommended way to connect. Provides a more seamless, native {{name}} experience with full access to your repositories, issues, and pull requests."
+    "th": "วิธีที่แนะนำในการเชื่อมต่อ ให้ประสบการณ์ {{name}} แบบเนทีฟที่ลื่นไหลกว่า พร้อมเข้าถึงรีโป issue และ pull request ทั้งหมด"
   },
   "MCP$MCP_DESCRIPTION": {
     "en": "Connect via the {{name}} MCP server using your own credentials.",
@@ -14095,7 +14095,7 @@
     "uk": "Підключіться через MCP-сервер {{name}}, використовуючи власні облікові дані.",
     "ca": "Connecteu-vos a través del servidor MCP de {{name}} amb les vostres credencials.",
     "id": "Hubungkan melalui server MCP {{name}} menggunakan kredensial Anda sendiri.",
-    "th": "Connect via the {{name}} MCP server using your own credentials."
+    "th": "เชื่อมต่อผ่านเซิร์ฟเวอร์ MCP ของ {{name}} ด้วยข้อมูลรับรองของคุณเอง"
   },
   "MCP$NATIVE_FEATURE_REPOS": {
     "en": "Fetch {{name}} repos in conversations",
@@ -14114,7 +14114,7 @@
     "uk": "Отримуйте репозиторії {{name}} у розмовах",
     "ca": "Obteniu repositoris de {{name}} a les converses",
     "id": "Ambil repo {{name}} dalam percakapan",
-    "th": "Fetch {{name}} repos in conversations"
+    "th": "ดึงรีโปของ {{name}} ในบทสนทนา"
   },
   "MCP$NATIVE_FEATURE_MENTIONS_GITHUB": {
     "en": "Mention @openhands in GitHub issues and PRs",
@@ -14133,7 +14133,7 @@
     "uk": "Згадуйте @openhands у задачах і PR на GitHub",
     "ca": "Mencioneu @openhands a les incidències i PR de GitHub",
     "id": "Sebut @openhands di issue dan PR GitHub",
-    "th": "Mention @openhands in GitHub issues and PRs"
+    "th": "กล่าวถึง @openhands ใน issue และ PR บน GitHub"
   },
   "MCP$NATIVE_FEATURE_MENTIONS_GITLAB": {
     "en": "Mention @openhands in GitLab issues and MRs",
@@ -14152,7 +14152,7 @@
     "uk": "Згадуйте @openhands у задачах і MR на GitLab",
     "ca": "Mencioneu @openhands a les incidències i MR de GitLab",
     "id": "Sebut @openhands di issue dan MR GitLab",
-    "th": "Mention @openhands in GitLab issues and MRs"
+    "th": "กล่าวถึง @openhands ใน issue และ MR บน GitLab"
   },
   "MCP$NATIVE_CONNECT_HINT": {
     "en": "Connect with {{name}} OAuth to get started.",
@@ -14171,7 +14171,7 @@
     "uk": "Щоб почати, підключіться через OAuth {{name}}.",
     "ca": "Connecteu-vos amb l'OAuth de {{name}} per començar.",
     "id": "Hubungkan dengan OAuth {{name}} untuk memulai.",
-    "th": "Connect with {{name}} OAuth to get started."
+    "th": "เชื่อมต่อด้วย OAuth ของ {{name}} เพื่อเริ่มต้น"
   },
   "MCP$NATIVE_CONNECTED": {
     "en": "{{name}} is connected through the native integration.",
@@ -14190,7 +14190,7 @@
     "uk": "{{name}} підключено через нативну інтеграцію.",
     "ca": "{{name}} està connectat mitjançant la integració nativa.",
     "id": "{{name}} terhubung melalui integrasi bawaan.",
-    "th": "{{name}} is connected through the native integration."
+    "th": "{{name}} เชื่อมต่อผ่านการเชื่อมต่อแบบเนทีฟแล้ว"
   },
   "MCP$NATIVE_NOT_CONNECTED_YET": {
     "en": "{{name}} isn't connected yet. Finish connecting in the tab that opened, then select Continue.",
@@ -14209,7 +14209,7 @@
     "uk": "{{name}} ще не підключено. Завершіть підключення у відкритій вкладці, а потім виберіть «Продовжити».",
     "ca": "{{name}} encara no està connectat. Acabeu la connexió a la pestanya que s'ha obert i, després, seleccioneu Continua.",
     "id": "{{name}} belum terhubung. Selesaikan koneksi di tab yang terbuka, lalu pilih Lanjutkan.",
-    "th": "{{name}} isn't connected yet. Finish connecting in the tab that opened, then select Continue."
+    "th": "{{name}} ยังไม่ได้เชื่อมต่อ ทำขั้นตอนในแท็บที่เปิดขึ้นให้เสร็จ แล้วเลือกดำเนินการต่อ"
   },
   "MCP$INSTALL_SUCCESS": {
     "en": "MCP server saved.",
@@ -14228,7 +14228,7 @@
     "uk": "Сервер MCP збережено.",
     "ca": "Servidor MCP desat.",
     "id": "Server MCP disimpan.",
-    "th": "MCP server saved."
+    "th": "บันทึกเซิร์ฟเวอร์ MCP แล้ว"
   },
   "MCP$SAVE_AS_SECRET_TOOLTIP": {
     "en": "MCP credentials aren't shared with automations. Save as a secret to make this value available to automations.",
@@ -14247,7 +14247,7 @@
     "uk": "Облікові дані MCP не передаються автоматизаціям. Збережіть як секрет, щоб зробити це значення доступним для автоматизацій.",
     "ca": "Les credencials MCP no es comparteixen amb les automatitzacions. Desa com a secret per fer aquest valor disponible per a les automatitzacions.",
     "id": "Kredensial MCP tidak dibagikan ke otomatisasi. Simpan sebagai rahasia agar nilai ini tersedia untuk otomatisasi.",
-    "th": "MCP credentials aren't shared with automations. Save as a secret to make this value available to automations."
+    "th": "ข้อมูลรับรองของ MCP ไม่ได้แชร์ให้ระบบอัตโนมัติ บันทึกเป็นความลับเพื่อให้ระบบอัตโนมัติใช้ค่านี้ได้"
   },
   "MCP$ALSO_SAVE_AS_SECRET": {
     "en": "Also save as secret",
@@ -14266,7 +14266,7 @@
     "uk": "Також зберегти як секрет",
     "ca": "Desar també com a secret",
     "id": "Simpan juga sebagai rahasia",
-    "th": "Also save as secret"
+    "th": "บันทึกเป็นความลับด้วย"
   },
   "MCP$SECRETS_SAVED": {
     "en": "Saved to secrets: {{keys}}",
@@ -14285,7 +14285,7 @@
     "uk": "Секрет збережено: {{keys}}",
     "ca": "Secret desat: {{keys}}",
     "id": "Disimpan ke rahasia: {{keys}}",
-    "th": "Saved to secrets: {{keys}}"
+    "th": "บันทึกไว้ในความลับ: {{keys}}"
   },
   "MCP$SECRETS_SAVE_FAILED": {
     "en": "Failed to save secret: {{keys}}",
@@ -14304,7 +14304,7 @@
     "uk": "Не вдалося зберегти секрет: {{keys}}",
     "ca": "Error en desar el secret: {{keys}}",
     "id": "Gagal menyimpan rahasia: {{keys}}",
-    "th": "Failed to save secret: {{keys}}"
+    "th": "บันทึกความลับไม่สำเร็จ: {{keys}}"
   },
   "MCP$REMOVE_SUCCESS": {
     "en": "MCP server removed.",
@@ -14323,7 +14323,7 @@
     "uk": "Сервер MCP видалено.",
     "ca": "Servidor MCP eliminat.",
     "id": "Server MCP dihapus.",
-    "th": "MCP server removed."
+    "th": "นำเซิร์ฟเวอร์ MCP ออกแล้ว"
   },
   "MCP$TEST_BUTTON": {
     "en": "Test connection",
@@ -14342,7 +14342,7 @@
     "tr": "Bağlantıyı test et",
     "uk": "Перевірити з'єднання",
     "id": "Uji koneksi",
-    "th": "Test connection"
+    "th": "ทดสอบการเชื่อมต่อ"
   },
   "MCP$VERIFYING": {
     "en": "Verifying…",
@@ -14361,7 +14361,7 @@
     "tr": "Doğrulanıyor…",
     "uk": "Перевірка…",
     "id": "Memverifikasi…",
-    "th": "Verifying…"
+    "th": "กำลังตรวจสอบ…"
   },
   "MCP$TEST_SUCCESS": {
     "en": "Connected — {{count}} tool(s) available",
@@ -14380,7 +14380,7 @@
     "tr": "Bağlandı — {{count}} araç kullanılabilir",
     "uk": "З'єднано — доступно інструментів: {{count}}",
     "id": "Terhubung — {{count}} alat tersedia",
-    "th": "Connected — {{count}} tool(s) available"
+    "th": "เชื่อมต่อแล้ว — ใช้เครื่องมือได้ {{count}} รายการ"
   },
   "MCP$HEALTH_STATUS_UNCHECKED": {
     "ar": "لم يتم التحقق بعد",
@@ -14399,7 +14399,7 @@
     "zh-CN": "尚未检查",
     "zh-TW": "尚未檢查",
     "id": "Belum diperiksa",
-    "th": "Not checked yet"
+    "th": "ยังไม่ได้ตรวจสอบ"
   },
   "MCP$HEALTH_STATUS_CHECKING": {
     "ar": "جارٍ التحقق من الاتصال…",
@@ -14418,7 +14418,7 @@
     "zh-CN": "正在检查连接…",
     "zh-TW": "正在檢查連線…",
     "id": "Memeriksa koneksi…",
-    "th": "Checking connection…"
+    "th": "กำลังตรวจสอบการเชื่อมต่อ…"
   },
   "MCP$HEALTH_STATUS_VERIFIED": {
     "ar": "متصل — تم التحقق من بيانات الاعتماد ({{count}} أداة/أدوات)",
@@ -14437,7 +14437,7 @@
     "zh-CN": "已连接 — 凭据已验证（{{count}} 个工具）",
     "zh-TW": "已連線 — 憑證已驗證（{{count}} 個工具）",
     "id": "Terhubung — kredensial terverifikasi ({{count}} alat)",
-    "th": "Connected — credentials verified ({{count}} tool(s))"
+    "th": "เชื่อมต่อแล้ว — ยืนยันข้อมูลรับรองแล้ว (เครื่องมือ {{count}} รายการ)"
   },
   "MCP$HEALTH_STATUS_CONNECTIVITY_ONLY": {
     "ar": "يمكن الوصول إليه — لم يتم التحقق من بيانات الاعتماد",
@@ -14456,7 +14456,7 @@
     "zh-CN": "可访问 — 凭据未验证",
     "zh-TW": "可連線 — 憑證未驗證",
     "id": "Dapat dijangkau — kredensial belum diverifikasi",
-    "th": "Reachable — credentials not verified"
+    "th": "เข้าถึงได้ — ยังไม่ได้ยืนยันข้อมูลรับรอง"
   },
   "MCP$HEALTH_CONNECTIVITY_ONLY_HINT": {
     "ar": "يثبت هذا الفحص فقط أنه يمكن الوصول إلى الخادم وإدراج أدواته؛ ولا يتحقق من بيانات الاعتماد الخاصة بك.",
@@ -14475,7 +14475,7 @@
     "zh-CN": "此检查仅证明服务器可访问并能列出其工具；不会验证您的凭据。",
     "zh-TW": "此檢查僅證明伺服器可連線並能列出其工具；不會驗證您的憑證。",
     "id": "Pemeriksaan ini hanya membuktikan server dapat dijangkau dan mencantumkan alatnya; ini tidak memverifikasi kredensial Anda.",
-    "th": "This check only proves the server is reachable and lists its tools; it does not verify your credentials."
+    "th": "การตรวจนี้ยืนยันเพียงว่าเข้าถึงเซิร์ฟเวอร์ได้และแสดงรายการเครื่องมือ แต่ไม่ได้ยืนยันข้อมูลรับรองของคุณ"
   },
   "MCP$HEALTH_RETRY": {
     "ar": "إعادة المحاولة",
@@ -14494,7 +14494,7 @@
     "zh-CN": "重试",
     "zh-TW": "重試",
     "id": "Coba lagi",
-    "th": "Retry"
+    "th": "ลองอีกครั้ง"
   },
   "MCP$HEALTH_UPDATE_CREDENTIALS": {
     "ar": "تحديث بيانات الاعتماد",
@@ -14513,7 +14513,7 @@
     "zh-CN": "更新凭据",
     "zh-TW": "更新憑證",
     "id": "Perbarui kredensial",
-    "th": "Update credentials"
+    "th": "อัปเดตข้อมูลรับรอง"
   },
   "MCP$HEALTH_REAUTHORIZE": {
     "ar": "إعادة التفويض",
@@ -14532,7 +14532,7 @@
     "zh-CN": "重新授权",
     "zh-TW": "重新授權",
     "id": "Otorisasi ulang",
-    "th": "Re-authorize"
+    "th": "อนุญาตใหม่"
   },
   "MCP$TEST_ERROR_TIMEOUT": {
     "en": "Connection timed out. Check the URL and try again.",
@@ -14551,7 +14551,7 @@
     "tr": "Bağlantı zaman aşımına uğradı. URL'yi kontrol edip tekrar deneyin.",
     "uk": "Час очікування з'єднання вичерпано. Перевірте URL-адресу та спробуйте ще раз.",
     "id": "Koneksi kehabisan waktu. Periksa URL dan coba lagi.",
-    "th": "Connection timed out. Check the URL and try again."
+    "th": "การเชื่อมต่อหมดเวลา ตรวจสอบ URL แล้วลองอีกครั้ง"
   },
   "MCP$TEST_ERROR_AUTHORIZATION": {
     "en": "Sign-in was not completed. Finish signing in from the pop-up window, then try again.",
@@ -14570,7 +14570,7 @@
     "tr": "Oturum açma tamamlanmadı. Açılır pencerede oturum açmayı tamamlayın ve tekrar deneyin.",
     "uk": "Вхід не завершено. Завершіть вхід у спливаючому вікні та спробуйте ще раз.",
     "id": "Proses masuk belum selesai. Selesaikan proses masuk di jendela pop-up, lalu coba lagi.",
-    "th": "Sign-in was not completed. Finish signing in from the pop-up window, then try again."
+    "th": "เข้าสู่ระบบไม่สำเร็จ ทำขั้นตอนในหน้าต่างป๊อปอัปให้เสร็จ แล้วลองอีกครั้ง"
   },
   "MCP$TEST_ERROR_CONNECTION": {
     "en": "Could not reach the server (check the URL and server type): {{-error}}",
@@ -14589,7 +14589,7 @@
     "tr": "Sunucuya ulaşılamadı (URL'yi ve sunucu türünü kontrol edin): {{-error}}",
     "uk": "Не вдалося підключитися до сервера (перевірте URL-адресу та тип сервера): {{-error}}",
     "id": "Tidak dapat menjangkau server (periksa URL dan tipe server): {{-error}}",
-    "th": "Could not reach the server (check the URL and server type): {{-error}}"
+    "th": "เข้าถึงเซิร์ฟเวอร์ไม่ได้ (ตรวจสอบ URL และชนิดเซิร์ฟเวอร์): {{-error}}"
   },
   "MCP$TEST_ERROR_STDIO_START": {
     "en": "Could not start the server command: {{-error}}",
@@ -14608,7 +14608,7 @@
     "tr": "Sunucu komutu başlatılamadı: {{-error}}",
     "uk": "Не вдалося запустити команду сервера: {{-error}}",
     "id": "Tidak dapat menjalankan perintah server: {{-error}}",
-    "th": "Could not start the server command: {{-error}}"
+    "th": "เริ่มคำสั่งของเซิร์ฟเวอร์ไม่ได้: {{-error}}"
   },
   "MCP$TEST_ERROR_UNKNOWN": {
     "en": "Connection failed: {{-error}}",
@@ -14627,7 +14627,7 @@
     "tr": "Bağlantı başarısız: {{-error}}",
     "uk": "Помилка з'єднання: {{-error}}",
     "id": "Koneksi gagal: {{-error}}",
-    "th": "Connection failed: {{-error}}"
+    "th": "เชื่อมต่อไม่สำเร็จ: {{-error}}"
   },
   "MCP$TEST_ERROR_CREDENTIALS": {
     "en": "Credential check failed: {{-error}}",
@@ -14646,7 +14646,7 @@
     "tr": "Kimlik bilgisi denetimi başarısız: {{-error}}",
     "uk": "Помилка перевірки облікових даних: {{-error}}",
     "id": "Pemeriksaan kredensial gagal: {{-error}}",
-    "th": "Credential check failed: {{-error}}"
+    "th": "ตรวจสอบข้อมูลรับรองไม่สำเร็จ: {{-error}}"
   },
   "MCP$EDIT_SERVER_ARIA": {
     "en": "Edit {{name}}",
@@ -14665,7 +14665,7 @@
     "uk": "Редагувати {{name}}",
     "ca": "Edita {{name}}",
     "id": "Edit {{name}}",
-    "th": "Edit {{name}}"
+    "th": "แก้ไข {{name}}"
   },
   "MCP$ERROR_FIELD_REQUIRED": {
     "en": "This field is required.",
@@ -14684,7 +14684,7 @@
     "uk": "Це поле обов'язкове.",
     "ca": "Aquest camp és obligatori.",
     "id": "Kolom ini wajib diisi.",
-    "th": "This field is required."
+    "th": "ต้องกรอกช่องนี้"
   },
   "MCP$ADD_CUSTOM": {
     "en": "Add custom server",
@@ -14722,7 +14722,7 @@
     "uk": "{{name}} не можна встановити з бібліотеки тут. Натомість додайте його як власний сервер.",
     "ca": "{{name}} no es pot instal·lar des de la biblioteca aquí. Afegeix-lo com a servidor personalitzat.",
     "id": "{{name}} tidak dapat dipasang dari pustaka di sini. Tambahkan sebagai server khusus.",
-    "th": "{{name}} can't be installed from the library here. Add it as a custom server instead."
+    "th": "ติดตั้ง {{name}} จากไลบรารีที่นี่ไม่ได้ ให้เพิ่มเป็นเซิร์ฟเวอร์กำหนดเองแทน"
   },
   "MCP$ADD_CUSTOM_TITLE": {
     "en": "Add custom MCP server",
@@ -14741,7 +14741,7 @@
     "uk": "Додати власний сервер MCP",
     "ca": "Afegeix un servidor MCP personalitzat",
     "id": "Tambah server MCP khusus",
-    "th": "Add custom MCP server"
+    "th": "เพิ่มเซิร์ฟเวอร์ MCP กำหนดเอง"
   },
   "MCP$EDIT_CUSTOM_TITLE": {
     "en": "Edit MCP server",
@@ -14760,7 +14760,7 @@
     "uk": "Редагувати сервер MCP",
     "ca": "Edita el servidor MCP",
     "id": "Edit server MCP",
-    "th": "Edit MCP server"
+    "th": "แก้ไขเซิร์ฟเวอร์ MCP"
   },
   "MCP$COMMAND_LABEL": {
     "en": "Command",
@@ -14779,7 +14779,7 @@
     "uk": "Команда",
     "ca": "Comanda",
     "id": "Perintah",
-    "th": "Command"
+    "th": "คำสั่ง"
   },
   "STATUS$CONNECTING_TO_RUNTIME": {
     "en": "Connecting to runtime...",
@@ -21543,7 +21543,7 @@
     "tr": "Sandbox artık kullanılamıyor",
     "uk": "Пісочниця більше недоступна",
     "id": "Sandbox tidak lagi tersedia",
-    "th": "Sandbox no longer available"
+    "th": "แซนด์บ็อกซ์ไม่พร้อมใช้งานแล้ว"
   },
   "CHAT_INTERFACE$ARCHIVED_SANDBOX_DESCRIPTION": {
     "en": "This conversation's sandbox has been removed. The history above is read-only.",
@@ -21562,7 +21562,7 @@
     "tr": "Bu konuşmanın sandbox'ı kaldırıldı. Yukarıdaki geçmiş salt okunur modundadır.",
     "uk": "Пісочницю цієї розмови видалено. Наведена вище історія доступна лише для читання.",
     "id": "Sandbox percakapan ini telah dihapus. Riwayat di atas bersifat hanya-baca.",
-    "th": "This conversation's sandbox has been removed. The history above is read-only."
+    "th": "แซนด์บ็อกซ์ของบทสนทนานี้ถูกลบแล้ว ประวัติด้านบนอ่านได้อย่างเดียว"
   },
   "CHAT_INTERFACE$RESOLVED_TITLE": {
     "en": "This thread is resolved.",
@@ -21581,7 +21581,7 @@
     "tr": "Bu konu çözüldü.",
     "uk": "Цю гілку розв'язано.",
     "id": "Utas ini sudah selesai.",
-    "th": "This thread is resolved."
+    "th": "เธรดนี้ปิดแล้ว"
   },
   "CHAT_INTERFACE$RESOLVED_DESCRIPTION": {
     "en": "Send a message to reopen it.",
@@ -21600,7 +21600,7 @@
     "tr": "Yeniden açmak için bir mesaj gönderin.",
     "uk": "Надішліть повідомлення, щоб відкрити її знову.",
     "id": "Kirim pesan untuk membukanya kembali.",
-    "th": "Send a message to reopen it."
+    "th": "ส่งข้อความเพื่อเปิดใหม่"
   },
   "CHAT_INTERFACE$RESOLVED_REOPEN": {
     "en": "Reopen",
@@ -21619,7 +21619,7 @@
     "tr": "Yeniden aç",
     "uk": "Відкрити знову",
     "id": "Buka kembali",
-    "th": "Reopen"
+    "th": "เปิดใหม่"
   },
   "CHAT_INTERFACE$RESOLVED_REOPEN_FAILED": {
     "en": "Couldn't reopen this thread. Please try again.",
@@ -21638,7 +21638,7 @@
     "tr": "Bu konu yeniden açılamadı. Lütfen tekrar deneyin.",
     "uk": "Не вдалося відкрити гілку знову. Спробуйте ще раз.",
     "id": "Tidak dapat membuka kembali utas ini. Silakan coba lagi.",
-    "th": "Couldn't reopen this thread. Please try again."
+    "th": "เปิดเธรดนี้ใหม่ไม่สำเร็จ ลองอีกครั้ง"
   },
   "CHAT_INTERFACE$ERROR_SANDBOX_TITLE": {
     "en": "Sandbox error",
@@ -21657,7 +21657,7 @@
     "tr": "Sandbox hatası",
     "uk": "Помилка пісочниці",
     "id": "Kesalahan sandbox",
-    "th": "Sandbox error"
+    "th": "แซนด์บ็อกซ์ผิดพลาด"
   },
   "CHAT_INTERFACE$ERROR_SANDBOX_DESCRIPTION": {
     "en": "This conversation's sandbox encountered an error. The history above is read-only.",
@@ -21676,7 +21676,7 @@
     "tr": "Bu konuşmanın sandbox'ı bir hatayla karşılaştı. Yukarıdaki geçmiş salt okunur modundadır.",
     "uk": "Пісочниця цієї розмови зустріла помилку. Наведена вище історія доступна лише для читання.",
     "id": "Sandbox percakapan ini mengalami kesalahan. Riwayat di atas bersifat hanya-baca.",
-    "th": "This conversation's sandbox encountered an error. The history above is read-only."
+    "th": "แซนด์บ็อกซ์ของบทสนทนานี้เกิดข้อผิดพลาด ประวัติด้านบนอ่านได้อย่างเดียว"
   },
   "HOME$SELECT_OR_INSERT_URL": {
     "en": "Select or insert a URL",
@@ -28934,7 +28934,7 @@
     "tr": "Eski mesajlar getiriliyor…",
     "uk": "Отримання старіших повідомлень…",
     "id": "Mengambil pesan lama…",
-    "th": "Fetching older messages…"
+    "th": "กำลังดึงข้อความเก่า…"
   },
   "SETTINGS$PROFILE_CREATED": {
     "en": "Profile \"{{name}}\" created",
@@ -29523,7 +29523,7 @@
     "uk": "Бібліотека",
     "ca": "Biblioteca",
     "id": "Pustaka",
-    "th": "Library"
+    "th": "ไลบรารี"
   },
   "NAV$CUSTOMIZE": {
     "en": "Customize",
@@ -32107,7 +32107,7 @@
     "uk": "Не вдалося надіслати повідомлення",
     "ca": "No s'ha pogut enviar el missatge",
     "id": "Gagal mengirim pesan",
-    "th": "Failed to send message"
+    "th": "ส่งข้อความไม่สำเร็จ"
   },
   "SETTINGS$FETCH_ERROR": {
     "en": "Something went wrong while fetching settings. Please reload the page.",
@@ -32145,7 +32145,7 @@
     "zh-CN": "Command menu",
     "zh-TW": "Command menu",
     "id": "Menu perintah",
-    "th": "Command menu"
+    "th": "เมนูคำสั่ง"
   },
   "COMMAND_MENU$OPEN_LABEL": {
     "ar": "البحث في الأوامر",
@@ -32183,7 +32183,7 @@
     "zh-CN": "Close command menu",
     "zh-TW": "Close command menu",
     "id": "Tutup menu perintah",
-    "th": "Close command menu"
+    "th": "ปิดเมนูคำสั่ง"
   },
   "COMMAND_MENU$CLEAR_SEARCH_LABEL": {
     "ar": "Clear search",
@@ -32202,7 +32202,7 @@
     "zh-CN": "Clear search",
     "zh-TW": "Clear search",
     "id": "Hapus pencarian",
-    "th": "Clear search"
+    "th": "ล้างการค้นหา"
   },
   "COMMAND_MENU$PLACEHOLDER": {
     "ar": "Search actions, pages, and settings...",
@@ -32221,7 +32221,7 @@
     "zh-CN": "Search actions, pages, and settings...",
     "zh-TW": "Search actions, pages, and settings...",
     "id": "Cari tindakan, halaman, dan pengaturan...",
-    "th": "Search actions, pages, and settings..."
+    "th": "ค้นหาการกระทำ หน้า และการตั้งค่า..."
   },
   "COMMAND_MENU$SEARCH_LABEL": {
     "ar": "Search commands",
@@ -32297,7 +32297,7 @@
     "zh-CN": "Navigation",
     "zh-TW": "Navigation",
     "id": "Navigasi",
-    "th": "Navigation"
+    "th": "การนำทาง"
   },
   "COMMAND_MENU$GROUP_SETTINGS": {
     "ar": "Settings",
@@ -32335,7 +32335,7 @@
     "zh-CN": "Actions",
     "zh-TW": "Actions",
     "id": "Tindakan",
-    "th": "Actions"
+    "th": "การกระทำ"
   },
   "COMMAND_MENU$NO_RESULTS_TITLE": {
     "ar": "No commands found",
@@ -32354,7 +32354,7 @@
     "zh-CN": "No commands found",
     "zh-TW": "No commands found",
     "id": "Tidak ada perintah yang ditemukan",
-    "th": "No commands found"
+    "th": "ไม่พบคำสั่ง"
   },
   "COMMAND_MENU$NO_RESULTS_DESCRIPTION": {
     "ar": "Try a page, action, or setting name.",
@@ -32373,7 +32373,7 @@
     "zh-CN": "Try a page, action, or setting name.",
     "zh-TW": "Try a page, action, or setting name.",
     "id": "Coba nama halaman, tindakan, atau pengaturan.",
-    "th": "Try a page, action, or setting name."
+    "th": "ลองพิมพ์ชื่อหน้า การกระทำ หรือการตั้งค่า"
   },
   "COMMAND_MENU$FOOTER_HINT": {
     "ar": "↑↓ select · Enter run · Esc close",
@@ -32392,7 +32392,7 @@
     "zh-CN": "↑↓ select · Enter run · Esc close",
     "zh-TW": "↑↓ select · Enter run · Esc close",
     "id": "↑↓ pilih · Enter jalankan · Esc tutup",
-    "th": "↑↓ select · Enter run · Esc close"
+    "th": "↑↓ เลือก · Enter เรียกใช้ · Esc ปิด"
   },
   "COMMAND_MENU$GO_HINT": {
     "ar": "Go",
@@ -32411,7 +32411,7 @@
     "zh-CN": "Go",
     "zh-TW": "Go",
     "id": "Buka",
-    "th": "Go"
+    "th": "ไป"
   },
   "COMMAND_MENU$RUN_HINT": {
     "ar": "Run",
@@ -32430,7 +32430,7 @@
     "zh-CN": "Run",
     "zh-TW": "Run",
     "id": "Jalankan",
-    "th": "Run"
+    "th": "เรียกใช้"
   },
   "COMMAND_MENU$NEW_CHAT_TITLE": {
     "ar": "New chat",
@@ -32449,7 +32449,7 @@
     "zh-CN": "New chat",
     "zh-TW": "New chat",
     "id": "Chat baru",
-    "th": "New chat"
+    "th": "แชทใหม่"
   },
   "COMMAND_MENU$NEW_CHAT_DESCRIPTION": {
     "ar": "Start a fresh OpenHands conversation.",
@@ -32487,7 +32487,7 @@
     "zh-CN": "home conversation task prompt launch",
     "zh-TW": "home conversation task prompt launch",
     "id": "beranda percakapan tugas prompt peluncuran",
-    "th": "home conversation task prompt launch"
+    "th": "หน้าแรก บทสนทนา งาน พรอมต์ เริ่มต้น"
   },
   "COMMAND_MENU$CUSTOMIZE_TITLE": {
     "ar": "Customize",
@@ -32525,7 +32525,7 @@
     "zh-CN": "Browse skills, plugins, and integrations.",
     "zh-TW": "Browse skills, plugins, and integrations.",
     "id": "Jelajahi skill, plugin, dan integrasi.",
-    "th": "Browse skills, plugins, and integrations."
+    "th": "เรียกดูสกิล ปลั๊กอิน และการเชื่อมต่อ"
   },
   "COMMAND_MENU$CUSTOMIZE_KEYWORDS": {
     "ar": "skills extensions plugins customize marketplace",
@@ -32544,7 +32544,7 @@
     "zh-CN": "skills extensions plugins customize marketplace",
     "zh-TW": "skills extensions plugins customize marketplace",
     "id": "skill ekstensi plugin sesuaikan marketplace",
-    "th": "skills extensions plugins customize marketplace"
+    "th": "สกิล ส่วนขยาย ปลั๊กอิน ปรับแต่ง มาร์เก็ตเพลส"
   },
   "COMMAND_MENU$MCP_TITLE": {
     "ar": "MCP servers",
@@ -32563,7 +32563,7 @@
     "zh-CN": "MCP servers",
     "zh-TW": "MCP servers",
     "id": "Server MCP",
-    "th": "MCP servers"
+    "th": "เซิร์ฟเวอร์ MCP"
   },
   "COMMAND_MENU$MCP_DESCRIPTION": {
     "ar": "Manage Model Context Protocol integrations.",
@@ -32582,7 +32582,7 @@
     "zh-CN": "Manage Model Context Protocol integrations.",
     "zh-TW": "Manage Model Context Protocol integrations.",
     "id": "Kelola integrasi Model Context Protocol.",
-    "th": "Manage Model Context Protocol integrations."
+    "th": "จัดการการเชื่อมต่อ Model Context Protocol"
   },
   "COMMAND_MENU$MCP_KEYWORDS": {
     "ar": "mcp tools integrations servers context protocol",
@@ -32601,7 +32601,7 @@
     "zh-CN": "mcp tools integrations servers context protocol",
     "zh-TW": "mcp tools integrations servers context protocol",
     "id": "mcp alat integrasi server konteks protokol",
-    "th": "mcp tools integrations servers context protocol"
+    "th": "mcp เครื่องมือ การเชื่อมต่อ เซิร์ฟเวอร์ context protocol"
   },
   "COMMAND_MENU$SETTINGS_TITLE": {
     "ar": "Settings",
@@ -32639,7 +32639,7 @@
     "zh-CN": "Open the settings overview.",
     "zh-TW": "Open the settings overview.",
     "id": "Buka ringkasan pengaturan.",
-    "th": "Open the settings overview."
+    "th": "เปิดภาพรวมการตั้งค่า"
   },
   "COMMAND_MENU$SETTINGS_KEYWORDS": {
     "ar": "preferences configuration options",
@@ -32658,7 +32658,7 @@
     "zh-CN": "preferences configuration options",
     "zh-TW": "preferences configuration options",
     "id": "preferensi konfigurasi opsi",
-    "th": "preferences configuration options"
+    "th": "การตั้งค่า ค่าเริ่มต้น ตัวเลือก"
   },
   "COMMAND_MENU$AGENT_SETTINGS_TITLE": {
     "ar": "Agent settings",
@@ -32677,7 +32677,7 @@
     "zh-CN": "Agent settings",
     "zh-TW": "Agent settings",
     "id": "Pengaturan agen",
-    "th": "Agent settings"
+    "th": "การตั้งค่าเอเจนต์"
   },
   "COMMAND_MENU$AGENT_SETTINGS_DESCRIPTION": {
     "ar": "Configure agent type and delegation.",
@@ -32696,7 +32696,7 @@
     "zh-CN": "Configure agent type and delegation.",
     "zh-TW": "Configure agent type and delegation.",
     "id": "Konfigurasikan tipe agen dan delegasi.",
-    "th": "Configure agent type and delegation."
+    "th": "กำหนดชนิดเอเจนต์และการมอบหมายงาน"
   },
   "COMMAND_MENU$AGENT_SETTINGS_KEYWORDS": {
     "ar": "agent openhands acp sub agents delegation llm secrets mcp skills",
@@ -32715,7 +32715,7 @@
     "zh-CN": "agent openhands acp sub agents delegation llm secrets mcp skills",
     "zh-TW": "agent openhands acp sub agents delegation llm secrets mcp skills",
     "id": "agen openhands acp sub agen delegasi llm secrets mcp skills",
-    "th": "agent openhands acp sub agents delegation llm secrets mcp skills"
+    "th": "เอเจนต์ openhands acp เอเจนต์ย่อย การมอบหมาย llm ความลับ mcp สกิล"
   },
   "COMMAND_MENU$LLM_SETTINGS_TITLE": {
     "ar": "LLM profiles",
@@ -32734,7 +32734,7 @@
     "zh-CN": "LLM profiles",
     "zh-TW": "LLM profiles",
     "id": "Profil LLM",
-    "th": "LLM profiles"
+    "th": "โปรไฟล์ LLM"
   },
   "COMMAND_MENU$LLM_SETTINGS_DESCRIPTION": {
     "ar": "Manage models, providers, and API keys.",
@@ -32753,7 +32753,7 @@
     "zh-CN": "Manage models, providers, and API keys.",
     "zh-TW": "Manage models, providers, and API keys.",
     "id": "Kelola model, penyedia, dan kunci API.",
-    "th": "Manage models, providers, and API keys."
+    "th": "จัดการโมเดล ผู้ให้บริการ และคีย์ API"
   },
   "COMMAND_MENU$LLM_SETTINGS_KEYWORDS": {
     "ar": "llm model provider api key profile inference",
@@ -32772,7 +32772,7 @@
     "zh-CN": "llm model provider api key profile inference",
     "zh-TW": "llm model provider api key profile inference",
     "id": "llm model penyedia kunci api profil inferensi",
-    "th": "llm model provider api key profile inference"
+    "th": "llm โมเดล ผู้ให้บริการ คีย์ api โปรไฟล์ inference"
   },
   "COMMAND_MENU$META_LLM_SETTINGS_KEYWORDS": {
     "ar": "model router meta llm routing profile موجه النماذج توجيه ملف",
@@ -32791,7 +32791,7 @@
     "zh-CN": "model router meta llm routing profile 模型 路由器 路由 配置文件",
     "zh-TW": "model router meta llm routing profile 模型 路由器 路由 設定檔",
     "id": "model router meta llm perutean profil",
-    "th": "model router meta llm routing profile"
+    "th": "ตัวจัดเส้นทางโมเดล meta llm การจัดเส้นทาง โปรไฟล์"
   },
   "COMMAND_MENU$CONDENSER_SETTINGS_TITLE": {
     "ar": "Condenser settings",
@@ -32810,7 +32810,7 @@
     "zh-CN": "Condenser settings",
     "zh-TW": "Condenser settings",
     "id": "Pengaturan condenser",
-    "th": "Condenser settings"
+    "th": "การตั้งค่าคอนเดนเซอร์"
   },
   "COMMAND_MENU$CONDENSER_SETTINGS_DESCRIPTION": {
     "ar": "Tune context condensation behavior.",
@@ -32829,7 +32829,7 @@
     "zh-CN": "Tune context condensation behavior.",
     "zh-TW": "Tune context condensation behavior.",
     "id": "Sesuaikan perilaku kondensasi konteks.",
-    "th": "Tune context condensation behavior."
+    "th": "ปรับพฤติกรรมการย่อบริบท"
   },
   "COMMAND_MENU$CONDENSER_SETTINGS_KEYWORDS": {
     "ar": "condenser context memory summary",
@@ -32848,7 +32848,7 @@
     "zh-CN": "condenser context memory summary",
     "zh-TW": "condenser context memory summary",
     "id": "condenser konteks memori ringkasan",
-    "th": "condenser context memory summary"
+    "th": "คอนเดนเซอร์ บริบท หน่วยความจำ สรุป"
   },
   "COMMAND_MENU$AGENT_CONTEXT_SETTINGS_KEYWORDS": {
     "ar": "agent context memory notes recall سياق الوكيل ذاكرة ملاحظات تذكر",
@@ -32867,7 +32867,7 @@
     "zh-CN": "agent context memory notes recall 代理 上下文 记忆 笔记 回忆",
     "zh-TW": "agent context memory notes recall 代理 上下文 記憶 筆記 回憶",
     "id": "konteks agen memori catatan ingatan",
-    "th": "agent context memory notes recall"
+    "th": "บริบทเอเจนต์ หน่วยความจำ บันทึก การเรียกคืน"
   },
   "COMMAND_MENU$VERIFICATION_SETTINGS_TITLE": {
     "ar": "Verification settings",
@@ -32886,7 +32886,7 @@
     "zh-CN": "Verification settings",
     "zh-TW": "Verification settings",
     "id": "Pengaturan verifikasi",
-    "th": "Verification settings"
+    "th": "การตั้งค่าการตรวจสอบ"
   },
   "COMMAND_MENU$VERIFICATION_SETTINGS_DESCRIPTION": {
     "ar": "Adjust risk and confirmation controls.",
@@ -32905,7 +32905,7 @@
     "zh-CN": "Adjust risk and confirmation controls.",
     "zh-TW": "Adjust risk and confirmation controls.",
     "id": "Sesuaikan kontrol risiko dan konfirmasi.",
-    "th": "Adjust risk and confirmation controls."
+    "th": "ปรับการควบคุมความเสี่ยงและการยืนยัน"
   },
   "COMMAND_MENU$VERIFICATION_SETTINGS_KEYWORDS": {
     "ar": "verification security risk confirmation guardrails",
@@ -32924,7 +32924,7 @@
     "zh-CN": "verification security risk confirmation guardrails",
     "zh-TW": "verification security risk confirmation guardrails",
     "id": "verifikasi keamanan risiko konfirmasi guardrail",
-    "th": "verification security risk confirmation guardrails"
+    "th": "การตรวจสอบ ความปลอดภัย ความเสี่ยง การยืนยัน guardrails"
   },
   "COMMAND_MENU$APP_SETTINGS_TITLE": {
     "ar": "Application settings",
@@ -32943,7 +32943,7 @@
     "zh-CN": "Application settings",
     "zh-TW": "Application settings",
     "id": "Pengaturan aplikasi",
-    "th": "Application settings"
+    "th": "การตั้งค่าแอป"
   },
   "COMMAND_MENU$APP_SETTINGS_DESCRIPTION": {
     "ar": "Change app language, theme, and preferences.",
@@ -32962,7 +32962,7 @@
     "zh-CN": "Change app language, theme, and preferences.",
     "zh-TW": "Change app language, theme, and preferences.",
     "id": "Ubah bahasa aplikasi, tema, dan preferensi.",
-    "th": "Change app language, theme, and preferences."
+    "th": "เปลี่ยนภาษา ธีม และการตั้งค่าของแอป"
   },
   "COMMAND_MENU$APP_SETTINGS_KEYWORDS": {
     "ar": "app application language theme analytics preferences",
@@ -32981,7 +32981,7 @@
     "zh-CN": "app application language theme analytics preferences",
     "zh-TW": "app application language theme analytics preferences",
     "id": "aplikasi aplikasi bahasa tema analitik preferensi",
-    "th": "app application language theme analytics preferences"
+    "th": "แอป ภาษา ธีม การวิเคราะห์ การตั้งค่า"
   },
   "COMMAND_MENU$SECRETS_SETTINGS_TITLE": {
     "ar": "Secrets settings",
@@ -33000,7 +33000,7 @@
     "zh-CN": "Secrets settings",
     "zh-TW": "Secrets settings",
     "id": "Pengaturan rahasia",
-    "th": "Secrets settings"
+    "th": "การตั้งค่าความลับ"
   },
   "COMMAND_MENU$SECRETS_SETTINGS_DESCRIPTION": {
     "ar": "Create and edit saved runtime secrets.",
@@ -33019,7 +33019,7 @@
     "zh-CN": "Create and edit saved runtime secrets.",
     "zh-TW": "Create and edit saved runtime secrets.",
     "id": "Buat dan edit rahasia runtime yang tersimpan.",
-    "th": "Create and edit saved runtime secrets."
+    "th": "สร้างและแก้ไขความลับของรันไทม์ที่บันทึกไว้"
   },
   "COMMAND_MENU$SECRETS_SETTINGS_KEYWORDS": {
     "ar": "secrets environment variables credentials tokens",
@@ -33038,7 +33038,7 @@
     "zh-CN": "secrets environment variables credentials tokens",
     "zh-TW": "secrets environment variables credentials tokens",
     "id": "rahasia variabel lingkungan kredensial token",
-    "th": "secrets environment variables credentials tokens"
+    "th": "ความลับ ตัวแปรสภาพแวดล้อม ข้อมูลรับรอง โทเคน"
   },
   "COMMAND_MENU$TOGGLE_SIDEBAR_TITLE": {
     "ar": "Toggle sidebar",
@@ -33057,7 +33057,7 @@
     "zh-CN": "Toggle sidebar",
     "zh-TW": "Toggle sidebar",
     "id": "Alihkan bilah sisi",
-    "th": "Toggle sidebar"
+    "th": "สลับแถบด้านข้าง"
   },
   "COMMAND_MENU$TOGGLE_SIDEBAR_DESCRIPTION": {
     "ar": "Collapse or expand the navigation rail.",
@@ -33076,7 +33076,7 @@
     "zh-CN": "Collapse or expand the navigation rail.",
     "zh-TW": "Collapse or expand the navigation rail.",
     "id": "Ciutkan atau bentangkan rel navigasi.",
-    "th": "Collapse or expand the navigation rail."
+    "th": "ย่อหรือขยายแถบนำทาง"
   },
   "COMMAND_MENU$TOGGLE_SIDEBAR_KEYWORDS": {
     "ar": "sidebar collapse expand navigation rail",
@@ -33095,7 +33095,7 @@
     "zh-CN": "sidebar collapse expand navigation rail",
     "zh-TW": "sidebar collapse expand navigation rail",
     "id": "bilah sisi ciutkan bentangkan rel navigasi",
-    "th": "sidebar collapse expand navigation rail"
+    "th": "แถบด้านข้าง ย่อ ขยาย แถบนำทาง"
   },
   "COMMAND_MENU$TURN_INTO_PROJECT_DESCRIPTION": {
     "en": "Start a project from this conversation",
@@ -33114,7 +33114,7 @@
     "uk": "Почати проєкт із цієї розмови",
     "ca": "Comença un projecte a partir d'aquesta conversa",
     "id": "Mulai proyek dari percakapan ini",
-    "th": "Start a project from this conversation"
+    "th": "เริ่มโปรเจกต์จากบทสนทนานี้"
   },
   "COMMAND_MENU$OPEN_ITS_PROJECT_DESCRIPTION": {
     "en": "Go to the project started from this conversation",
@@ -33133,7 +33133,7 @@
     "uk": "Перейти до проєкту, розпочатого з цієї розмови",
     "ca": "Ves al projecte començat a partir d'aquesta conversa",
     "id": "Buka proyek yang dimulai dari percakapan ini",
-    "th": "Go to the project started from this conversation"
+    "th": "ไปยังโปรเจกต์ที่เริ่มจากบทสนทนานี้"
   },
   "COMMAND_MENU$TURN_INTO_PROJECT_KEYWORDS": {
     "en": "project coordinator turn convert",
@@ -33152,7 +33152,7 @@
     "uk": "проєкт координатор перетворити",
     "ca": "projecte coordinador convertir",
     "id": "proyek koordinator ubah",
-    "th": "project coordinator turn convert"
+    "th": "โปรเจกต์ ผู้ประสานงาน เปลี่ยน แปลง"
   },
   "RESPONDER_DEPLOYMENT$TITLE": {
     "ar": "اختر كيفية تشغيل المُستجيب",
@@ -33950,7 +33950,7 @@
     "uk": "Завантаження розмови",
     "ca": "S'està carregant la conversa",
     "id": "Memuat percakapan",
-    "th": "Loading conversation"
+    "th": "กำลังโหลดบทสนทนา"
   },
   "CHAT_INTERFACE$MORE_INPUT_ACTIONS": {
     "en": "More input actions",
@@ -33969,7 +33969,7 @@
     "uk": "Більше дій введення",
     "ca": "Més accions d'entrada",
     "id": "Tindakan masukan lainnya",
-    "th": "More input actions"
+    "th": "การกระทำเพิ่มเติมของช่องพิมพ์"
   },
   "CONVERSATION$UNTITLED": {
     "en": "(untitled)",
@@ -34539,7 +34539,7 @@
     "uk": "Цей сервер використовує OAuth для автентифікації. Натисніть «Встановити», щоб підключитися — ви будете перенаправлені для авторизації доступу.",
     "ca": "Aquest servidor utilitza OAuth per a l'autenticació. Feu clic a Instal·la per connectar-vos — se us redirigirà per autoritzar l'accés.",
     "id": "Server ini menggunakan OAuth untuk autentikasi. Klik Instal untuk menghubungkan — Anda akan diarahkan untuk mengotorisasi akses.",
-    "th": "This server uses OAuth for authentication. Click Install to connect — you will be redirected to authorize access."
+    "th": "เซิร์ฟเวอร์นี้ใช้ OAuth ในการยืนยันตัวตน คลิกติดตั้งเพื่อเชื่อมต่อ ระบบจะพาไปอนุญาตการเข้าถึง"
   },
   "MCP$OAUTH_CONNECT_HINT": {
     "en": "No API key needed. The server handles the OAuth flow automatically.",
@@ -34558,7 +34558,7 @@
     "uk": "Ключ API не потрібен. Сервер автоматично обробляє процес OAuth.",
     "ca": "No cal cap clau d'API. El servidor gestiona el flux d'OAuth automàticament.",
     "id": "Tidak perlu kunci API. Server menangani alur OAuth secara otomatis.",
-    "th": "No API key needed. The server handles the OAuth flow automatically."
+    "th": "ไม่ต้องใช้คีย์ API เซิร์ฟเวอร์จัดการขั้นตอน OAuth ให้อัตโนมัติ"
   },
   "SETTINGS$APP_UPDATE_CARD_TITLE": {
     "en": "Nova",
@@ -36325,7 +36325,7 @@
     "uk": "Використання вікна контексту",
     "ca": "Ús de la finestra de context",
     "id": "Penggunaan jendela konteks",
-    "th": "Context window usage"
+    "th": "การใช้หน้าต่างบริบท"
   },
   "CHAT_INTERFACE$SHOW_CONTEXT": {
     "en": "Show Context",
@@ -36344,7 +36344,7 @@
     "uk": "Показати контекст",
     "ca": "Mostra el context",
     "id": "Tampilkan Konteks",
-    "th": "Show Context"
+    "th": "แสดงบริบท"
   },
   "CONVERSATION$TAGS_OVERFLOW_ARIA": {
     "en": "Show {{count}} more tags",
@@ -40372,7 +40372,7 @@
     "uk": "Почати диктування",
     "ca": "Inicia el dictat",
     "id": "Mulai dikte",
-    "th": "Start dictation"
+    "th": "เริ่มพิมพ์ด้วยเสียง"
   },
   "CHAT_INTERFACE$STOP_DICTATION": {
     "en": "Stop dictation",
@@ -40391,7 +40391,7 @@
     "uk": "Зупинити диктування",
     "ca": "Atura el dictat",
     "id": "Hentikan dikte",
-    "th": "Stop dictation"
+    "th": "หยุดพิมพ์ด้วยเสียง"
   },
   "CHAT_INTERFACE$DICTATION_FAILED": {
     "en": "Dictation failed. Check microphone access and your voice input settings.",
@@ -40410,7 +40410,7 @@
     "uk": "Не вдалося виконати диктування. Перевірте доступ до мікрофона та налаштування голосового введення.",
     "ca": "El dictat ha fallat. Comprova l'accés al micròfon i la configuració de l'entrada de veu.",
     "id": "Dikte gagal. Periksa akses mikrofon dan pengaturan input suara Anda.",
-    "th": "Dictation failed. Check microphone access and your voice input settings."
+    "th": "พิมพ์ด้วยเสียงไม่สำเร็จ ตรวจสอบการเข้าถึงไมโครโฟนและการตั้งค่าอินพุตเสียง"
   },
   "CHAT_INTERFACE$DICTATION_MICROPHONE_DENIED": {
     "en": "Microphone access was denied. Allow it for this app in your browser or system settings.",
@@ -40429,7 +40429,7 @@
     "uk": "Доступ до мікрофона заборонено. Дозвольте його для цього застосунку в налаштуваннях браузера або системи.",
     "ca": "S'ha denegat l'accés al micròfon. Permet-lo per a aquesta aplicació a la configuració del navegador o del sistema.",
     "id": "Akses mikrofon ditolak. Izinkan untuk aplikasi ini di pengaturan browser atau sistem.",
-    "th": "Microphone access was denied. Allow it for this app in your browser or system settings."
+    "th": "ถูกปฏิเสธการเข้าถึงไมโครโฟน อนุญาตให้แอปนี้ในเบราว์เซอร์หรือการตั้งค่าระบบ"
   },
   "SETTINGS$VOICE_INPUT": {
     "en": "Voice input",
@@ -40847,7 +40847,7 @@
     "zh-CN": "无法创建智能体。",
     "zh-TW": "無法建立代理。",
     "id": "Tidak dapat membuat agen.",
-    "th": "Could not create the agent."
+    "th": "สร้างเอเจนต์ไม่สำเร็จ"
   },
   "DO_AGENTS$BACK": {
     "ar": "العودة إلى الخوادم",
@@ -40866,7 +40866,7 @@
     "zh-CN": "返回后端列表",
     "zh-TW": "返回後端列表",
     "id": "Kembali ke backend",
-    "th": "Back to backends"
+    "th": "กลับไปที่แบ็กเอนด์"
   },
   "DO_AGENTS$BADGE": {
     "ar": "DigitalOcean",
@@ -40904,7 +40904,7 @@
     "zh-CN": "已连接",
     "zh-TW": "已連線",
     "id": "Terhubung",
-    "th": "Connected"
+    "th": "เชื่อมต่อแล้ว"
   },
   "DO_AGENTS$CONNECTED_COUNT": {
     "ar": "{{count}} متصل",
@@ -40923,7 +40923,7 @@
     "zh-CN": "已连接 {{count}} 个",
     "zh-TW": "已連線 {{count}} 個",
     "id": "{{count}} terhubung",
-    "th": "{{count}} connected"
+    "th": "เชื่อมต่อแล้ว {{count}}"
   },
   "DO_AGENTS$CREATE_TOKEN": {
     "ar": "إنشاء رمز",
@@ -40942,7 +40942,7 @@
     "zh-CN": "创建令牌",
     "zh-TW": "建立權杖",
     "id": "Buat token",
-    "th": "Create a token"
+    "th": "สร้างโทเคน"
   },
   "DO_AGENTS$CREATING_AGENT": {
     "ar": "جارٍ إنشاء الوكيل…",
@@ -40961,7 +40961,7 @@
     "zh-CN": "正在创建智能体…",
     "zh-TW": "正在建立代理…",
     "id": "Membuat agen…",
-    "th": "Creating agent…"
+    "th": "กำลังสร้างเอเจนต์…"
   },
   "DO_AGENTS$ENTRY_DESCRIPTION": {
     "ar": "اتصل بجلسات الوكلاء المستضافة لفريقك",
@@ -40980,7 +40980,7 @@
     "zh-CN": "连接到团队托管的智能体会话",
     "zh-TW": "連線到團隊託管的代理工作階段",
     "id": "Hubungkan ke sesi agen yang dihosting tim Anda",
-    "th": "Connect to your team's hosted agent sessions"
+    "th": "เชื่อมต่อกับเซสชันเอเจนต์ที่โฮสต์ของทีมคุณ"
   },
   "DO_AGENTS$ERROR_NOT_OPENHANDS": {
     "ar": "لا تشغّل هذه الجلسة خادم وكيل OpenHands، لذا لا يمكن فتحها هنا. ابدأ جلسة جديدة من وكيل يستخدم قالب OpenHands.",
@@ -41018,7 +41018,7 @@
     "zh-CN": "DigitalOcean 拒绝了连接。请重新登录，或检查此账号是否有权访问托管代理。",
     "zh-TW": "DigitalOcean 拒絕了連線。請重新登入，或確認此帳號有權存取受管代理。",
     "id": "DigitalOcean menolak koneksi. Masuk lagi, atau periksa bahwa akun ini memiliki akses ke Managed Agents.",
-    "th": "DigitalOcean refused the connection. Sign in again, or check that this account has access to Managed Agents."
+    "th": "DigitalOcean ปฏิเสธการเชื่อมต่อ เข้าสู่ระบบใหม่ หรือตรวจสอบว่าบัญชีนี้เข้าถึง Managed Agents ได้"
   },
   "DO_AGENTS$FILTER_ALL": {
     "ar": "الكل",
@@ -41037,7 +41037,7 @@
     "zh-CN": "全部",
     "zh-TW": "全部",
     "id": "Semua",
-    "th": "All"
+    "th": "ทั้งหมด"
   },
   "DO_AGENTS$HIDE_SESSIONS": {
     "ar": "إخفاء جلسات {{name}}",
@@ -41056,7 +41056,7 @@
     "zh-CN": "隐藏 {{name}} 的会话",
     "zh-TW": "隱藏 {{name}} 的工作階段",
     "id": "Sembunyikan sesi untuk {{name}}",
-    "th": "Hide sessions for {{name}}"
+    "th": "ซ่อนเซสชันของ {{name}}"
   },
   "DO_AGENTS$HOSTED_SESSION": {
     "ar": "جلسة مستضافة على DigitalOcean",
@@ -41075,7 +41075,7 @@
     "zh-CN": "托管在 DigitalOcean 上的会话",
     "zh-TW": "託管於 DigitalOcean 的工作階段",
     "id": "Sesi yang dihosting di DigitalOcean",
-    "th": "Hosted session on DigitalOcean"
+    "th": "เซสชันที่โฮสต์บน DigitalOcean"
   },
   "DO_AGENTS$MANAGE": {
     "ar": "إدارة الوكلاء",
@@ -41094,7 +41094,7 @@
     "zh-CN": "管理代理",
     "zh-TW": "管理代理",
     "id": "Kelola agen",
-    "th": "Manage agents"
+    "th": "จัดการเอเจนต์"
   },
   "DO_AGENTS$NEW_AGENT": {
     "ar": "وكيل جديد",
@@ -41113,7 +41113,7 @@
     "zh-CN": "新建智能体",
     "zh-TW": "新增代理",
     "id": "Agen Baru",
-    "th": "New Agent"
+    "th": "เอเจนต์ใหม่"
   },
   "DO_AGENTS$NEW_AGENT_CREATE": {
     "ar": "إنشاء وتشغيل",
@@ -41132,7 +41132,7 @@
     "zh-CN": "创建并启动",
     "zh-TW": "建立並啟動",
     "id": "Buat dan luncurkan",
-    "th": "Create and launch"
+    "th": "สร้างและเปิดใช้งาน"
   },
   "DO_AGENTS$NEW_AGENT_NAME_HINT": {
     "ar": "حتى 64 حرفًا أو رقمًا أو -، . ، _، ويبدأ وينتهي بحرف أو رقم.",
@@ -41151,7 +41151,7 @@
     "zh-CN": "最多 64 个字母、数字、-、. 或 _，须以字母或数字开头和结尾。",
     "zh-TW": "最多 64 個字母、數字、-、. 或 _，須以字母或數字開頭和結尾。",
     "id": "Maksimal 64 huruf, angka, -, . atau _, dimulai dan diakhiri dengan huruf atau angka.",
-    "th": "Up to 64 letters, numbers, -, . or _, starting and ending with a letter or number."
+    "th": "ไม่เกิน 64 ตัว อักษร ตัวเลข - . หรือ _ ขึ้นต้นและลงท้ายด้วยตัวอักษรหรือตัวเลข"
   },
   "DO_AGENTS$NEW_AGENT_NAME_LABEL": {
     "ar": "اسم الوكيل",
@@ -41170,7 +41170,7 @@
     "zh-CN": "智能体名称",
     "zh-TW": "代理名稱",
     "id": "Nama agen",
-    "th": "Agent name"
+    "th": "ชื่อเอเจนต์"
   },
   "DO_AGENTS$NEW_CHAT_IN_SESSION": {
     "ar": "محادثة جديدة في {{name}}",
@@ -41189,7 +41189,7 @@
     "zh-CN": "在 {{name}} 中新建聊天",
     "zh-TW": "在 {{name}} 中新增聊天",
     "id": "Chat baru di {{name}}",
-    "th": "New chat in {{name}}"
+    "th": "แชทใหม่ใน {{name}}"
   },
   "DO_AGENTS$NEW_SESSION": {
     "ar": "جلسة جديدة",
@@ -41208,7 +41208,7 @@
     "zh-CN": "新建会话",
     "zh-TW": "新增工作階段",
     "id": "Sesi baru",
-    "th": "New session"
+    "th": "เซสชันใหม่"
   },
   "DO_AGENTS$NEW_SESSION_FOR": {
     "ar": "جلسة جديدة لـ {{name}}",
@@ -41227,7 +41227,7 @@
     "zh-CN": "为 {{name}} 新建会话",
     "zh-TW": "為 {{name}} 新增工作階段",
     "id": "Sesi baru untuk {{name}}",
-    "th": "New session for {{name}}"
+    "th": "เซสชันใหม่สำหรับ {{name}}"
   },
   "DO_AGENTS$NO_MATCHES": {
     "ar": "لا يوجد وكلاء أو جلسات تطابق عوامل التصفية.",
@@ -41246,7 +41246,7 @@
     "zh-CN": "没有符合筛选条件的智能体或会话。",
     "zh-TW": "沒有符合篩選條件的代理或工作階段。",
     "id": "Tidak ada agen atau sesi yang cocok dengan filter Anda.",
-    "th": "No agents or sessions match your filters."
+    "th": "ไม่มีเอเจนต์หรือเซสชันที่ตรงกับตัวกรอง"
   },
   "DO_AGENTS$NO_OPENHANDS_AGENTS": {
     "ar": "لا يملك هذا الفريق أي وكلاء OpenHands بعد. استخدم «وكيل جديد» لإنشاء واحد.",
@@ -41284,7 +41284,7 @@
     "zh-CN": "还没有会话。启动一个即可开始。",
     "zh-TW": "還沒有工作階段。啟動一個即可開始。",
     "id": "Belum ada sesi. Luncurkan satu untuk memulai.",
-    "th": "No sessions yet. Launch one to get started."
+    "th": "ยังไม่มีเซสชัน เปิดหนึ่งเซสชันเพื่อเริ่มต้น"
   },
   "DO_AGENTS$NO_SESSIONS_SHORT": {
     "ar": "لا توجد جلسات بعد",
@@ -41303,7 +41303,7 @@
     "zh-CN": "暂无会话",
     "zh-TW": "尚無工作階段",
     "id": "Belum ada sesi",
-    "th": "No sessions yet"
+    "th": "ยังไม่มีเซสชัน"
   },
   "DO_AGENTS$OPEN": {
     "ar": "فتح",
@@ -41322,7 +41322,7 @@
     "zh-CN": "打开",
     "zh-TW": "開啟",
     "id": "Buka",
-    "th": "Open"
+    "th": "เปิด"
   },
   "DO_AGENTS$OPEN_AGENT": {
     "ar": "فتح {{name}}",
@@ -41341,7 +41341,7 @@
     "zh-CN": "打开 {{name}}",
     "zh-TW": "開啟 {{name}}",
     "id": "Buka {{name}}",
-    "th": "Open {{name}}"
+    "th": "เปิด {{name}}"
   },
   "DO_AGENTS$OTHER_SESSIONS": {
     "ar": "جلسات أخرى",
@@ -41360,7 +41360,7 @@
     "zh-CN": "其他会话",
     "zh-TW": "其他工作階段",
     "id": "Sesi lain",
-    "th": "Other sessions"
+    "th": "เซสชันอื่น ๆ"
   },
   "DO_AGENTS$PAUSE": {
     "ar": "إيقاف الجلسة مؤقتًا",
@@ -41379,7 +41379,7 @@
     "zh-CN": "暂停会话",
     "zh-TW": "暫停工作階段",
     "id": "Jeda sesi",
-    "th": "Pause session"
+    "th": "หยุดเซสชันชั่วคราว"
   },
   "DO_AGENTS$RESUME_AND_CONNECT": {
     "ar": "استئناف واتصال",
@@ -41398,7 +41398,7 @@
     "zh-CN": "恢复并连接",
     "zh-TW": "繼續並連線",
     "id": "Lanjutkan & hubungkan",
-    "th": "Resume & connect"
+    "th": "ทำงานต่อและเชื่อมต่อ"
   },
   "DO_AGENTS$SANDBOX_SIZE": {
     "ar": "حجم بيئة العزل",
@@ -41417,7 +41417,7 @@
     "zh-CN": "沙箱规格",
     "zh-TW": "沙箱規格",
     "id": "Ukuran sandbox",
-    "th": "Sandbox size"
+    "th": "ขนาดแซนด์บ็อกซ์"
   },
   "DO_AGENTS$SANDBOX_SIZE_DEFAULT": {
     "ar": "افتراضي (تختاره DigitalOcean)",
@@ -41436,7 +41436,7 @@
     "zh-CN": "默认（由 DigitalOcean 选择）",
     "zh-TW": "預設（由 DigitalOcean 選擇）",
     "id": "Default (DigitalOcean yang memilih)",
-    "th": "Default (DigitalOcean picks)"
+    "th": "ค่าเริ่มต้น (DigitalOcean เลือกให้)"
   },
   "DO_AGENTS$SANDBOX_SIZE_HINT": {
     "en": "Applies to every session of this agent. If sizes are unavailable, choose DigitalOcean’s default explicitly.",
@@ -41455,7 +41455,7 @@
     "zh-CN": "适用于此智能体的所有会话。如果无法获取规格，请明确选择 DigitalOcean 默认规格。",
     "zh-TW": "套用至此代理的所有工作階段。如果無法取得規格，請明確選擇 DigitalOcean 預設規格。",
     "id": "Berlaku untuk setiap sesi agen ini. Jika ukuran tidak tersedia, pilih default DigitalOcean secara eksplisit.",
-    "th": "Applies to every session of this agent. If sizes are unavailable, choose DigitalOcean’s default explicitly."
+    "th": "ใช้กับทุกเซสชันของเอเจนต์นี้ หากไม่มีขนาดให้เลือก ให้เลือกค่าเริ่มต้นของ DigitalOcean เอง"
   },
   "DO_AGENTS$SANDBOX_SIZE_OPTION": {
     "ar": "{{vcpus}} vCPU · {{memory}} GB",
@@ -41493,7 +41493,7 @@
     "zh-CN": "{{vcpus}} vCPU · {{memory}} GB · {{price}}/月",
     "zh-TW": "{{vcpus}} vCPU · {{memory}} GB · {{price}}/月",
     "id": "{{vcpus}} vCPU · {{memory}} GB · {{price}}/bulan",
-    "th": "{{vcpus}} vCPU · {{memory}} GB · {{price}}/month"
+    "th": "{{vcpus}} vCPU · {{memory}} GB · {{price}}/เดือน"
   },
   "DO_AGENTS$SEARCH_PLACEHOLDER": {
     "ar": "ابحث في الوكلاء والجلسات",
@@ -41512,7 +41512,7 @@
     "zh-CN": "搜索智能体和会话",
     "zh-TW": "搜尋代理與工作階段",
     "id": "Cari agen dan sesi",
-    "th": "Search agents and sessions"
+    "th": "ค้นหาเอเจนต์และเซสชัน"
   },
   "DO_AGENTS$SESSION_ACTION_FAILED": {
     "ar": "تعذّر تحديث تلك الجلسة.",
@@ -41531,7 +41531,7 @@
     "zh-CN": "无法更新该会话。",
     "zh-TW": "無法更新該工作階段。",
     "id": "Tidak dapat memperbarui sesi itu.",
-    "th": "Could not update that session."
+    "th": "อัปเดตเซสชันนั้นไม่สำเร็จ"
   },
   "DO_AGENTS$SESSION_COUNT_zero": {
     "ar": "{{count}} جلسة",
@@ -41550,7 +41550,7 @@
     "zh-CN": "{{count}} 个会话",
     "zh-TW": "{{count}} 個工作階段",
     "id": "{{count}} sesi",
-    "th": "{{count}} sessions"
+    "th": "{{count}} เซสชัน"
   },
   "DO_AGENTS$SESSION_COUNT_one": {
     "ar": "{{count}} جلسة",
@@ -41569,7 +41569,7 @@
     "zh-CN": "{{count}} 个会话",
     "zh-TW": "{{count}} 個工作階段",
     "id": "{{count}} sesi",
-    "th": "{{count}} session"
+    "th": "{{count}} เซสชัน"
   },
   "DO_AGENTS$SESSION_COUNT_two": {
     "ar": "{{count}} جلستان",
@@ -41588,7 +41588,7 @@
     "zh-CN": "{{count}} 个会话",
     "zh-TW": "{{count}} 個工作階段",
     "id": "{{count}} sesi",
-    "th": "{{count}} sessions"
+    "th": "{{count}} เซสชัน"
   },
   "DO_AGENTS$SESSION_COUNT_few": {
     "ar": "{{count}} جلسات",
@@ -41607,7 +41607,7 @@
     "zh-CN": "{{count}} 个会话",
     "zh-TW": "{{count}} 個工作階段",
     "id": "{{count}} sesi",
-    "th": "{{count}} sessions"
+    "th": "{{count}} เซสชัน"
   },
   "DO_AGENTS$SESSION_COUNT_many": {
     "ar": "{{count}} جلسة",
@@ -41626,7 +41626,7 @@
     "zh-CN": "{{count}} 个会话",
     "zh-TW": "{{count}} 個工作階段",
     "id": "{{count}} sesi",
-    "th": "{{count}} sessions"
+    "th": "{{count}} เซสชัน"
   },
   "DO_AGENTS$SESSION_COUNT_other": {
     "ar": "{{count}} جلسة",
@@ -41645,7 +41645,7 @@
     "zh-CN": "{{count}} 个会话",
     "zh-TW": "{{count}} 個工作階段",
     "id": "{{count}} sesi",
-    "th": "{{count}} sessions"
+    "th": "{{count}} เซสชัน"
   },
   "DO_AGENTS$SESSION_NAME_FALLBACK": {
     "ar": "الجلسة {{id}}",
@@ -41664,7 +41664,7 @@
     "zh-CN": "会话 {{id}}",
     "zh-TW": "工作階段 {{id}}",
     "id": "Sesi {{id}}",
-    "th": "Session {{id}}"
+    "th": "เซสชัน {{id}}"
   },
   "DO_AGENTS$SHOW_SESSIONS": {
     "ar": "عرض جلسات {{name}}",
@@ -41683,7 +41683,7 @@
     "zh-CN": "显示 {{name}} 的会话",
     "zh-TW": "顯示 {{name}} 的工作階段",
     "id": "Tampilkan sesi untuk {{name}}",
-    "th": "Show sessions for {{name}}"
+    "th": "แสดงเซสชันของ {{name}}"
   },
   "DO_AGENTS$SIGN_IN_DESCRIPTION": {
     "ar": "سجّل الدخول لفتح وكلاء OpenHands الخاصين بفريقك. تظهر جلساتهم في الشريط الجانبي مع محادثاتها.",
@@ -41721,7 +41721,7 @@
     "zh-CN": "连接你的 DigitalOcean 团队",
     "zh-TW": "連結你的 DigitalOcean 團隊",
     "id": "Hubungkan tim DigitalOcean Anda",
-    "th": "Connect your DigitalOcean team"
+    "th": "เชื่อมต่อทีม DigitalOcean ของคุณ"
   },
   "DO_AGENTS$STAGE_AGENT": {
     "ar": "في انتظار خادم الوكيل…",
@@ -41740,7 +41740,7 @@
     "zh-CN": "正在等待智能体服务器…",
     "zh-TW": "正在等待代理伺服器…",
     "id": "Menunggu server agen…",
-    "th": "Waiting for the agent server…"
+    "th": "กำลังรอเซิร์ฟเวอร์เอเจนต์…"
   },
   "DO_AGENTS$STAGE_TUNNEL": {
     "ar": "جارٍ فتح نفق آمن…",
@@ -41759,7 +41759,7 @@
     "zh-CN": "正在打开安全隧道…",
     "zh-TW": "正在開啟安全通道…",
     "id": "Menghubungkan ke sesi…",
-    "th": "Connecting to the session…"
+    "th": "กำลังเชื่อมต่อกับเซสชัน…"
   },
   "DO_AGENTS$STAGE_WAKING": {
     "ar": "جارٍ إيقاظ الجلسة…",
@@ -41778,7 +41778,7 @@
     "zh-CN": "正在唤醒会话…",
     "zh-TW": "正在喚醒工作階段…",
     "id": "Membangunkan sesi…",
-    "th": "Waking the session…"
+    "th": "กำลังปลุกเซสชัน…"
   },
   "DO_AGENTS$STATUS_ENDED": {
     "ar": "انتهت",
@@ -41797,7 +41797,7 @@
     "zh-CN": "已结束",
     "zh-TW": "已結束",
     "id": "Berakhir",
-    "th": "Ended"
+    "th": "สิ้นสุดแล้ว"
   },
   "DO_AGENTS$STATUS_FAILED": {
     "ar": "فشل",
@@ -41816,7 +41816,7 @@
     "zh-CN": "失败",
     "zh-TW": "失敗",
     "id": "Gagal",
-    "th": "Failed"
+    "th": "ล้มเหลว"
   },
   "DO_AGENTS$STATUS_PAUSED": {
     "ar": "متوقف مؤقتًا",
@@ -41835,7 +41835,7 @@
     "zh-CN": "已暂停",
     "zh-TW": "已暫停",
     "id": "Dijeda",
-    "th": "Paused"
+    "th": "หยุดชั่วคราว"
   },
   "DO_AGENTS$SWITCH_AGENT": {
     "ar": "تبديل الوكيل",
@@ -41854,7 +41854,7 @@
     "zh-CN": "切换智能体",
     "zh-TW": "切換代理",
     "id": "Ganti agen",
-    "th": "Switch agent"
+    "th": "สลับเอเจนต์"
   },
   "DO_AGENTS$TAB_DESCRIPTION": {
     "ar": "وكلاء OpenHands الخاصون بفريقك",
@@ -41949,7 +41949,7 @@
     "zh-CN": "停止会话",
     "zh-TW": "停止工作階段",
     "id": "Hentikan sesi",
-    "th": "Stop session"
+    "th": "หยุดเซสชัน"
   },
   "DO_AGENTS$STOP_CONFIRM": {
     "ar": "هل تريد إيقاف {{name}}؟ سيؤدي هذا إلى إنهاء الجلسة وحذف صندوق الحماية الخاص بها. لا يمكن التراجع عن ذلك.",
@@ -41968,7 +41968,7 @@
     "zh-CN": "停止 {{name}}？这将结束会话并删除其沙箱，且无法撤销。",
     "zh-TW": "停止 {{name}}？這會結束工作階段並刪除其沙箱，且無法復原。",
     "id": "Hentikan {{name}}? Ini mengakhiri sesi dan menghapus sandbox-nya. Tindakan ini tidak dapat dibatalkan.",
-    "th": "Stop {{name}}? This ends the session and deletes its sandbox. It cannot be undone."
+    "th": "หยุด {{name}}? การดำเนินการนี้จะจบเซสชันและลบแซนด์บ็อกซ์ ย้อนกลับไม่ได้"
   },
   "DO_AGENTS$DELETE_AGENT": {
     "ar": "حذف الوكيل",
@@ -41987,7 +41987,7 @@
     "zh-CN": "删除代理",
     "zh-TW": "刪除代理程式",
     "id": "Hapus agen",
-    "th": "Delete agent"
+    "th": "ลบเอเจนต์"
   },
   "DO_AGENTS$DELETE_AGENT_CONFIRM": {
     "ar": "هل تريد حذف الوكيل {{name}}؟ لا يمكن التراجع عن ذلك.",
@@ -42006,7 +42006,7 @@
     "zh-CN": "删除代理 {{name}}？此操作无法撤销。",
     "zh-TW": "刪除代理程式 {{name}}？此操作無法復原。",
     "id": "Hapus agen {{name}}? Tindakan ini tidak dapat dibatalkan.",
-    "th": "Delete agent {{name}}? It cannot be undone."
+    "th": "ลบเอเจนต์ {{name}}? ย้อนกลับไม่ได้"
   },
   "DO_AGENTS$DELETE_AGENT_BLOCKED": {
     "ar": "أوقف جلسات هذا الوكيل أولاً.",
@@ -42025,7 +42025,7 @@
     "zh-CN": "请先停止此代理的会话。",
     "zh-TW": "請先停止此代理程式的工作階段。",
     "id": "Hentikan sesi agen ini terlebih dahulu.",
-    "th": "Stop this agent's sessions first."
+    "th": "หยุดเซสชันของเอเจนต์นี้ก่อน"
   },
   "DO_AGENTS$SAVED_IN_KEYCHAIN": {
     "en": "Saved in the {{store}} on {{host}}",
@@ -42044,7 +42044,7 @@
     "uk": "Збережено в {{store}} на {{host}}",
     "ca": "Desat a {{store}} a {{host}}",
     "id": "Disimpan di {{store}} pada {{host}}",
-    "th": "Saved in the {{store}} on {{host}}"
+    "th": "บันทึกไว้ใน {{store}} บน {{host}}"
   },
   "DO_AGENTS$SAVED_ENCRYPTED": {
     "en": "Saved encrypted on {{host}} (no keychain here)",
@@ -42063,7 +42063,7 @@
     "uk": "Збережено в зашифрованому вигляді на {{host}} (тут немає сховища ключів)",
     "ca": "Desat xifrat a {{host}} (aquí no hi ha clauer)",
     "id": "Disimpan terenkripsi di {{host}} (tidak ada keychain di sini)",
-    "th": "Saved encrypted on {{host}} (no keychain here)"
+    "th": "บันทึกแบบเข้ารหัสบน {{host}} (ไม่มีคีย์เชนที่นี่)"
   },
   "DO_AGENTS$NOT_SAVED": {
     "en": "Not saved: you'll sign in again after Nova restarts.",
@@ -42082,7 +42082,7 @@
     "uk": "Не збережено: після перезапуску Nova доведеться увійти знову.",
     "ca": "No desat: hauràs de tornar a iniciar sessió quan Nova es reiniciï.",
     "id": "Tidak disimpan: Anda perlu masuk lagi setelah Nova dimulai ulang.",
-    "th": "Not saved: you'll sign in again after Nova restarts."
+    "th": "ยังไม่บันทึก: คุณต้องเข้าสู่ระบบใหม่หลัง Nova เริ่มทำงานใหม่"
   },
   "DO_AGENTS$USE_TOKEN_INSTEAD": {
     "en": "Use a personal access token instead",
@@ -42101,7 +42101,7 @@
     "uk": "Натомість використати персональний токен доступу",
     "ca": "Fes servir un testimoni d'accés personal",
     "id": "Gunakan token akses pribadi sebagai gantinya",
-    "th": "Use a personal access token instead"
+    "th": "ใช้โทเคนส่วนตัวแทน"
   },
   "DO_AGENTS$FINISH_ON_DO": {
     "en": "Finish signing in on the DigitalOcean page. This page updates by itself; if it doesn't, paste the address you landed on.",
@@ -42120,7 +42120,7 @@
     "uk": "Завершіть вхід на сторінці DigitalOcean. Ця сторінка оновиться сама; якщо ні, вставте адресу, на яку ви потрапили.",
     "ca": "Acaba d'iniciar la sessió a la pàgina de DigitalOcean. Aquesta pàgina s'actualitza sola; si no ho fa, enganxa l'adreça on has arribat.",
     "id": "Selesaikan proses masuk di halaman DigitalOcean. Halaman ini diperbarui sendiri; jika tidak, tempel alamat tempat Anda tiba.",
-    "th": "Finish signing in on the DigitalOcean page. This page updates by itself; if it doesn't, paste the address you landed on."
+    "th": "ทำขั้นตอนเข้าสู่ระบบบนหน้า DigitalOcean ให้เสร็จ หน้านี้จะอัปเดตเอง ถ้าไม่ ให้วางที่อยู่ที่คุณไปถึง"
   },
   "DO_AGENTS$RETURN_WONT_LOAD": {
     "en": "After you approve, DigitalOcean sends you to an address this device can't open. Copy it from the address bar and paste it here.",
@@ -42139,7 +42139,7 @@
     "uk": "Після схвалення DigitalOcean перенаправить вас на адресу, яку цей пристрій не може відкрити. Скопіюйте її з адресного рядка й вставте сюди.",
     "ca": "Quan ho aprovis, DigitalOcean t'enviarà a una adreça que aquest dispositiu no pot obrir. Copia-la de la barra d'adreces i enganxa-la aquí.",
     "id": "Setelah Anda menyetujui, DigitalOcean mengarahkan Anda ke alamat yang tidak bisa dibuka perangkat ini. Salin dari bilah alamat dan tempel di sini.",
-    "th": "After you approve, DigitalOcean sends you to an address this device can't open. Copy it from the address bar and paste it here."
+    "th": "หลังคุณอนุมัติ DigitalOcean จะพาไปยังที่อยู่ที่อุปกรณ์นี้เปิดไม่ได้ คัดลอกจากแถบที่อยู่แล้ววางที่นี่"
   },
   "DO_AGENTS$OPEN_SIGN_IN_AGAIN": {
     "en": "Open the DigitalOcean page again",
@@ -42158,7 +42158,7 @@
     "uk": "Знову відкрити сторінку DigitalOcean",
     "ca": "Torna a obrir la pàgina de DigitalOcean",
     "id": "Buka lagi halaman DigitalOcean",
-    "th": "Open the DigitalOcean page again"
+    "th": "เปิดหน้า DigitalOcean อีกครั้ง"
   },
   "DO_AGENTS$PASTE_RETURN_LABEL": {
     "en": "Address you landed on",
@@ -42177,7 +42177,7 @@
     "uk": "Адреса, на яку ви потрапили",
     "ca": "Adreça on has arribat",
     "id": "Alamat tempat Anda tiba",
-    "th": "Address you landed on"
+    "th": "ที่อยู่ที่คุณไปถึง"
   },
   "DO_AGENTS$FINISH_SIGN_IN": {
     "en": "Finish sign-in",
@@ -42196,7 +42196,7 @@
     "uk": "Завершити вхід",
     "ca": "Acaba l'inici de sessió",
     "id": "Selesaikan masuk",
-    "th": "Finish sign-in"
+    "th": "เข้าสู่ระบบให้เสร็จ"
   },
   "SCHEMA$ENABLE_SUB_AGENTS$DESCRIPTION": {
     "en": "Enable sub-agent delegation via TaskToolSet.",
@@ -44628,7 +44628,7 @@
     "uk": "conversation limits budget cost usd spend max iterations розмова обмеження бюджет вартість ітерації",
     "ca": "conversation limits budget cost usd spend max iterations conversa límits pressupost cost iteracions",
     "id": "conversation limits budget cost usd spend max iterations percakapan batas anggaran biaya iterasi",
-    "th": "conversation limits budget cost usd spend max iterations"
+    "th": "ขีดจำกัดบทสนทนา งบประมาณ ค่าใช้จ่าย usd จำนวนรอบสูงสุด"
   },
   "COMMAND_MENU$RUNTIME_SETTINGS_KEYWORDS": {
     "en": "runtime docker container worktree cpu browser",
@@ -44647,7 +44647,7 @@
     "uk": "runtime docker container worktree cpu browser середовище контейнер браузер",
     "ca": "runtime docker container worktree cpu browser entorn contenidor navegador",
     "id": "runtime docker container worktree cpu browser kontainer",
-    "th": "runtime docker container worktree cpu browser"
+    "th": "รันไทม์ docker คอนเทนเนอร์ เวิร์กทรี cpu เบราว์เซอร์"
   },
   "SCHEMA$DEFAULT_RUNTIME$LABEL": {
     "en": "Default runtime",
@@ -47535,7 +47535,7 @@
     "uk": "змінено",
     "ca": "editat",
     "id": "diedit",
-    "th": "edited"
+    "th": "แก้ไขแล้ว"
   },
   "CHAT_INTERFACE$ADD_REACTION": {
     "en": "Add reaction",
@@ -47554,7 +47554,7 @@
     "uk": "Додати реакцію",
     "ca": "Afegeix una reacció",
     "id": "Tambahkan reaksi",
-    "th": "Add reaction"
+    "th": "เพิ่มรีแอ็กชัน"
   },
   "CHAT_INTERFACE$REACTED_BY_AGENT": {
     "en": "The agent reacted",
@@ -47573,7 +47573,7 @@
     "uk": "Агент відреагував",
     "ca": "L'agent ha reaccionat",
     "id": "Agen bereaksi",
-    "th": "The agent reacted"
+    "th": "เอเจนต์รีแอ็กต์"
   },
   "CHAT_INTERFACE$REACTED_BY_YOU": {
     "en": "You reacted",
@@ -47592,7 +47592,7 @@
     "uk": "Ви відреагували",
     "ca": "Has reaccionat",
     "id": "Anda bereaksi",
-    "th": "You reacted"
+    "th": "คุณรีแอ็กต์"
   },
   "COMMAND_MENU$EXPERIMENTAL_SETTINGS_KEYWORDS": {
     "en": "experimental features flags labs reactions emoji beta",
@@ -47611,7 +47611,7 @@
     "uk": "функції прапорці експериментальні реакції емодзі бета features experimental",
     "ca": "funcions flags experimental reaccions emoji beta features",
     "id": "fitur flag eksperimental reaksi emoji beta features experimental",
-    "th": "experimental features flags labs reactions emoji beta"
+    "th": "ฟีเจอร์ทดลอง แฟล็ก labs รีแอ็กชัน อีโมจิ เบต้า"
   },
   "CHAT_INTERFACE$REACTION_FAILED": {
     "en": "Could not change your reaction. Please try again.",
@@ -47630,7 +47630,7 @@
     "uk": "Не вдалося змінити вашу реакцію. Спробуйте ще раз.",
     "ca": "No s'ha pogut canviar la teva reacció. Torna-ho a provar.",
     "id": "Tidak dapat mengubah reaksi Anda. Silakan coba lagi.",
-    "th": "Could not change your reaction. Please try again."
+    "th": "เปลี่ยนรีแอ็กชันไม่สำเร็จ ลองอีกครั้ง"
   },
   "SETTINGS$EXPERIMENTAL_LOAD_FAILED": {
     "en": "Could not load experimental features from the agent server.",
@@ -49454,7 +49454,7 @@
     "uk": "Розмова без назви",
     "ca": "Conversa sense títol",
     "id": "Percakapan tanpa judul",
-    "th": "Untitled conversation"
+    "th": "บทสนทนาไม่มีชื่อ"
   },
   "SETTINGS$APPS_BACKEND_WARNING": {
     "en": "Only approve apps you trust. The backend receives these credentials from the server secret store. App code can disclose them. No credential values are sent to this screen.",
@@ -51506,7 +51506,7 @@
     "uk": "Додати {{name}} до цієї розмови",
     "ca": "Afegeix {{name}} a aquesta conversa",
     "id": "Tambahkan {{name}} ke percakapan ini",
-    "th": "Add {{name}} to this conversation"
+    "th": "เพิ่ม {{name}} ในบทสนทนานี้"
   },
   "AUTOMATIONS$GROUP_BY_OWNER": {
     "en": "Group by owner",
