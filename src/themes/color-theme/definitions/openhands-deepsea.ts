@@ -14,6 +14,7 @@ export const openhandsDeepsea: ColorThemeDefinition = {
     "--cool-grey-500": "#7E8A9E",
     "--cool-grey-600": "#626D82",
     "--cool-grey-700": "#4B5468",
+    "--cool-grey-725": "#414A5C",
     "--cool-grey-800": "#383F50",
     "--cool-grey-900": "#2C313F",
     "--cool-grey-925": "#21252F",

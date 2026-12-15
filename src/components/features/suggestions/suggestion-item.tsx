@@ -44,7 +44,7 @@ export function SuggestionItem({ suggestion, onClick }: SuggestionItemProps) {
   return (
     <button
       type="button"
-      className="list-none border border-border-input rounded-composer hover:bg-surface-raised dark:hover:border-interactive-hover transition-colors flex-1 flex items-center justify-center cursor-pointer gap-2.5 h-13.75 px-4"
+      className="list-none border border-border-input rounded-composer composer-surface hover:bg-surface-raised dark:hover:border-interactive-hover transition-colors flex-1 flex items-center justify-center cursor-pointer gap-2.5 h-13.75 px-4"
       onClick={() => onClick(suggestion.value)}
     >
       {itemIcon}

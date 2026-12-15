@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { I18nKey } from "#/i18n/declaration";
 import { useProviderModels } from "#/hooks/query/use-provider-models";
 import { cn } from "#/utils/utils";
+import { statusToneBannerClassName } from "#/utils/status-tone-classes";
 
 interface FreeModelQuickPickProps {
   currentModel?: string;
@@ -78,7 +79,7 @@ export function FreeModelQuickPick({
               className={cn(
                 "rounded-full border px-3 py-1.5 text-xs transition-colors",
                 isActive
-                  ? "border-warning/50 bg-warning/10 text-warning"
+                  ? statusToneBannerClassName.warning
                   : "border-border text-foreground/80 hover:border-foreground/40 hover:text-foreground",
                 isDisabled && "cursor-not-allowed opacity-50",
               )}

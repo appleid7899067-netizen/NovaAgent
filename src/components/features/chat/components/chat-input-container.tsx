@@ -82,7 +82,7 @@ export function ChatInputContainer({
     <div
       ref={chatContainerRef}
       className={cn(
-        "bg-surface box-border content-stretch flex flex-col items-start justify-center p-4 relative rounded-composer w-full",
+        "bg-surface box-border content-stretch flex flex-col items-start justify-center p-4 relative rounded-composer composer-surface w-full",
         conversationMode === "plan" && "border border-planning-accent",
       )}
       onDragOver={(e) => onDragOver(e, disabled)}

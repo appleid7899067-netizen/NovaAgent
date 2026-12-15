@@ -1,4 +1,6 @@
 
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
 @import "./themes/color-theme/definitions/paper/newsreader.css";
 
 :root {
@@ -314,25 +316,6 @@ html[data-nova-wallpaper] [data-agent-server-ui] aside[data-app-sidebar] {
   ):focus-visible {
   outline: 2px solid color-mix(in srgb, var(--nova-accent) 65%, transparent);
   outline-offset: 2px;
-}
-
-/* The composer is the one control everyone uses; give it a clear edge and a
-   calm focus glow instead of blending into the canvas. */
-[data-agent-server-ui] .rounded-composer {
-  border: 1px solid var(--nova-hairline);
-  box-shadow:
-    inset 0 1px 0 0 color-mix(in srgb, #ffffff 6%, transparent),
-    0 18px 40px -28px rgba(0, 0, 0, 0.9);
-  transition:
-    border-color 160ms ease,
-    box-shadow 160ms ease;
-}
-
-[data-agent-server-ui] .rounded-composer:focus-within {
-  border-color: color-mix(in srgb, var(--nova-accent) 45%, transparent);
-  box-shadow:
-    0 0 0 3px color-mix(in srgb, var(--nova-accent) 16%, transparent),
-    0 18px 40px -28px rgba(0, 0, 0, 0.9);
 }
 
 /* Section headings stay small and evenly spaced so long settings pages scan
