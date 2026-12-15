@@ -4,7 +4,6 @@ import { I18nKey } from "#/i18n/declaration";
 import { useActiveBackendContext } from "#/contexts/active-backend-context";
 import { isNoBackend } from "#/api/backend-registry/active-store";
 import { cloudIntegrationsUrl } from "#/utils/cloud-integrations-url";
-import { cn } from "#/utils/utils";
 import {
   settingsNavIconSlotClassName,
   settingsNavRowClassName,
