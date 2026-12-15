@@ -38,3 +38,17 @@
   `pull_request_target` is blocked, so anything needing a write token on a bot PR
   must use `workflow_run` from main (see pr-label.yml, pr-artifacts-comment.yml,
   dependabot-auto-merge.yml). Those workflows must never check out PR code.
+
+## GitHub access and fork state (verified 2026-12-15)
+- This sandbox has NO GitHub credentials: no `GITHUB_TOKEN`, `gh` not logged in,
+  no ssh binary at all. Push fails with "No anonymous write access". Anonymous
+  read works (`git fetch https://github.com/... main`, REST API), so verify with
+  the API and hand the user a branch + push command instead of pushing.
+- `origin/main` was 595069e while local `main` was 9 commits ahead: earlier
+  sessions committed locally but never pushed. Never `git push origin main` as a
+  shortcut; branch from `FETCH_HEAD` and cherry-pick only the relevant commits.
+- The fork has no rulesets/branch protection, so `gh pr checks --required` fails
+  and `gh pr merge` needs no approval.
+- `Docker` runs on pull_request and pushes to `ghcr.io/openhands/*`, so it is red
+  on every PR in the fork; `test-and-build (ubuntu)` is red too until the
+  unpushed test fixes land. 8 Dependabot PRs were open, all red.
