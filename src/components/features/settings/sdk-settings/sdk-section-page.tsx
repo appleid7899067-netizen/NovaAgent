@@ -747,6 +747,18 @@ export function SdkSectionPage({
   // nested scroll region. Save actions are inline after the last field.
   const bodyClassName = "flex flex-col gap-8";
 
+  const renderedSections = resolvedSources.flatMap((src) => {
+    if (!src.filteredSchema) return [];
+    const sourceValues = valuesBySource[src.settingsSource] ?? {};
+    const visibleSections = getVisibleSettingsSections(
+      src.filteredSchema,
+      { ...flatValues, ...sourceValues },
+      view,
+      src.excludeKeys ?? EMPTY_EXCLUDE_KEYS,
+    );
+    return visibleSections.map((section) => ({ src, section, sourceValues }));
+  });
+
   return (
     <div
       data-testid={testId}
@@ -773,44 +785,41 @@ export function SdkSectionPage({
           onChange: handleFieldChange,
         })}
 
-        {resolvedSources.map((src) => {
-          if (!src.filteredSchema) return null;
-          const sourceValues = valuesBySource[src.settingsSource] ?? {};
-          const visibleSections = getVisibleSettingsSections(
-            src.filteredSchema,
-            { ...flatValues, ...sourceValues },
-            view,
-            src.excludeKeys ?? EMPTY_EXCLUDE_KEYS,
-          );
-          return visibleSections.map((section) => (
-            <section
-              key={`${src.settingsSource}:${section.key}`}
-              className="flex flex-col gap-4"
-            >
-              <div className="grid gap-4 xl:grid-cols-2">
-                {section.fields.map((field) => (
-                  <div
-                    key={field.key}
-                    className={
-                      FIELD_FULL_WIDTH_KEYS.has(field.key)
-                        ? "xl:col-span-2"
-                        : undefined
+        {renderedSections.map(({ src, section, sourceValues }, index) => (
+          <section
+            key={`${src.settingsSource}:${section.key}`}
+            className={`flex flex-col gap-4 ${
+              index > 0 ? "border-t border-border-subtle pt-6" : ""
+            }`}
+          >
+            {renderedSections.length > 1 && section.label ? (
+              <h3 className="text-sm font-medium text-text-secondary">
+                {section.label}
+              </h3>
+            ) : null}
+            <div className="grid gap-4 xl:grid-cols-2">
+              {section.fields.map((field) => (
+                <div
+                  key={field.key}
+                  className={
+                    FIELD_FULL_WIDTH_KEYS.has(field.key)
+                      ? "xl:col-span-2"
+                      : undefined
+                  }
+                >
+                  <SchemaField
+                    field={field}
+                    value={sourceValues[field.key]}
+                    isDisabled={isReadOnly}
+                    onChange={(nextValue) =>
+                      handleFieldChange(field.key, nextValue)
                     }
-                  >
-                    <SchemaField
-                      field={field}
-                      value={sourceValues[field.key]}
-                      isDisabled={isReadOnly}
-                      onChange={(nextValue) =>
-                        handleFieldChange(field.key, nextValue)
-                      }
-                    />
-                  </div>
-                ))}
-              </div>
-            </section>
-          ));
-        })}
+                  />
+                </div>
+              ))}
+            </div>
+          </section>
+        ))}
 
         {!isReadOnly && !hideSaveButton ? (
           <div className="flex justify-start pt-2">

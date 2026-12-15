@@ -13,6 +13,29 @@ import {
   OPENAI_SUBSCRIPTION_VENDOR,
 } from "#/constants/llm-subscription";
 
+/** Mock consent outlives a reload so the demo does not re-prompt every time. */
+const MOCK_CONSENT_STORAGE_KEY = "mock-user-consents-to-analytics";
+
+function readMockConsent(): boolean | null {
+  try {
+    const raw = window.localStorage.getItem(MOCK_CONSENT_STORAGE_KEY);
+    if (raw === "true") return true;
+    if (raw === "false") return false;
+  } catch {
+    /* storage unavailable */
+  }
+  return null;
+}
+
+function writeMockConsent(value: unknown): void {
+  if (typeof value !== "boolean") return;
+  try {
+    window.localStorage.setItem(MOCK_CONSENT_STORAGE_KEY, String(value));
+  } catch {
+    /* storage unavailable */
+  }
+}
+
 /** Simple recursive merge — objects merge, scalars overwrite. */
 function deepMerge(
   base: Record<string, unknown>,
@@ -1256,7 +1279,7 @@ export const SETTINGS_HANDLERS = [
 
     const DEFAULT_APP_PREFERENCES = {
       language: null,
-      user_consents_to_analytics: null,
+      user_consents_to_analytics: readMockConsent(),
       enable_sound_notifications: null,
       git_user_name: null,
       git_user_email: null,
@@ -1392,6 +1415,9 @@ export const SETTINGS_HANDLERS = [
         ...(existingMisc ?? {}),
       };
       if (body.misc_settings_diff.app_preferences) {
+        writeMockConsent(
+          body.misc_settings_diff.app_preferences.user_consents_to_analytics,
+        );
         nextMisc.app_preferences = {
           ...(existingMisc?.app_preferences ?? {}),
           ...body.misc_settings_diff.app_preferences,
