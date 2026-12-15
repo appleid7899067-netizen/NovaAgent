@@ -5,9 +5,11 @@ import { I18nKey } from "#/i18n/declaration";
 import SettingsIcon from "#/icons/settings-gear.svg?react";
 import CloseIcon from "#/icons/close.svg?react";
 import { SettingsNavRenderedItem } from "#/hooks/use-settings-nav-items";
+import { useSettingsNavSearch } from "#/hooks/use-settings-nav-search";
 import { SettingsNavHeader } from "./settings-nav-header";
 import { SettingsNavDivider } from "./settings-nav-divider";
 import { SettingsNavLink } from "./settings-nav-link";
+import { SettingsSearchInput } from "./settings-search";
 import { navInteractiveTransitionClassName } from "#/components/features/sidebar/sidebar-layout";
 import { AgentCanvasUpdateCard } from "#/components/features/settings/agent-canvas-update-card";
 import { BackendSyncedSettingsBadge } from "#/components/features/settings/backend-synced-settings-badge";
@@ -30,6 +32,8 @@ export function SettingsMobileDrawer({
   navigationItems,
 }: SettingsMobileDrawerProps) {
   const { t } = useTranslation("openhands");
+  const { query, setQuery, visibleItems, isSearching } =
+    useSettingsNavSearch(navigationItems);
 
   return (
     <>
@@ -69,8 +73,10 @@ export function SettingsMobileDrawer({
           </button>
         </div>
 
+        <SettingsSearchInput value={query} onChange={setQuery} />
+
         <div className="flex flex-col gap-2">
-          {navigationItems.map((renderedItem, index) => {
+          {visibleItems.map((renderedItem, index) => {
             if (renderedItem.type === "header") {
               return (
                 <SettingsNavHeader
@@ -93,8 +99,18 @@ export function SettingsMobileDrawer({
               />
             );
           })}
-          <IntegrationsSettingsLink />
-          <CloudSettingsLink />
+          {isSearching ? (
+            visibleItems.length === 0 ? (
+              <p className="px-2.5 py-2 text-sm text-muted">
+                {t(I18nKey.SETTINGS$SEARCH_NO_RESULTS)}
+              </p>
+            ) : null
+          ) : (
+            <>
+              <IntegrationsSettingsLink />
+              <CloudSettingsLink />
+            </>
+          )}
         </div>
 
         <div className="flex flex-col gap-2 px-2 pt-3">

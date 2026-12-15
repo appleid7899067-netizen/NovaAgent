@@ -15,6 +15,8 @@ export interface SettingsNavItem {
   text: string;
   /** Short grey subline under the page title (`settings.tsx`). */
   subtitle: string;
+  /** Extra search terms — the words users type that the label does not carry. */
+  keywords?: string[];
 }
 
 export const OSS_NAV_ITEMS: SettingsNavItem[] = [
@@ -25,12 +27,39 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     to: "/settings/app",
     text: "SETTINGS$NAV_APPLICATION",
     subtitle: "SETTINGS$PAGE_APPLICATION_SUBLINE",
+    keywords: [
+      "theme",
+      "color",
+      "language",
+      "font",
+      "wallpaper",
+      "sound",
+      "notifications",
+      "git",
+      "ธีม",
+      "สี",
+      "ภาษา",
+      "ฟอนต์",
+      "วอลเปเปอร์",
+      "เสียง",
+      "แจ้งเตือน",
+    ],
   },
   {
     icon: <RouteIcon className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/meta-llm",
     text: "SETTINGS$NAV_META_LLM",
     subtitle: "SETTINGS$PAGE_META_LLM_SUBLINE",
+    keywords: [
+      "model",
+      "llm",
+      "provider",
+      "api key",
+      "title",
+      "โมเดล",
+      "ผู้ให้บริการ",
+      "คีย์",
+    ],
   },
   {
     // The agent's ``agent_context`` section, whatever the schema exposes in it
@@ -41,30 +70,58 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     to: "/settings/agent-context",
     text: "SETTINGS$NAV_AGENT_CONTEXT",
     subtitle: "SETTINGS$PAGE_AGENT_CONTEXT_SUBLINE",
+    keywords: ["memory", "note", "recall", "ความจำ", "บันทึก", "จดจำ"],
   },
   {
     icon: <MemoryIcon width={16} height={16} />,
     to: "/settings/condenser",
     text: "SETTINGS$NAV_CONDENSER",
     subtitle: "SETTINGS$PAGE_CONDENSER_SUBLINE",
+    keywords: [
+      "condenser",
+      "summarize",
+      "history",
+      "context window",
+      "สรุป",
+      "ประวัติ",
+    ],
   },
   {
     icon: <Gauge className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/conversation-limits",
     text: "SETTINGS$NAV_CONVERSATION_LIMITS",
     subtitle: "SETTINGS$PAGE_CONVERSATION_LIMITS_SUBLINE",
+    keywords: ["limits", "tokens", "timeout", "steps", "จำกัด", "โทเคน", "เวลา"],
   },
   {
     icon: <Container className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/runtime",
     text: "SETTINGS$NAV_RUNTIME",
     subtitle: "SETTINGS$PAGE_RUNTIME_SUBLINE",
+    keywords: [
+      "docker",
+      "container",
+      "cpus",
+      "memory",
+      "runtime",
+      "คอนเทนเนอร์",
+      "ทรัพยากร",
+    ],
   },
   {
     icon: <Shield className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/verification",
     text: "SETTINGS$NAV_VERIFICATION",
     subtitle: "SETTINGS$PAGE_VERIFICATION_SUBLINE",
+    keywords: [
+      "critic",
+      "security",
+      "confirmation",
+      "analyzer",
+      "ตรวจสอบ",
+      "ยืนยัน",
+      "ความปลอดภัย",
+    ],
   },
   {
     // Experimental features the user turns on or off, listed by the agent server.
@@ -72,6 +129,14 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     to: "/settings/experimental",
     text: "SETTINGS$NAV_EXPERIMENTAL",
     subtitle: "SETTINGS$PAGE_EXPERIMENTAL_SUBLINE",
+    keywords: [
+      "experimental",
+      "beta",
+      "labs",
+      "feature flag",
+      "ทดลอง",
+      "ฟีเจอร์",
+    ],
   },
 ];
 

@@ -5,11 +5,13 @@ import { cn } from "#/utils/utils";
 import { Typography } from "#/ui/typography";
 import { I18nKey } from "#/i18n/declaration";
 import { SettingsNavRenderedItem } from "#/hooks/use-settings-nav-items";
+import { useSettingsNavSearch } from "#/hooks/use-settings-nav-search";
 import { AgentCanvasUpdateCard } from "#/components/features/settings/agent-canvas-update-card";
 import { BackendSyncedSettingsBadge } from "#/components/features/settings/backend-synced-settings-badge";
 import { CloudSettingsLink } from "#/components/features/settings/cloud-settings-link";
 import { IntegrationsSettingsLink } from "#/components/features/settings/integrations-settings-link";
 import { SettingsNavLink } from "./settings-nav-link";
+import { SettingsSearchInput } from "./settings-search";
 
 interface SettingsDesktopSidebarProps {
   navigationItems: SettingsNavRenderedItem[];
@@ -51,12 +53,24 @@ function SettingsNavigationLinks({
   navigationItems,
 }: SettingsDesktopSidebarProps) {
   const { t } = useTranslation("openhands");
-  const desktopNavItems = navigationItems.filter(
+  const { navigate } = useNavigation();
+  const { query, setQuery, visibleItems, isSearching, firstMatchPath } =
+    useSettingsNavSearch(navigationItems);
+  const desktopNavItems = visibleItems.filter(
     (item): item is Extract<SettingsNavRenderedItem, { type: "item" }> =>
       item.type === "item",
   );
+
   return (
     <div className="flex flex-col gap-0.5">
+      <SettingsSearchInput
+        value={query}
+        onChange={setQuery}
+        onSubmit={() => {
+          if (firstMatchPath) navigate(firstMatchPath);
+        }}
+        className="mb-1.5"
+      />
       {desktopNavItems.map((renderedItem) => (
         <SettingsNavLink
           key={renderedItem.item.to}
@@ -64,9 +78,19 @@ function SettingsNavigationLinks({
           testId={`sidebar-settings-${renderedItem.item.to}`}
         />
       ))}
-      <div className="my-1.5 border-t border-border-subtle" />
-      <IntegrationsSettingsLink />
-      <CloudSettingsLink />
+      {isSearching ? (
+        desktopNavItems.length === 0 ? (
+          <p className="px-2.5 py-2 text-sm text-muted">
+            {t(I18nKey.SETTINGS$SEARCH_NO_RESULTS)}
+          </p>
+        ) : null
+      ) : (
+        <>
+          <div className="my-1.5 border-t border-border-subtle" />
+          <IntegrationsSettingsLink />
+          <CloudSettingsLink />
+        </>
+      )}
     </div>
   );
 }

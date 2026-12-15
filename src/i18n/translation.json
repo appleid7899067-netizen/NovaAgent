@@ -54205,5 +54205,43 @@
     "ca": "Escriu proves per a això",
     "id": "Tulis tes untuk ini",
     "th": "เขียนเทสต์ให้หน่อย"
+  },
+  "SETTINGS$SEARCH_PLACEHOLDER": {
+    "en": "Search settings",
+    "ja": "設定を検索",
+    "zh-CN": "搜索设置",
+    "zh-TW": "搜尋設定",
+    "ko-KR": "설정 검색",
+    "no": "Søk i innstillinger",
+    "it": "Cerca impostazioni",
+    "pt": "Buscar configurações",
+    "es": "Buscar ajustes",
+    "ar": "البحث في الإعدادات",
+    "fr": "Rechercher dans les paramètres",
+    "tr": "Ayarlarda ara",
+    "de": "Einstellungen durchsuchen",
+    "uk": "Пошук налаштувань",
+    "ca": "Cerca configuració",
+    "id": "Cari pengaturan",
+    "th": "ค้นหาการตั้งค่า"
+  },
+  "SETTINGS$SEARCH_NO_RESULTS": {
+    "en": "No settings match your search",
+    "ja": "一致する設定がありません",
+    "zh-CN": "没有匹配的设置",
+    "zh-TW": "沒有符合的設定",
+    "ko-KR": "일치하는 설정이 없습니다",
+    "no": "Ingen innstillinger samsvarer med søket",
+    "it": "Nessuna impostazione corrisponde alla ricerca",
+    "pt": "Nenhuma configuração corresponde à pesquisa",
+    "es": "Ningún ajuste coincide con la búsqueda",
+    "ar": "لا توجد إعدادات تطابق بحثك",
+    "fr": "Aucun paramètre ne correspond à votre recherche",
+    "tr": "Aramanızla eşleşen ayar yok",
+    "de": "Keine Einstellung entspricht Ihrer Suche",
+    "uk": "Жодне налаштування не відповідає пошуку",
+    "ca": "Cap configuració coincideix amb la cerca",
+    "id": "Tidak ada pengaturan yang cocok",
+    "th": "ไม่พบการตั้งค่าที่ตรงกับคำค้น"
   }
 }
