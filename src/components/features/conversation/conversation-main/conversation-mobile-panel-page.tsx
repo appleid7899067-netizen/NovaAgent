@@ -39,7 +39,7 @@ export function ConversationMobilePanelPage({
 
   return (
     <div
-      data-testid="chat-panel"
+      data-nova-panel="true"
       className="flex h-full min-h-0 flex-col bg-surface"
     >
       <div

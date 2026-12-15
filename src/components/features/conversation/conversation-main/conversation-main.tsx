@@ -319,6 +319,7 @@ export function ConversationMain({ children }: { children?: ReactNode } = {}) {
             chat input doesn't slam the floor. */}
         <div
           data-testid="conversation-chat-panel"
+          data-nova-panel="true"
           {...chatEdgeSwipeHandlers}
           className={cn(
             "flex flex-col bg-canvas-base overflow-hidden",
@@ -446,7 +447,7 @@ export function ConversationMain({ children }: { children?: ReactNode } = {}) {
           >
             <div className="flex h-full w-full flex-col">
               <div
-                data-testid="chat-panel"
+                data-nova-panel="true"
                 className={cn(
                   "relative flex flex-col flex-1 min-h-0 bg-surface overflow-hidden",
                   !(isAutomationSetupMode && isAutomationAgentHidden) &&

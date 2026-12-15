@@ -333,6 +333,21 @@ describe("ConversationMain - Layout Transition Stability", () => {
     expect(screen.getByTestId("chat-interface")).toBeInTheDocument();
   });
 
+  it("marks the chat and tool panels as wallpaper surfaces", () => {
+    mockIsRightPanelShown = true;
+    renderConversationMain();
+
+    expect(screen.getByTestId("conversation-chat-panel")).toHaveAttribute(
+      "data-nova-panel",
+      "true",
+    );
+    expect(
+      screen
+        .getByTestId("conversation-right-panel")
+        .querySelector("[data-nova-panel]"),
+    ).not.toBeNull();
+  });
+
   it.each([
     ["desktop", false],
     ["mobile", true],

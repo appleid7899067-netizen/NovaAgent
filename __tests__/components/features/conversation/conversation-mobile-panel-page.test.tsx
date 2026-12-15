@@ -27,6 +27,17 @@ describe("ConversationMobilePanelPage", () => {
     expect(useConversationStore.getState().isRightPanelShown).toBe(true);
   });
 
+  it("marks the panel page as a wallpaper surface", () => {
+    const { container } = render(
+      <ConversationMobilePanelPage onNavigateBack={vi.fn()} />,
+    );
+
+    expect(container.firstElementChild).toHaveAttribute(
+      "data-nova-panel",
+      "true",
+    );
+  });
+
   it("calls onNavigateBack when the back button is clicked", () => {
     const onNavigateBack = vi.fn();
     render(<ConversationMobilePanelPage onNavigateBack={onNavigateBack} />);

@@ -215,10 +215,10 @@ html[data-nova-wallpaper] [data-agent-server-ui] aside[data-app-sidebar] {
   backdrop-filter: blur(16px);
 }
 
-/* The chat panel paints an opaque surface over the wallpaper, so the chat room
-   looked plain while the rest of the app showed the chosen background. Keep it
+/* The chat and tool panels paint an opaque surface over the wallpaper, so they
+   looked plain while the rest of the app showed the chosen background. Keep them
    translucent (like the sidebar) so both read as one surface. */
-html[data-nova-wallpaper] [data-agent-server-ui] [data-testid="chat-panel"] {
+html[data-nova-wallpaper] [data-agent-server-ui] [data-nova-panel] {
   background-color: color-mix(in srgb, var(--oh-color-base) 76%, transparent);
   backdrop-filter: blur(18px);
 }
