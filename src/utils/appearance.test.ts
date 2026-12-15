@@ -1,16 +1,21 @@
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   AVAILABLE_FONTS,
   AVAILABLE_WALLPAPERS,
   FONT_STORAGE_KEY,
+  STREAMING_STYLE_EVENT,
+  STREAMING_STYLE_STORAGE_KEY,
   WALLPAPER_CUSTOM_URL_STORAGE_KEY,
   WALLPAPER_STORAGE_KEY,
   applyAppearance,
   isSafeImageUrl,
   readPersistedFont,
+  readPersistedStreamingStyle,
   readPersistedWallpaper,
+  resolveStreamingStyle,
   resolveWallpaperBackground,
   setFont,
+  setStreamingStyle,
   setWallpaper,
 } from "./appearance";
 
@@ -21,6 +26,7 @@ describe("appearance", () => {
     window.localStorage.clear();
     delete root().dataset.novaFont;
     delete root().dataset.novaWallpaper;
+    delete root().dataset.novaStreaming;
     root().removeAttribute("style");
   });
 
@@ -112,5 +118,40 @@ describe("appearance", () => {
     expect(root().style.getPropertyValue("--nova-wallpaper")).toBe(
       'linear-gradient(rgba(6, 8, 12, 0.45), rgba(6, 8, 12, 0.65)), url("https://example.com/wall.jpg")',
     );
+  });
+  it("defaults the streaming style to fade and ignores unknown values", () => {
+    expect(readPersistedStreamingStyle()).toBe("fade");
+
+    window.localStorage.setItem(STREAMING_STYLE_STORAGE_KEY, "confetti");
+    expect(readPersistedStreamingStyle()).toBe("fade");
+  });
+
+  it("persists a streaming style, applies it, and tells the chat", () => {
+    const listener = vi.fn();
+    window.addEventListener(STREAMING_STYLE_EVENT, listener);
+
+    setStreamingStyle("typewriter");
+
+    window.removeEventListener(STREAMING_STYLE_EVENT, listener);
+    expect(window.localStorage.getItem(STREAMING_STYLE_STORAGE_KEY)).toBe(
+      "typewriter",
+    );
+    expect(root().dataset.novaStreaming).toBe("typewriter");
+    expect(listener).toHaveBeenCalledTimes(1);
+  });
+
+  it("maps every streaming style to the flags the chat reads", () => {
+    expect(resolveStreamingStyle("fade")).toMatchObject({
+      revealWords: true,
+      caret: false,
+    });
+    expect(resolveStreamingStyle("typewriter")).toMatchObject({
+      revealWords: false,
+      caret: true,
+    });
+    expect(resolveStreamingStyle("none")).toMatchObject({
+      revealWords: false,
+      caret: false,
+    });
   });
 });

@@ -24,9 +24,25 @@ export interface WallpaperOption {
   size?: string;
 }
 
+export type StreamingStyleKey =
+  "fade" | "caret" | "typewriter" | "shimmer" | "glow" | "none";
+
+export interface StreamingStyleOption {
+  key: StreamingStyleKey;
+  label: string;
+  /** Fade each word in as the reply grows. */
+  revealWords: boolean;
+  /** Blink a caret at the end of the reply (drawn in CSS). */
+  caret: boolean;
+}
+
 export const FONT_STORAGE_KEY = "novaagent.font";
 export const WALLPAPER_STORAGE_KEY = "novaagent.wallpaper";
 export const WALLPAPER_CUSTOM_URL_STORAGE_KEY = "novaagent.wallpaper.customUrl";
+export const STREAMING_STYLE_STORAGE_KEY = "novaagent.streamingStyle";
+
+/** Fired on `window` whenever the streaming style changes. */
+export const STREAMING_STYLE_EVENT = "novaagent:streaming-style";
 
 export const AVAILABLE_FONTS: readonly FontOption[] = [
   {
@@ -106,6 +122,20 @@ export const AVAILABLE_WALLPAPERS: readonly WallpaperOption[] = [
   { key: "custom", label: "Custom image URL…", background: "none" },
 ] as const;
 
+export const AVAILABLE_STREAMING_STYLES: readonly StreamingStyleOption[] = [
+  { key: "fade", label: "Fade in words", revealWords: true, caret: false },
+  { key: "caret", label: "Fade in + caret", revealWords: true, caret: true },
+  { key: "typewriter", label: "Typewriter", revealWords: false, caret: true },
+  { key: "shimmer", label: "Shimmer", revealWords: false, caret: false },
+  { key: "glow", label: "Glow", revealWords: true, caret: false },
+  {
+    key: "none",
+    label: "Instant (no animation)",
+    revealWords: false,
+    caret: false,
+  },
+] as const;
+
 const isBrowser = () => typeof window !== "undefined";
 
 function readStorage(key: string): string | null {
@@ -150,6 +180,31 @@ export function readPersistedWallpaper(): WallpaperKey {
 
 export function readPersistedWallpaperUrl(): string {
   return readStorage(WALLPAPER_CUSTOM_URL_STORAGE_KEY) ?? "";
+}
+
+export function readPersistedStreamingStyle(): StreamingStyleKey {
+  const stored = readStorage(STREAMING_STYLE_STORAGE_KEY);
+  return AVAILABLE_STREAMING_STYLES.some((style) => style.key === stored)
+    ? (stored as StreamingStyleKey)
+    : "fade";
+}
+
+export function resolveStreamingStyle(
+  key: StreamingStyleKey,
+): StreamingStyleOption {
+  return (
+    AVAILABLE_STREAMING_STYLES.find((style) => style.key === key) ??
+    AVAILABLE_STREAMING_STYLES[0]
+  );
+}
+
+export function setStreamingStyle(key: StreamingStyleKey) {
+  writeStorage(STREAMING_STYLE_STORAGE_KEY, key);
+  applyAppearance();
+  if (!isBrowser()) return;
+  // The chat is already mounted and reads the style from this event, so the
+  // change lands without a reload.
+  window.dispatchEvent(new Event(STREAMING_STYLE_EVENT));
 }
 
 export function setFont(key: FontKey) {
@@ -203,6 +258,8 @@ export function applyAppearance() {
     AVAILABLE_FONTS[0].stack;
   root.dataset.novaFont = font;
   root.style.setProperty("--nova-font-ui", stack);
+
+  root.dataset.novaStreaming = readPersistedStreamingStyle();
 
   const wallpaper = readPersistedWallpaper();
   const { background, color, size } = resolveWallpaperBackground(

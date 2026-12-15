@@ -18,6 +18,7 @@ import {
   USER_MESSAGE_LINE_HEIGHT_PX,
 } from "./user-message-body";
 import { copyToClipboard } from "#/utils/copy-to-clipboard";
+import { useStreamingStyle } from "#/hooks/use-streaming-style";
 import { displayErrorToast } from "#/utils/custom-toast-handlers";
 
 export type ChatMessagePendingStatus = "sending" | "error";
@@ -58,6 +59,7 @@ export function ChatMessage({
   isStreaming = false,
 }: React.PropsWithChildren<ChatMessageProps>) {
   const { t } = useTranslation("openhands");
+  const streamingStyle = useStreamingStyle();
   const [isHovering, setIsHovering] = React.useState(false);
   const [isCopy, setIsCopy] = React.useState(false);
   // A long user prompt's "view more" expansion survives a virtualized row
@@ -168,6 +170,7 @@ export function ChatMessage({
         allowHtml
         components={chatBubbleMarkdownComponents}
         streaming={isStreaming}
+        revealWords={streamingStyle.revealWords}
       >
         {message}
       </MarkdownRenderer>
@@ -180,6 +183,8 @@ export function ChatMessage({
     <article
       data-testid={`${type}-message`}
       data-pending-status={pendingStatus}
+      data-streaming={isStreaming ? "true" : undefined}
+      data-streaming-style={isStreaming ? streamingStyle.key : undefined}
       onMouseEnter={() => {
         setIsHovering(true);
       }}

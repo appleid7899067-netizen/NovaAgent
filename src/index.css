@@ -1,4 +1,3 @@
-
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
 
 @import "./themes/color-theme/definitions/paper/newsreader.css";
@@ -214,6 +213,120 @@ html[data-nova-wallpaper] [data-agent-server-ui] [data-testid="root-layout"] {
 html[data-nova-wallpaper] [data-agent-server-ui] aside[data-app-sidebar] {
   background-color: color-mix(in srgb, var(--oh-color-base) 74%, transparent);
   backdrop-filter: blur(16px);
+}
+
+/* ── novaagent streaming styles ───────────────────────────────────────── */
+/* The chat marks a reply still being written with data-streaming="true" and
+   the chosen animation lives on <html data-nova-streaming>. Styles only add
+   motion on top of the text, so a reply renders the same either way. */
+@keyframes nova-streaming-caret {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes nova-streaming-sweep {
+  from {
+    background-position: 130% 50%;
+  }
+  to {
+    background-position: -130% 50%;
+  }
+}
+
+@keyframes nova-streaming-glow {
+  0%,
+  100% {
+    text-shadow: 0 0 0 transparent;
+  }
+  50% {
+    text-shadow: 0 0 14px color-mix(in srgb, currentColor 45%, transparent);
+  }
+}
+
+html[data-nova-streaming="caret"]
+  [data-agent-server-ui]
+  [data-streaming="true"]
+  [data-testid="markdown-renderer"]
+  > :last-child::after,
+html[data-nova-streaming="typewriter"]
+  [data-agent-server-ui]
+  [data-streaming="true"]
+  [data-testid="markdown-renderer"]
+  > :last-child::after {
+  content: "";
+  display: inline-block;
+  width: 0.5ch;
+  height: 1.05em;
+  margin-left: 0.15ch;
+  vertical-align: text-bottom;
+  border-radius: 1px;
+  background-color: currentColor;
+  animation: nova-streaming-caret 1s steps(1, end) infinite;
+}
+
+/* The glyph fill is made transparent instead of `color`, so `currentColor`
+   in the gradient still resolves to the inherited text colour. */
+html[data-nova-streaming="shimmer"]
+  [data-agent-server-ui]
+  [data-streaming="true"]
+  [data-testid="markdown-renderer"] {
+  background-image: linear-gradient(
+    100deg,
+    currentColor 0%,
+    currentColor 38%,
+    color-mix(in srgb, currentColor 30%, transparent) 50%,
+    currentColor 62%,
+    currentColor 100%
+  );
+  background-size: 250% 100%;
+  background-repeat: no-repeat;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: nova-streaming-sweep 2.2s linear infinite;
+}
+
+/* Links and code keep their own colours inside the swept container. */
+html[data-nova-streaming="shimmer"]
+  [data-agent-server-ui]
+  [data-streaming="true"]
+  [data-testid="markdown-renderer"]
+  :is(a, code, kbd, samp, pre *) {
+  -webkit-text-fill-color: currentColor;
+}
+
+html[data-nova-streaming="glow"]
+  [data-agent-server-ui]
+  [data-streaming="true"]
+  [data-testid="markdown-renderer"] {
+  animation: nova-streaming-glow 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-nova-streaming]
+    [data-agent-server-ui]
+    [data-streaming="true"]
+    [data-testid="markdown-renderer"] {
+    animation: none;
+    background-image: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
+  }
+
+  html[data-nova-streaming]
+    [data-agent-server-ui]
+    [data-streaming="true"]
+    [data-testid="markdown-renderer"]
+    > :last-child::after {
+    display: none;
+  }
 }
 
 /* ── novaagent polish: softer surfaces, quieter chrome ────────────────── */

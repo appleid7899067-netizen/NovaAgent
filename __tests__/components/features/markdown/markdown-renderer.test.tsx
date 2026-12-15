@@ -568,4 +568,24 @@ describe("MarkdownRenderer conversation mentions", () => {
       );
     }
   });
+  it("wraps revealed words for the fade while a reply streams", () => {
+    const { container } = render(
+      <MarkdownRenderer streaming content="hello streamed world" />,
+    );
+    expect(
+      container.querySelectorAll("[data-stream-word]").length,
+    ).toBeGreaterThan(0);
+  });
+
+  it("skips the word fade when the streaming style does not use it", () => {
+    const { container } = render(
+      <MarkdownRenderer
+        streaming
+        revealWords={false}
+        content="hello streamed world"
+      />,
+    );
+    expect(container.querySelector("[data-stream-word]")).toBeNull();
+    expect(screen.getByText("hello streamed world")).toBeInTheDocument();
+  });
 });

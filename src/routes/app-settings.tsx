@@ -13,6 +13,7 @@ import { LanguageInput } from "#/components/features/settings/app-settings/langu
 import { ThemeInput } from "#/components/features/settings/app-settings/theme-input";
 import { FontInput } from "#/components/features/settings/app-settings/font-input";
 import { WallpaperInput } from "#/components/features/settings/app-settings/wallpaper-input";
+import { StreamingStyleInput } from "#/components/features/settings/app-settings/streaming-style-input";
 import { GettingStartedChecklistSwitch } from "#/components/features/settings/app-settings/getting-started-checklist-switch";
 import { RecommendedAutomationsSwitch } from "#/components/features/settings/app-settings/recommended-automations-switch";
 import { VoiceInputSettings } from "#/components/features/settings/app-settings/voice-input-settings";
@@ -220,6 +221,8 @@ function AppSettingsForm() {
           <FontInput />
 
           <WallpaperInput />
+
+          <StreamingStyleInput />
 
           <SettingsSwitch
             testId="enable-analytics-switch"

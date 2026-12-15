@@ -137,6 +137,12 @@ interface MarkdownRendererProps {
    * words fade in.
    */
   streaming?: boolean;
+  /**
+   * Fade each newly revealed word in. Streaming still parses incrementally
+   * when this is off, so a style without the word animation (typewriter,
+   * shimmer) keeps the same parse cost. Defaults to `true`.
+   */
+  revealWords?: boolean;
 }
 
 const remarkPlugins: PluggableList = [
@@ -202,7 +208,11 @@ const MarkdownBlock = React.memo(MarkdownBlockComponent);
  * record when each part was revealed. Text that is not an extension of the
  * previous render (a retry) starts over, shown at once.
  */
-function useStreamedMarkdownBlocks(text: string, streaming: boolean) {
+function useStreamedMarkdownBlocks(
+  text: string,
+  streaming: boolean,
+  revealWords: boolean,
+) {
   const previousRef = React.useRef({ text: "", offsets: [0] });
   const [clock] = React.useState(() => new RevealClock());
 
@@ -230,7 +240,7 @@ function useStreamedMarkdownBlocks(text: string, streaming: boolean) {
     }));
   }, [text, streaming, clock]);
 
-  return { blocks, clock: streaming ? clock : undefined };
+  return { blocks, clock: streaming && revealWords ? clock : undefined };
 }
 
 /**
@@ -254,6 +264,7 @@ function MarkdownRendererComponent({
   includeHeadings = false,
   allowHtml = true,
   streaming = false,
+  revealWords = true,
 }: MarkdownRendererProps) {
   // Build the components object with defaults and optional additions.
   // Memoized so streamed blocks that did not change skip re-rendering.
@@ -292,6 +303,7 @@ function MarkdownRendererComponent({
   const { blocks, clock } = useStreamedMarkdownBlocks(
     content ?? children ?? "",
     streaming,
+    revealWords,
   );
   const rehypePlugins = allowHtml ? htmlRehypePlugins : undefined;
 
