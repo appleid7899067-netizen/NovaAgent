@@ -19,3 +19,22 @@
   `bg-warning/10 text-warning` pairs; use `statusToneBadgeClassName` /
   `statusToneBannerClassName` from `src/utils/status-tone-classes.ts`.
 - Details, CI triage and the wallpaper bug: see 2026-12-13.md, 2026-12-15.md.
+
+## Working on this repo (NovaAgent)
+- Dev server: `./node_modules/.bin/react-router dev --port 12000 --host 0.0.0.0`. Settings routes render
+  only with a backend configured; for UI work run `VITE_MOCK_API=true` on another port and seed
+  localStorage `openhands-backends` + `openhands-active-backend` (same key in sessionStorage), then
+  dismiss the telemetry-consent modal and onboarding. Two dev servers plus a full `vitest run` can
+  exhaust container memory and restart the session — run the full suite alone.
+- Git identity does not survive a session restart; re-set `git config user.name openhands` /
+  `user.email openhands@all-hands.dev` before committing.
+
+## CI gating and Dependabot
+- PR checks come from several workflows, not just CI: `CI` (`test-and-build
+  (ubuntu|windows)`), `Mock-LLM E2E Tests`, `PR Artifacts`, `Windows npm install
+  E2E`, `pr`, `PR Description Check`. The "Release Tag" ruleset only requires
+  `test-and-build (ubuntu)`.
+- Dependabot PRs get a read-only GITHUB_TOKEN on `pull_request` and
+  `pull_request_target` is blocked, so anything needing a write token on a bot PR
+  must use `workflow_run` from main (see pr-label.yml, pr-artifacts-comment.yml,
+  dependabot-auto-merge.yml). Those workflows must never check out PR code.
