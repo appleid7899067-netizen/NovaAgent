@@ -5,7 +5,6 @@ import {
   DEFAULT_APPEARANCE_MODE,
   DEFAULT_THEME_FOR_APPEARANCE,
   type AppearanceMode,
-  isAppearanceMode,
   persistAppearanceMode,
   persistThemeForAppearance,
   prefersLightAppearance,
