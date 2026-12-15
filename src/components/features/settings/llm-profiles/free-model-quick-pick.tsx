@@ -34,7 +34,9 @@ export function FreeModelQuickPick({
   const { data: models = [] } = useProviderModels(OPENHANDS_PROVIDER);
 
   const freeModels = React.useMemo(() => {
-    const reported = models.filter((model) => model.free || model.default);
+    // `default` is a recommendation flag, not a price one: a default model can
+    // still require a key, so only `free` may surface here.
+    const reported = models.filter((model) => model.free);
     if (reported.length > 0) {
       const sorted = [...reported].sort((a, b) => a.name.localeCompare(b.name));
       const preferred = sorted.find((model) => model.default) ?? sorted[0];
