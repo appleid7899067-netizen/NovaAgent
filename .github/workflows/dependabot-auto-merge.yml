@@ -1,0 +1,136 @@
+name: dependabot auto-merge
+
+# Squash merges a Dependabot pull request once every check on the commit CI
+# tested is green.
+#
+# workflow_run, not pull_request: GitHub hands `pull_request` runs from
+# Dependabot a read-only GITHUB_TOKEN, so such a job cannot merge, and
+# pull_request_target is blocked in public repositories. workflow_run runs this
+# file from main, in the base repository, with a writable token. It is safe
+# because it never checks out or executes PR code — it reads the PR, its author
+# and its checks from the API, and refuses anything that is not a same-repo
+# Dependabot PR.
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dependabot-auto-merge-${{ github.event.workflow_run.head_branch }}
+  cancel-in-progress: true
+
+jobs:
+  auto-merge:
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    # CI allows 25 minutes and the E2E workflows run beside it; the wait below
+    # is bounded by TIMEOUT_SECONDS and must fit inside this.
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      pull-requests: write
+      checks: read
+      statuses: read
+    steps:
+      - name: Resolve the Dependabot pull request
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          TESTED_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+
+          # Resolve by head branch rather than workflow_run.pull_requests, which
+          # is empty for fork PRs and unreliable on some event types.
+          owner="${GITHUB_REPOSITORY%%/*}"
+          pr="$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&head=$owner:$HEAD_BRANCH" \
+            --jq '.[0] // empty')"
+          if [ -z "$pr" ]; then
+            echo "::notice::No open pull request for $HEAD_BRANCH; nothing to merge."
+            echo "number=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          number="$(jq -r '.number' <<<"$pr")"
+          author="$(jq -r '.user.login' <<<"$pr")"
+          head_repo="$(jq -r '.head.repo.full_name' <<<"$pr")"
+          head_sha="$(jq -r '.head.sha' <<<"$pr")"
+
+          # A branch named dependabot/... proves nothing; the author does.
+          if [ "$author" != "dependabot[bot]" ]; then
+            echo "::notice::PR #$number is authored by $author, not Dependabot; leaving it open."
+            echo "number=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "$head_repo" != "$GITHUB_REPOSITORY" ]; then
+            echo "::error::PR #$number comes from fork $head_repo; refusing to merge it automatically."
+            exit 1
+          fi
+          # A newer push has its own CI run, which decides on its own commit.
+          if [ "$head_sha" != "$TESTED_SHA" ]; then
+            echo "::notice::PR #$number is at $head_sha but CI ran on $TESTED_SHA; waiting for the newer run."
+            echo "number=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+      - name: Wait for every check on the tested commit
+        if: steps.pr.outputs.number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ steps.pr.outputs.number }}
+          TIMEOUT_SECONDS: "2400" # 40 min > CI job timeout (25) + queue slack
+          POLL_SECONDS: "20"
+        run: |
+          set -euo pipefail
+
+          deadline=$(( $(date +%s) + TIMEOUT_SECONDS ))
+          while :; do
+            # gh exits non-zero and prints nothing when no check has reported
+            # yet, which is a wait state, not a failure.
+            checks="$(gh pr checks "$PR_NUMBER" --json name,bucket 2>/dev/null || true)"
+            if ! jq -e 'type == "array"' <<<"${checks:-null}" >/dev/null 2>&1; then
+              checks='[]'
+            fi
+
+            total="$(jq 'length' <<<"$checks")"
+            pending="$(jq '[.[] | select(.bucket == "pending")] | length' <<<"$checks")"
+            failing="$(jq -r '[.[] | select(.bucket == "fail" or .bucket == "cancel")] | map(.name) | join(", ")' <<<"$checks")"
+
+            if [ -n "$failing" ]; then
+              echo "::error::Failing check(s) on PR #$PR_NUMBER: $failing. Leaving it open."
+              exit 1
+            fi
+            if [ "$total" -gt 0 ] && [ "$pending" -eq 0 ]; then
+              echo "::notice::All $total checks passed on PR #$PR_NUMBER."
+              break
+            fi
+            if [ "$(date +%s)" -ge "$deadline" ]; then
+              echo "::error::Timed out waiting for checks on PR #$PR_NUMBER ($pending of $total still pending)."
+              exit 1
+            fi
+            echo "Waiting: $pending of $total checks still pending…"
+            sleep "$POLL_SECONDS"
+          done
+
+      - name: Squash merge
+        if: steps.pr.outputs.number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ steps.pr.outputs.number }}
+          TESTED_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          # --match-head-commit refuses to merge if a push landed while the
+          # checks were being watched, so only the tested commit can merge.
+          gh pr merge "$PR_NUMBER" \
+            --squash \
+            --delete-branch \
+            --match-head-commit "$TESTED_SHA"
