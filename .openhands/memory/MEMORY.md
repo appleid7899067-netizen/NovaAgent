@@ -40,10 +40,16 @@
   dependabot-auto-merge.yml). Those workflows must never check out PR code.
 
 ## GitHub access and fork state (verified 2026-12-15)
-- This sandbox has NO GitHub credentials: no `GITHUB_TOKEN`, `gh` not logged in,
-  no ssh binary at all. Push fails with "No anonymous write access". Anonymous
-  read works (`git fetch https://github.com/... main`, REST API), so verify with
-  the API and hand the user a branch + push command instead of pushing.
+- GitHub write access comes from a repository deploy key ("Novanow",
+  SHA256:aueSUZOx2r0cUvOOOtj6Hsaud2m+tHrgEASOFWphXCg, read/write) held at
+  ~/.ssh/github_novaagent_ed25519, installed after `apt-get install
+  openssh-client` (the image ships no ssh at all). `ssh -T git@github.com`
+  authenticates as the repo, so branch pushes work.
+- A deploy key cannot call the API: `gh` is unauthenticated, there is no
+  `GITHUB_TOKEN`, and the `create_pr` tool fails with `Illegal header value
+  b'Bearer '`. PRs must be opened by the user from the compare link.
+- Anonymous read works (REST API, `git fetch https://...`), so repo state,
+  checks and PRs can be inspected without credentials.
 - `origin/main` was 595069e while local `main` was 9 commits ahead: earlier
   sessions committed locally but never pushed. Never `git push origin main` as a
   shortcut; branch from `FETCH_HEAD` and cherry-pick only the relevant commits.
