@@ -361,13 +361,13 @@ export function SidebarRailBody({
               )}
             />
             <SidebarNavLink
-              to="/mcp"
+              to="/tools"
               label={t(I18nKey.NAV$TOOLS)}
               testId="sidebar-tools-link"
               collapsed={collapsed}
               icon={<Wrench width={ICON_SIZE} height={ICON_SIZE} />}
               pinAction={buildPinAction(
-                "/mcp",
+                "/tools",
                 "sidebar-pin-home-toggle-tools",
               )}
             />

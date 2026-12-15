@@ -23,6 +23,7 @@ export default [
     route("plugins", "routes/skills-plugins.tsx"),
     route("apps", "routes/canvas-extensions.tsx"),
     route("extensions/:extensionName/*", "routes/canvas-extension-page.tsx"),
+    route("tools", "routes/tools.tsx"),
     route("mcp", "routes/mcp.tsx"),
     route("projects/:projectId", "routes/project.tsx"),
     route("settings", "routes/settings.tsx", [

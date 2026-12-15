@@ -841,7 +841,7 @@ describe("Sidebar", () => {
     );
     expect(screen.getByTestId("sidebar-tools-link")).toHaveAttribute(
       "href",
-      "/mcp",
+      "/tools",
     );
   });
 
