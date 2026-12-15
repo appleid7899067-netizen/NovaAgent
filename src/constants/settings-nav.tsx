@@ -4,6 +4,7 @@ import {
   Container,
   FlaskConical,
   Gauge,
+  Palette,
   Route as RouteIcon,
   Shield,
 } from "lucide-react";
@@ -136,6 +137,28 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
       "feature flag",
       "ทดลอง",
       "ฟีเจอร์",
+    ],
+  },
+  {
+    // The reference for the tokens every page draws from; it renders the live
+    // values, so it doubles as the place to check a theme before shipping.
+    icon: <Palette className="size-4" strokeWidth={2} aria-hidden />,
+    to: "/settings/design",
+    text: "SETTINGS$NAV_DESIGN",
+    subtitle: "SETTINGS$PAGE_DESIGN_SUBLINE",
+    keywords: [
+      "design",
+      "design system",
+      "tokens",
+      "colour",
+      "color",
+      "typography",
+      "spacing",
+      "radius",
+      "ดีไซน์",
+      "สี",
+      "ตัวอักษร",
+      "ระยะห่าง",
     ],
   },
 ];
