@@ -25,7 +25,12 @@ import {
 vi.mock("react-i18next", async (importOriginal) => ({
   ...(await importOriginal<typeof import("react-i18next")>()),
   useTranslation: () => ({
-    t: (key: string) => (key === "NAV$EXTENSIONS" ? "Apps" : key),
+    t: (key: string) =>
+      ({
+        NAV$EXTENSIONS: "Apps",
+        MARKETPLACES$KIND_PLUGIN: "Plugins",
+        MARKETPLACES$KIND_APP: "Apps",
+      })[key] ?? key,
     i18n: { language: "en", exists: () => false },
   }),
 }));

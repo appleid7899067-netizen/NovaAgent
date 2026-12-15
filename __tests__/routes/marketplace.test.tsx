@@ -508,12 +508,20 @@ describe("MarketplaceScreen: loading", () => {
   });
 
   it.each([
-    new HttpError(409, "Conflict", {}, "Settings file is corrupted"),
-    new HttpError(500, "Error", {}, "HTTP request failed (500)"),
-    new Error("Failed to fetch"),
+    {
+      failure: new HttpError(409, "Conflict", {}, "Settings file is corrupted"),
+      // The empty body carries no server message, so the panel falls back to
+      // the generic text instead of echoing the transport error.
+      message: "ERROR$GENERIC",
+    },
+    {
+      failure: new HttpError(500, "Error", {}, "HTTP request failed (500)"),
+      message: "ERROR$GENERIC",
+    },
+    { failure: new Error("Failed to fetch"), message: "Failed to fetch" },
   ])(
-    "says when the marketplaces cannot be listed ($message) and offers a retry",
-    async (failure) => {
+    "says when the marketplaces cannot be listed ($failure) and offers a retry",
+    async ({ failure, message }) => {
       const list = vi
         .spyOn(MarketplacesService, "list")
         .mockRejectedValueOnce(failure);
@@ -521,7 +529,7 @@ describe("MarketplaceScreen: loading", () => {
       renderScreen();
 
       const error = await screen.findByTestId("marketplace-sources-load-error");
-      expect(error).toHaveTextContent(failure.message);
+      expect(error).toHaveTextContent(message);
       expect(screen.queryByTestId(BUNDLED_ONLY_ENTRY)).toBeNull();
       await user.click(within(error).getByRole("button"));
 

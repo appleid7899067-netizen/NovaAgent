@@ -107,6 +107,7 @@ describe("mock agent-server discovery", () => {
       "claude-opus-4-5-20251101",
       "deepseek-v4-flash",
       "glm-5.2",
+      "qwen3-coder",
     ]);
 
     const providers = await fetchJson<{ providers: string[] }>(
@@ -117,6 +118,19 @@ describe("mock agent-server discovery", () => {
       "openai",
       "openhands",
       "sambanova",
+      "gemini",
+      "deepseek",
+      "moonshot",
+      "minimax",
+      "mistral",
+      "openrouter",
+      "groq",
+      "xai",
+      "together",
+      "fireworks",
+      "cerebras",
+      "ollama",
+      "qwen",
     ]);
   });
 
@@ -131,6 +145,19 @@ describe("mock agent-server discovery", () => {
       { name: "openai", verified: true },
       { name: "openhands", verified: true },
       { name: "sambanova", verified: false },
+      { name: "gemini", verified: true },
+      { name: "deepseek", verified: true },
+      { name: "moonshot", verified: true },
+      { name: "minimax", verified: true },
+      { name: "mistral", verified: true },
+      { name: "openrouter", verified: true },
+      { name: "groq", verified: true },
+      { name: "xai", verified: true },
+      { name: "together", verified: true },
+      { name: "fireworks", verified: true },
+      { name: "cerebras", verified: true },
+      { name: "ollama", verified: true },
+      { name: "qwen", verified: true },
     ]);
 
     const matching = await fetchJson<{ items: { name: string }[] }>(
@@ -139,6 +166,7 @@ describe("mock agent-server discovery", () => {
     expect(matching.items.map(({ name }) => name)).toEqual([
       "openai",
       "openhands",
+      "openrouter",
     ]);
 
     const unverified = await fetchJson<{
@@ -213,6 +241,13 @@ describe("mock agent-server discovery", () => {
       {
         provider: "openai",
         name: "gpt-4o-mini",
+        verified: false,
+        free: false,
+        default: false,
+      },
+      {
+        provider: "openai",
+        name: "gpt-5.5-mini",
         verified: false,
         free: false,
         default: false,
