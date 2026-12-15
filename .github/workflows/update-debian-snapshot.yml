@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   update-snapshot:
+    # Checkout authenticates as the OpenHands bot; a fork has no such token.
+    if: github.repository == 'OpenHands/OpenHands'
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:

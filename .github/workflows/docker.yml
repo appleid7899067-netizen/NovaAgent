@@ -45,11 +45,14 @@ jobs:
   build-and-push-image:
     name: Build & Push (${{ matrix.arch }})
     # Skip fork PRs — they cannot authenticate to GHCR.
+    # The image lives in the upstream ghcr namespace, which only the upstream
+    # repository can write to; a fork would fail at the push step.
     if: >
-      github.event_name == 'push' ||
-      github.event_name == 'workflow_dispatch' ||
-      (github.event_name == 'pull_request' &&
-       !github.event.pull_request.head.repo.fork)
+      github.repository == 'OpenHands/OpenHands' &&
+      (github.event_name == 'push' ||
+       github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'pull_request' &&
+        !github.event.pull_request.head.repo.fork))
     strategy:
       fail-fast: false
       matrix:
@@ -273,11 +276,14 @@ jobs:
   merge-manifests:
     name: Merge Multi-Arch Manifests
     needs: build-and-push-image
+    # The image lives in the upstream ghcr namespace, which only the upstream
+    # repository can write to; a fork would fail at the push step.
     if: >
-      github.event_name == 'push' ||
-      github.event_name == 'workflow_dispatch' ||
-      (github.event_name == 'pull_request' &&
-       !github.event.pull_request.head.repo.fork)
+      github.repository == 'OpenHands/OpenHands' &&
+      (github.event_name == 'push' ||
+       github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'pull_request' &&
+        !github.event.pull_request.head.repo.fork))
     runs-on: ubuntu-24.04
     steps:
       - name: Download build info artifacts

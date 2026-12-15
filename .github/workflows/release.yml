@@ -77,6 +77,8 @@ jobs:
 
   release-please:
     needs: await-required-checks
+    # Mints the org App token, so it only runs where that App is installed.
+    if: github.repository == 'OpenHands/OpenHands'
     permissions:
       contents: write
       pull-requests: write

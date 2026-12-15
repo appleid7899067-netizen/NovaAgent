@@ -39,6 +39,7 @@ jobs:
   bump-pins:
     # secrets: inherit forwards the org secrets RELEASE_APP_ID /
     # RELEASE_APP_PRIVATE_KEY that the reusable workflow needs.
+    if: github.repository == 'OpenHands/OpenHands'
     secrets: inherit
     uses: OpenHands/release-actions/.github/workflows/bump-pins.yml@main
     with:
