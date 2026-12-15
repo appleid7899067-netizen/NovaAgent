@@ -88,6 +88,11 @@ jobs:
           PR_NUMBER: ${{ steps.pr.outputs.number }}
           TIMEOUT_SECONDS: "2400" # 40 min > CI job timeout (25) + queue slack
           POLL_SECONDS: "20"
+          # Publishing workflows log in as the upstream organization and push
+          # to its registry, so they cannot pass in a fork and do not test the
+          # dependency bump. Everything else, including every test workflow,
+          # has to be green.
+          IGNORED_WORKFLOWS: "Docker"
         run: |
           set -euo pipefail
 
@@ -95,10 +100,14 @@ jobs:
           while :; do
             # gh exits non-zero and prints nothing when no check has reported
             # yet, which is a wait state, not a failure.
-            checks="$(gh pr checks "$PR_NUMBER" --json name,bucket 2>/dev/null || true)"
+            checks="$(gh pr checks "$PR_NUMBER" --json name,workflow,bucket 2>/dev/null || true)"
             if ! jq -e 'type == "array"' <<<"${checks:-null}" >/dev/null 2>&1; then
               checks='[]'
             fi
+            checks="$(jq --arg ignored "$IGNORED_WORKFLOWS" '
+              ($ignored | split(",") | map(gsub("^\\s+|\\s+$"; ""))) as $skip
+              | [.[] | select((.workflow // "") as $w | ($skip | index($w) | not))]
+            ' <<<"$checks")"
 
             total="$(jq 'length' <<<"$checks")"
             pending="$(jq '[.[] | select(.bucket == "pending")] | length' <<<"$checks")"

@@ -54,10 +54,23 @@ describe("Dependabot auto-merge workflow", () => {
 
   it("waits for every check and merges only the tested commit", () => {
     expect(workflow).toContain('gh pr checks "$PR_NUMBER"');
+    expect(workflow).toContain("--json name,workflow,bucket");
     expect(workflow).toContain('select(.bucket == "pending")');
     expect(workflow).toContain("--squash");
     expect(workflow).toContain('--match-head-commit "$TESTED_SHA"');
     expect(workflow).toContain("contents: write");
     expect(workflow).toContain("pull-requests: write");
+  });
+
+  it("excludes only registry-publishing workflows from the gate", () => {
+    const waitStep = workflow.match(
+      /- name: Wait for every check[\s\S]*?(?=\n {6}- name:)/,
+    )?.[0];
+
+    expect(waitStep).toBeTruthy();
+    // Docker pushes to the upstream org's GHCR, which a fork cannot do, so it
+    // must not hold a dependency bump open forever.
+    expect(waitStep).toContain('IGNORED_WORKFLOWS: "Docker"');
+    expect(waitStep).toContain("($skip | index($w) | not)");
   });
 });
