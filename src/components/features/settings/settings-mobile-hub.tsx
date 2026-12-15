@@ -2,11 +2,11 @@ import { useTranslation } from "react-i18next";
 import { Typography } from "#/ui/typography";
 import { I18nKey } from "#/i18n/declaration";
 import { SettingsNavRenderedItem } from "#/hooks/use-settings-nav-items";
-import { SidebarNavLink } from "#/components/features/sidebar/sidebar-nav-link";
 import { AgentCanvasUpdateCard } from "#/components/features/settings/agent-canvas-update-card";
 import { BackendSyncedSettingsBadge } from "#/components/features/settings/backend-synced-settings-badge";
 import { CloudSettingsLink } from "#/components/features/settings/cloud-settings-link";
 import { IntegrationsSettingsLink } from "#/components/features/settings/integrations-settings-link";
+import { SettingsNavLink } from "./settings-nav-link";
 
 interface SettingsMobileHubProps {
   navigationItems: SettingsNavRenderedItem[];
@@ -28,13 +28,10 @@ export function SettingsMobileHub({ navigationItems }: SettingsMobileHubProps) {
       <Typography.H2>{t(I18nKey.SETTINGS$TITLE)}</Typography.H2>
       <nav className="flex flex-col gap-0.5">
         {navItems.map((renderedItem) => (
-          <SidebarNavLink
+          <SettingsNavLink
             key={renderedItem.item.to}
-            to={renderedItem.item.to}
-            label={t(renderedItem.item.text as I18nKey)}
-            end
+            item={renderedItem.item}
             testId={`sidebar-settings-${renderedItem.item.to}`}
-            icon={renderedItem.item.icon}
           />
         ))}
         <IntegrationsSettingsLink />

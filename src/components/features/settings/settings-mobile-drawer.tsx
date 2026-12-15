@@ -89,6 +89,7 @@ export function SettingsMobileDrawer({
                 key={renderedItem.item.to}
                 item={renderedItem.item}
                 onClick={onCloseMobileMenu}
+                end
               />
             );
           })}

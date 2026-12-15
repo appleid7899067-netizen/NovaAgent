@@ -5,11 +5,11 @@ import { cn } from "#/utils/utils";
 import { Typography } from "#/ui/typography";
 import { I18nKey } from "#/i18n/declaration";
 import { SettingsNavRenderedItem } from "#/hooks/use-settings-nav-items";
-import { SidebarNavLink } from "#/components/features/sidebar/sidebar-nav-link";
 import { AgentCanvasUpdateCard } from "#/components/features/settings/agent-canvas-update-card";
 import { BackendSyncedSettingsBadge } from "#/components/features/settings/backend-synced-settings-badge";
 import { CloudSettingsLink } from "#/components/features/settings/cloud-settings-link";
 import { IntegrationsSettingsLink } from "#/components/features/settings/integrations-settings-link";
+import { SettingsNavLink } from "./settings-nav-link";
 
 interface SettingsDesktopSidebarProps {
   navigationItems: SettingsNavRenderedItem[];
@@ -29,18 +29,18 @@ export function SettingsDesktopSidebar({
     <aside
       data-testid="settings-navbar-desktop"
       className={cn(
-        "hidden lg:flex lg:w-65 lg:shrink-0 lg:flex-col lg:gap-2",
+        "hidden lg:flex lg:w-64 lg:shrink-0 lg:flex-col lg:gap-3",
         "lg:sticky lg:top-8 lg:self-start lg:pl-8",
       )}
     >
-      <Typography.Text className="px-2 text-sm font-normal text-contrast">
+      <Typography.Text className="px-2.5 text-base font-semibold leading-6 text-contrast">
         {t(I18nKey.SETTINGS$TITLE)}
       </Typography.Text>
       <SettingsNavigationLinks navigationItems={navigationItems} />
-      <div className="flex flex-col gap-2 px-2 pt-3">
+      <div className="flex flex-col gap-2 px-1 pt-2">
         <AgentCanvasUpdateCard />
       </div>
-      <div className="px-2 pt-3">
+      <div className="px-1 pt-1">
         <BackendSyncedSettingsBadge />
       </div>
     </aside>
@@ -56,16 +56,15 @@ function SettingsNavigationLinks({
       item.type === "item",
   );
   return (
-    <div className="flex flex-col gap-0.5 pt-0.5">
+    <div className="flex flex-col gap-0.5">
       {desktopNavItems.map((renderedItem) => (
-        <SidebarNavLink
+        <SettingsNavLink
           key={renderedItem.item.to}
-          to={renderedItem.item.to}
-          label={t(renderedItem.item.text as I18nKey)}
+          item={renderedItem.item}
           testId={`sidebar-settings-${renderedItem.item.to}`}
-          icon={renderedItem.item.icon}
         />
       ))}
+      <div className="my-1.5 border-t border-border-subtle" />
       <IntegrationsSettingsLink />
       <CloudSettingsLink />
     </div>

@@ -6,11 +6,9 @@ import { isNoBackend } from "#/api/backend-registry/active-store";
 import { getLockedCloudHost } from "#/api/agent-server-config";
 import { cn } from "#/utils/utils";
 import {
-  SIDEBAR_ICON_SLOT_CLASS,
-  SIDEBAR_ROW_INTERACTIVE_CLASS,
-  sidebarNavLabelClassName,
-  sidebarNavRowClassName,
-} from "#/components/features/sidebar/sidebar-layout";
+  settingsNavIconSlotClassName,
+  settingsNavRowClassName,
+} from "#/components/features/settings/settings-nav-link";
 
 /**
  * Renders only for cloud backends — local backends have no equivalent
@@ -38,15 +36,12 @@ export function CloudSettingsLink() {
       href={cloudSettingsUrl}
       target={isLockedToCloud ? undefined : "_blank"}
       rel={isLockedToCloud ? undefined : "noopener noreferrer"}
-      className={cn(
-        sidebarNavRowClassName({ collapsed: false }),
-        SIDEBAR_ROW_INTERACTIVE_CLASS.idle,
-      )}
+      className={settingsNavRowClassName(false)}
     >
-      <span className={SIDEBAR_ICON_SLOT_CLASS}>
+      <span className={settingsNavIconSlotClassName}>
         <Cloud className="size-4 shrink-0" aria-hidden />
       </span>
-      <span className={cn(sidebarNavLabelClassName(false), "flex-1")}>
+      <span className="flex-1 truncate">
         {t(I18nKey.SETTINGS$CLOUD_SETTINGS_LINK)}
       </span>
       {!isLockedToCloud && (

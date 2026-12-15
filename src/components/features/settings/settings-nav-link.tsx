@@ -1,47 +1,53 @@
 import { useTranslation } from "react-i18next";
 import { NavigationLink } from "#/components/shared/navigation-link";
 import { cn } from "#/utils/utils";
-import { Typography } from "#/ui/typography";
 import { I18nKey } from "#/i18n/declaration";
 import { SettingsNavItem } from "#/constants/settings-nav";
-import { navInteractiveTransitionClassName } from "#/components/features/sidebar/sidebar-layout";
+
+/**
+ * One settings row: quiet by default, a filled pill when active, so the rail
+ * reads as a list of destinations rather than a menu of actions.
+ */
+export function settingsNavRowClassName(isActive: boolean) {
+  return cn(
+    "group flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-sm leading-5",
+    "transition-colors duration-150",
+    isActive
+      ? "bg-tertiary font-medium text-contrast"
+      : "text-text-secondary hover:bg-surface-raised hover:text-contrast",
+  );
+}
+
+export const settingsNavIconSlotClassName =
+  "flex size-4 shrink-0 items-center justify-center";
 
 interface SettingsNavLinkProps {
   item: SettingsNavItem;
-  onClick: () => void;
+  onClick?: () => void;
+  testId?: string;
+  /** Exact-path matching; off by default so child routes keep the row lit. */
+  end?: boolean;
 }
 
-export function SettingsNavLink({ item, onClick }: SettingsNavLinkProps) {
+export function SettingsNavLink({
+  item,
+  onClick,
+  testId,
+  end = false,
+}: SettingsNavLinkProps) {
   const { t } = useTranslation("openhands");
   const { to, icon, text } = item;
 
   return (
     <NavigationLink
-      end
+      end={end}
       to={to}
       onClick={onClick}
-      className={({ isActive }) =>
-        cn(
-          "group flex items-center gap-3 p-1 sm:px-3.5 sm:py-2 rounded",
-          navInteractiveTransitionClassName,
-          isActive ? "bg-tertiary" : "hover:bg-surface-raised",
-          isActive ? "[&_*]:text-contrast" : "",
-        )
-      }
+      data-testid={testId}
+      className={({ isActive }) => settingsNavRowClassName(isActive)}
     >
-      <Typography.Text className="flex h-5 w-5 shrink-0 items-center justify-center text-muted group-hover:text-contrast">
-        {icon}
-      </Typography.Text>
-      <div className="min-w-0 flex-1 overflow-hidden">
-        <Typography.Text
-          className={cn(
-            "block truncate whitespace-nowrap text-muted group-hover:text-contrast",
-            "transition-transform duration-300 motion-reduce:transition-none group-hover:translate-x-1",
-          )}
-        >
-          {t(text as I18nKey)}
-        </Typography.Text>
-      </div>
+      <span className={settingsNavIconSlotClassName}>{icon}</span>
+      <span className="truncate">{t(text as I18nKey)}</span>
     </NavigationLink>
   );
 }

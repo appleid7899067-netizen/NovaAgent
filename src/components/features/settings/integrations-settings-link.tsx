@@ -6,11 +6,9 @@ import { isNoBackend } from "#/api/backend-registry/active-store";
 import { cloudIntegrationsUrl } from "#/utils/cloud-integrations-url";
 import { cn } from "#/utils/utils";
 import {
-  SIDEBAR_ICON_SLOT_CLASS,
-  SIDEBAR_ROW_INTERACTIVE_CLASS,
-  sidebarNavLabelClassName,
-  sidebarNavRowClassName,
-} from "#/components/features/sidebar/sidebar-layout";
+  settingsNavIconSlotClassName,
+  settingsNavRowClassName,
+} from "#/components/features/settings/settings-nav-link";
 
 /**
  * Renders only for cloud backends — local backends have no equivalent hosted
@@ -32,15 +30,12 @@ export function IntegrationsSettingsLink() {
       href={integrationsUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className={cn(
-        sidebarNavRowClassName({ collapsed: false }),
-        SIDEBAR_ROW_INTERACTIVE_CLASS.idle,
-      )}
+      className={settingsNavRowClassName(false)}
     >
-      <span className={SIDEBAR_ICON_SLOT_CLASS}>
+      <span className={settingsNavIconSlotClassName}>
         <Puzzle className="size-4 shrink-0" aria-hidden />
       </span>
-      <span className={cn(sidebarNavLabelClassName(false), "flex-1")}>
+      <span className="flex-1 truncate">
         {t(I18nKey.SETTINGS$INTEGRATIONS_SETTINGS_LINK)}
       </span>
       <ExternalLink className="size-4 shrink-0 text-muted" aria-hidden />
