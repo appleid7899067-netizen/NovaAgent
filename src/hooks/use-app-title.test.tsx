@@ -4,6 +4,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MemoryRouter, useParams } from "react-router";
 import { useUserConversation } from "./query/use-user-conversation";
 import { useAppTitle } from "./use-app-title";
+import { BRAND } from "#/constants/brand";
 import { useConversationStateStore } from "#/stores/conversation-state-store";
 import { ExecutionStatus } from "#/types/agent-server/core/base/common";
 
@@ -39,7 +40,7 @@ describe("useAppTitle", () => {
   it("returns the OSS app title outside conversations", async () => {
     const { result } = renderAppTitleHook();
 
-    await waitFor(() => expect(result.current).toBe("Nova"));
+    await waitFor(() => expect(result.current).toBe(BRAND.name));
   });
 
   it("returns the conversation title with the OSS app name", async () => {
@@ -51,7 +52,9 @@ describe("useAppTitle", () => {
 
     const { result } = renderAppTitleHook();
 
-    await waitFor(() => expect(result.current).toBe("My Conversation | Nova"));
+    await waitFor(() =>
+      expect(result.current).toBe(`My Conversation | ${BRAND.name}`),
+    );
   });
 
   it("returns the app name while conversation data is loading", async () => {
@@ -61,7 +64,7 @@ describe("useAppTitle", () => {
 
     const { result } = renderAppTitleHook();
 
-    await waitFor(() => expect(result.current).toBe("Nova"));
+    await waitFor(() => expect(result.current).toBe(BRAND.name));
   });
 
   it.each([
@@ -85,7 +88,7 @@ describe("useAppTitle", () => {
       const { result } = renderAppTitleHook();
 
       await waitFor(() =>
-        expect(result.current).toBe(`${emoji} My Conversation | Nova`),
+        expect(result.current).toBe(`${emoji} My Conversation | ${BRAND.name}`),
       );
     },
   );
@@ -103,7 +106,7 @@ describe("useAppTitle", () => {
     const { result } = renderAppTitleHook();
 
     await waitFor(() =>
-      expect(result.current).toBe("🟢 My Conversation | Nova"),
+      expect(result.current).toBe(`🟢 My Conversation | ${BRAND.name}`),
     );
   });
 
@@ -116,6 +119,8 @@ describe("useAppTitle", () => {
 
     const { result } = renderAppTitleHook();
 
-    await waitFor(() => expect(result.current).toBe("My Conversation | Nova"));
+    await waitFor(() =>
+      expect(result.current).toBe(`My Conversation | ${BRAND.name}`),
+    );
   });
 });

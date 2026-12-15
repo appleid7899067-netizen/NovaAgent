@@ -4,6 +4,7 @@ import { MemoryRouter, Route, Routes } from "react-router";
 import CanvasExtensionPage from "#/routes/canvas-extension-page";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { useAppTitle } from "#/hooks/use-app-title";
+import { BRAND } from "#/constants/brand";
 import CanvasExtensionsService from "#/api/canvas-extensions-service";
 import {
   setActiveSelection,
@@ -149,13 +150,16 @@ describe("CanvasExtensionsRuntimeProvider", () => {
   });
 
   it.each([
-    ["/extensions/demo-extension/dashboard", "Dashboard | Nova"],
-    ["/extensions/demo-extension/dashboard/nested", "Dashboard | Nova"],
-    ["/extensions/demo-extension/dashboard-other", "Nova"],
-    ["/extensions/demo-extension/DASHBOARD", "Nova"],
-    ["/extensions/demo-extension/%64ashboard", "Dashboard | Nova"],
-    ["/extensions/other/dashboard", "Nova"],
-    ["/", "Nova"],
+    ["/extensions/demo-extension/dashboard", `Dashboard | ${BRAND.name}`],
+    [
+      "/extensions/demo-extension/dashboard/nested",
+      `Dashboard | ${BRAND.name}`,
+    ],
+    ["/extensions/demo-extension/dashboard-other", BRAND.name],
+    ["/extensions/demo-extension/DASHBOARD", BRAND.name],
+    ["/extensions/demo-extension/%64ashboard", `Dashboard | ${BRAND.name}`],
+    ["/extensions/other/dashboard", BRAND.name],
+    ["/", BRAND.name],
   ])("sets the browser title for %s", async (path, expectedTitle) => {
     renderRuntime(
       async () => ({
@@ -172,7 +176,7 @@ describe("CanvasExtensionsRuntimeProvider", () => {
       expect(screen.getByTestId("page-count")).toHaveTextContent("1"),
     );
     expect(screen.getByTestId("app-title").textContent).toBe(expectedTitle);
-    if (expectedTitle === "Dashboard | Nova") {
+    if (expectedTitle === `Dashboard | ${BRAND.name}`) {
       expect(await screen.findByText("Dashboard mounted")).toBeInTheDocument();
     } else {
       expect(screen.queryByText("Dashboard mounted")).not.toBeInTheDocument();

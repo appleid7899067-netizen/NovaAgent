@@ -35,6 +35,7 @@ import {
   getEffectiveLocalBackend,
   isNoBackend,
 } from "#/api/backend-registry/active-store";
+import { BRAND } from "#/constants/brand";
 import type { Backend } from "#/api/backend-registry/types";
 import { useActiveBackendContext } from "#/contexts/active-backend-context";
 import {
@@ -337,11 +338,11 @@ export const links: LinksFunction = () => [
 ];
 
 export const meta: MetaFunction = () => [
-  { title: "Nova" },
-  { name: "theme-color", content: "#08090d" },
+  { title: BRAND.name },
+  { name: "theme-color", content: BRAND.themeColor },
   {
     name: "description",
-    content: "Nova — พื้นที่ทำงาน AI ที่เรียบง่าย เริ่มสร้างได้ทันที",
+    content: BRAND.description,
   },
 ];
 

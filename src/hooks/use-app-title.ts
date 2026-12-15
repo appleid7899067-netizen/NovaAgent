@@ -1,4 +1,5 @@
 import { useMatch, useParams } from "react-router";
+import { BRAND } from "#/constants/brand";
 import { useUserConversation } from "#/hooks/query/use-user-conversation";
 import { useConversationStateStore } from "#/stores/conversation-state-store";
 import { getAgentStateEmoji } from "#/utils/agent-state-emoji";
@@ -7,7 +8,7 @@ import {
   useCanvasExtensionsRuntime,
 } from "#/components/features/canvas-extensions/canvas-extensions-runtime";
 
-const APP_TITLE = "Nova";
+const APP_TITLE = BRAND.name;
 
 export const useAppTitle = () => {
   const appRoute = useMatch("/extensions/:extensionName/*");

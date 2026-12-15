@@ -96,6 +96,14 @@ describe("brand consistency", () => {
     expect(offenders).toEqual([]);
   });
 
+  it("speaks of PANUPHAN, never the old working title", () => {
+    const offenders = Object.entries(catalog)
+      .filter(([, entry]) => /\bNova(Agent)?\b/.test(valuesOf(entry)))
+      .map(([key]) => key);
+
+    expect(offenders).toEqual([]);
+  });
+
   it("keeps the allowlist free of dead entries", () => {
     const stale = [...EXTERNAL_PRODUCT_KEYS].filter(
       (key) => !catalog[key] || !/OpenHands/.test(valuesOf(catalog[key])),
