@@ -4,6 +4,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Factory,
+  LayoutDashboard,
   Plus,
   Server,
   Settings,
@@ -264,6 +265,17 @@ export function SidebarRailBody({
         ) : (
           <>
             <CommandMenuTrigger collapsed={collapsed} />
+            <SidebarNavLink
+              to="/dashboard"
+              label={t(I18nKey.NAV$DASHBOARD)}
+              testId="sidebar-dashboard-link"
+              collapsed={collapsed}
+              icon={<LayoutDashboard width={ICON_SIZE} height={ICON_SIZE} />}
+              pinAction={buildPinAction(
+                "/dashboard",
+                "sidebar-pin-home-toggle-dashboard",
+              )}
+            />
             <SidebarNavLink
               to="/conversations"
               end
