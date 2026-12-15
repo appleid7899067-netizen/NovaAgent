@@ -14,6 +14,7 @@ import { ThemeInput } from "#/components/features/settings/app-settings/theme-in
 import { FontInput } from "#/components/features/settings/app-settings/font-input";
 import { WallpaperInput } from "#/components/features/settings/app-settings/wallpaper-input";
 import { StreamingStyleInput } from "#/components/features/settings/app-settings/streaming-style-input";
+import { ChatFollowUpsSwitch } from "#/components/features/settings/app-settings/chat-follow-ups-switch";
 import { GettingStartedChecklistSwitch } from "#/components/features/settings/app-settings/getting-started-checklist-switch";
 import { RecommendedAutomationsSwitch } from "#/components/features/settings/app-settings/recommended-automations-switch";
 import { VoiceInputSettings } from "#/components/features/settings/app-settings/voice-input-settings";
@@ -223,6 +224,8 @@ function AppSettingsForm() {
           <WallpaperInput />
 
           <StreamingStyleInput />
+
+          <ChatFollowUpsSwitch />
 
           <SettingsSwitch
             testId="enable-analytics-switch"

@@ -360,6 +360,11 @@ html[data-nova-streaming="glow"]
   );
 }
 
+/* Follow-up chips pick up the same accent on hover. */
+[data-agent-server-ui] [data-testid="chat-follow-ups"] button:hover {
+  border-color: color-mix(in srgb, var(--nova-accent) 45%, transparent);
+}
+
 /* ── novaagent polish: softer surfaces, quieter chrome ────────────────── */
 :root {
   --oh-radius: 12px;

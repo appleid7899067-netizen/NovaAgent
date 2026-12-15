@@ -2,6 +2,7 @@ import React from "react";
 import { useTranslation } from "react-i18next";
 import { MessageEvent } from "#/types/agent-server/core";
 import { ChatMessage } from "../../../features/chat/chat-message";
+import { FollowUpSuggestions } from "#/components/features/chat/follow-up-suggestions";
 import {
   MessageReactions,
   useMessageReactions,
@@ -44,6 +45,7 @@ function UserAssistantEventMessageComponent({
   event,
   suppressReasoning = false,
   isFromPlanningAgent,
+  isLastMessage,
 }: UserAssistantEventMessageProps) {
   const { t } = useTranslation("openhands");
   const { conversationId } = useOptionalConversationId();
@@ -195,6 +197,9 @@ function UserAssistantEventMessageComponent({
         {editedText !== undefined && <MessageEditedMark />}
         {reactions.visible && <MessageReactions state={reactions} />}
       </ChatMessage>
+      {event.source === "agent" && isLastMessage && (
+        <FollowUpSuggestions message={displayMessage} />
+      )}
       {event.source === "agent" && event.critic_result != null && (
         <CriticResultDisplay criticResult={event.critic_result} />
       )}
