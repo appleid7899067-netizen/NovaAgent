@@ -59,15 +59,18 @@ import {
   useCurrentPathGetter,
 } from "#/context/navigation-context";
 import {
-  applyColorTheme,
+  setAppearanceMode,
   COLOR_THEME_BOOTSTRAP_SCRIPT,
-  readPersistedColorTheme,
+  readPersistedAppearanceMode,
+  startAppearanceSync,
+  subscribeColorTheme,
 } from "#/themes/color-themes";
 
 /** Applies the persisted palette before paint; useEffect lands a frame late. */
 function ColorThemeApplier() {
   React.useLayoutEffect(() => {
-    applyColorTheme(readPersistedColorTheme());
+    setAppearanceMode(readPersistedAppearanceMode());
+    return startAppearanceSync();
   }, []);
   return null;
 }
@@ -349,6 +352,9 @@ export const meta: MetaFunction = () => [
 export default function App() {
   React.useEffect(() => {
     applyAppearance();
+    // The wallpaper base colour depends on the active palette's appearance,
+    // so repaint it whenever the theme changes (including system switches).
+    return subscribeColorTheme(applyAppearance);
   }, []);
 
   // Flag-based gate: in public mode (VITE_AUTH_REQUIRED=true) with no

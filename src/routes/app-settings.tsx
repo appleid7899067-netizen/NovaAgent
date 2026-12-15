@@ -11,6 +11,7 @@ import { SettingsInput } from "#/components/features/settings/settings-input";
 import { I18nKey } from "#/i18n/declaration";
 import { LanguageInput } from "#/components/features/settings/app-settings/language-input";
 import { ThemeInput } from "#/components/features/settings/app-settings/theme-input";
+import { AppearanceInput } from "#/components/features/settings/app-settings/appearance-input";
 import { FontInput } from "#/components/features/settings/app-settings/font-input";
 import { WallpaperInput } from "#/components/features/settings/app-settings/wallpaper-input";
 import { StreamingStyleInput } from "#/components/features/settings/app-settings/streaming-style-input";
@@ -216,6 +217,8 @@ function AppSettingsForm() {
             defaultKey={settings.language}
             onChange={checkIfLanguageInputHasChanged}
           />
+
+          <AppearanceInput />
 
           <ThemeInput />
 

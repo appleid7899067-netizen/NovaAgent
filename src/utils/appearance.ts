@@ -1,3 +1,5 @@
+import { COLOR_THEMES, getActiveColorTheme } from "#/themes/color-themes";
+
 export type FontKey =
   | "system"
   | "inter"
@@ -226,6 +228,7 @@ export function setWallpaper(key: WallpaperKey, customUrl?: string) {
 export function resolveWallpaperBackground(
   key: WallpaperKey,
   customUrl: string,
+  appearance: "dark" | "light" = "dark",
 ): { background: string; color?: string; size?: string } {
   if (key === "custom") {
     if (!isSafeImageUrl(customUrl)) return { background: "none" };
@@ -239,7 +242,9 @@ export function resolveWallpaperBackground(
   const preset = AVAILABLE_WALLPAPERS.find((item) => item.key === key);
   return {
     background: preset?.background ?? "none",
-    color: preset?.color,
+    // The presets carry a dark base colour; under a light palette that would
+    // leave the shell dark, so let the palette paint the base instead.
+    color: appearance === "light" ? "var(--oh-color-base)" : preset?.color,
     size: preset?.size,
   };
 }
@@ -265,6 +270,7 @@ export function applyAppearance() {
   const { background, color, size } = resolveWallpaperBackground(
     wallpaper,
     readPersistedWallpaperUrl(),
+    COLOR_THEMES[getActiveColorTheme()].appearance,
   );
 
   if (wallpaper === "none" || background === "none") {

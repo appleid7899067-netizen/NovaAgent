@@ -21,11 +21,29 @@ export {
 
 export {
   applyColorTheme,
+  setAppearanceMode,
   COLOR_THEME_BOOTSTRAP_SCRIPT,
+  getAppearanceMode,
   getColorThemeCss,
   getActiveColorTheme,
   persistColorTheme,
   readPersistedColorTheme,
   setColorTheme,
+  startAppearanceSync,
+  subscribeAppearanceMode,
   subscribeColorTheme,
 } from "./color-theme/runtime";
+
+export {
+  APPEARANCE_STORAGE_KEY,
+  DEFAULT_APPEARANCE_MODE,
+  DEFAULT_THEME_FOR_APPEARANCE,
+  type AppearanceMode,
+  isAppearanceMode,
+  persistAppearanceMode,
+  persistThemeForAppearance,
+  prefersLightAppearance,
+  readPersistedAppearanceMode,
+  readThemeForAppearance,
+  resolveAppearance,
+} from "./color-theme/appearance";

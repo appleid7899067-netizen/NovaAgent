@@ -18,6 +18,7 @@ import {
   setStreamingStyle,
   setWallpaper,
 } from "./appearance";
+import { applyColorTheme } from "#/themes/color-themes";
 
 const root = () => document.documentElement;
 
@@ -80,6 +81,27 @@ describe("appearance", () => {
       expect(preset.background).not.toMatch(/#[0-9a-f]{3,8}\s*$/i);
       expect(preset.color).toMatch(/^#/);
     }
+  });
+
+  it("lets a light palette paint the wallpaper base instead of the dark preset", () => {
+    expect(resolveWallpaperBackground("aurora", "", "dark").color).toBe(
+      AVAILABLE_WALLPAPERS.find((preset) => preset.key === "aurora")!.color,
+    );
+    expect(resolveWallpaperBackground("aurora", "", "light").color).toBe(
+      "var(--oh-color-base)",
+    );
+
+    applyColorTheme("light-plus");
+    setWallpaper("aurora");
+    expect(root().style.getPropertyValue("--nova-wallpaper-color")).toBe(
+      "var(--oh-color-base)",
+    );
+
+    applyColorTheme("openhands-neutral");
+    applyAppearance();
+    expect(root().style.getPropertyValue("--nova-wallpaper-color")).toMatch(
+      /^#/,
+    );
   });
 
   it("only accepts http(s), local and image data URLs", () => {

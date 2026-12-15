@@ -1,9 +1,25 @@
 import { type ColorThemeKey } from "./types";
 import { COLOR_THEMES, DEFAULT_COLOR_THEME } from "./definitions";
+import {
+  APPEARANCE_STORAGE_KEY,
+  DEFAULT_APPEARANCE_MODE,
+  DEFAULT_THEME_FOR_APPEARANCE,
+  type AppearanceMode,
+  isAppearanceMode,
+  persistAppearanceMode,
+  persistThemeForAppearance,
+  prefersLightAppearance,
+  readPersistedAppearanceMode,
+  readThemeForAppearance,
+  resolveAppearance,
+} from "./appearance";
 
 const STORAGE_KEY = "openhands-color-theme";
+const THEME_BY_APPEARANCE_STORAGE_PREFIX = "openhands-color-theme.";
 let activeColorTheme: ColorThemeKey | null = null;
+let activeAppearanceMode: AppearanceMode | null = null;
 const colorThemeListeners = new Set<() => void>();
+const appearanceListeners = new Set<() => void>();
 
 /** Read the persisted theme key from localStorage, falling back to the default. */
 export function readPersistedColorTheme(): ColorThemeKey {
@@ -41,6 +57,53 @@ export function subscribeColorTheme(listener: () => void): () => void {
 export function setColorTheme(key: ColorThemeKey): void {
   applyColorTheme(key);
   persistColorTheme(key);
+  // Remember the palette for its appearance so switching Dark/Light/System
+  // later returns to the palette the user last chose for that side.
+  persistThemeForAppearance(key);
+  activeAppearanceMode = COLOR_THEMES[key].appearance;
+  persistAppearanceMode(activeAppearanceMode);
+  for (const listener of appearanceListeners) listener();
+}
+
+/** The mode the UI should show: an explicit choice or the legacy palette's. */
+export function getAppearanceMode(): AppearanceMode {
+  return activeAppearanceMode ?? readPersistedAppearanceMode();
+}
+
+export function subscribeAppearanceMode(listener: () => void): () => void {
+  appearanceListeners.add(listener);
+  return () => appearanceListeners.delete(listener);
+}
+
+/**
+ * Apply the palette that belongs to a mode (resolving `system` from the OS)
+ * and remember the mode. The palette itself stays a separate choice.
+ */
+export function setAppearanceMode(mode: AppearanceMode): void {
+  const appearance = resolveAppearance(mode, prefersLightAppearance());
+  applyColorTheme(readThemeForAppearance(appearance));
+  activeAppearanceMode = mode;
+  persistAppearanceMode(mode);
+  for (const listener of appearanceListeners) listener();
+}
+
+/**
+ * Follow OS appearance changes while `system` is selected. Returns a cleanup
+ * for the caller's effect; non-system modes ignore the event.
+ */
+export function startAppearanceSync(): () => void {
+  if (
+    typeof window === "undefined" ||
+    typeof window.matchMedia !== "function"
+  ) {
+    return () => {};
+  }
+  const query = window.matchMedia("(prefers-color-scheme: light)");
+  const onChange = () => {
+    if (readPersistedAppearanceMode() === "system") setAppearanceMode("system");
+  };
+  query.addEventListener?.("change", onChange);
+  return () => query.removeEventListener?.("change", onChange);
 }
 
 const THEME_STYLE_TAG_ID = "oh-color-theme-override";
@@ -124,8 +187,21 @@ export function applyColorTheme(key: ColorThemeKey): void {
 /** Runs in the document head before the body paints or React hydrates. */
 export const COLOR_THEME_BOOTSTRAP_SCRIPT = `(() => {
   const themes = ${JSON.stringify(Object.fromEntries(Object.keys(COLOR_THEMES).map((key) => [key, { css: getColorThemeCss(key as ColorThemeKey), appearance: COLOR_THEMES[key as ColorThemeKey].appearance }]))).replace(/</g, "\\u003c")};
-  let key = ${JSON.stringify(DEFAULT_COLOR_THEME)};
-  try { const stored = localStorage.getItem(${JSON.stringify(STORAGE_KEY)}); if (Object.hasOwn(themes, stored)) key = stored; } catch {}
+  const appearanceKey = ${JSON.stringify(APPEARANCE_STORAGE_KEY)};
+  const themePrefix = ${JSON.stringify(THEME_BY_APPEARANCE_STORAGE_PREFIX)};
+  const defaults = ${JSON.stringify(DEFAULT_THEME_FOR_APPEARANCE)};
+  const read = (key) => { try { return localStorage.getItem(key); } catch { return null; } };
+  const storedMode = read(appearanceKey);
+  const validMode = storedMode === "dark" || storedMode === "light" || storedMode === "system";
+  const legacy = read(${JSON.stringify(STORAGE_KEY)});
+  const legacyAppearance = legacy && themes[legacy] ? themes[legacy].appearance : null;
+  const prefersLight = !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches);
+  const mode = validMode ? storedMode : (legacyAppearance || ${JSON.stringify(DEFAULT_APPEARANCE_MODE)});
+  const appearance = mode === "system" ? (prefersLight ? "light" : "dark") : mode;
+  let key = defaults[appearance];
+  const perAppearance = read(themePrefix + appearance);
+  if (perAppearance && themes[perAppearance] && themes[perAppearance].appearance === appearance) key = perAppearance;
+  else if (legacy && themes[legacy] && themes[legacy].appearance === appearance) key = legacy;
   const style = document.createElement('style');
   style.id = ${JSON.stringify(THEME_STYLE_TAG_ID)};
   style.textContent = themes[key].css;
