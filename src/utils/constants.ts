@@ -1,4 +1,5 @@
 import { SlashCommandItem } from "#/hooks/chat/use-slash-command";
+import { I18nKey } from "#/i18n/declaration";
 
 export const JSON_VIEW_THEME = {
   base00: "transparent", // background
@@ -61,6 +62,7 @@ export const BUILT_IN_COMMANDS: SlashCommandItem[] = [
       triggers: ["/new"],
     },
     command: "/new",
+    descriptionKey: I18nKey.SLASH_COMMAND$NEW_DESCRIPTION,
   },
   {
     skill: {
@@ -71,6 +73,7 @@ export const BUILT_IN_COMMANDS: SlashCommandItem[] = [
       triggers: [BTW_COMMAND],
     },
     command: BTW_COMMAND,
+    descriptionKey: I18nKey.SLASH_COMMAND$BTW_DESCRIPTION,
   },
   {
     skill: {
@@ -82,6 +85,7 @@ export const BUILT_IN_COMMANDS: SlashCommandItem[] = [
       triggers: [MODEL_COMMAND],
     },
     command: MODEL_COMMAND,
+    descriptionKey: I18nKey.SLASH_COMMAND$MODEL_DESCRIPTION,
   },
   {
     skill: {
@@ -93,6 +97,7 @@ export const BUILT_IN_COMMANDS: SlashCommandItem[] = [
       triggers: [GOAL_COMMAND],
     },
     command: GOAL_COMMAND,
+    descriptionKey: I18nKey.SLASH_COMMAND$GOAL_DESCRIPTION,
   },
   {
     skill: {
@@ -104,6 +109,7 @@ export const BUILT_IN_COMMANDS: SlashCommandItem[] = [
       triggers: [PLAN_COMMAND],
     },
     command: PLAN_COMMAND,
+    descriptionKey: I18nKey.SLASH_COMMAND$PLAN_DESCRIPTION,
   },
   {
     skill: {
@@ -115,6 +121,7 @@ export const BUILT_IN_COMMANDS: SlashCommandItem[] = [
       triggers: [CODE_COMMAND],
     },
     command: CODE_COMMAND,
+    descriptionKey: I18nKey.SLASH_COMMAND$CODE_DESCRIPTION,
   },
 ];
 

@@ -6,6 +6,7 @@ import { useActiveBackend } from "#/contexts/active-backend-context";
 import { useLlmProfiles } from "#/hooks/query/use-llm-profiles";
 import { useFreeModels } from "#/hooks/query/use-free-models";
 import { formatModelNameForDisplay } from "#/utils/format-model-name";
+import type { I18nKey } from "#/i18n/declaration";
 
 export type SlashCommandSkill = SkillInfo;
 
@@ -13,6 +14,11 @@ export interface SlashCommandItem {
   skill: SlashCommandSkill;
   /** The slash command string, e.g. "/random-number" */
   command: string;
+  /**
+   * Built-in commands ship an English `skill.content` for the agent; the menu
+   * shows this key instead so the row follows the UI language.
+   */
+  descriptionKey?: I18nKey;
 }
 
 type SlashCompletionKind = "command" | "model-profile";
