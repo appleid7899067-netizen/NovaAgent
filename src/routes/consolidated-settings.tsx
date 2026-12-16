@@ -125,7 +125,7 @@ export default function ConsolidatedSettingsScreen() {
       </SettingsSection>
 
       <SettingsSection id="llm" title={t(I18nKey.SETTINGS$NAV_LLM)}>
-        <LlmSettingsScreen embedded hideSaveButton />
+        <LlmSettingsScreen embedded />
       </SettingsSection>
 
       {isCloud && (
@@ -138,7 +138,7 @@ export default function ConsolidatedSettingsScreen() {
         <SecretsSettingsScreen />
       </SettingsSection>
 
-      <SettingsSection id="mcp" title={t(I18nKey.MCP$MCP_TAB)}>
+      <SettingsSection id="mcp" title={t(I18nKey.MARKETPLACES$KIND_MCP)}>
         <MCPPage />
       </SettingsSection>
 

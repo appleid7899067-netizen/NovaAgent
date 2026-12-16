@@ -13,7 +13,10 @@ import {
 } from "#/api/backend-registry/active-store";
 import { readStoredBackends } from "#/api/backend-registry/storage";
 import { getFirstAvailablePath } from "#/utils/settings-utils";
-import { OSS_NAV_ITEMS } from "#/constants/settings-nav";
+import {
+  OSS_NAV_ITEMS,
+  consolidatedSettingsPath,
+} from "#/constants/settings-nav";
 import { ActiveBackendProvider } from "#/contexts/active-backend-context";
 import { MOCK_DEFAULT_USER_SETTINGS } from "#/mocks/handlers";
 import { queryClient } from "#/query-client-config";
@@ -106,6 +109,13 @@ describe("settings route", () => {
         hide_users_page: true,
       }),
     ).toBe("/settings/app");
+  });
+
+  it("uses a static MCP label and routes MCP to the consolidated section", () => {
+    const mcpItem = OSS_NAV_ITEMS.find((item) => item.to === "/settings/mcp");
+
+    expect(mcpItem?.text).toBe("MARKETPLACES$KIND_MCP");
+    expect(consolidatedSettingsPath("/settings/mcp")).toBe("/settings/app#mcp");
   });
 
   it("redirects hidden OSS settings pages to the first available route", async () => {

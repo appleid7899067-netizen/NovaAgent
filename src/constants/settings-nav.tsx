@@ -90,7 +90,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
   {
     icon: <Wrench className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/mcp",
-    text: "MCP$MCP_TAB",
+    text: "MARKETPLACES$KIND_MCP",
     subtitle: "MCP$PAGE_DESCRIPTION",
     keywords: ["mcp", "server", "tool", "เซิร์ฟเวอร์", "เครื่องมือ"],
   },

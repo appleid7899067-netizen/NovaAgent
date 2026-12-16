@@ -99,13 +99,19 @@ export function SettingsCompactNavigation({
   navigationItems,
 }: SettingsDesktopSidebarProps) {
   const { t } = useTranslation("openhands");
-  const { currentPath } = useNavigation();
-  const currentItem = navigationItems.find(
-    (item) =>
-      item.type === "item" &&
-      (item.item.to === currentPath ||
-        currentPath.startsWith(`${item.item.to}/`)),
-  );
+  const { currentPath, currentHash } = useNavigation();
+  const currentItem = navigationItems.find((item) => {
+    if (item.type !== "item") return false;
+    const [targetPath, targetHash] = item.item.to.split("#");
+    if (!targetHash) {
+      return (
+        targetPath === currentPath || currentPath.startsWith(`${targetPath}/`)
+      );
+    }
+    if (targetPath !== currentPath) return false;
+    const activeHash = currentHash || "#application";
+    return activeHash === `#${targetHash}`;
+  });
 
   return (
     <CompactSectionNavigation
