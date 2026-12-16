@@ -14,7 +14,7 @@ interface FreeModelQuickPickProps {
 const OPENHANDS_PROVIDER = "openhands";
 
 // Local agent-servers carry no free/default metadata (see ConfigService), so
-// fall back to the models Nova ships as free defaults when the backend reports
+// fall back to the models PANUPHAN AI ships as free defaults when the backend reports
 // none. Order matters: the first entry is the default pick.
 const FALLBACK_FREE_MODEL_IDS = [
   "openhands/glm-5.2",

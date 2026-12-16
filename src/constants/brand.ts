@@ -7,8 +7,8 @@
  * two disagree.
  */
 export const BRAND = {
-  name: "PANUPHAN",
-  shortName: "PANUPHAN",
-  description: "PANUPHAN — พื้นที่ทำงาน AI ที่เรียบง่าย เริ่มสร้างได้ทันที",
+  name: "PANUPHAN AI",
+  shortName: "PANUPHAN AI",
+  description: "PANUPHAN AI — พื้นที่ทำงาน AI ที่เรียบง่าย เริ่มสร้างได้ทันที",
   themeColor: "#08090d",
 } as const;
