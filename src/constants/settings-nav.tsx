@@ -27,8 +27,6 @@ export interface SettingsNavItem {
 
 export const OSS_NAV_ITEMS: SettingsNavItem[] = [
   {
-    // Everyday preferences (language, theme, font, wallpaper) come first; the
-    // rest are advanced knobs most users never need to touch.
     icon: <AppWindow className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/app",
     text: "SETTINGS$NAV_APPLICATION",
@@ -59,11 +57,11 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     keywords: ["agent", "profile", "เอเจนต์", "โปรไฟล์"],
   },
   {
-    // Cow-style single-layer model settings (Free OpenHands + providers).
+    // Simple Models — primary path (free OpenHands, no profile layers)
     icon: <Sparkles className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/models",
-    text: "SETTINGS$NAV_MODELS_SIMPLE",
-    subtitle: "SETTINGS$PAGE_MODELS_SIMPLE_SUBLINE",
+    text: "โมเดล",
+    subtitle: "เลือกโมเดลฟรีหรือค่ายอื่น · ไม่ซับซ้อน",
     keywords: [
       "llm",
       "model",
@@ -72,8 +70,8 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
       "free",
       "openhands",
       "โมเดล",
-      "ผู้ให้บริการ",
       "ฟรี",
+      "ผู้ให้บริการ",
     ],
   },
   {
@@ -121,10 +119,6 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     keywords: ["skill", "plugin", "ทักษะ", "ส่วนเสริม"],
   },
   {
-    // The agent's ``agent_context`` section, whatever the schema exposes in it
-    // — today only persistent memory (``agent_context.load_memory``). Not
-    // ``disabledByAcp``: the agent-server stamps the stored flag onto every
-    // profile-resolved agent, ACP included.
     icon: <Brain className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/agent-context",
     text: "SETTINGS$NAV_AGENT_CONTEXT",
@@ -183,7 +177,6 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     ],
   },
   {
-    // Experimental features the user turns on or off, listed by the agent server.
     icon: <FlaskConical className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/experimental",
     text: "SETTINGS$NAV_EXPERIMENTAL",
@@ -198,8 +191,6 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     ],
   },
   {
-    // The reference for the tokens every page draws from; it renders the live
-    // values, so it doubles as the place to check a theme before shipping.
     icon: <Palette className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/design",
     text: "SETTINGS$NAV_DESIGN",
@@ -221,11 +212,4 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
   },
 ];
 
-/**
- * The only OSS nav entry listed when the canvas is locked to a Cloud host —
- * i.e. deployed into SaaS / self-hosted OHE next to the OHE web app, whose own
- * settings shell (reached via "All Cloud Settings") owns everything else
- * (OHE-3168). The other pages are not reachable there either: the settings
- * layout redirects them here (OHE-3457).
- */
 export const LOCKED_CLOUD_SETTINGS_NAV_PATH = "/settings/app";
