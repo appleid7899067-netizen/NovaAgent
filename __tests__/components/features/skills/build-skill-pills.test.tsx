@@ -41,6 +41,32 @@ describe("build-skill-pills", () => {
   }
 
   describe("buildSkillPills category pill", () => {
+    it("renders a fallback instead of crashing when the skill type is missing", () => {
+      renderPills(
+        buildSkillPills(
+          buildSkill({ type: undefined as unknown as SkillInfo["type"] }),
+          translate,
+        ),
+      );
+
+      expect(
+        screen.getByTestId("skill-type-badge-undefined"),
+      ).toHaveTextContent("SETTINGS$SKILLS_CATEGORY_OTHER");
+    });
+
+    it("renders a fallback instead of crashing for a new backend skill type", () => {
+      renderPills(
+        buildSkillPills(
+          buildSkill({ type: "future-type" as SkillInfo["type"] }),
+          translate,
+        ),
+      );
+
+      expect(
+        screen.getByTestId("skill-type-badge-future-type"),
+      ).toHaveTextContent("SETTINGS$SKILLS_CATEGORY_OTHER");
+    });
+
     it("renders the catalog category", () => {
       renderPills(
         buildSkillPills(buildSkill({ category: "environment" }), translate),
