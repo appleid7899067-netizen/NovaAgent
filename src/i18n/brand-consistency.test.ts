@@ -11,7 +11,7 @@ const catalog = JSON.parse(
 /**
  * Strings that legitimately name the upstream product because they describe
  * something outside this app: the hosted service, its licensing, its model
- * provider, or its extension catalog. Everything else speaks as Nova.
+ * provider, or its extension catalog. Everything else speaks as PANUPHAN AI.
  */
 const EXTERNAL_PRODUCT_KEYS = new Set([
   "BACKEND$CHOOSER_DESCRIPTION",
@@ -96,9 +96,11 @@ describe("brand consistency", () => {
     expect(offenders).toEqual([]);
   });
 
-  it("speaks of PANUPHAN, never the old working title", () => {
+  it("speaks of PANUPHAN AI, never the old working title", () => {
     const offenders = Object.entries(catalog)
-      .filter(([, entry]) => /\bNova(Agent)?\b/.test(valuesOf(entry)))
+      .filter(([, entry]) =>
+        /\b(?:Nova(?:Agent)?|PANUPHAN(?! AI))\b/.test(valuesOf(entry)),
+      )
       .map(([key]) => key);
 
     expect(offenders).toEqual([]);

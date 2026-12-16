@@ -1,7 +1,7 @@
 {
-  "name": "@openhands/agent-canvas",
+  "name": "@panuphan-ai/agent-canvas",
   "version": "1.54.0",
-  "description": "Nova - run AI coding agents with a visual interface",
+  "description": "PANUPHAN AI - run AI coding agents with a visual interface",
   "license": "MIT",
   "private": false,
   "type": "module",

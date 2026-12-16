@@ -340,8 +340,8 @@ function getDirSizeBytes(dir) {
 /** @type {import('electron-builder').Configuration} */
 const config = {
   appId: "dev.openhands.agent-canvas",
-  productName: "Nova",
-  copyright: "Copyright © 2026 Nova contributors",
+  productName: "PANUPHAN AI",
+  copyright: "Copyright © 2026 PANUPHAN AI contributors",
 
   // Stamp the packaged app with the released version (see rootPackageJson
   // note above).

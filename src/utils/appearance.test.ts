@@ -53,7 +53,7 @@ describe("appearance", () => {
     expect(root().style.getPropertyValue("--nova-font-ui")).toBe(option.stack);
   });
 
-  it("defaults the wallpaper to the Nova preset and ignores unknown presets", () => {
+  it("defaults the wallpaper to the PANUPHAN AI preset and ignores unknown presets", () => {
     expect(readPersistedWallpaper()).toBe("nova");
 
     window.localStorage.setItem(WALLPAPER_STORAGE_KEY, "tropical");

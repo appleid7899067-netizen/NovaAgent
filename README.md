@@ -1,19 +1,19 @@
 <a name="readme-top"></a>
 
 <div align="center">
-  <img src="public/favicon.svg" alt="Nova" width="72" height="72">
-  <h1 align="center" style="border-bottom: none">Nova</h1>
+  <img src="public/favicon.svg" alt="PANUPHAN AI" width="72" height="72">
+  <h1 align="center" style="border-bottom: none">PANUPHAN AI</h1>
   <p align="center">
     <strong>พื้นที่ทำงานสำหรับเอเจนต์เขียนโค้ด — เรียบง่าย ลงมือทำจริง</strong>
   </p>
   <p align="center">
-    สั่งงานเป็นภาษาไทยหรืออังกฤษ แล้ว Nova จะอ่านโค้ด แก้ไฟล์ รันเทสต์ และรายงานผลให้คุณดู
+    สั่งงานเป็นภาษาไทยหรืออังกฤษ แล้ว PANUPHAN AI จะอ่านโค้ด แก้ไฟล์ รันเทสต์ และรายงานผลให้คุณดู
   </p>
 </div>
 
-## Nova คืออะไร
+## PANUPHAN AI คืออะไร
 
-Nova คือหน้าจอควบคุมสำหรับเอเจนต์ AI ที่ทำงานกับโค้ดของคุณ ใช้ได้กับ
+PANUPHAN AI คือหน้าจอควบคุมสำหรับเอเจนต์ AI ที่ทำงานกับโค้ดของคุณ ใช้ได้กับ
 OpenHands, Claude Code, Codex, Gemini, OpenCode หรือเอเจนต์ที่รองรับ ACP
 โดยรันบนเครื่องคุณ (local), เซิร์ฟเวอร์ระยะไกล, หรือคลาวด์
 
@@ -56,7 +56,7 @@ docker run --rm -p 3000:3000 ghcr.io/openhands/agent-canvas:1.54.0
 
 ## เครดิตและสัญญาอนุญาต
 
-Nova พัฒนาต่อจาก **OpenHands Agent Canvas**
+PANUPHAN AI พัฒนาต่อจาก **OpenHands Agent Canvas**
 (<https://github.com/OpenHands/agent-canvas>) ซึ่งเผยแพร่ภายใต้สัญญาอนุญาต MIT
 ลิขสิทธิ์เดิมของ OpenHands contributors ยังคงอยู่ในไฟล์ `LICENSE`
 ดูรายละเอียดเพิ่มเติมได้ที่ `NOTICE`

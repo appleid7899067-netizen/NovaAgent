@@ -22,7 +22,7 @@ import config from "../../electron-builder.config.mjs";
 
 const afterPack = config.afterPack as (ctx: unknown) => Promise<void>;
 
-const PRODUCT_FILENAME = "Nova";
+const PRODUCT_FILENAME = "PANUPHAN AI";
 const REPO_DEFAULTS_JSON = readFileSync(
   join(import.meta.dirname, "../../config/defaults.json"),
   "utf8",

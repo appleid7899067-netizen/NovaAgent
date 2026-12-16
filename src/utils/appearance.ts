@@ -87,7 +87,7 @@ export const AVAILABLE_WALLPAPERS: readonly WallpaperOption[] = [
   { key: "none", label: "None", background: "none" },
   {
     key: "nova",
-    label: "Nova (default)",
+    label: "PANUPHAN AI (default)",
     background:
       "radial-gradient(900px 560px at 12% -10%, rgba(139, 92, 246, 0.22), transparent 62%), radial-gradient(820px 520px at 88% 4%, rgba(34, 211, 238, 0.16), transparent 64%)",
     color: "#08090d",

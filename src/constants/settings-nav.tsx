@@ -4,9 +4,13 @@ import {
   Container,
   FlaskConical,
   Gauge,
+  KeyRound,
+  Puzzle,
   Palette,
   Route as RouteIcon,
   Shield,
+  Users,
+  Wrench,
 } from "lucide-react";
 import MemoryIcon from "#/icons/memory_icon.svg?react";
 
@@ -47,6 +51,20 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     ],
   },
   {
+    icon: <Users className="size-4" strokeWidth={2} aria-hidden />,
+    to: "/settings/agent",
+    text: "SETTINGS$NAV_AGENT",
+    subtitle: "SETTINGS$PAGE_AGENT_SUBLINE",
+    keywords: ["agent", "profile", "เอเจนต์", "โปรไฟล์"],
+  },
+  {
+    icon: <RouteIcon className="size-4" strokeWidth={2} aria-hidden />,
+    to: "/settings/llm",
+    text: "SETTINGS$NAV_LLM",
+    subtitle: "SETTINGS$PAGE_LLM_PROFILES_SUBLINE",
+    keywords: ["llm", "model", "provider", "api key", "โมเดล", "ผู้ให้บริการ"],
+  },
+  {
     icon: <RouteIcon className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/meta-llm",
     text: "SETTINGS$NAV_META_LLM",
@@ -61,6 +79,27 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
       "ผู้ให้บริการ",
       "คีย์",
     ],
+  },
+  {
+    icon: <KeyRound className="size-4" strokeWidth={2} aria-hidden />,
+    to: "/settings/secrets",
+    text: "SETTINGS$NAV_SECRETS",
+    subtitle: "SECRETS$DESCRIPTION",
+    keywords: ["secret", "api key", "credential", "ลับ", "รหัส", "คีย์"],
+  },
+  {
+    icon: <Wrench className="size-4" strokeWidth={2} aria-hidden />,
+    to: "/settings/mcp",
+    text: "MCP$MCP_TAB",
+    subtitle: "MCP$PAGE_DESCRIPTION",
+    keywords: ["mcp", "server", "tool", "เซิร์ฟเวอร์", "เครื่องมือ"],
+  },
+  {
+    icon: <Puzzle className="size-4" strokeWidth={2} aria-hidden />,
+    to: "/settings/skills",
+    text: "SKILLS_MODAL$TITLE",
+    subtitle: "SKILLS_MODAL$SECTION_PROJECT",
+    keywords: ["skill", "plugin", "ทักษะ", "ส่วนเสริม"],
   },
   {
     // The agent's ``agent_context`` section, whatever the schema exposes in it

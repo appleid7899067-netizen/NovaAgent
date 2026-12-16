@@ -1,7 +1,7 @@
 {
-  "name": "PANUPHAN",
-  "short_name": "PANUPHAN",
-  "description": "PANUPHAN — พื้นที่ทำงาน AI ที่เรียบง่าย เริ่มสร้างได้ทันที",
+  "name": "PANUPHAN AI",
+  "short_name": "PANUPHAN AI",
+  "description": "PANUPHAN AI — พื้นที่ทำงาน AI ที่เรียบง่าย เริ่มสร้างได้ทันที",
   "start_url": "./",
   "scope": "./",
   "categories": ["productivity"],

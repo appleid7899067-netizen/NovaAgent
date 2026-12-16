@@ -17,6 +17,23 @@ export type SettingsNavRenderedItem =
   | { type: "header"; text: I18nKey }
   | { type: "divider" };
 
+const CONSOLIDATED_SECTION_HASH: Record<string, string> = {
+  "/settings/app": "application",
+  "/settings/agent": "agent-profiles",
+  "/settings/llm": "llm",
+  "/settings/meta-llm": "meta-llm",
+  "/settings/secrets": "secrets",
+  "/settings/mcp": "mcp",
+  "/settings/skills": "skills",
+  "/settings/agent-context": "agent-context",
+  "/settings/condenser": "condenser",
+  "/settings/conversation-limits": "conversation-limits",
+  "/settings/runtime": "runtime",
+  "/settings/verification": "verification",
+  "/settings/experimental": "experimental",
+  "/settings/design": "design",
+};
+
 // Locally each agent profile owns these settings.
 const PROFILE_OWNED_SETTINGS_PATHS = new Set([
   "/settings/condenser",
@@ -56,6 +73,15 @@ export function useSettingsNavItems(): SettingsNavRenderedItem[] {
           }
         : item;
 
-    return { type: "item", item: renamedItem };
+    const sectionHash = CONSOLIDATED_SECTION_HASH[renamedItem.to];
+    return {
+      type: "item",
+      item: {
+        ...renamedItem,
+        to: sectionHash
+          ? `/settings/app#${sectionHash}`
+          : renamedItem.to,
+      },
+    };
   });
 }
