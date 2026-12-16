@@ -3,7 +3,7 @@ import { I18nKey } from "#/i18n/declaration";
 import type { SkillType } from "#/types/settings";
 
 interface SkillTypeBadgeProps {
-  type: SkillType;
+  type: unknown;
 }
 
 /** Theme-aware pill chrome for skill type badges only (not shared metadata pills). */
@@ -22,15 +22,19 @@ const TYPE_CONFIG: Record<SkillType, { labelKey: I18nKey }> = {
   },
 };
 
+function isSkillType(type: unknown): type is SkillType {
+  return typeof type === "string" && Object.hasOwn(TYPE_CONFIG, type);
+}
+
 export function SkillTypeBadge({ type }: SkillTypeBadgeProps) {
   const { t } = useTranslation("openhands");
-  const config = TYPE_CONFIG[type];
+  const config = isSkillType(type) ? TYPE_CONFIG[type] : undefined;
   return (
     <span
       data-testid={`skill-type-badge-${type}`}
       className={SKILL_TYPE_BADGE_CLASS_NAME}
     >
-      {t(config.labelKey)}
+      {t(config?.labelKey ?? I18nKey.SETTINGS$SKILLS_CATEGORY_OTHER)}
     </span>
   );
 }
