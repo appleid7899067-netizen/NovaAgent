@@ -246,6 +246,45 @@ describe("settings-nav-link", () => {
       expect(screen.getByRole("link")).toHaveAttribute("aria-current", "page");
     });
 
+    it("marks only the consolidated section whose hash matches the URL", () => {
+      renderWithProviders(
+        <SettingsNavLink item={{ ...mockNavItem, to: "/settings/app#llm" }} />,
+        {
+          navigation: {
+            currentPath: "/settings/app",
+            currentHash: "#llm",
+          },
+        },
+      );
+
+      expect(screen.getByRole("link")).toHaveAttribute("aria-current", "page");
+    });
+
+    it("does not mark a consolidated section whose hash differs", () => {
+      renderWithProviders(
+        <SettingsNavLink item={{ ...mockNavItem, to: "/settings/app#llm" }} />,
+        {
+          navigation: {
+            currentPath: "/settings/app",
+            currentHash: "#runtime",
+          },
+        },
+      );
+
+      expect(screen.getByRole("link")).not.toHaveAttribute("aria-current");
+    });
+
+    it("marks the application section when the URL has no hash yet", () => {
+      renderWithProviders(
+        <SettingsNavLink
+          item={{ ...mockNavItem, to: "/settings/app#application" }}
+        />,
+        { navigation: { currentPath: "/settings/app" } },
+      );
+
+      expect(screen.getByRole("link")).toHaveAttribute("aria-current", "page");
+    });
+
     it("should render different text based on item prop", () => {
       // Arrange
       const customItem = {

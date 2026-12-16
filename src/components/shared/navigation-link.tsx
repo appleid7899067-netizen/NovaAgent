@@ -16,6 +16,11 @@ export interface NavigationLinkProps extends Omit<
   to: string;
   replace?: boolean;
   end?: boolean;
+  /**
+   * Overrides the pathname-derived active state. Needed when several links
+   * share one pathname and differ by hash (consolidated settings sections).
+   */
+  active?: boolean;
   className?:
     string | ((state: NavigationLinkClassNameState) => string | undefined);
 }
@@ -56,6 +61,7 @@ export const NavigationLink = React.forwardRef<
       to,
       replace = false,
       end = false,
+      active,
       onClick,
       className,
       children,
@@ -67,7 +73,7 @@ export const NavigationLink = React.forwardRef<
     ref,
   ) => {
     const { currentPath, navigate } = useNavigation();
-    const isActive = isPathActive(currentPath, to, end);
+    const isActive = active ?? isPathActive(currentPath, to, end);
 
     const resolvedClassName =
       typeof className === "function" ? className({ isActive }) : className;

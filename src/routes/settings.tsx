@@ -38,6 +38,8 @@ export const clientLoader = async ({ request }: Route.ClientLoaderArgs) => {
     "/settings/llm": "llm",
     "/settings/meta-llm": "meta-llm",
     "/settings/agent": "agent-profiles",
+    "/settings/mcp": "mcp",
+    "/settings/skills": "skills",
     "/settings/condenser": "condenser",
     "/settings/agent-context": "agent-context",
     "/settings/verification": "verification",
