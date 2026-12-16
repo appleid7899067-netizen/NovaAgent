@@ -9,6 +9,7 @@ import {
   Palette,
   Route as RouteIcon,
   Shield,
+  Sparkles,
   Users,
   Wrench,
 } from "lucide-react";
@@ -56,6 +57,24 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     text: "SETTINGS$NAV_AGENT",
     subtitle: "SETTINGS$PAGE_AGENT_SUBLINE",
     keywords: ["agent", "profile", "เอเจนต์", "โปรไฟล์"],
+  },
+  {
+    // Cow-style single-layer model settings (Free OpenHands + providers).
+    icon: <Sparkles className="size-4" strokeWidth={2} aria-hidden />,
+    to: "/settings/models",
+    text: "SETTINGS$NAV_MODELS_SIMPLE",
+    subtitle: "SETTINGS$PAGE_MODELS_SIMPLE_SUBLINE",
+    keywords: [
+      "llm",
+      "model",
+      "provider",
+      "api key",
+      "free",
+      "openhands",
+      "โมเดล",
+      "ผู้ให้บริการ",
+      "ฟรี",
+    ],
   },
   {
     icon: <RouteIcon className="size-4" strokeWidth={2} aria-hidden />,
