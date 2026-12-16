@@ -82,7 +82,7 @@ export function DesignSystemPage() {
           className="text-lg text-content"
           style={{ fontFamily: `var(${name})` }}
         >
-          PANUPHAN AI
+          {t(I18nKey.BRANDING$NOVAAGENT_NAME)}
         </div>
       ),
     },

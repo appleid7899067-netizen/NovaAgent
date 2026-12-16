@@ -129,7 +129,7 @@ describe("settings route", () => {
     } as never)) as Response;
 
     expect(response.status).toBe(302);
-    expect(response.headers.get("Location")).toBe("/settings/app");
+    expect(response.headers.get("Location")).toBe("/settings/app#llm");
   });
 
   it("does not redirect unrelated removed nested paths through the settings loader", async () => {
@@ -246,55 +246,25 @@ describe("settings route", () => {
     );
   });
 
-  it.each(["/settings/llm", "/settings/condenser", "/settings/verification"])(
-    "renders %s directly when ACP settings are active",
-    async (path) => {
-      vi.spyOn(OptionService, "getConfig").mockResolvedValue({
-        feature_flags: {
-          hide_llm_settings: false,
-          hide_users_page: true,
-        },
-        providers_configured: [],
-        maintenance_start_time: null,
-        recaptcha_site_key: null,
-        faulty_models: [],
-        error_message: null,
-        updated_at: new Date().toISOString(),
-      });
-      const settingsSpy = vi
-        .spyOn(SettingsService, "getSettings")
-        .mockResolvedValue({
-          ...MOCK_DEFAULT_USER_SETTINGS,
-          agent_settings: {
-            ...MOCK_DEFAULT_USER_SETTINGS.agent_settings,
-            agent_kind: "acp",
-            acp_server: "claude-code",
-          },
-        });
+  it.each([
+    ["/settings/llm", "llm"],
+    ["/settings/condenser", "condenser"],
+    ["/settings/verification", "verification"],
+  ])(
+    "sends %s to its consolidated section without loading settings",
+    async (path, sectionHash) => {
+      const settingsSpy = vi.spyOn(SettingsService, "getSettings");
 
-      const RouterStub = createRoutesStub([
-        {
-          path: "/settings",
-          Component: SettingsScreen,
-          loader: clientLoader as never,
-          children: [
-            {
-              path,
-              Component: () => <div data-testid="direct-settings-page" />,
-            },
-          ],
-        },
-      ]);
+      const response = (await clientLoader({
+        request: new Request(`http://localhost${path}`),
+        params: {},
+        context: {},
+      } as never)) as Response;
 
-      render(
-        <QueryClientProvider client={new QueryClient()}>
-          <ActiveBackendProvider>
-            <RouterStub initialEntries={[path]} />
-          </ActiveBackendProvider>
-        </QueryClientProvider>,
+      expect(response.status).toBe(302);
+      expect(response.headers.get("Location")).toBe(
+        `/settings/app#${sectionHash}`,
       );
-
-      expect(await screen.findByTestId("direct-settings-page")).toBeVisible();
       expect(settingsSpy).not.toHaveBeenCalled();
     },
   );
