@@ -77,6 +77,21 @@ export function groupAlive(
   }
 }
 
+/**
+ * Signals a whole process group. A group that exits between the liveness check
+ * and the signal is already stopped, so ESRCH is reported instead of thrown;
+ * every other failure still surfaces.
+ */
+export function signalGroup(pgid, signal, { kill = process.kill } = {}) {
+  try {
+    kill(-pgid, signal);
+    return true;
+  } catch (error) {
+    if (error.code === "ESRCH") return false;
+    throw error;
+  }
+}
+
 /** Never delete credentials/state or release a claim while a port remains open. */
 export function privatePurgeAllowed(launcherStopped, ports) {
   const states = Object.values(ports);

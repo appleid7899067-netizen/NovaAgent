@@ -10,7 +10,11 @@ import {
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "vitest";
-import { groupAlive, privatePurgeAllowed } from "./lib/process-groups.mjs";
+import {
+  groupAlive,
+  privatePurgeAllowed,
+  signalGroup,
+} from "./lib/process-groups.mjs";
 
 function fixture(rows) {
   const root = mkdtempSync(join(tmpdir(), "oh-process-groups-"));
@@ -156,6 +160,31 @@ test.each([
     assert.equal(groupAlive(77, f.options), true);
   } finally {
     f.clean();
+  }
+});
+
+test("signalGroup signals the whole group and reports it as signalled", () => {
+  const calls = [];
+  const kill = (pid, signal) => calls.push([pid, signal]);
+
+  assert.equal(signalGroup(77, "SIGTERM", { kill }), true);
+  assert.deepEqual(calls, [[-77, "SIGTERM"]]);
+});
+
+test("a group that exits before the signal is reported as already stopped", () => {
+  const kill = () => {
+    throw Object.assign(new Error("kill ESRCH"), { code: "ESRCH" });
+  };
+
+  assert.equal(signalGroup(77, "SIGKILL", { kill }), false);
+});
+
+test("signalGroup still surfaces permission and usage failures", () => {
+  for (const code of ["EPERM", "EINVAL"]) {
+    const kill = () => {
+      throw Object.assign(new Error(`kill ${code}`), { code });
+    };
+    assert.throws(() => signalGroup(77, "SIGTERM", { kill }), { code });
   }
 });
 
