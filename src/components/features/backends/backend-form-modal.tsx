@@ -38,6 +38,7 @@ import {
 import ChevronDownSmallIcon from "#/icons/chevron-down-small.svg?react";
 import { I18nKey } from "#/i18n/declaration";
 import type { Backend, BackendKind } from "#/api/backend-registry/types";
+import { isNativeMobileApp } from "#/utils/platform";
 import { getUserFacingConnectionErrorMessage } from "#/utils/user-facing-error";
 import { cn } from "#/utils/utils";
 import { statusToneBannerClassName } from "#/utils/status-tone-classes";
@@ -1375,8 +1376,11 @@ function AddBackendChooser({
   const { t } = useTranslation("openhands");
   const [selectedOption, setSelectedOption] =
     React.useState<AddBackendOption>("cloud");
+  // The Android app has no local machine to run an Agent Server on, so the
+  // remote form is the only reachable one there.
+  const isNative = isNativeMobileApp();
   const [agentServerLocation, setAgentServerLocation] =
-    React.useState<AgentServerLocation>("local");
+    React.useState<AgentServerLocation>(() => (isNative ? "remote" : "local"));
   const panelId = "add-backend-selected-panel";
   const selectedTabId = `add-backend-option-${selectedOption}-tab`;
   const isCloudSelected = selectedOption === "cloud";
@@ -1447,28 +1451,30 @@ function AddBackendChooser({
       >
         {/* Rules on either side center the toggle and read as a
             divider between the chooser and the connection form. */}
-        <div className="flex items-center gap-3">
-          <span className="h-px flex-1 bg-border" aria-hidden />
-          <SegmentedToggle<AgentServerLocation>
-            value={agentServerLocation}
-            options={[
-              {
-                value: "local",
-                label: t(I18nKey.BACKEND$KIND_LOCAL),
-                icon: <Monitor aria-hidden />,
-              },
-              {
-                value: "remote",
-                label: t(I18nKey.BACKEND$KIND_REMOTE),
-                icon: <Globe aria-hidden />,
-              },
-            ]}
-            onChange={setAgentServerLocation}
-            ariaLabel={t(I18nKey.BACKEND$AGENT_SERVER_LOCATION)}
-            testId="add-backend-location"
-          />
-          <span className="h-px flex-1 bg-border" aria-hidden />
-        </div>
+        {!isNative && (
+          <div className="flex items-center gap-3">
+            <span className="h-px flex-1 bg-border" aria-hidden />
+            <SegmentedToggle<AgentServerLocation>
+              value={agentServerLocation}
+              options={[
+                {
+                  value: "local",
+                  label: t(I18nKey.BACKEND$KIND_LOCAL),
+                  icon: <Monitor aria-hidden />,
+                },
+                {
+                  value: "remote",
+                  label: t(I18nKey.BACKEND$KIND_REMOTE),
+                  icon: <Globe aria-hidden />,
+                },
+              ]}
+              onChange={setAgentServerLocation}
+              ariaLabel={t(I18nKey.BACKEND$AGENT_SERVER_LOCATION)}
+              testId="add-backend-location"
+            />
+            <span className="h-px flex-1 bg-border" aria-hidden />
+          </div>
+        )}
 
         <div className="mt-4 flex flex-col gap-4">
           <AgentServerGuidance

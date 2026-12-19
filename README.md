@@ -17,6 +17,7 @@ PANUPHAN AI คือหน้าจอควบคุมสำหรับเ�
 OpenHands, Claude Code, Codex, Gemini, OpenCode หรือเอเจนต์ที่รองรับ ACP
 โดยรันบนเครื่องคุณ (local), เซิร์ฟเวอร์ระยะไกล, หรือคลาวด์
 
+- **PANU AI** ผู้ช่วยหลักของ PANUPHAN AI อยู่บนหน้าจอแรกของแอปทุกแพลตฟอร์ม
 - แชตกับเอเจนต์พร้อมดู diff และไฟล์ที่เปลี่ยนแบบสด ๆ
 - ตั้งค่า LLM ได้หลายเจ้า สลับโมเดลได้ในไม่กี่คลิก
 - ระบบอัตโนมัติ (automation) ที่รันตามตารางเวลาหรือเหตุการณ์
@@ -47,6 +48,22 @@ npm run dev        # ต่อกับเอเจนต์เซิร์ฟ�
 ```bash
 docker run --rm -p 3000:3000 ghcr.io/openhands/agent-canvas:1.54.0
 ```
+
+## แอป Android (APK)
+
+หน้าจอเดียวกันนี้ build เป็นแอป Android ได้ผ่าน Capacitor โดยใช้ Android SDK
+(ต้องมี JDK 21 + `platforms;android-37.0` + `build-tools;37.0.0`):
+
+```bash
+npm ci
+npm run android:apk    # ได้ android/app/build/outputs/apk/debug/app-debug.apk
+npm run android:aab    # ได้ไฟล์ .aab สำหรับขึ้น Play Store (ยังไม่ลงนาม)
+```
+
+บนมือถือ แอปทำหน้าที่เป็น client: ต่อ OpenHands Cloud หรือ Agent Server ของคุณ
+ผ่านเครือข่าย ส่วนฟีเจอร์ที่ต้องรันโปรเซสบนเครื่อง (local stack, terminal,
+Docker) ใช้ไม่ได้บน Android รายละเอียดทั้งหมดอยู่ที่
+[docs/android.md](docs/android.md)
 
 ## ภาษาและหน้าตา
 

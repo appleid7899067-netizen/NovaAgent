@@ -394,6 +394,30 @@ describe("AddBackendModal – connection chooser", () => {
     expect(screen.getByTestId("add-backend-submit")).toBeInTheDocument();
   });
 
+  it("hides the Local/Remote toggle in the native Android app", async () => {
+    const capacitor = { isNativePlatform: () => true };
+    Object.assign(window, { Capacitor: capacitor });
+
+    try {
+      renderWithProviders(<AddBackendModal onClose={vi.fn()} />);
+
+      await selectAgentServer();
+
+      expect(
+        screen.getByTestId("add-backend-agent-server-panel"),
+      ).toBeInTheDocument();
+      expect(
+        screen.queryByTestId("add-backend-location-option-local"),
+      ).not.toBeInTheDocument();
+      expect(
+        screen.getByTestId("add-backend-remote-guidance"),
+      ).toBeInTheDocument();
+      expect(screen.getByTestId("add-backend-api-key")).toBeInTheDocument();
+    } finally {
+      delete (window as { Capacitor?: unknown }).Capacitor;
+    }
+  });
+
   it("keeps the full setup guidance in a collapsible note", async () => {
     renderWithProviders(<AddBackendModal onClose={vi.fn()} />);
     const user = await selectAgentServer();
