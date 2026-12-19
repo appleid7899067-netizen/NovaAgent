@@ -21,6 +21,7 @@
 - Details, CI triage and the wallpaper bug: see 2026-12-13.md, 2026-12-15.md.
 
 ## Working on this repo (NovaAgent)
+
 - Dev server: `./node_modules/.bin/react-router dev --port 12000 --host 0.0.0.0`. Settings routes render
   only with a backend configured; for UI work run `VITE_MOCK_API=true` on another port and seed
   localStorage `openhands-backends` + `openhands-active-backend` (same key in sessionStorage), then
@@ -30,9 +31,10 @@
   `user.email openhands@all-hands.dev` before committing.
 
 ## CI gating and Dependabot
+
 - PR checks come from several workflows, not just CI: `CI` (`test-and-build
-  (ubuntu|windows)`), `Mock-LLM E2E Tests`, `PR Artifacts`, `Windows npm install
-  E2E`, `pr`, `PR Description Check`. The "Release Tag" ruleset only requires
+(ubuntu|windows)`), `Mock-LLM E2E Tests`, `PR Artifacts`, `Windows npm install
+E2E`, `pr`, `PR Description Check`. The "Release Tag" ruleset only requires
   `test-and-build (ubuntu)`.
 - Dependabot PRs get a read-only GITHUB_TOKEN on `pull_request` and
   `pull_request_target` is blocked, so anything needing a write token on a bot PR
@@ -40,6 +42,7 @@
   dependabot-auto-merge.yml). Those workflows must never check out PR code.
 
 ## Appearance and i18n (2026-12-15)
+
 - `src/themes/color-theme/appearance.ts` owns Dark/Light/System:
   `openhands-appearance` stores the mode, `openhands-color-theme.<appearance>`
   remembers the palette per side, and the legacy `openhands-color-theme` is read
@@ -55,22 +58,23 @@
   item (+ its tests), and i18n keys.
 
 ## GitHub access and fork state (verified 2026-12-15)
+
 - GitHub write access comes from a repository deploy key ("Novanow",
   SHA256:aueSUZOx2r0cUvOOOtj6Hsaud2m+tHrgEASOFWphXCg, read/write) held at
   ~/.ssh/github_novaagent_ed25519, installed after `apt-get install
-  openssh-client` (the image ships no ssh at all). The key does NOT survive a
+openssh-client` (the image ships no ssh at all). The key does NOT survive a
   container restart; when it is missing, ask the user for a fine-grained PAT
   (Contents: read/write) and push with
   `git push https://x-access-token:$TOKEN@github.com/... main`, then fetch the
   same URL into `refs/remotes/origin/main` so the tracking ref is current.
 - Since 2026-12-19 the user supplies a fine-grained PAT on request; it is stored
   in `~/.git-credentials` (helper `store`) and used with `curl -H "Authorization:
-  Bearer $TOKEN" https://api.github.com/...`. That PAT can merge PRs:
+Bearer $TOKEN" https://api.github.com/...`. That PAT can merge PRs:
   `PUT /repos/OWNER/REPO/pulls/N/merge -d '{"merge_method":"squash"}'`.
 - `~/.git-credentials`, `~/.gitconfig` and `~/.ssh` are wiped by a container
   restart, so re-check them before the first push of a session.
 - `gh` stays unauthenticated and the `create_pr` tool fails with `Illegal header
-  value b'Bearer '`; open PRs with `curl -X POST .../pulls` instead.
+value b'Bearer '`; open PRs with `curl -X POST .../pulls` instead.
 - Anonymous read works (REST API, `git fetch https://...`), so repo state,
   checks and PRs can be inspected without credentials.
 - `origin/main` was 595069e while local `main` was 9 commits ahead: earlier
@@ -83,6 +87,7 @@
   unpushed test fixes land. 8 Dependabot PRs were open, all red.
 
 ## Brand hierarchy and the main bot (2026-12-19)
+
 - Product name is **PANUPHAN AI** (`src/constants/brand.ts`); the assistant the
   user talks to is **PANU AI** (`src/constants/bot.ts`). Keep the two apart:
   product copy speaks as PANUPHAN AI, the launcher chip names PANU AI.
@@ -100,6 +105,7 @@
   the in-app product name stays PANUPHAN AI.
 
 ## Android shell (2026-12-19)
+
 - Capacitor 9.2.0, package `ai.panuphan.novaagent`, minSdk 26, compile/target 37.
   Build with `npm run android:apk` (needs `ANDROID_HOME`, JDK 21).
 - Capacitor packages `build-mobile/`, not `build/`: `scripts/stage-mobile-assets.mjs`
@@ -112,6 +118,7 @@
   under `set -o pipefail` (SIGPIPE); it now uses `{ yes || true; } | ...`.
 
 ## Opening PRs from this container
+
 - Credentials do not survive a container restart: `~/.git-credentials`,
   `~/.gitconfig`, and `~/.ssh` came back empty mid-session, so `git push` asks
   for a username and the REST API answers 401. Ask the user for a fine-grained
@@ -141,6 +148,7 @@
   Playwright scripts must run from the repo root.
 
 ## Opening screens (2026-12-19)
+
 - `src/components/features/boot/boot-splash.tsx` is the branded intro mounted in
   `src/root.tsx` `Layout`; it holds 1.2 s, fades 0.5 s, unmounts, and sets
   `sessionStorage["panu-boot-splash-seen"]` so it runs once per session. SSR
