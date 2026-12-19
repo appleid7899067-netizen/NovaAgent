@@ -20,7 +20,7 @@ export function HomeHeaderTitle() {
       </div>
       <p
         data-testid="home-bot-greeting"
-        className="text-center text-sm text-text-tertiary"
+        className="max-w-xl text-balance text-center text-sm text-text-tertiary"
       >
         {t(I18nKey.BOT$PANU_AI_GREETING)}
       </p>
