@@ -49,3 +49,8 @@ build-fresh/
 # Per-arch runtime downloads for macOS universal builds (ELECTRON_ARCH=universal)
 /resources/bin-*/
 /resources/node-*/
+
+# Android release signing material
+android/keystore.properties
+*.jks
+*.keystore

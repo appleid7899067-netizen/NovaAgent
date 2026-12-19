@@ -20,6 +20,8 @@
     "node": ">=24"
   },
   "dependencies": {
+    "@capacitor/android": "9.2.0",
+    "@capacitor/core": "9.2.0",
     "@heroui/react": "3.2.8",
     "@heroui/styles": "3.2.8",
     "@microlink/react-json-view": "1.31.53",
@@ -79,6 +81,11 @@
     "zustand": "5.1.0"
   },
   "scripts": {
+    "android:version": "node scripts/android-version.mjs",
+    "android:sync": "npm run build && npx cap sync android",
+    "android:apk": "node scripts/android-build.mjs apk",
+    "android:aab": "node scripts/android-build.mjs bundle",
+    "android:open": "npx cap open android",
     "dev": "node --env-file-if-exists=.env scripts/dev-with-automation.mjs",
     "dev:static": "node --env-file-if-exists=.env scripts/dev-static.mjs",
     "dev:extra-backend": "node --env-file-if-exists=.env scripts/dev-extra-backend.mjs",
@@ -136,6 +143,7 @@
     ]
   },
   "devDependencies": {
+    "@capacitor/cli": "9.2.0",
     "@eslint/eslintrc": "3.3.7",
     "@eslint/js": "10.0.1",
     "@playwright/test": "1.65.2",
@@ -162,8 +170,8 @@
     "electron-builder": "26.18.0",
     "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
-    "eslint-parser-oxc": "0.1.1",
     "eslint-import-resolver-typescript": "4.4.6",
+    "eslint-parser-oxc": "0.1.1",
     "eslint-plugin-i18next": "6.1.5",
     "eslint-plugin-import-x": "4.19.0",
     "eslint-plugin-jsx-a11y": "6.10.2",
