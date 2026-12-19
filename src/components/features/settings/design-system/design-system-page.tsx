@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from "react";
-import { BRAND } from "#/constants/brand";
 import { useTranslation } from "react-i18next";
 import { I18nKey } from "#/i18n/declaration";
 import {
@@ -83,7 +82,7 @@ export function DesignSystemPage() {
           className="text-lg text-content"
           style={{ fontFamily: `var(${name})` }}
         >
-          {BRAND.name}
+          {t(I18nKey.BRANDING$NOVAAGENT_NAME)}
         </div>
       ),
     },

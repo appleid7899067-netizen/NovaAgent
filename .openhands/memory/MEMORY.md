@@ -119,3 +119,18 @@
   `curl -X POST .../pulls` instead.
 - PR #17 fixes the lint errors that keep `CI` red on any branch cut before it
   (`design-system-page.tsx`, `use-settings-nav-items.ts`, `consolidated-settings.tsx`).
+
+- `node_modules` is a tracked symlink to `/workspace/openhands2/node_modules`;
+  if that target is missing, `npm ci` then move the tree there.
+- User-facing feature inventory lives in
+  `.agents/skills/verify-openhands/references/feature-map/` (F01-F33) — read it
+  before auditing "does the app have X?" instead of grepping blind.
+- Consolidated settings: `/settings/app` renders every section; Condenser and
+  Meta-LLM are cloud-only and must stay behind `isCloud`, because
+  `CondenserSettingsScreen` redirects to `/agents` on local backends.
+- Pre-existing red tests are the settings route redirect tests,
+  `use-settings-nav-items` and command-menu items until the fix lands; verify a
+  baseline with `git stash push -- src __tests__` before blaming your diff.
+- Restarting the dev server: kill the two `react-router dev` PIDs (no `pkill -f`
+  wildcards), then `(VITE_MOCK_API=true nohup npm run dev:mock > /tmp/dev.log 2>&1 &)`.
+  Playwright scripts must run from the repo root.

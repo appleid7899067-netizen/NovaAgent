@@ -8,6 +8,8 @@ export interface NavigationContextValue {
   currentPath: string;
   /** The URL's query string, with its leading `?` when not empty. */
   currentSearch?: string;
+  /** The URL's fragment, with its leading `#` when not empty. */
+  currentHash?: string;
   conversationId: string | null;
   isNavigating: boolean;
   navigate: (to: string, options?: NavigationOptions) => void;

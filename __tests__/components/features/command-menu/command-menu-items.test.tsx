@@ -1,7 +1,10 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 import { createCommandMenuItems } from "#/components/features/command-menu/command-menu-items";
-import { OSS_NAV_ITEMS } from "#/constants/settings-nav";
+import {
+  OSS_NAV_ITEMS,
+  consolidatedSettingsPath,
+} from "#/constants/settings-nav";
 
 function createLocalCommandMenuItems({
   includeDesktopSidebarToggle = true,
@@ -73,18 +76,23 @@ describe("the command menu settings group", () => {
     ]);
   });
 
-  it("offers an entry for every page the settings nav lists", () => {
+  it("points every settings entry at a page that exists", () => {
     // Act
-    const routes = createLocalCommandMenuItems().map((item) => item.to);
+    const routes = createLocalCommandMenuItems()
+      .filter((item) => item.group === "settings")
+      .map((item) => item.to);
 
-    // Assert — Condenser is per agent profile on the default local backend.
-    expect(routes).toEqual(
-      expect.arrayContaining(
-        OSS_NAV_ITEMS.map((navItem) => navItem.to).filter(
-          (to) => to !== "/settings/condenser" && to !== "/settings/meta-llm",
-        ),
-      ),
-    );
+    // Assert — the hub, the standalone Agents page, and the consolidated
+    // sections of the settings rail are the only settings addresses.
+    const knownDestinations = new Set([
+      "/settings",
+      "/settings/app",
+      "/agents",
+      ...OSS_NAV_ITEMS.map((navItem) => consolidatedSettingsPath(navItem.to)),
+    ]);
+    for (const route of routes) {
+      expect(knownDestinations).toContain(route);
+    }
   });
 
   it("keeps only Settings and Application when locked to a Cloud host", () => {

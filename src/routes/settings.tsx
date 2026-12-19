@@ -22,6 +22,7 @@ import { useSettingsNavItems } from "#/hooks/use-settings-nav-items";
 import {
   LOCKED_CLOUD_SETTINGS_NAV_PATH,
   OSS_NAV_ITEMS,
+  consolidatedSettingsPath,
 } from "#/constants/settings-nav";
 import {
   getFirstAvailablePath,
@@ -34,22 +35,11 @@ export const clientLoader = async ({ request }: Route.ClientLoaderArgs) => {
   const url = new URL(request.url);
   const { pathname } = url;
 
-  const consolidatedSectionHashes: Record<string, string> = {
-    "/settings/llm": "llm",
-    "/settings/meta-llm": "meta-llm",
-    "/settings/agent": "agent-profiles",
-    "/settings/condenser": "condenser",
-    "/settings/agent-context": "agent-context",
-    "/settings/verification": "verification",
-    "/settings/conversation-limits": "conversation-limits",
-    "/settings/runtime": "runtime",
-    "/settings/experimental": "experimental",
-    "/settings/design": "design",
-    "/settings/secrets": "secrets",
-  };
-  const consolidatedSection = consolidatedSectionHashes[pathname];
-  if (consolidatedSection) {
-    return redirect(`/settings/app#${consolidatedSection}`);
+  if (pathname !== LOCKED_CLOUD_SETTINGS_NAV_PATH) {
+    const consolidatedPath = consolidatedSettingsPath(pathname);
+    if (consolidatedPath !== pathname) {
+      return redirect(consolidatedPath);
+    }
   }
 
   const config = await queryClient.fetchQuery<WebClientConfig>({

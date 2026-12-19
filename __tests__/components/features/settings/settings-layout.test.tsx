@@ -60,7 +60,11 @@ describe("Settings compact section navigation", () => {
     window.innerWidth = originalInnerWidth;
   });
 
-  function renderCompact(currentPath: string, items = navigationItems) {
+  function renderCompact(
+    currentPath: string,
+    items = navigationItems,
+    currentHash?: string,
+  ) {
     const navigate = vi.fn();
     const view = render(
       <QueryClientProvider
@@ -72,6 +76,7 @@ describe("Settings compact section navigation", () => {
           <NavigationProvider
             value={{
               currentPath,
+              currentHash,
               navigate,
               isNavigating: false,
               conversationId: null,
@@ -112,6 +117,30 @@ describe("Settings compact section navigation", () => {
     window.innerWidth = 820;
     renderCompact("/settings");
     expect(screen.queryByRole("button")).not.toBeInTheDocument();
+  });
+
+  it("selects the compact navigation item matching the consolidated URL hash", async () => {
+    window.innerWidth = 820;
+    const applicationItem = OSS_NAV_ITEMS.find(
+      (item) => item.to === "/settings/app",
+    )!;
+    const runtimeItem = OSS_NAV_ITEMS.find(
+      (item) => item.to === "/settings/runtime",
+    )!;
+    const items: SettingsNavRenderedItem[] = [
+      {
+        type: "item",
+        item: { ...applicationItem, to: "/settings/app#application" },
+      },
+      { type: "item", item: { ...runtimeItem, to: "/settings/app#runtime" } },
+    ];
+    renderCompact("/settings/app", items, "#runtime");
+
+    expect(
+      screen.getByRole("button", {
+        name: "SETTINGS$TITLE: SETTINGS$NAV_RUNTIME",
+      }),
+    ).toBeInTheDocument();
   });
 
   it.each(["/settings/verification/", "/settings/verification/profile"])(
@@ -242,6 +271,45 @@ describe("settings-nav-link", () => {
 
     it("should mark the current settings route as active", () => {
       renderSettingsNavLink(mockNavItem, vi.fn(), "/settings/test");
+
+      expect(screen.getByRole("link")).toHaveAttribute("aria-current", "page");
+    });
+
+    it("marks only the consolidated section whose hash matches the URL", () => {
+      renderWithProviders(
+        <SettingsNavLink item={{ ...mockNavItem, to: "/settings/app#llm" }} />,
+        {
+          navigation: {
+            currentPath: "/settings/app",
+            currentHash: "#llm",
+          },
+        },
+      );
+
+      expect(screen.getByRole("link")).toHaveAttribute("aria-current", "page");
+    });
+
+    it("does not mark a consolidated section whose hash differs", () => {
+      renderWithProviders(
+        <SettingsNavLink item={{ ...mockNavItem, to: "/settings/app#llm" }} />,
+        {
+          navigation: {
+            currentPath: "/settings/app",
+            currentHash: "#runtime",
+          },
+        },
+      );
+
+      expect(screen.getByRole("link")).not.toHaveAttribute("aria-current");
+    });
+
+    it("marks the application section when the URL has no hash yet", () => {
+      renderWithProviders(
+        <SettingsNavLink
+          item={{ ...mockNavItem, to: "/settings/app#application" }}
+        />,
+        { navigation: { currentPath: "/settings/app" } },
+      );
 
       expect(screen.getByRole("link")).toHaveAttribute("aria-current", "page");
     });
