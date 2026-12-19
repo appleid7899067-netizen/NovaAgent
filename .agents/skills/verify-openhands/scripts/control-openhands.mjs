@@ -27,7 +27,11 @@ import { basename, dirname, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { deflateSync, gunzipSync } from "node:zlib";
 import { buildIdentity } from "./lib/build-id.mjs";
-import { groupAlive, privatePurgeAllowed } from "./lib/process-groups.mjs";
+import {
+  groupAlive,
+  privatePurgeAllowed,
+  signalGroup,
+} from "./lib/process-groups.mjs";
 import {
   editorOffset,
   launcherEnvFor,
@@ -1094,10 +1098,10 @@ async function stopLockedCloud(run) {
     );
   }
   let forced = false;
-  process.kill(-pgid, "SIGTERM");
+  signalGroup(pgid, "SIGTERM");
   for (let i = 0; i < 20 && groupAlive(pgid); i += 1) await delay(500);
   if (groupAlive(pgid)) {
-    process.kill(-pgid, "SIGKILL");
+    signalGroup(pgid, "SIGKILL");
     forced = true;
     await delay(1000);
   }
@@ -1122,10 +1126,10 @@ async function stopLauncher(run) {
         { code: 3 },
       );
     }
-    process.kill(-pgid, "SIGTERM");
+    signalGroup(pgid, "SIGTERM");
     for (let i = 0; i < 60 && groupAlive(pgid); i += 1) await delay(500);
     if (groupAlive(pgid)) {
-      process.kill(-pgid, "SIGKILL");
+      signalGroup(pgid, "SIGKILL");
       forced = true;
       await delay(1000);
     }
@@ -1134,10 +1138,10 @@ async function stopLauncher(run) {
   // (for example after a forced kill) is signalled by its own group.
   for (const group of serviceGroups) {
     if (!groupAlive(group)) continue;
-    process.kill(-group, "SIGTERM");
+    signalGroup(group, "SIGTERM");
     for (let i = 0; i < 20 && groupAlive(group); i += 1) await delay(500);
     if (groupAlive(group)) {
-      process.kill(-group, "SIGKILL");
+      signalGroup(group, "SIGKILL");
       forced = true;
     }
   }
