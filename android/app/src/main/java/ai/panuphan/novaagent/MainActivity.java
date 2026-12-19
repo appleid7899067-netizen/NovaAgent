@@ -42,8 +42,9 @@ public class MainActivity extends BridgeActivity {
         launchChime.start();
     }
 
+    // BridgeActivity widens this to public, so the override must match.
     @Override
-    protected void onDestroy() {
+    public void onDestroy() {
         if (launchChime != null) {
             launchChime.release();
             launchChime = null;
