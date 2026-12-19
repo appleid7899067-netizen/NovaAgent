@@ -83,7 +83,14 @@
   product copy speaks as PANUPHAN AI, the launcher chip names PANU AI.
 - The bot name is a constant, not an i18n key: it is identical in all 17
   locales, and `check-translation-completeness` fails keys whose values never
-  vary. Only the role line `BOT$PANU_AI_ROLE` is translated.
+  vary. Only the greeting `BOT$PANU_AI_GREETING` is translated, and every
+  locale's value must still contain `MAIN_BOT.name` (asserted in
+  `src/constants/bot.test.ts`).
+- Launcher copy speaks as the bot: `HOME$WHAT_TO_WORK_ON` ("What should PANU AI
+  work on?"), `SUGGESTIONS$WHAT_TO_BUILD`, and
+  `HOME$ENGINEERING_TASKS_SUBHEADER` name PANU AI in `en`/`th`; the other 15
+  locales keep their neutral phrasing (they never named a product there, and
+  the chip + greeting already identify the bot).
 - The Android launcher label is "PANU AI" (`android/app/src/main/res/values/strings.xml`);
   the in-app product name stays PANUPHAN AI.
 
@@ -100,9 +107,15 @@
   under `set -o pipefail` (SIGPIPE); it now uses `{ yes || true; } | ...`.
 
 ## Opening PRs from this container
-- `~/.git-credentials` holds the PAT that pushes work, so the API works too:
-  read the token out of that file into a shell variable and `curl` the REST API.
-  The `create_pr` tool still fails with `Illegal header value b'Bearer '` because
-  no `GITHUB_TOKEN` is exported — use `curl -X POST .../pulls` instead.
+- Credentials do not survive a container restart: `~/.git-credentials`,
+  `~/.gitconfig`, and `~/.ssh` came back empty mid-session, so `git push` asks
+  for a username and the REST API answers 401. Ask the user for a fine-grained
+  PAT (Contents: read/write) again when that happens; nothing can be pushed or
+  merged until it is supplied.
+- While `~/.git-credentials` exists it holds the PAT that pushes work, so the
+  API works too: read the token out of that file into a shell variable and
+  `curl` the REST API. The `create_pr` tool still fails with
+  `Illegal header value b'Bearer '` because no `GITHUB_TOKEN` is exported — use
+  `curl -X POST .../pulls` instead.
 - PR #17 fixes the lint errors that keep `CI` red on any branch cut before it
   (`design-system-page.tsx`, `use-settings-nav-items.ts`, `consolidated-settings.tsx`).
