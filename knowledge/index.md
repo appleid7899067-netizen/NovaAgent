@@ -16,6 +16,7 @@
 - [Model Gateway — ตัวไหนเรียกได้จากเครื่องนี้](concepts/model-gateway-access.md) — GitHub Models retired ก.ค.2026, หลุมพราง "OK" stub, ตารางผลทดสอบ OpenRouter/Groq/Cerebras/Together + Pollinations keyless + OpenCode ฟรี
 - [Vercel AI Gateway](concepts/vercel-ai-gateway.md) — host จริง `ai-gateway.vercel.sh`, เรียกผ่าน MCP ด้วย vcp token, 535 โมเดล แต่ 403 ถ้าไม่ผูกบัตร
 - [AIPass Playground](concepts/aipass-playground.md) — framework multi-agent (ไม่ใช่ model gateway): ติดตั้งจริงใน Vercel Sandbox, กับดัก ensurepip/uv, bus `drone` + ai_mail ใช้งานได้, ต้องมี Claude Code/Codex/OpenCode + วิธีทำเครื่องถาวร (named sandbox + snapshot, Hobby ≤45 นาที/instance)
+- [OpenHands Cloud API (app.all-hands.dev)](concepts/openhands-cloud-api.md) — device-flow login (93 วิ), endpoints V1 จริง, เครดิต 0.00 + 2 conv PAUSED, ไม่มี Discord, client `state/openhands.py` + tool `lyra_openhands`
 
 ## entities/
 - [AI Pass (aipass.one)](entities/ai-pass-one.md) — monetization wallet + OpenAI-compatible proxy (sk-aikey-, LiteLLM, /v1/decisions): catalog 57 โมเดล = ชุด Arena, สมัครจริงวัดได้เครดิตเริ่ม 0 → ข้าม, คนละสินค้ากับ aipass.ai
