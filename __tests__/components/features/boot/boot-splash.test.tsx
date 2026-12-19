@@ -25,6 +25,14 @@ describe("BootSplash", () => {
     expect(splash).toHaveTextContent("HOME$LOADING");
   });
 
+  it("paints the PANUPHAN AI mark", () => {
+    renderWithProviders(<BootSplash />);
+
+    const mark = screen.getByTestId("boot-splash-mark");
+    expect(mark.tagName).toBe("IMG");
+    expect(mark.getAttribute("src")).toContain("nova-logo");
+  });
+
   it("fades out and unmounts itself once the app has booted", () => {
     renderWithProviders(<BootSplash />);
 
