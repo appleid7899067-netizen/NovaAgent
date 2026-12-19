@@ -85,6 +85,7 @@
     "android:sync": "npm run build && npm run android:stage && npx cap sync android",
     "android:stage": "node scripts/stage-mobile-assets.mjs",
     "android:apk": "node scripts/android-build.mjs apk",
+    "android:apk:release": "node scripts/android-build.mjs release",
     "android:aab": "node scripts/android-build.mjs bundle",
     "android:open": "npx cap open android",
     "dev": "node --env-file-if-exists=.env scripts/dev-with-automation.mjs",
