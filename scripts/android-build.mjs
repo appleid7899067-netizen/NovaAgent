@@ -24,6 +24,7 @@ function run(command, args, cwd = root) {
 
 run(process.execPath, [join(root, "scripts/android-version.mjs")]);
 run("npm", ["run", "build"]);
+run(process.execPath, [join(root, "scripts/stage-mobile-assets.mjs")]);
 run("npx", ["cap", "sync", "android"]);
 
 const androidDir = join(root, "android");

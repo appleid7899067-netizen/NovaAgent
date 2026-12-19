@@ -82,7 +82,8 @@
   },
   "scripts": {
     "android:version": "node scripts/android-version.mjs",
-    "android:sync": "npm run build && npx cap sync android",
+    "android:sync": "npm run build && npm run android:stage && npx cap sync android",
+    "android:stage": "node scripts/stage-mobile-assets.mjs",
     "android:apk": "node scripts/android-build.mjs apk",
     "android:aab": "node scripts/android-build.mjs bundle",
     "android:open": "npx cap open android",

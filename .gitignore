@@ -50,6 +50,8 @@ build-fresh/
 /resources/bin-*/
 /resources/node-*/
 
+build-mobile/
+
 # Android release signing material
 android/keystore.properties
 *.jks

@@ -7,13 +7,13 @@ import type { CapacitorConfig } from "@capacitor/cli";
  */
 const config: CapacitorConfig = {
   appId: "ai.panuphan.novaagent",
-  appName: "novaagent",
-  webDir: "build",
+  appName: "Nova",
+  webDir: "build-mobile",
   android: {
     // Self-hosted Agent Servers are commonly plain http:// on a LAN, and the
     // WebView origin is https://localhost, so mixed content must be allowed.
     allowMixedContent: true,
-    backgroundColor: "#0f0d13",
+    backgroundColor: "#0b0b0f",
   },
   server: {
     androidScheme: "https",

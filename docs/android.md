@@ -30,8 +30,13 @@ npm run android:open    # open the project in Android Studio
 
 Artifacts:
 
-- `android/app/build/outputs/apk/debug/app-debug.apk`
-- `android/app/build/outputs/bundle/release/app-release.aab`
+- `android/app/build/outputs/apk/debug/app-debug.apk` — 11 MB, installable as is
+- `android/app/build/outputs/apk/release/app-release-unsigned.apk` — 6 MB
+- `android/app/build/outputs/bundle/release/app-release.aab` — 6.5 MB for Play
+
+Capacitor packages `build-mobile/`, a copy of the SPA with `build/server` (the
+SSR output) and the dev-only mock service worker removed. Release builds run R8
+with resource shrinking, which is why they are roughly half the debug size.
 
 `npm run android:apk` first runs `scripts/android-version.mjs`, which copies the
 `package.json` version into `android/app/build.gradle` and derives a monotonic
