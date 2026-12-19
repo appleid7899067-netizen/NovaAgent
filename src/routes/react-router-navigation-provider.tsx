@@ -20,7 +20,7 @@ interface MatchWithParams {
 export function ReactRouterNavigationProvider({
   children,
 }: React.PropsWithChildren) {
-  const { pathname, search } = useLocation();
+  const { pathname, search, hash } = useLocation();
   const navigate = useReactRouterNavigate();
   const routerNavigation = useReactRouterNavigation();
   const matches = useMatches() as MatchWithParams[];
@@ -44,6 +44,7 @@ export function ReactRouterNavigationProvider({
     () => ({
       currentPath: pathname,
       currentSearch: search,
+      currentHash: hash,
       conversationId,
       isNavigating: Boolean(routerNavigation.location),
       navigate,
@@ -52,6 +53,7 @@ export function ReactRouterNavigationProvider({
     [
       pathname,
       search,
+      hash,
       conversationId,
       routerNavigation.location,
       navigate,

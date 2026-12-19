@@ -1,6 +1,9 @@
 import { renderHook } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { OSS_NAV_ITEMS } from "#/constants/settings-nav";
+import {
+  OSS_NAV_ITEMS,
+  consolidatedSettingsPath,
+} from "#/constants/settings-nav";
 import { useSettingsNavItems } from "#/hooks/use-settings-nav-items";
 import { WebClientConfig } from "#/api/option-service/option.types";
 
@@ -48,6 +51,16 @@ const createConfig = (
   updated_at: new Date().toISOString(),
 });
 
+/** The rail entry a page renders as, after consolidation. */
+const navItem = (to: string) => {
+  const item = OSS_NAV_ITEMS.find((candidate) => candidate.to === to);
+  if (!item) throw new Error(`missing nav item ${to}`);
+  return {
+    type: "item" as const,
+    item: { ...item, to: consolidatedSettingsPath(to) },
+  };
+};
+
 const openHandsSettings = {
   agent_settings: { agent_kind: "openhands" },
 };
@@ -76,14 +89,8 @@ describe("useSettingsNavItems", () => {
         item: expect.objectContaining({ to: "/agents" }),
       }),
     );
-    expect(result.current).toContainEqual({
-      type: "item",
-      item: OSS_NAV_ITEMS.find((item) => item.to === "/settings/app"),
-    });
-    expect(result.current).not.toContainEqual({
-      type: "item",
-      item: OSS_NAV_ITEMS.find((item) => item.to === "/settings/meta-llm"),
-    });
+    expect(result.current).toContainEqual(navItem("/settings/app"));
+    expect(result.current).not.toContainEqual(navItem("/settings/meta-llm"));
   });
 
   it("keeps the remaining Settings entries on cloud backends", () => {
@@ -96,7 +103,10 @@ describe("useSettingsNavItems", () => {
     const { result } = renderHook(() => useSettingsNavItems());
     expect(result.current).toEqual(
       OSS_NAV_ITEMS.filter((item) => item.to !== "/settings/experimental").map(
-        (item) => ({ type: "item", item }),
+        (item) => ({
+          type: "item",
+          item: { ...item, to: consolidatedSettingsPath(item.to) },
+        }),
       ),
     );
   });
@@ -127,10 +137,10 @@ describe("useSettingsNavItems", () => {
       .filter((item) => item.type === "item")
       .map((item) => (item.type === "item" ? item.item.to : null));
 
-    expect(paths).not.toContain("/settings/llm");
+    expect(paths).not.toContain("/settings/app#llm");
     expect(paths).not.toContain("/settings/secrets");
     expect(paths).not.toContain("/agents");
-    expect(paths).toContain("/settings/app");
+    expect(paths).toContain("/settings/app#application");
   });
 
   it("never lists removed settings sub-pages", () => {
@@ -168,11 +178,7 @@ describe("useSettingsNavItems", () => {
     );
 
     for (const path of ["/settings/app", "/settings/verification"]) {
-      const renderedItem = byPath.get(path);
-      expect(renderedItem).toEqual({
-        type: "item",
-        item: OSS_NAV_ITEMS.find((item) => item.to === path),
-      });
+      expect(byPath.get(consolidatedSettingsPath(path))).toEqual(navItem(path));
     }
   });
 
@@ -183,13 +189,13 @@ describe("useSettingsNavItems", () => {
         item.type === "item" ? item.item.to : null,
       );
 
-    expect(paths()).not.toContain("/settings/condenser");
+    expect(paths()).not.toContain("/settings/app#condenser");
 
     useActiveBackendMock.mockReturnValue({
       backend: { kind: "cloud" },
       orgId: null,
     });
-    expect(paths()).toContain("/settings/condenser");
+    expect(paths()).toContain("/settings/app#condenser");
   });
 
   it("lists only the Application page when the canvas is locked to a Cloud host", () => {
@@ -209,6 +215,6 @@ describe("useSettingsNavItems", () => {
     const paths = result.current
       .filter((item) => item.type === "item")
       .map((item) => (item.type === "item" ? item.item.to : null));
-    expect(paths).toEqual(["/settings/app"]);
+    expect(paths).toEqual(["/settings/app#application"]);
   });
 });

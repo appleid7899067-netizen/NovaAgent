@@ -10,69 +10,21 @@
 - The app root `<div data-agent-server-ui>` forces an opaque
   `background-color: var(--oh-color-base) !important`; anything painted behind the
   shell must beat that with its own `!important` rule.
-- Full test suite is ~9.5 min / 931 files / 12.4k tests; run it detached
-  (`setsid nohup ./node_modules/.bin/vitest run --reporter=dot > /tmp/vitest.log 2>&1 &`)
-  and poll the log — a plain `nohup ... &` dies with the tool call.
-- Theme tests read `ALL_THEMES[0]` (deepsea) as the resolver's sample, so any
-  token deepsea lacks silently breaks border/utility tests.
-- `__tests__/themes/status-tone-contrast.test.ts` forbids hand-rolled
-  `bg-warning/10 text-warning` pairs; use `statusToneBadgeClassName` /
-  `statusToneBannerClassName` from `src/utils/status-tone-classes.ts`.
-- Details, CI triage and the wallpaper bug: see 2026-12-13.md, 2026-12-15.md.
-
-## Working on this repo (NovaAgent)
-- Dev server: `./node_modules/.bin/react-router dev --port 12000 --host 0.0.0.0`. Settings routes render
-  only with a backend configured; for UI work run `VITE_MOCK_API=true` on another port and seed
-  localStorage `openhands-backends` + `openhands-active-backend` (same key in sessionStorage), then
-  dismiss the telemetry-consent modal and onboarding. Two dev servers plus a full `vitest run` can
-  exhaust container memory and restart the session — run the full suite alone.
-- Git identity does not survive a session restart; re-set `git config user.name openhands` /
-  `user.email openhands@all-hands.dev` before committing.
-
-## CI gating and Dependabot
-- PR checks come from several workflows, not just CI: `CI` (`test-and-build
-  (ubuntu|windows)`), `Mock-LLM E2E Tests`, `PR Artifacts`, `Windows npm install
-  E2E`, `pr`, `PR Description Check`. The "Release Tag" ruleset only requires
-  `test-and-build (ubuntu)`.
-- Dependabot PRs get a read-only GITHUB_TOKEN on `pull_request` and
-  `pull_request_target` is blocked, so anything needing a write token on a bot PR
-  must use `workflow_run` from main (see pr-label.yml, pr-artifacts-comment.yml,
-  dependabot-auto-merge.yml). Those workflows must never check out PR code.
-
-## Appearance and i18n (2026-12-15)
-- `src/themes/color-theme/appearance.ts` owns Dark/Light/System:
-  `openhands-appearance` stores the mode, `openhands-color-theme.<appearance>`
-  remembers the palette per side, and the legacy `openhands-color-theme` is read
-  so existing users keep their palette. The boot script resolves `system` before
-  paint; `startAppearanceSync` follows the media query.
-- A palette picker must be controlled (`useColorTheme()` + `selectedKey`), or it
-  keeps showing the palette from mount after an appearance switch.
-- Wallpaper presets carry a dark base colour; pass the active appearance to
-  `resolveWallpaperBackground` so light palettes paint `var(--oh-color-base)`.
-- `check-translation-completeness` fails any key whose non-English values all
-  equal English. New keys need real translations in all 17 locales.
-- Settings pages need four touch points: route, `OSS_NAV_ITEMS`, command-menu
-  item (+ its tests), and i18n keys.
-
-## GitHub access and fork state (verified 2026-12-15)
-- GitHub write access comes from a repository deploy key ("Novanow",
-  SHA256:aueSUZOx2r0cUvOOOtj6Hsaud2m+tHrgEASOFWphXCg, read/write) held at
-  ~/.ssh/github_novaagent_ed25519, installed after `apt-get install
-  openssh-client` (the image ships no ssh at all). The key does NOT survive a
-  container restart; when it is missing, ask the user for a fine-grained PAT
-  (Contents: read/write) and push with
-  `git push https://x-access-token:$TOKEN@github.com/... main`, then fetch the
-  same URL into `refs/remotes/origin/main` so the tracking ref is current.
-- A deploy key cannot call the API: `gh` is unauthenticated, there is no
-  `GITHUB_TOKEN`, and the `create_pr` tool fails with `Illegal header value
-  b'Bearer '`. PRs must be opened by the user from the compare link.
-- Anonymous read works (REST API, `git fetch https://...`), so repo state,
-  checks and PRs can be inspected without credentials.
-- `origin/main` was 595069e while local `main` was 9 commits ahead: earlier
-  sessions committed locally but never pushed. Never `git push origin main` as a
-  shortcut; branch from `FETCH_HEAD` and cherry-pick only the relevant commits.
-- The fork has no rulesets/branch protection, so `gh pr checks --required` fails
-  and `gh pr merge` needs no approval.
-- `Docker` runs on pull_request and pushes to `ghcr.io/openhands/*`, so it is red
-  on every PR in the fork; `test-and-build (ubuntu)` is red too until the
-  unpushed test fixes land. 8 Dependabot PRs were open, all red.
+- Details and the wallpaper bug: see 2026-12-13.md.
+- `node_modules` is a tracked symlink to `/workspace/openhands2/node_modules`;
+  if that target is missing, `npm ci` then move the tree there. Test tips in
+  2026-12-14.md.
+- User-facing feature inventory lives in
+  `.agents/skills/verify-openhands/references/feature-map/` (F01-F33) — read it
+  before auditing "does the app have X?" instead of grepping blind.
+- Consolidated settings: `/settings/app` renders every section; Condenser and
+  Meta-LLM are cloud-only and must stay behind `isCloud`, because
+  `CondenserSettingsScreen` redirects to `/agents` on local backends.
+- Pre-existing red tests at HEAD (not caused by feature work): settings route
+  redirect tests, `use-settings-nav-items`, command-menu items, telemetry
+  retry, package-library entrypoints. Verify a baseline with
+  `git stash push -- src __tests__` before blaming your diff.
+- Restarting the dev server: `pkill`-free — kill the two `react-router dev`
+  PIDs, then `(VITE_FRONTEND_PORT=12000 VITE_MOCK_API=true nohup npm run
+  dev:mock > /tmp/dev.log 2>&1 &)`. Playwright scripts must run from the repo
+  root (node resolves `playwright` from `node_modules`).

@@ -25,7 +25,10 @@ import {
 } from "#/manifests/automation-interface";
 import { getLockedCloudHost } from "#/api/agent-server-config";
 import type { BackendKind } from "#/api/backend-registry/types";
-import { LOCKED_CLOUD_SETTINGS_NAV_PATH } from "#/constants/settings-nav";
+import {
+  LOCKED_CLOUD_SETTINGS_NAV_PATH,
+  consolidatedSettingsPath,
+} from "#/constants/settings-nav";
 import { isApplePlatform } from "#/utils/utils";
 import {
   turnIntoProjectLabel,
@@ -40,15 +43,17 @@ export const COMMAND_MENU_ROUTE = {
   automations: automationListPath(),
   settings: "/settings",
   agentSettings: "/agents",
-  metaLlmSettings: "/settings/meta-llm",
-  condenserSettings: "/settings/condenser",
-  agentContextSettings: "/settings/agent-context",
-  verificationSettings: "/settings/verification",
-  conversationLimitsSettings: "/settings/conversation-limits",
-  runtimeSettings: "/settings/runtime",
+  metaLlmSettings: consolidatedSettingsPath("/settings/meta-llm"),
+  condenserSettings: consolidatedSettingsPath("/settings/condenser"),
+  agentContextSettings: consolidatedSettingsPath("/settings/agent-context"),
+  verificationSettings: consolidatedSettingsPath("/settings/verification"),
+  conversationLimitsSettings: consolidatedSettingsPath(
+    "/settings/conversation-limits",
+  ),
+  runtimeSettings: consolidatedSettingsPath("/settings/runtime"),
   appSettings: "/settings/app",
-  experimentalSettings: "/settings/experimental",
-  designSettings: "/settings/design",
+  experimentalSettings: consolidatedSettingsPath("/settings/experimental"),
+  designSettings: consolidatedSettingsPath("/settings/design"),
 } as const;
 
 export type CommandMenuGroupId = "navigation" | "settings" | "actions";

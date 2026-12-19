@@ -1,3 +1,4 @@
+import * as React from "react";
 import AppSettingsScreen from "./app-settings";
 import AgentContextSettingsScreen from "./agent-context-settings";
 import CondenserSettingsScreen from "./condenser-settings";
@@ -15,6 +16,59 @@ import { SkillsSettingsScreen } from "./skills-settings";
 import { Typography } from "#/ui/typography";
 import { useTranslation } from "react-i18next";
 import { I18nKey } from "#/i18n/declaration";
+import { useActiveBackend } from "#/contexts/active-backend-context";
+import { useLocation } from "react-router";
+
+// Every section carries its own heading, so the shell's page title would only
+// repeat the first one.
+export const handle = { hideTitle: true };
+
+/**
+ * The router scrolls to `#section` once, but sections above it load their
+ * settings asynchronously and grow afterwards, which leaves a deep link parked
+ * on the wrong section. Follow the target's container until it settles, and
+ * stop as soon as the user scrolls themselves.
+ */
+function useHashScrollSettle(hash: string) {
+  React.useEffect(() => {
+    const id = hash.replace(/^#/, "");
+    if (!id) return;
+
+    const target = document.getElementById(id);
+    if (!target) return;
+
+    let cancelled = false;
+    const scrollToTarget = () => {
+      if (!cancelled) target.scrollIntoView({ block: "start" });
+    };
+    scrollToTarget();
+
+    const observer =
+      typeof ResizeObserver === "undefined"
+        ? null
+        : new ResizeObserver(scrollToTarget);
+    const container = target.parentElement;
+    if (container) observer?.observe(container);
+    const stopObserving = window.setTimeout(() => observer?.disconnect(), 2500);
+
+    const cancel = () => {
+      cancelled = true;
+      observer?.disconnect();
+    };
+    const options: AddEventListenerOptions = { passive: true };
+    window.addEventListener("wheel", cancel, options);
+    window.addEventListener("touchstart", cancel, options);
+    window.addEventListener("keydown", cancel, options);
+
+    return () => {
+      observer?.disconnect();
+      window.clearTimeout(stopObserving);
+      window.removeEventListener("wheel", cancel, options);
+      window.removeEventListener("touchstart", cancel, options);
+      window.removeEventListener("keydown", cancel, options);
+    };
+  }, [hash]);
+}
 
 function SettingsSection({
   id,
@@ -46,6 +100,13 @@ function SettingsSection({
 
 export default function ConsolidatedSettingsScreen() {
   const { t } = useTranslation("openhands");
+  const { backend } = useActiveBackend();
+  const { hash } = useLocation();
+  useHashScrollSettle(hash);
+  // Locally each agent profile owns the condenser and meta-profile routing, so
+  // the nav lists neither; rendering them here would trip their own
+  // redirect-to-/agents guard and navigate the whole page away.
+  const isCloud = backend.kind === "cloud";
 
   return (
     <div className="flex flex-col gap-8">
@@ -64,24 +125,20 @@ export default function ConsolidatedSettingsScreen() {
       </SettingsSection>
 
       <SettingsSection id="llm" title={t(I18nKey.SETTINGS$NAV_LLM)}>
-        <LlmSettingsScreen embedded hideSaveButton />
+        <LlmSettingsScreen embedded />
       </SettingsSection>
 
-      <SettingsSection
-        id="meta-llm"
-        title={t(I18nKey.SETTINGS$NAV_META_LLM)}
-      >
-        <MetaLlmSettingsView />
-      </SettingsSection>
+      {isCloud && (
+        <SettingsSection id="meta-llm" title={t(I18nKey.SETTINGS$NAV_META_LLM)}>
+          <MetaLlmSettingsView />
+        </SettingsSection>
+      )}
 
-      <SettingsSection
-        id="secrets"
-        title={t(I18nKey.SETTINGS$NAV_SECRETS)}
-      >
+      <SettingsSection id="secrets" title={t(I18nKey.SETTINGS$NAV_SECRETS)}>
         <SecretsSettingsScreen />
       </SettingsSection>
 
-      <SettingsSection id="mcp" title={t(I18nKey.MCP$MCP_TAB)}>
+      <SettingsSection id="mcp" title={t(I18nKey.MARKETPLACES$KIND_MCP)}>
         <MCPPage />
       </SettingsSection>
 
@@ -96,12 +153,14 @@ export default function ConsolidatedSettingsScreen() {
         <AgentContextSettingsScreen />
       </SettingsSection>
 
-      <SettingsSection
-        id="condenser"
-        title={t(I18nKey.SETTINGS$NAV_CONDENSER)}
-      >
-        <CondenserSettingsScreen />
-      </SettingsSection>
+      {isCloud && (
+        <SettingsSection
+          id="condenser"
+          title={t(I18nKey.SETTINGS$NAV_CONDENSER)}
+        >
+          <CondenserSettingsScreen />
+        </SettingsSection>
+      )}
 
       <SettingsSection
         id="conversation-limits"
@@ -110,10 +169,7 @@ export default function ConsolidatedSettingsScreen() {
         <ConversationLimitsSettingsScreen />
       </SettingsSection>
 
-      <SettingsSection
-        id="runtime"
-        title={t(I18nKey.SETTINGS$NAV_RUNTIME)}
-      >
+      <SettingsSection id="runtime" title={t(I18nKey.SETTINGS$NAV_RUNTIME)}>
         <RuntimeSettingsScreen />
       </SettingsSection>
 
@@ -131,10 +187,7 @@ export default function ConsolidatedSettingsScreen() {
         <ExperimentalSettingsScreen />
       </SettingsSection>
 
-      <SettingsSection
-        id="design"
-        title={t(I18nKey.SETTINGS$NAV_DESIGN)}
-      >
+      <SettingsSection id="design" title={t(I18nKey.SETTINGS$NAV_DESIGN)}>
         <DesignSystemPage />
       </SettingsSection>
     </div>

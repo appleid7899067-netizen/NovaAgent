@@ -90,7 +90,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
   {
     icon: <Wrench className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/mcp",
-    text: "MCP$MCP_TAB",
+    text: "MARKETPLACES$KIND_MCP",
     subtitle: "MCP$PAGE_DESCRIPTION",
     keywords: ["mcp", "server", "tool", "เซิร์ฟเวอร์", "เครื่องมือ"],
   },
@@ -210,3 +210,31 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
  * layout redirects them here (OHE-3457).
  */
 export const LOCKED_CLOUD_SETTINGS_NAV_PATH = "/settings/app";
+
+/**
+ * Every settings page now renders as a section of `/settings/app`. The rail,
+ * the command menu and the route loader all resolve a legacy page path through
+ * this map so a page has one address in the product.
+ */
+const CONSOLIDATED_SECTION_HASH: Record<string, string> = {
+  "/settings/app": "application",
+  "/settings/agent": "agent-profiles",
+  "/settings/llm": "llm",
+  "/settings/meta-llm": "meta-llm",
+  "/settings/secrets": "secrets",
+  "/settings/mcp": "mcp",
+  "/settings/skills": "skills",
+  "/settings/agent-context": "agent-context",
+  "/settings/condenser": "condenser",
+  "/settings/conversation-limits": "conversation-limits",
+  "/settings/runtime": "runtime",
+  "/settings/verification": "verification",
+  "/settings/experimental": "experimental",
+  "/settings/design": "design",
+};
+
+/** Resolve a settings page path to its consolidated section, if it has one. */
+export function consolidatedSettingsPath(to: string): string {
+  const sectionHash = CONSOLIDATED_SECTION_HASH[to];
+  return sectionHash ? `${LOCKED_CLOUD_SETTINGS_NAV_PATH}#${sectionHash}` : to;
+}

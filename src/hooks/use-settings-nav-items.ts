@@ -3,6 +3,7 @@ import {
   LOCKED_CLOUD_SETTINGS_NAV_PATH,
   OSS_NAV_ITEMS,
   SettingsNavItem,
+  consolidatedSettingsPath,
 } from "#/constants/settings-nav";
 import { isSettingsPageHidden } from "#/utils/settings-utils";
 import { I18nKey } from "#/i18n/declaration";
@@ -16,23 +17,6 @@ export type SettingsNavRenderedItem =
     }
   | { type: "header"; text: I18nKey }
   | { type: "divider" };
-
-const CONSOLIDATED_SECTION_HASH: Record<string, string> = {
-  "/settings/app": "application",
-  "/settings/agent": "agent-profiles",
-  "/settings/llm": "llm",
-  "/settings/meta-llm": "meta-llm",
-  "/settings/secrets": "secrets",
-  "/settings/mcp": "mcp",
-  "/settings/skills": "skills",
-  "/settings/agent-context": "agent-context",
-  "/settings/condenser": "condenser",
-  "/settings/conversation-limits": "conversation-limits",
-  "/settings/runtime": "runtime",
-  "/settings/verification": "verification",
-  "/settings/experimental": "experimental",
-  "/settings/design": "design",
-};
 
 // Locally each agent profile owns these settings.
 const PROFILE_OWNED_SETTINGS_PATHS = new Set([
@@ -73,15 +57,9 @@ export function useSettingsNavItems(): SettingsNavRenderedItem[] {
           }
         : item;
 
-    const sectionHash = CONSOLIDATED_SECTION_HASH[renamedItem.to];
     return {
       type: "item",
-      item: {
-        ...renamedItem,
-        to: sectionHash
-          ? `/settings/app#${sectionHash}`
-          : renamedItem.to,
-      },
+      item: { ...renamedItem, to: consolidatedSettingsPath(renamedItem.to) },
     };
   });
 }
