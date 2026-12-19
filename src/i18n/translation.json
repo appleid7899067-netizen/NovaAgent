@@ -55269,5 +55269,24 @@
     "ca": "Connecta més eines",
     "id": "Hubungkan alat lain",
     "th": "เชื่อมต่อเครื่องมือเพิ่ม"
+  },
+  "BOT$PANU_AI_ROLE": {
+    "en": "Main assistant of PANUPHAN AI",
+    "ja": "PANUPHAN AI のメインアシスタント",
+    "zh-CN": "PANUPHAN AI 的主要助手",
+    "zh-TW": "PANUPHAN AI 的主要助理",
+    "ko-KR": "PANUPHAN AI의 메인 어시스턴트",
+    "no": "Hovedassistenten i PANUPHAN AI",
+    "it": "Assistente principale di PANUPHAN AI",
+    "pt": "Assistente principal do PANUPHAN AI",
+    "es": "Asistente principal de PANUPHAN AI",
+    "ar": "المساعد الرئيسي في PANUPHAN AI",
+    "fr": "Assistant principal de PANUPHAN AI",
+    "tr": "PANUPHAN AI ana asistanı",
+    "de": "Hauptassistent von PANUPHAN AI",
+    "uk": "Головний помічник PANUPHAN AI",
+    "ca": "Assistent principal de PANUPHAN AI",
+    "id": "Asisten utama PANUPHAN AI",
+    "th": "ผู้ช่วยหลักของ PANUPHAN AI"
   }
 }

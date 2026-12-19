@@ -28,6 +28,9 @@ npm run android:aab     # build SPA -> cap sync -> bundleRelease (unsigned)
 npm run android:open    # open the project in Android Studio
 ```
 
+The launcher label is **PANU AI** — the assistant the app installs — while the
+product name inside the app stays PANUPHAN AI.
+
 Artifacts:
 
 - `android/app/build/outputs/apk/debug/app-debug.apk` — 11 MB, installable as is
