@@ -17,10 +17,13 @@ export function HomeHeaderTitle() {
         <span className="text-sm font-semibold text-content">
           {MAIN_BOT.name}
         </span>
-        <span className="text-xs text-text-tertiary">
-          {t(I18nKey.BOT$PANU_AI_ROLE)}
-        </span>
       </div>
+      <p
+        data-testid="home-bot-greeting"
+        className="text-center text-sm text-text-tertiary"
+      >
+        {t(I18nKey.BOT$PANU_AI_GREETING)}
+      </p>
       <Typography.H1 className="w-full text-center leading-normal">
         {t(I18nKey.HOME$WHAT_TO_WORK_ON)}
       </Typography.H1>

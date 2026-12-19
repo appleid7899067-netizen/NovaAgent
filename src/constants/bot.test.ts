@@ -13,11 +13,15 @@ describe("MAIN_BOT", () => {
     expect(MAIN_BOT.name).not.toMatch(/Nova|Agent Canvas/);
   });
 
-  it("has a role line translated into every supported locale", () => {
-    const role = catalog["BOT$PANU_AI_ROLE"];
+  it("greets in every supported locale and always names itself", () => {
+    const greeting = catalog["BOT$PANU_AI_GREETING"];
 
-    expect(Object.keys(role)).toHaveLength(17);
-    expect(role.th).toBe("ผู้ช่วยหลักของ PANUPHAN AI");
-    expect(role.en).toBe("Main assistant of PANUPHAN AI");
+    expect(Object.keys(greeting)).toHaveLength(17);
+    expect(greeting.th).toBe("สวัสดีครับ ผม PANU AI ผู้ช่วยหลักของคุณ");
+    expect(greeting.en).toBe("Hi, I'm PANU AI, your main assistant.");
+
+    for (const [locale, text] of Object.entries(greeting)) {
+      expect(text, locale).toContain(MAIN_BOT.name);
+    }
   });
 });

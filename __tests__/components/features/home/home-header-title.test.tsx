@@ -14,11 +14,14 @@ describe("HomeHeaderTitle", () => {
     );
   });
 
-  it("names the main bot above the prompt", () => {
+  it("names the main bot and has it greet above the prompt", () => {
     renderWithProviders(<HomeHeaderTitle />);
 
-    const identity = screen.getByTestId("home-bot-identity");
-    expect(identity).toHaveTextContent(MAIN_BOT.name);
-    expect(identity).toHaveTextContent("BOT$PANU_AI_ROLE");
+    expect(screen.getByTestId("home-bot-identity")).toHaveTextContent(
+      MAIN_BOT.name,
+    );
+    expect(screen.getByTestId("home-bot-greeting")).toHaveTextContent(
+      "BOT$PANU_AI_GREETING",
+    );
   });
 });
