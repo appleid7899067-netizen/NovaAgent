@@ -72,6 +72,32 @@ describe("useAgentNotification", () => {
     expect(mockPlay).toHaveBeenCalledTimes(1);
   });
 
+  it("plays the PANUPHAN AI chime rather than the stock OpenHands sound", () => {
+    const sources: string[] = [];
+    class RecordingAudio {
+      currentTime = 0;
+      volume = 1;
+      constructor(src?: string) {
+        if (src) sources.push(String(src));
+      }
+      play = () => Promise.resolve();
+    }
+    vi.stubGlobal("Audio", RecordingAudio);
+    try {
+      const { rerender } = renderHook(
+        ({ state }) => useAgentNotification(state),
+        { initialProps: { state: AgentState.RUNNING } },
+      );
+
+      rerender({ state: AgentState.FINISHED });
+
+      expect(sources).toHaveLength(1);
+      expect(sources[0]).toContain("nova-chime");
+    } finally {
+      vi.stubGlobal("Audio", MockAudio);
+    }
+  });
+
   it("does not play sound when sound notifications are disabled", async () => {
     const { useSettings } = await import("#/hooks/query/use-settings");
     vi.mocked(useSettings).mockReturnValue({

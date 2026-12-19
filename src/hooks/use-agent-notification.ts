@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { AgentState } from "#/types/agent-state";
 import { useSettings } from "#/hooks/query/use-settings";
-import notificationSound from "#/assets/notification.mp3";
+import notificationSound from "#/assets/branding/nova-chime.wav";
 
 const NOTIFICATION_STATES: AgentState[] = [
   AgentState.AWAITING_USER_INPUT,

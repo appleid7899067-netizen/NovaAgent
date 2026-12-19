@@ -1,11 +1,14 @@
 package ai.panuphan.novaagent;
 
+import android.media.MediaPlayer;
 import android.os.Bundle;
 import androidx.activity.EdgeToEdge;
 import androidx.core.splashscreen.SplashScreen;
 import com.getcapacitor.BridgeActivity;
 
 public class MainActivity extends BridgeActivity {
+
+    private MediaPlayer launchChime;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -14,5 +17,37 @@ public class MainActivity extends BridgeActivity {
         SplashScreen.installSplashScreen(this);
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
+        // Cold starts only: rotations and resumed activities stay silent.
+        if (savedInstanceState == null) {
+            playLaunchChime();
+        }
+    }
+
+    private void playLaunchChime() {
+        // A missing raw resource returns null instead of throwing, and the
+        // chime must never take the WebView down with it.
+        launchChime = MediaPlayer.create(this, R.raw.nova_launch);
+        if (launchChime == null) {
+            return;
+        }
+        launchChime.setVolume(0.7f, 0.7f);
+        launchChime.setOnCompletionListener(
+            player -> {
+                player.release();
+                if (launchChime == player) {
+                    launchChime = null;
+                }
+            }
+        );
+        launchChime.start();
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (launchChime != null) {
+            launchChime.release();
+            launchChime = null;
+        }
+        super.onDestroy();
     }
 }
