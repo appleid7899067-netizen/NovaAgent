@@ -63,9 +63,14 @@
   (Contents: read/write) and push with
   `git push https://x-access-token:$TOKEN@github.com/... main`, then fetch the
   same URL into `refs/remotes/origin/main` so the tracking ref is current.
-- A deploy key cannot call the API: `gh` is unauthenticated, there is no
-  `GITHUB_TOKEN`, and the `create_pr` tool fails with `Illegal header value
-  b'Bearer '`. PRs must be opened by the user from the compare link.
+- Since 2026-12-19 the user supplies a fine-grained PAT on request; it is stored
+  in `~/.git-credentials` (helper `store`) and used with `curl -H "Authorization:
+  Bearer $TOKEN" https://api.github.com/...`. That PAT can merge PRs:
+  `PUT /repos/OWNER/REPO/pulls/N/merge -d '{"merge_method":"squash"}'`.
+- `~/.git-credentials`, `~/.gitconfig` and `~/.ssh` are wiped by a container
+  restart, so re-check them before the first push of a session.
+- `gh` stays unauthenticated and the `create_pr` tool fails with `Illegal header
+  value b'Bearer '`; open PRs with `curl -X POST .../pulls` instead.
 - Anonymous read works (REST API, `git fetch https://...`), so repo state,
   checks and PRs can be inspected without credentials.
 - `origin/main` was 595069e while local `main` was 9 commits ahead: earlier
@@ -134,3 +139,20 @@
 - Restarting the dev server: kill the two `react-router dev` PIDs (no `pkill -f`
   wildcards), then `(VITE_MOCK_API=true nohup npm run dev:mock > /tmp/dev.log 2>&1 &)`.
   Playwright scripts must run from the repo root.
+
+## Opening screens (2026-12-19)
+- `src/components/features/boot/boot-splash.tsx` is the branded intro mounted in
+  `src/root.tsx` `Layout`; it holds 1.2 s, fades 0.5 s, unmounts, and sets
+  `sessionStorage["panu-boot-splash-seen"]` so it runs once per session. SSR
+  renders nothing (no `window`), so the splash appears at hydration.
+- Copy lives in `BOOT$TAGLINE` (17 locales) plus `HOME$LOADING`; the wordmark is
+  `BRAND.name` and the assistant is `MAIN_BOT.name`.
+- `shadcn/no-arbitrary-values` forbids `z-[1000]`, gradient backgrounds and
+  arbitrary tracking — use `z-50`, token backgrounds (`bg-surface-raised/40`) and
+  `tracking-widest`.
+- Android launch theme (`res/values/styles.xml`, `AppTheme.NoActionBarLaunch`)
+  now sets `windowSplashScreenBackground`, `windowSplashScreenAnimatedIcon` and
+  `postSplashScreenTheme`, so the native splash matches the web intro.
+- Playwright browsers are NOT installed after a restart (`npx playwright install`
+  needed); use the browser tools on `http://127.0.0.1:3001` instead, and open a
+  new tab to catch the splash before it fades.
