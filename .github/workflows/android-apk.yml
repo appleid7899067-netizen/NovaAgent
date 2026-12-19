@@ -56,9 +56,14 @@ jobs:
       - name: Install Android SDK packages
         run: |
           set -euo pipefail
-          sdkmanager="$(command -v sdkmanager || echo "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager")"
-          yes | "$sdkmanager" --licenses > /dev/null
-          "$sdkmanager" "platforms;android-37.0" "build-tools;37.0.0" "platform-tools"
+          sdkmanager="$(command -v sdkmanager || true)"
+          if [ -z "$sdkmanager" ]; then
+            sdkmanager="$(ls -d "${ANDROID_HOME:-/usr/local/lib/android/sdk}"/cmdline-tools/*/bin/sdkmanager | head -1)"
+          fi
+          # `yes |` trips pipefail: sdkmanager exits first and `yes` dies of
+          # SIGPIPE, failing the step before anything is installed.
+          { yes || true; } | "$sdkmanager" --licenses > /dev/null || true
+          "$sdkmanager" --install "platforms;android-37.0" "build-tools;37.0.0" "platform-tools"
 
       - name: Build debug APK
         run: npm run android:apk
