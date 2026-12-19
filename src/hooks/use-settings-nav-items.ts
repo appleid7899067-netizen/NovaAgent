@@ -78,9 +78,7 @@ export function useSettingsNavItems(): SettingsNavRenderedItem[] {
       type: "item",
       item: {
         ...renamedItem,
-        to: sectionHash
-          ? `/settings/app#${sectionHash}`
-          : renamedItem.to,
+        to: sectionHash ? `/settings/app#${sectionHash}` : renamedItem.to,
       },
     };
   });

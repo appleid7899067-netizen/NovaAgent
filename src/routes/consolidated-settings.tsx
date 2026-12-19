@@ -67,17 +67,11 @@ export default function ConsolidatedSettingsScreen() {
         <LlmSettingsScreen embedded hideSaveButton />
       </SettingsSection>
 
-      <SettingsSection
-        id="meta-llm"
-        title={t(I18nKey.SETTINGS$NAV_META_LLM)}
-      >
+      <SettingsSection id="meta-llm" title={t(I18nKey.SETTINGS$NAV_META_LLM)}>
         <MetaLlmSettingsView />
       </SettingsSection>
 
-      <SettingsSection
-        id="secrets"
-        title={t(I18nKey.SETTINGS$NAV_SECRETS)}
-      >
+      <SettingsSection id="secrets" title={t(I18nKey.SETTINGS$NAV_SECRETS)}>
         <SecretsSettingsScreen />
       </SettingsSection>
 
@@ -96,10 +90,7 @@ export default function ConsolidatedSettingsScreen() {
         <AgentContextSettingsScreen />
       </SettingsSection>
 
-      <SettingsSection
-        id="condenser"
-        title={t(I18nKey.SETTINGS$NAV_CONDENSER)}
-      >
+      <SettingsSection id="condenser" title={t(I18nKey.SETTINGS$NAV_CONDENSER)}>
         <CondenserSettingsScreen />
       </SettingsSection>
 
@@ -110,10 +101,7 @@ export default function ConsolidatedSettingsScreen() {
         <ConversationLimitsSettingsScreen />
       </SettingsSection>
 
-      <SettingsSection
-        id="runtime"
-        title={t(I18nKey.SETTINGS$NAV_RUNTIME)}
-      >
+      <SettingsSection id="runtime" title={t(I18nKey.SETTINGS$NAV_RUNTIME)}>
         <RuntimeSettingsScreen />
       </SettingsSection>
 
@@ -131,10 +119,7 @@ export default function ConsolidatedSettingsScreen() {
         <ExperimentalSettingsScreen />
       </SettingsSection>
 
-      <SettingsSection
-        id="design"
-        title={t(I18nKey.SETTINGS$NAV_DESIGN)}
-      >
+      <SettingsSection id="design" title={t(I18nKey.SETTINGS$NAV_DESIGN)}>
         <DesignSystemPage />
       </SettingsSection>
     </div>
