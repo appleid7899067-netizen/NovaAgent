@@ -51,6 +51,7 @@ import { useRestoreMarsTunnels } from "#/hooks/use-mars-tunnel-backend";
 import { QUERY_KEYS } from "#/hooks/query/query-keys";
 import { AgentServerUIRoot } from "#/components/providers";
 import { TelemetryConsentBanner } from "#/components/features/analytics/telemetry-consent-banner";
+import { BootSplash } from "#/components/features/boot/boot-splash";
 import { buildAgentCanvasPath } from "#/utils/base-path";
 import { applyAppearance } from "#/utils/appearance";
 import { useOnboardingCompletion } from "#/components/features/onboarding/use-onboarding-completion";
@@ -122,6 +123,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       <body data-agent-server-ui="" className="m-0">
         <AgentServerUIRoot contentClassName="h-dvh min-h-0">
           <ColorThemeApplier />
+          <BootSplash />
           {children}
           <Toaster toastOptions={TOAST_OPTIONS} />
           <div id="modal-portal-exit" />
