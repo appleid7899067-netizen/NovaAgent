@@ -5,7 +5,7 @@
 //                                              ANDROID_KEYSTORE_PATH is set)
 //   node scripts/android-build.mjs bundle   -> app-release.aab
 import { spawnSync } from "node:child_process";
-import { existsSync } from "node:fs";
+import { copyFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -37,6 +37,13 @@ run(process.execPath, [join(root, "scripts/android-version.mjs")]);
 run("npm", ["run", "build"]);
 run(process.execPath, [join(root, "scripts/stage-mobile-assets.mjs")]);
 run("npx", ["cap", "sync", "android"]);
+
+// The launch chime is packaged as a raw resource; keep the native copy byte
+// identical to the one the web app plays so the two cannot drift apart.
+copyFileSync(
+  join(root, "src/assets/branding/nova-chime.wav"),
+  join(root, "android/app/src/main/res/raw/nova_launch.wav"),
+);
 
 const androidDir = join(root, "android");
 const gradlew = join(

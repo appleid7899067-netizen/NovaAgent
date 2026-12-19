@@ -190,3 +190,20 @@ value b'Bearer '`; open PRs with `curl -X POST .../pulls` instead.
 - This container has no JDK and no Android SDK, so the APK cannot be built locally;
   `.github/workflows/android-apk.yml` (runs on PRs touching `android/**`) is the
   build of record.
+
+## Sound
+
+- The branded chime is `src/assets/branding/nova-chime.wav` (1.3s, 44.1kHz mono,
+  A-major bell arpeggio). It is synthesised, not sampled: regenerate with additive
+  sines (partials 1 / 2 / 2.98 / 4.12 with exponential decay), three comb taps for
+  air, peak-normalised to 0.85 and faded at both ends.
+- Two consumers, one source: the web notification hook imports it directly, and
+  `scripts/android-build.mjs` copies it to `android/app/src/main/res/raw/nova_launch.wav`
+  before Gradle runs. The native copy is committed so Android Studio builds work
+  without the npm script, but the script overwrites it, so edit only the src file.
+- `MainActivity` plays that raw resource on a cold start only
+  (`savedInstanceState == null`). The WebView cannot: browsers block audio until
+  the first user gesture, which is why the launch sound is native.
+- `DEFAULT_SETTINGS.enable_sound_notifications` is now `true` so the chime is
+  audible before the backend settings load; the backend value still wins once
+  settings arrive, and the toggle in Settings stays authoritative.

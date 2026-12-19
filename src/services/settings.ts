@@ -15,7 +15,7 @@ export const DEFAULT_SETTINGS: Settings = {
   provider_tokens_set: {},
   enable_default_condenser: true,
   condenser_max_size: 240,
-  enable_sound_notifications: false,
+  enable_sound_notifications: true,
   user_consents_to_analytics: null,
   enable_proactive_conversation_starters: false,
   enable_solvability_analysis: false,
