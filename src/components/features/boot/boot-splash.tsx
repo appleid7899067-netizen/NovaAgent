@@ -1,6 +1,6 @@
 import React from "react";
 import { useTranslation } from "react-i18next";
-import NovaMark from "#/assets/branding/nova-mark.svg?react";
+import novaLogo from "#/assets/branding/nova-logo.png";
 import { BRAND } from "#/constants/brand";
 import { MAIN_BOT } from "#/constants/bot";
 import { I18nKey } from "#/i18n/declaration";
@@ -52,11 +52,12 @@ export function BootSplash() {
     >
       <div className="relative flex items-center justify-center">
         <div className="absolute size-40 rounded-full bg-surface-raised/40 blur-2xl sm:size-56" />
-        <NovaMark
-          width={88}
-          height={88}
+        <img
+          data-testid="boot-splash-mark"
+          src={novaLogo}
+          alt=""
           aria-hidden
-          className="relative size-20 sm:size-24"
+          className="relative size-24 sm:size-28"
         />
       </div>
 

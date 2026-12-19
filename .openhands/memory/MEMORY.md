@@ -164,3 +164,29 @@ value b'Bearer '`; open PRs with `curl -X POST .../pulls` instead.
 - Playwright browsers are NOT installed after a restart (`npx playwright install`
   needed); use the browser tools on `http://127.0.0.1:3001` instead, and open a
   new tab to catch the splash before it fades.
+
+## Branding assets (PANUPHAN AI mark)
+
+- Master artwork: `docs/brand/nova-logo-source.png` (1254², transparent PNG with its
+  own near-black backdrop). The "PA" monogram + crown is raster, so it is only used
+  where it is drawn large: boot splash, favicon/tab, PWA icons, Android launcher and
+  native splash. The crisp 22px sidebar mark stays the vector `nova-mark.svg` star.
+- Web icons live in `public/` (`favicon-16/32`, `favicon.ico`, `apple-touch-icon`,
+  `android-chrome-192/512`, `mstile-150`, `maskable-512`). `favicon.svg` is an SVG
+  wrapper around an embedded 128px PNG so the tab keeps the new mark without a
+  multi-MB vector. `site.webmanifest` lists the maskable icon.
+- Android icons are generated per density in `res/mipmap-*/`: `ic_launcher.png` and
+  `ic_launcher_round.png` composite the mark on a rounded/circular tile, while
+  `ic_launcher_foreground.png` (108dp canvas, art inside the 66dp safe circle) is
+  what the adaptive icon and `windowSplashScreenAnimatedIcon` use.
+- Icon and splash backgrounds are **pure black (#000000)**, not the app's #0B0B0F:
+  the artwork carries its own black backdrop, and any lighter background shows the
+  square seam. `values/ic_launcher_background.xml` and every `drawable*/splash.png`
+  are black for the same reason.
+- Regenerate by cropping the master to the alpha>200 bbox, resizing with LANCZOS,
+  and compositing on a black rounded rect (web/legacy) or transparent (adaptive
+  foreground). No image library is a repo dependency; the generator ran from a
+  scratch script with Pillow.
+- This container has no JDK and no Android SDK, so the APK cannot be built locally;
+  `.github/workflows/android-apk.yml` (runs on PRs touching `android/**`) is the
+  build of record.
