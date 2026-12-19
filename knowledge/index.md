@@ -6,6 +6,7 @@
 - [AI Daily — 10 ธ.ค. 2026](sources/ai-daily-2026-12-10.md) — สรุปข่าว AI รอบวัน: AI โจมตีระบบว่างงาน 17 รัฐ, neuralese ของ Microsoft, Gemini Agent, Valkai $1.5B, ต้นทุนพลังงานต่อคำถาม
 
 ## concepts/
+- [CowAgent — ระบบตั้งค่าโมเดล](concepts/cowagent-model-config.md) — config.json → bot_type/custom:<id> → session_prefs → system/models.json overlay: คีย์ไหนคุมอะไร, สถานะเครื่องนี้ + กับดัก 4 ข้อ
 - [โหมดใช้แขนคุย — work loop แขนคิด/มือทำ](concepts/arm-as-voice-workloop.md) — ให้ Qwen3-235B ฟรีร่างคำตอบจริง: protocol [NEEDS_HANDS], WORK_RULE จับอาการโม้, ค่าใช้จ่าย 5-9 วิ + 2.9k tok/รอบ
 - [Apexie.online — gateway ฟรี 250k tok/วัน](concepts/apexie-free-gateway.md) — reseller ไทย: Qwen3-235B + Nemotron-550B ฟรี ไม่ต้องผูกบัตร, OpenAI+Anthropic endpoints, PromptPay, ผล probe + wiring plan
 - [Zero-key LLM — โมเดลขอแค่เน็ต](concepts/zero-key-local-llm.md) — llama.cpp prebuilt + GGUF รันบนเครื่องไม่มี root/ไม่มีคอมไพเลอร์: 13.5 tok/s, OpenAI-compatible, กับดัก 6 จุด + บันไดอิสะ 3 ขั้น
