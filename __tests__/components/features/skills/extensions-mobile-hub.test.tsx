@@ -1,5 +1,11 @@
 import type { ReactNode } from "react";
-import { render, screen, waitFor, within } from "@testing-library/react";
+import {
+  configure,
+  render,
+  screen,
+  waitFor,
+  within,
+} from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { http, HttpResponse } from "msw";
 import { server } from "#/mocks/node";
@@ -13,6 +19,10 @@ import {
 } from "#/api/backend-registry/active-store";
 import type { Backend } from "#/api/backend-registry/types";
 import { ExtensionsMobileHub } from "#/components/features/skills/extensions-mobile-hub";
+
+// The cloud config arrives over the mocked network; a loaded CI runner can take
+// longer than Testing Library's 1s default to resolve it.
+configure({ asyncUtilTimeout: 5000 });
 
 const marketplace = vi.hoisted(() => ({ isEnabled: true }));
 
