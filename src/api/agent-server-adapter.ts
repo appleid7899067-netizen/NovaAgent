@@ -15,6 +15,7 @@ import type {
 import { ServerClient } from "@openhands/typescript-client/clients";
 import { SKILLS_CATALOG } from "@openhands/extensions/skills";
 import { DEFAULT_SETTINGS } from "#/services/settings";
+import { APP_CONTEXT_SUFFIX } from "#/constants/bot";
 import { ExecutionStatus } from "#/types/agent-server/core";
 import {
   AgentKind,
@@ -1264,6 +1265,7 @@ export function buildStartConversationRequest(
           .filter(Boolean)
           .join("\n\n")
       : null,
+    APP_CONTEXT_SUFFIX,
   ]
     .filter((suffix): suffix is string => Boolean(suffix))
     .join("\n\n");

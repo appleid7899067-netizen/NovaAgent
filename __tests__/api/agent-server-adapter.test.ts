@@ -140,6 +140,17 @@ const PROFILE = {
 };
 
 describe("buildStartConversationRequest", () => {
+  it("tells the agent it runs inside the PANUPHAN AI app", () => {
+    const payload = buildStartConversationRequest({
+      ...PROFILE,
+      settings: DEFAULT_SETTINGS,
+    });
+
+    expect(
+      payload.agent_launch_additions?.system_message_suffix_append,
+    ).toContain("PANUPHAN AI app");
+  });
+
   it.each([{ city: "Tokyo" }, { metric: false }, { days: 0 }])(
     "rejects unsupported plugin parameters instead of silently stripping %o",
     (parameters) => {
@@ -1350,6 +1361,7 @@ describe("profile launch additions", () => {
     expect(payload).not.toHaveProperty("agent_settings");
     expect(appended).toMatch(/^<RUNTIME_SERVICES>/);
     expect(appended).toContain("http://localhost:18001");
+    expect(appended).toContain("PANUPHAN AI app");
     expect(appended).not.toContain("MARKER-GLOBAL-RULES");
   });
 
@@ -1486,14 +1498,16 @@ describe("profile launch additions", () => {
     expect(additionsOf(payload)?.skills).toBeUndefined();
   });
 
-  it("omits additions when there is nothing to add", () => {
+  it("always identifies the PANUPHAN app when there is nothing else to add", () => {
     const payload = buildStartConversationRequest({
       ...PROFILE,
       settings: DEFAULT_SETTINGS,
       query: "hello",
     });
 
-    expect(additionsOf(payload)).toBeUndefined();
+    const appended = additionsOf(payload)?.system_message_suffix_append;
+    expect(appended).toContain("PANUPHAN AI app");
+    expect(appended).not.toContain("<RUNTIME_SERVICES>");
   });
 });
 
