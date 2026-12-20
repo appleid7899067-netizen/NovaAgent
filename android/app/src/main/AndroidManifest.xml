@@ -1,6 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <!--
+      The Cow agent channel scans the QR code a Cow host shows, using the
+      WebView's BarcodeDetector + getUserMedia. No camera plugin is involved:
+      Capacitor's bridge forwards the renderer's permission request to the
+      system prompt, so all the app needs is the declared permission and an
+      optional camera (phones without one fall back to typing the address).
+    -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <!--
+      BarcodeDetector is served by Play Services' code-scanning module on
+      Android 11+; the <queries> block is what makes that module visible to us
+      under package-visibility rules. Without it the detector is simply absent
+      and the manual address path is used.
+    -->
+    <queries>
+        <package android:name="com.google.android.gms" />
+        <intent>
+            <action android:name="com.google.mlkit.vision.DEPENDENCIES" />
+            <data android:mimeType="image/*" />
+        </intent>
+    </queries>
+
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"

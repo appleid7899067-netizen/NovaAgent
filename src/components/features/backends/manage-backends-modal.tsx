@@ -1,6 +1,6 @@
 import React from "react";
 import { useTranslation } from "react-i18next";
-import { Plus } from "lucide-react";
+import { Plus, QrCode } from "lucide-react";
 
 import { getLockedCloudHost } from "#/api/agent-server-config";
 import { type Backend } from "#/api/backend-registry/types";
@@ -22,6 +22,8 @@ import { I18nKey } from "#/i18n/declaration";
 import { cn } from "#/utils/utils";
 import { modalTitleLgClassName } from "#/utils/modal-classes";
 import { BackendFormModal } from "./backend-form-modal";
+import { CowConnectModal } from "./cow-connect-modal";
+import { CowConnectModal } from "./cow-connect-modal";
 import { BackendRow } from "./backend-row";
 import { DeviceFlowAuth } from "./device-flow-auth";
 import { ManagedAgentsView } from "./managed-agents/managed-agents-view";
@@ -105,6 +107,10 @@ export function ManageBackendsModal({
     null,
   );
   const [showAddForm, setShowAddForm] = React.useState(false);
+  // The Cow channel is its own entry point rather than a field in the manual
+  // form: a QR scan resolves the endpoint for you, so the user never types a
+  // host at all. It registers through the same backend store either way.
+  const [showCowForm, setShowCowForm] = React.useState(false);
   // The operator's `backends.add` policy hides this window's add button too,
   // including on the recovery screen: the list panel keeps its heading and
   // empty-state text, and existing backends can still be edited or picked.
@@ -265,15 +271,26 @@ export function ManageBackendsModal({
                       />
                     ) : null
                   ) : showAddBackend ? (
-                    <BrandButton
-                      type="button"
-                      variant={recoveryMode ? "primary" : "secondary"}
-                      onClick={() => setShowAddForm(true)}
-                      testId="manage-backends-add"
-                      startContent={<Plus width={14} height={14} />}
-                    >
-                      {t(I18nKey.BACKEND$ADD)}
-                    </BrandButton>
+                    <div className="flex gap-2">
+                      <BrandButton
+                        type="button"
+                        variant={recoveryMode ? "primary" : "secondary"}
+                        onClick={() => setShowCowForm(true)}
+                        testId="manage-backends-connect-cow"
+                        startContent={<QrCode width={14} height={14} />}
+                      >
+                        {t(I18nKey.COW$ADD_BUTTON)}
+                      </BrandButton>
+                      <BrandButton
+                        type="button"
+                        variant={recoveryMode ? "primary" : "secondary"}
+                        onClick={() => setShowAddForm(true)}
+                        testId="manage-backends-add"
+                        startContent={<Plus width={14} height={14} />}
+                      >
+                        {t(I18nKey.BACKEND$ADD)}
+                      </BrandButton>
+                    </div>
                   ) : null}
                   {recoveryMode ? null : (
                     <BrandButton
@@ -291,6 +308,10 @@ export function ManageBackendsModal({
           )}
         </div>
       </ModalBackdrop>
+
+      {showCowForm ? (
+        <CowConnectModal onClose={() => setShowCowForm(false)} />
+      ) : null}
 
       {showAddForm ? (
         <BackendFormModal
