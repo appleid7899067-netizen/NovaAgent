@@ -21,8 +21,13 @@
   big repo gets **OOM-killed (exit 137)** around ~460 MB. `vitest`, `tsc`, vite and the Gradle
   APK build **cannot run here**. Workaround that worked: transpile the pure logic with a scratch
   esbuild (`/tmp/esb`) and run the specs through a tiny harness.
-- No JDK / Android SDK installed. No GitHub credentials → I cannot push; export a patch to
-  `websites/` and give the owner `git am` + build commands instead.
+- No JDK / Android SDK installed → still cannot build the APK here; the owner's machine does
+  `npm ci && npm run android:apk`.
+- **GitHub push works now** (owner supplied a PAT on 2026-12-20, stored as `GITHUB_TOKEN` in
+  secure env config — never write the value into memory/knowledge files). Clone lives at
+  `tmp/nova`, remote `PANUPHAN-AI`. The platform auto-commits `~/cow` memory/knowledge into that
+  repo, so `main` moves while I work → **always `git fetch` + rebase before pushing**. No need to
+  hand-export patches to `websites/` anymore.
 
 ## How the owner wants me to work
 
