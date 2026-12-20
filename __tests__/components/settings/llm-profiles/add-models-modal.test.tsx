@@ -28,6 +28,11 @@ vi.mock("react-i18next", () => ({
         SETTINGS$ADD_MODELS_KEYLESS_NOTE:
           "No connection — profiles will need a key added later",
         SETTINGS$ADD_MODELS_SELECT_ALL: "Select all",
+        SETTINGS$ADD_MODELS_PRESETS_LABEL: "Quick profile presets",
+        SETTINGS$ADD_MODELS_PRESETS_HINT:
+          "Choose from the provider's live model catalog.",
+        SETTINGS$ADD_MODELS_PRESET_RECOMMENDED: "Recommended",
+        SETTINGS$ADD_MODELS_PRESET_FREE: "Free models",
         SETTINGS$ADD_MODELS_EMPTY: "No models found for this provider.",
         SETTINGS$ADD_N_PROFILES: `Add ${params?.count ?? "?"} profiles`,
         SETTINGS$MODELS_ADDED: `Added ${params?.count ?? "?"} profiles`,
@@ -93,10 +98,21 @@ const OPENAI_MODELS: LLMModelPage = {
   next_page_id: null,
 };
 
+const OPENHANDS_MODELS: LLMModelPage = {
+  items: [
+    { ...model("openhands", "free-model", true), free: true },
+    model("openhands", "unflagged-model", true),
+  ],
+  next_page_id: null,
+};
+
 // The provider combobox is driven by `searchProviders`. The modal only needs
-// the openai provider to appear so it can be picked / preselected.
+// these providers to appear so they can be picked / preselected.
 const PROVIDERS: ProviderPage = {
-  items: [{ name: "openai", verified: true } satisfies LLMProvider],
+  items: [
+    { name: "openai", verified: true },
+    { name: "openhands", verified: true },
+  ] satisfies LLMProvider[],
   next_page_id: null,
 };
 
@@ -176,13 +192,26 @@ describe("AddModelsModal", () => {
     );
   };
 
+  const chooseOpenHands = async () => {
+    await screen.findByText("OpenAI");
+    await userEvent.selectOptions(
+      screen.getByTestId("add-models-provider"),
+      "openhands",
+    );
+  };
+
   beforeEach(() => {
     vi.clearAllMocks();
     queryClient = new QueryClient({
       defaultOptions: { queries: { retry: false } },
     });
-    // `searchModels` is provider-scoped; the default fixture covers openai.
-    vi.mocked(ConfigService.searchModels).mockResolvedValue(OPENAI_MODELS);
+    // `searchModels` is provider-scoped; fixtures preserve the provider's
+    // metadata semantics (free is specific to OpenHands).
+    vi.mocked(ConfigService.searchModels).mockImplementation((params) =>
+      Promise.resolve(
+        params?.provider__eq === "openhands" ? OPENHANDS_MODELS : OPENAI_MODELS,
+      ),
+    );
     // `searchProviders` feeds the provider combobox.
     vi.mocked(ConfigService.searchProviders).mockResolvedValue(PROVIDERS);
     vi.mocked(ProfilesService.saveProfile).mockResolvedValue({
@@ -250,6 +279,64 @@ describe("AddModelsModal", () => {
     expect(screen.getByTestId("add-models-empty")).toHaveTextContent(
       "No models found for this provider.",
     );
+  });
+
+  it("selects the recommended preset from live default flags", async () => {
+    vi.mocked(ConfigService.searchModels).mockResolvedValue({
+      items: [
+        { ...model("openai", "gpt-4o", true), default: true },
+        { ...model("openai", "gpt-4o-mini", true), free: true },
+        model("openai", "unflagged-model", true),
+      ],
+      next_page_id: null,
+    });
+    renderModal(null);
+    await chooseOpenAI();
+    await screen.findByTestId("add-models-row-openai/gpt-4o");
+
+    expect(screen.getByTestId("add-models-presets")).toHaveTextContent(
+      "Quick profile presets",
+    );
+    expect(
+      screen.queryByTestId("add-models-preset-free"),
+    ).not.toBeInTheDocument();
+    await userEvent.click(screen.getByTestId("add-models-preset-recommended"));
+    expect(screen.getByTestId("add-models-check-openai/gpt-4o")).toBeChecked();
+    expect(
+      screen.getByTestId("add-models-check-openai/gpt-4o-mini"),
+    ).not.toBeChecked();
+    expect(
+      screen.getByTestId("add-models-check-openai/unflagged-model"),
+    ).not.toBeChecked();
+  });
+
+  it("selects free presets only for OpenHands models marked free", async () => {
+    renderModal(null);
+    await chooseOpenHands();
+    await screen.findByTestId("add-models-row-openhands/free-model");
+
+    expect(screen.getByTestId("add-models-preset-free")).toBeInTheDocument();
+    await userEvent.click(screen.getByTestId("add-models-preset-free"));
+    expect(
+      screen.getByTestId("add-models-check-openhands/free-model"),
+    ).toBeChecked();
+    expect(
+      screen.getByTestId("add-models-check-openhands/unflagged-model"),
+    ).not.toBeChecked();
+  });
+
+  it("does not show presets when the catalog has no free or default metadata", async () => {
+    renderModal(null);
+    await chooseOpenAI();
+    await screen.findByTestId("add-models-row-openai/gpt-4o");
+
+    expect(screen.queryByTestId("add-models-presets")).not.toBeInTheDocument();
+    expect(
+      screen.queryByTestId("add-models-preset-recommended"),
+    ).not.toBeInTheDocument();
+    expect(
+      screen.queryByTestId("add-models-preset-free"),
+    ).not.toBeInTheDocument();
   });
 
   it("hides models whose name matches an existing profile", async () => {

@@ -47,6 +47,7 @@ interface AddModelsModalProps {
 }
 
 type RowStatus = "idle" | "saving" | "saved" | "failed";
+type ModelPreset = "recommended" | "free";
 
 interface ModelRow {
   /** Full model id, e.g. "openhands/deepseek-v4-flash". */
@@ -198,6 +199,54 @@ export function AddModelsModal({
   }, [isOpen, initialConnectionId, connections]);
 
   const existing = useMemo(() => new Set(existingNames), [existingNames]);
+
+  // Presets are built only from the live catalog flags. Merge duplicate rows
+  // by canonical id so one flagged copy is enough to make the model eligible.
+  const modelFlags = useMemo(() => {
+    const flags = new Map<string, { free: boolean; default: boolean }>();
+    for (const model of models.data ?? []) {
+      const id =
+        model.provider && !model.name.startsWith(`${model.provider}/`)
+          ? `${model.provider}/${model.name}`
+          : model.name;
+      const previous = flags.get(id);
+      flags.set(id, {
+        free: Boolean(previous?.free || model.free),
+        default: Boolean(previous?.default || model.default),
+      });
+    }
+    return flags;
+  }, [models.data]);
+
+  const presetModelIds = useMemo(() => {
+    const availableRows = rows.filter(
+      (row) => row.status !== "saved" && !existing.has(row.name),
+    );
+    return {
+      recommended: availableRows
+        .filter((row) => modelFlags.get(row.model)?.default)
+        .map((row) => row.model),
+      // `free` is OpenHands-specific metadata, not a general price signal for
+      // arbitrary third-party providers.
+      free:
+        selectedProvider === "openhands"
+          ? availableRows
+              .filter((row) => modelFlags.get(row.model)?.free)
+              .map((row) => row.model)
+          : [],
+    };
+  }, [existing, modelFlags, rows, selectedProvider]);
+
+  const selectPreset = (preset: ModelPreset) => {
+    const selected = new Set(presetModelIds[preset]);
+    setRows((previous) =>
+      previous.map((row) =>
+        row.status === "saved" || existing.has(row.name)
+          ? row
+          : { ...row, selected: selected.has(row.model) },
+      ),
+    );
+  };
 
   if (!isOpen) return null;
 
@@ -465,6 +514,46 @@ export function AddModelsModal({
 
         {visibleRows.length > 0 && (
           <>
+            {(presetModelIds.recommended.length > 0 ||
+              presetModelIds.free.length > 0) && (
+              <section
+                data-testid="add-models-presets"
+                className="flex flex-col gap-2 rounded-md border border-border p-3"
+              >
+                <div className="flex flex-col gap-1">
+                  <span className="text-sm font-medium text-contrast">
+                    {t(I18nKey.SETTINGS$ADD_MODELS_PRESETS_LABEL)}
+                  </span>
+                  <span className="text-xs text-muted">
+                    {t(I18nKey.SETTINGS$ADD_MODELS_PRESETS_HINT)}
+                  </span>
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {presetModelIds.recommended.length > 0 && (
+                    <button
+                      type="button"
+                      data-testid="add-models-preset-recommended"
+                      className="rounded-md border border-border px-3 py-1.5 text-sm text-contrast hover:border-accent disabled:cursor-not-allowed disabled:opacity-50"
+                      onClick={() => selectPreset("recommended")}
+                      disabled={submitting}
+                    >
+                      {t(I18nKey.SETTINGS$ADD_MODELS_PRESET_RECOMMENDED)}
+                    </button>
+                  )}
+                  {presetModelIds.free.length > 0 && (
+                    <button
+                      type="button"
+                      data-testid="add-models-preset-free"
+                      className="rounded-md border border-border px-3 py-1.5 text-sm text-contrast hover:border-accent disabled:cursor-not-allowed disabled:opacity-50"
+                      onClick={() => selectPreset("free")}
+                      disabled={submitting}
+                    >
+                      {t(I18nKey.SETTINGS$ADD_MODELS_PRESET_FREE)}
+                    </button>
+                  )}
+                </div>
+              </section>
+            )}
             <label className="flex items-center gap-2 text-sm text-contrast">
               <input
                 data-testid="add-models-select-all"
