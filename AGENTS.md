@@ -2,7 +2,8 @@
 
 ## General
 
-- This repository is the OpenHands Agent Canvas React/TypeScript frontend.
+- This repository is a fork of the OpenHands Agent Canvas React/TypeScript frontend,
+  rebranded and shipped as PANUPHAN AI (see [PANUPHAN AI fork specifics](#panuphan-ai-fork-specifics)).
 
 ## i18n workflow
 
@@ -65,6 +66,13 @@ Detailed contributor knowledge is split into skills so it loads only for relevan
 | [`pr-design-doc`](.agents/skills/pr-design-doc/SKILL.md)                   | Writing the PR design document stored in the PR body.                                                                                       |
 | [`release`](.agents/skills/release.md)                                     | Cutting and verifying an `@openhands/agent-canvas` release.                                                                                 |
 | [`verify-openhands`](.agents/skills/verify-openhands/SKILL.md)             | Driving the real app like a user with `control-openhands` and checking behavior against the existing feature map.                           |
+| [`brand-manager`](.agents/skills/brand-manager/SKILL.md)                   | Brand name, colours, logos, and switching branding.                                                                                         |
+| [`brand-guidelines`](.agents/skills/brand-guidelines/SKILL.md)             | Anthropic's official brand colours and typography, for artifacts that should carry that look.                                               |
+| [`brand-compliance-guardian`](.agents/skills/brand-compliance-guardian/SKILL.md) | Checking work against the brand's guardrails, with an audit log under `guard_logs/`.                                                  |
+| [`ui-ux-designer`](.agents/skills/ui-ux-designer/SKILL.md)                 | Layout, palette and typography standards to apply before writing any UI.                                                                    |
+| [`frontend-design`](.agents/skills/frontend-design/SKILL.md)               | Aesthetic direction for new UI or a redesign that should not read as templated.                                                             |
+| [`theme-factory`](.agents/skills/theme-factory/SKILL.md)                   | Applying one of ten preset themes to an artifact (slides, docs, reports, landing pages).                                                    |
+| [`web-artifacts-builder`](.agents/skills/web-artifacts-builder/SKILL.md)   | Building multi-component HTML artifacts with React, Tailwind CSS and shadcn/ui.                                                             |
 
 The detailed rules live in each skill's `references/guide.md`; do not copy them back into this file. Update the owning contributor skill when its invariant changes, except for the independent verification skills described below.
 
@@ -137,11 +145,11 @@ versions rather than developer checkouts. Confirm the package versions in the
 runtime log. On a running Canvas host, use isolated backend/automation/ingress
 ports and a dedicated state directory; never stop the host stack to free ports.
 
-## novaagent fork specifics
+## PANUPHAN AI fork specifics
 
-This checkout is the `novaagent` rebrand of Agent Canvas, published at
-`appleid7899067-netizen/NovaAgent`. The login/auth and backend layers stay as
-upstream ships them; branding, copy, and appearance are ours.
+This checkout is the `PANUPHAN AI` rebrand of Agent Canvas (`@panuphan-ai/agent-canvas`),
+published at `appleid7899067-netizen/PANUPHAN-AI`. The login/auth and backend layers
+stay as upstream ships them; branding, copy, and appearance are ours.
 
 ### Running locally
 
@@ -165,19 +173,35 @@ upstream ships them; branding, copy, and appearance are ours.
 
 ### Thai locale
 
-- Edit `src/i18n/translation.json` (`th` key), then run `npm run make-i18n`.
-  Editing the JSON alone changes nothing in the UI.
-- Roughly 2,300 keys still fall back to English; AUTOMATIONS, SETTINGS, and
-  SCHEMA are the largest gaps.
-- Product-name copy says novaagent. Keep external names as-is: OpenHands
+- Edit `src/i18n/translation.json` (the `th` field of each key), then run
+  `npm run make-i18n`. Editing the JSON alone changes nothing in the UI.
+- The file is keyed by `I18nKey` and every key carries all 17 locales.
+  `npm run check-translation-completeness` fails on a key with a missing locale,
+  an extra locale, or a value copied identically into every language (the
+  allowlist at the top of the script is for brand names and placeholders). It is
+  wired into neither CI nor the husky hook, so run it yourself after editing.
+- 2,937 keys, all with a `th` value — but 684 still hold the English text
+  verbatim, so they read as English in the UI. Largest gaps: SCHEMA (203),
+  AUTOMATIONS (162), AUTOMATION_SETUP (117), PROJECTS (110), FACTORIES (30),
+  SETTINGS (27). Translating one means changing only its `th` value.
+- Product-name copy says PANUPHAN AI. Keep external names as-is: OpenHands
   Cloud, OpenHands Router/Pro/Flash, OpenHands Enterprise, and
   `OpenHands/extensions/...` registry paths.
 
 ### Naming rule
 
-The product speaks as **novaagent** about itself: onboarding, checklists,
+The product speaks as **PANUPHAN AI** about itself: onboarding, checklists,
 agent profiles, automations, feedback, and settings copy. `OpenHands` survives
 only where it names something outside this app — the hosted Cloud service, its
 licensing, the Router model provider, and the extensions catalog.
 `src/i18n/brand-consistency.test.ts` enforces this with an allowlist, so a new
 string that names the upstream product fails CI instead of shipping.
+
+Two `novaagent` names are kept on purpose; renaming them breaks saved state:
+
+- The i18n keys `BRANDING$NOVAAGENT_NAME` and `BRANDING$NOVAAGENT_LOGO`. Their
+  values already read PANUPHAN AI; the key names stay so upstream merges keep
+  working.
+- The `novaagent.*` localStorage keys in `src/utils/appearance.ts` and
+  `src/utils/chat-follow-ups.ts`. Renaming them drops every user's saved font,
+  wallpaper and streaming style.
