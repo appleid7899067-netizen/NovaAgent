@@ -457,6 +457,39 @@ describe("AddBackendModal – connection chooser", () => {
     );
   });
 
+  it("shows cloud VM setup links for AWS, Google Cloud, and Azure", async () => {
+    renderWithProviders(<AddBackendModal onClose={vi.fn()} />);
+    const user = await selectAgentServer();
+    await user.click(screen.getByTestId("add-backend-location-option-remote"));
+    await user.click(screen.getByTestId("add-backend-remote-guidance-toggle"));
+
+    const providerLinks = [
+      [
+        "add-backend-remote-provider-aws-link",
+        "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html",
+      ],
+      [
+        "add-backend-remote-provider-google-cloud-link",
+        "https://cloud.google.com/compute/docs/instances/create-start-instance",
+      ],
+      [
+        "add-backend-remote-provider-azure-link",
+        "https://learn.microsoft.com/en-us/azure/virtual-machines/linux/quick-create-portal",
+      ],
+    ] as const;
+
+    for (const [testId, href] of providerLinks) {
+      const link = screen.getByTestId(testId);
+      expect(link).toHaveAttribute("href", href);
+      expect(link).toHaveAttribute("target", "_blank");
+      expect(link).toHaveAttribute("rel", "noopener noreferrer");
+    }
+
+    expect(screen.getByTestId("add-backend-remote-guidance")).toHaveTextContent(
+      "BACKEND$REMOTE_VM_GUIDANCE_DESCRIPTION",
+    );
+  });
+
   it("starts the Agent-server form with an empty host field", async () => {
     renderWithProviders(<AddBackendModal onClose={vi.fn()} />);
 

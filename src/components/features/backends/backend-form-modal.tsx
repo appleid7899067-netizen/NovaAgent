@@ -165,6 +165,23 @@ const REMOTE_AGENT_SERVER_DOCS_URL =
   "https://github.com/OpenHands/OpenHands/blob/main/docs/SELF_HOSTING.md";
 const DEPLOYMENT_OPTIONS_URL =
   "https://docs.openhands.dev/overview/introduction";
+const REMOTE_VM_PROVIDER_GUIDES = [
+  {
+    id: "aws",
+    label: "AWS EC2",
+    url: "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html",
+  },
+  {
+    id: "google-cloud",
+    label: "Google Cloud Compute Engine",
+    url: "https://cloud.google.com/compute/docs/instances/create-start-instance",
+  },
+  {
+    id: "azure",
+    label: "Azure Virtual Machines",
+    url: "https://learn.microsoft.com/en-us/azure/virtual-machines/linux/quick-create-portal",
+  },
+] as const;
 export type BackendConnectionMethod = "manual" | "cloud_login";
 
 export type BackendAddedSource = CloudConnectionSource;
@@ -1353,6 +1370,41 @@ function AgentServerGuidance({ location }: { location: AgentServerLocation }) {
               <span>{docsLabel}</span>
               <ExternalLinkIcon className="size-4 shrink-0" aria-hidden />
             </a>
+
+            {isRemote && (
+              <section
+                aria-labelledby="add-backend-remote-vm-guides-title"
+                className="flex flex-col gap-2"
+              >
+                <h5
+                  id="add-backend-remote-vm-guides-title"
+                  className="font-medium text-contrast"
+                >
+                  {t(I18nKey.BACKEND$REMOTE_VM_GUIDANCE_TITLE)}
+                </h5>
+                <p className="leading-5">
+                  {t(I18nKey.BACKEND$REMOTE_VM_GUIDANCE_DESCRIPTION)}
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {REMOTE_VM_PROVIDER_GUIDES.map((provider) => (
+                    <a
+                      key={provider.id}
+                      href={provider.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-testid={`add-backend-remote-provider-${provider.id}-link`}
+                      className="inline-flex items-center gap-1.5 rounded-md border border-border px-2.5 py-1.5 text-link hover:bg-interactive-hover hover:underline"
+                    >
+                      <span>{provider.label}</span>
+                      <ExternalLinkIcon
+                        className="size-3.5 shrink-0"
+                        aria-hidden
+                      />
+                    </a>
+                  ))}
+                </div>
+              </section>
+            )}
           </div>
         </div>
       </div>
