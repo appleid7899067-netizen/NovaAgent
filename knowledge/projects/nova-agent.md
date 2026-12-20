@@ -79,4 +79,6 @@ machine.
 ## See also
 
 - [[thin-client-apk-size]] — why "bundle the agent in the APK" is the wrong move
-- `knowledge/entities/panuphan-ai.md` (repo/brand notes)
+
+_(Repo/brand notes live on this page — there is no separate `entities/` page yet, so don't
+cross-link to one that doesn't exist.)_
