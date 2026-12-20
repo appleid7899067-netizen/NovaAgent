@@ -35,7 +35,7 @@ Release runs R8 + resource shrinking (that is the 11 MB → 6 MB gap).
 `scripts/stage-mobile-assets.mjs` copies `build/` → `build-mobile/` minus `server/` (SSR) and the
 dev MSW worker — that is the whole "keep the APK light" trick on the JS side.
 
-## Work done here — the Cow connection channel (commit `d9b697c`)
+## Work done here — the Cow connection channel (pushed: `2b7fae2` + `34e7120` on `main`)
 
 Added an entry point for connecting to a **Cow agent** (the disk the agent lives on) by
 scanning its QR or typing its IP, next to *Add Backend*:
@@ -75,6 +75,11 @@ esbuild into a standalone module and executed under a hand-rolled harness → **
 (harness lives in `/tmp/cowcheck`, deliberately not committed). Every touched file was
 esbuild-parse-checked. Type-level and runtime integration still need one run on the owner's
 machine.
+
+**Status 2026-12-20 10:xx**: both commits are now on `origin/main` of `PANUPHAN-AI`
+(`2b7fae2` channel + `34e7120` lens/copy trim), rebased over the platform's memory commits.
+The owner's remaining step is one `npm ci && npm run android:apk` on his box; the exported
+`websites/nova-cow-channel.patch` is superseded and kept only as a backup.
 
 ## See also
 
