@@ -1,5 +1,5 @@
 {
-"COW$ADD_BUTTON": {
+  "COW$ADD_BUTTON": {
     "en": "Connect Cow agent",
     "th": "เชื่อมต่อ Cow agent",
     "de": "Cow-Agent verbinden",
@@ -379,25 +379,6 @@
     "zh-CN": "连接中…",
     "zh-TW": "連線中…"
   },
-  "COW$CONNECTED": {
-    "en": "Connected",
-    "th": "เชื่อมต่อแล้ว",
-    "de": "Verbunden",
-    "es": "Conectado",
-    "fr": "Connecté",
-    "it": "Connesso",
-    "pt": "Conectado",
-    "ca": "Connectat",
-    "id": "Terhubung",
-    "no": "Tilkoblet",
-    "tr": "Bağlandı",
-    "uk": "Підключено",
-    "ar": "تم الاتصال",
-    "ja": "接続済 み",
-    "ko-KR": "연결됨",
-    "zh-CN": "已连接",
-    "zh-TW": "已連線"
-  },
   "COW$ERR_HOST": {
     "en": "That is not a valid address.",
     "th": "นั้นไม່ใช่ที่อยู่ที่ถูกต้อง",
@@ -493,25 +474,6 @@
     "zh-CN": "该 Cow 运行的 agent 服务器不被此应用支持。",
     "zh-TW": "該 Cow 執行的 agent 伺服器不受此應用程式支援。"
   },
-  "COW$SUCCESS": {
-    "en": "Cow connected",
-    "th": "Cow เชื่อมต่อแล้ว",
-    "de": "Cow verbunden",
-    "es": "Cow conectado",
-    "fr": "Cow connecté",
-    "it": "Cow connesso",
-    "pt": "Cow conectado",
-    "ca": "Cow connectat",
-    "id": "Cow terhubung",
-    "no": "Cow tilkoblet",
-    "tr": "Cow bağlandı",
-    "uk": "Cow підключено",
-    "ar": "تم ربط Cow",
-    "ja": "Cow 接続済み",
-    "ko-KR": "Cow 연결됨",
-    "zh-CN": "Cow 已连接",
-    "zh-TW": "Cow 已連線"
-  },
   "COW$FAILED": {
     "en": "Cow connection failed",
     "th": "การเชื่อมต่อ Cow ล้มเหลว",
@@ -531,7 +493,6 @@
     "zh-CN": "Cow 连接失败",
     "zh-TW": "Cow 連線失敗"
   },
-
   "ASK_USER$SEND": {
     "en": "Send answer",
     "ja": "回答を送信",

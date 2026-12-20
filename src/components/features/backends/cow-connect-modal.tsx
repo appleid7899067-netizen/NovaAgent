@@ -130,10 +130,11 @@ export function CowConnectModal({ onClose }: CowConnectModalProps) {
     }, SCAN_POLL_MS);
   }, [connect]);
 
+  // Deliberately no auto-start: opening the lens is a hardware affordance the
+  // user triggers, and stopping the scan must be as easy as starting it.
   React.useEffect(() => {
-    if (mode === "scan" && canScan) void beginScanning();
-    return stopScanning;
-  }, [beginScanning, canScan, mode, stopScanning]);
+    if (mode !== "scan") stopScanning();
+  }, [mode, stopScanning]);
 
   const onPickImage = React.useCallback(
     async (event: React.ChangeEvent<HTMLInputElement>) => {
@@ -222,13 +223,38 @@ export function CowConnectModal({ onClose }: CowConnectModalProps) {
               </div>
               <p className="text-xs text-tertiary">{t(I18nKey.COW$SCAN_POINT)}</p>
               <div className="flex flex-wrap gap-2">
+                {status.kind === "scanning" ? (
+                  <BrandButton
+                    type="button"
+                    variant="secondary"
+                    isDisabled={isBusy}
+                    onClick={() => {
+                      stopScanning();
+                      setStatus({ kind: "idle" });
+                    }}
+                    testId="cow-stop-camera"
+                    startContent={<Camera className="size-4" aria-hidden />}
+                  >
+                    {t(I18nKey.COW$SCAN_STOP)}
+                  </BrandButton>
+                ) : (
+                  <BrandButton
+                    type="button"
+                    variant="secondary"
+                    isDisabled={isBusy}
+                    onClick={() => void beginScanning()}
+                    testId="cow-start-camera"
+                    startContent={<Camera className="size-4" aria-hidden />}
+                  >
+                    {t(I18nKey.COW$SCAN_START)}
+                  </BrandButton>
+                )}
                 <BrandButton
                   type="button"
-                  variant="secondary"
+                  variant="tertiary"
                   isDisabled={isBusy}
                   onClick={() => fileRef.current?.click()}
                   testId="cow-pick-image"
-                  startContent={<Camera className="size-4" aria-hidden />}
                 >
                   {t(I18nKey.COW$CHOOSE_IMAGE)}
                 </BrandButton>
