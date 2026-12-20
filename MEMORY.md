@@ -10,8 +10,9 @@
   **PANUPHAN AI**: a web/Electron/Android (Capacitor) client for AI coding agents, forked from
   **OpenHands**. Goal: an **APK as light as `cow`** that connects to **any cloud**, OpenHands first.
 - A **Cow agent** = the disk/workspace the agent actually runs on. The app connects to it by
-  **scanning the host's QR** or **typing its IP**. Added 2026-12-20 (commit `d9b697c`); the
-  parser is the single source of truth for `cowagent://` / JSON / bare-address payloads.
+  **scanning the host's QR** or **typing its IP**. Added 2026-12-20 (**pushed to `main`** as
+  `2b7fae2` + `34e7120`); the parser is the single source of truth for `cowagent://` / JSON /
+  bare-address payloads.
 - Detail pages: `knowledge/projects/nova-agent.md`, `knowledge/concepts/thin-client-apk-size.md`.
 
 ## Hard limits of this machine (check before promising a build)
