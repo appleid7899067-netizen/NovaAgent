@@ -95,11 +95,26 @@ function canvasThemeVariables(
 }
 
 // Rounded nodes and lighter edge labels, matching the card corners elsewhere.
-const THEME_CSS = `
-  .node rect, .node polygon, .node circle, .node path { stroke-width: 1px; }
-  .node rect { rx: 8px; ry: 8px; }
-  .edgeLabel, .edgeLabel p { font-size: 12px; }
-`;
+// Mermaid 13 renders no author stylesheet, so the rules go into the SVG itself,
+// scoped by its id so they cannot leak into the rest of the page.
+const THEME_RULES = [
+  ".node rect, .node polygon, .node circle, .node path { stroke-width: 1px; }",
+  ".node rect { rx: 8px; ry: 8px; }",
+  ".edgeLabel, .edgeLabel p { font-size: 12px; }",
+];
+
+function withThemeCss(svg: string, id: string): string {
+  const rules = THEME_RULES.map((rule) => {
+    const [selectors, body] = rule.split("{");
+    const scoped = selectors
+      .split(",")
+      .map((selector) => `#${id} ${selector.trim()}`)
+      .join(", ");
+    return `${scoped} {${body}`;
+  }).join("\n");
+  const style = `<style>${rules}</style>`;
+  return svg.replace(/<svg[^>]*>/, (tag) => `${tag}${style}`);
+}
 
 /**
  * Renders a ```mermaid fenced code block as a diagram.
@@ -144,7 +159,6 @@ export function MermaidDiagram({
         themeVariables: host
           ? canvasThemeVariables(host, isDark)
           : { darkMode: isDark },
-        themeCSS: THEME_CSS,
         // Tighter than Mermaid's defaults so a small diagram fits a panel or
         // dialog at full text size; the wider wrap keeps short labels on one
         // line instead of growing each node to two.
@@ -164,9 +178,11 @@ export function MermaidDiagram({
         return;
       }
       nextDiagramId += 1;
-      const { svg } = await mermaid.render(`mermaid-${nextDiagramId}`, source);
-      remember(key, svg);
-      if (!cancelled) setState({ status: "rendered", svg });
+      const diagramId = `mermaid-${nextDiagramId}`;
+      const { svg } = await mermaid.render(diagramId, source);
+      const themed = withThemeCss(svg, diagramId);
+      remember(key, themed);
+      if (!cancelled) setState({ status: "rendered", svg: themed });
     })().catch(() => {
       if (!cancelled) setState({ status: "invalid" });
     });

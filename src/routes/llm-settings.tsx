@@ -131,6 +131,7 @@ export function LlmSettingsScreen({
   suppressSuccessToast,
   onSaveControlChange,
   showProviderConnection,
+  advancedOnly,
 }: {
   scope?: SettingsScope;
   /** Optional hook fired after a successful save (e.g. advance an onboarding step). */
@@ -153,6 +154,8 @@ export function LlmSettingsScreen({
    * one connection exists, so the form is unchanged until the user creates one.
    */
   showProviderConnection?: boolean;
+  /** Open on the full field list — the dedicated advanced-settings page. */
+  advancedOnly?: boolean;
 }) {
   const { t } = useTranslation("openhands");
 
@@ -206,6 +209,7 @@ export function LlmSettingsScreen({
       currentSettings: Settings,
       filteredSchema: SettingsSchema,
     ): SettingsView => {
+      if (advancedOnly) return "all";
       const schemaView = inferInitialView(currentSettings, filteredSchema);
       if (schemaView !== "basic") {
         return schemaView;
@@ -219,7 +223,7 @@ export function LlmSettingsScreen({
 
       return hasCustomBaseUrl ? "all" : "basic";
     },
-    [],
+    [advancedOnly],
   );
 
   const buildHeader = React.useCallback(

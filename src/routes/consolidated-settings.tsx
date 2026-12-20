@@ -8,7 +8,7 @@ import ExperimentalSettingsScreen from "./experimental-settings";
 import RuntimeSettingsScreen from "./runtime-settings";
 import VerificationSettingsRoute from "./verification-settings";
 import MCPPage from "./mcp-settings";
-import { LlmSettingsScreen } from "./llm-settings";
+import { LlmQuickSetup } from "#/components/features/settings/llm-settings/llm-quick-setup";
 import { MetaLlmSettingsView } from "#/components/features/settings/meta-llm-profiles";
 import { AgentProfilesLocalView } from "#/components/features/settings/agent-profiles";
 import { SecretsSettingsScreen } from "./secrets-settings";
@@ -125,7 +125,7 @@ export default function ConsolidatedSettingsScreen() {
       </SettingsSection>
 
       <SettingsSection id="llm" title={t(I18nKey.SETTINGS$NAV_LLM)}>
-        <LlmSettingsScreen embedded />
+        <LlmQuickSetup />
       </SettingsSection>
 
       {isCloud && (
