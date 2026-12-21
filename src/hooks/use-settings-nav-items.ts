@@ -2,6 +2,7 @@ import { useConfig } from "#/hooks/query/use-config";
 import {
   LOCKED_CLOUD_SETTINGS_NAV_PATH,
   OSS_NAV_ITEMS,
+  SETTINGS_GROUPS,
   SettingsNavItem,
   consolidatedSettingsPath,
 } from "#/constants/settings-nav";
@@ -18,14 +19,6 @@ export type SettingsNavRenderedItem =
   | { type: "header"; text: I18nKey }
   | { type: "divider" };
 
-// Locally each agent profile owns these settings.
-const PROFILE_OWNED_SETTINGS_PATHS = new Set([
-  "/settings/condenser",
-  "/settings/meta-llm",
-]);
-// Experimental features live on a local agent server; Cloud has none yet.
-const LOCAL_ONLY_SETTINGS_PATHS = new Set(["/settings/experimental"]);
-
 export function useSettingsNavItems(): SettingsNavRenderedItem[] {
   const { data: config } = useConfig();
   const { backend } = useActiveBackend();
@@ -34,13 +27,11 @@ export function useSettingsNavItems(): SettingsNavRenderedItem[] {
   // the OHE settings shell behind "All Cloud Settings" owns the rest (OHE-3168).
   const isLockedToCloud = getLockedCloudHost() !== null;
 
-  return OSS_NAV_ITEMS.filter(
+  const visibleItems = OSS_NAV_ITEMS.filter(
     (item) =>
+      !item.hidden &&
       !isSettingsPageHidden(item.to, featureFlags) &&
-      (!isLockedToCloud || item.to === LOCKED_CLOUD_SETTINGS_NAV_PATH) &&
-      (backend.kind === "cloud" ||
-        !PROFILE_OWNED_SETTINGS_PATHS.has(item.to)) &&
-      (backend.kind === "local" || !LOCAL_ONLY_SETTINGS_PATHS.has(item.to)),
+      (!isLockedToCloud || item.to === LOCKED_CLOUD_SETTINGS_NAV_PATH),
   ).map((item) => {
     const renamedItem =
       item.to === "/settings"
@@ -57,9 +48,17 @@ export function useSettingsNavItems(): SettingsNavRenderedItem[] {
           }
         : item;
 
-    return {
-      type: "item",
-      item: { ...renamedItem, to: consolidatedSettingsPath(renamedItem.to) },
-    };
+    return { ...renamedItem, to: consolidatedSettingsPath(renamedItem.to) };
+  });
+
+  // Headers come from the same list the rail draws, so a section can never be
+  // left with a heading and nothing under it.
+  return SETTINGS_GROUPS.flatMap((group) => {
+    const items = visibleItems.filter((item) => item.group === group.id);
+    if (items.length === 0) return [];
+    return [
+      { type: "header" as const, text: group.label },
+      ...items.map((item) => ({ type: "item" as const, item })),
+    ];
   });
 }

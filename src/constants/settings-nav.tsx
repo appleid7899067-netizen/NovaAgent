@@ -2,21 +2,44 @@ import {
   AppWindow,
   Brain,
   Container,
-  FlaskConical,
-  Gauge,
   KeyRound,
-  Puzzle,
   Palette,
+  Puzzle,
   Route as RouteIcon,
   Shield,
   Users,
   Wrench,
 } from "lucide-react";
-import MemoryIcon from "#/icons/memory_icon.svg?react";
+import { I18nKey } from "#/i18n/declaration";
+
+/**
+ * The rail's three sections, in the order OpenBot lists them: what belongs to
+ * the person, what is set once for every agent, and what belongs to PANU AI
+ * itself. A section with nothing visible in it is not drawn at all.
+ */
+export type SettingsGroupId = "you" | "every-bot" | "panu";
+
+export interface SettingsGroup {
+  id: SettingsGroupId;
+  label: I18nKey;
+}
+
+export const SETTINGS_GROUPS: SettingsGroup[] = [
+  { id: "you", label: I18nKey.SETTINGS$GROUP_YOU },
+  { id: "every-bot", label: I18nKey.SETTINGS$GROUP_EVERY_BOT },
+  { id: "panu", label: I18nKey.SETTINGS$GROUP_PANU },
+];
 
 export interface SettingsNavItem {
   icon: React.ReactElement;
   to: string;
+  group: SettingsGroupId;
+  /**
+   * Kept routable but off the rail. OpenBot lists no counterpart for these, so
+   * PANU AI stops advertising them; a bookmark or an old link still lands on
+   * the section, which is why the entry — and its title — stays here.
+   */
+  hidden?: boolean;
   text: string;
   /** Short grey subline under the page title (`settings.tsx`). */
   subtitle: string;
@@ -30,6 +53,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     // rest are advanced knobs most users never need to touch.
     icon: <AppWindow className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/app",
+    group: "you",
     text: "SETTINGS$NAV_APPLICATION",
     subtitle: "SETTINGS$PAGE_APPLICATION_SUBLINE",
     keywords: [
@@ -51,8 +75,17 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     ],
   },
   {
+    icon: <KeyRound className="size-4" strokeWidth={2} aria-hidden />,
+    to: "/settings/secrets",
+    group: "you",
+    text: "SETTINGS$NAV_SECRETS",
+    subtitle: "SECRETS$DESCRIPTION",
+    keywords: ["secret", "api key", "credential", "ลับ", "รหัส", "คีย์"],
+  },
+  {
     icon: <Users className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/agent",
+    group: "every-bot",
     text: "SETTINGS$NAV_AGENT",
     subtitle: "SETTINGS$PAGE_AGENT_SUBLINE",
     keywords: ["agent", "profile", "เอเจนต์", "โปรไฟล์"],
@@ -60,36 +93,15 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
   {
     icon: <RouteIcon className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/llm",
+    group: "every-bot",
     text: "SETTINGS$NAV_LLM",
     subtitle: "SETTINGS$PAGE_LLM_PROFILES_SUBLINE",
     keywords: ["llm", "model", "provider", "api key", "โมเดล", "ผู้ให้บริการ"],
   },
   {
-    icon: <RouteIcon className="size-4" strokeWidth={2} aria-hidden />,
-    to: "/settings/meta-llm",
-    text: "SETTINGS$NAV_META_LLM",
-    subtitle: "SETTINGS$PAGE_META_LLM_SUBLINE",
-    keywords: [
-      "model",
-      "llm",
-      "provider",
-      "api key",
-      "title",
-      "โมเดล",
-      "ผู้ให้บริการ",
-      "คีย์",
-    ],
-  },
-  {
-    icon: <KeyRound className="size-4" strokeWidth={2} aria-hidden />,
-    to: "/settings/secrets",
-    text: "SETTINGS$NAV_SECRETS",
-    subtitle: "SECRETS$DESCRIPTION",
-    keywords: ["secret", "api key", "credential", "ลับ", "รหัส", "คีย์"],
-  },
-  {
     icon: <Wrench className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/mcp",
+    group: "every-bot",
     text: "MARKETPLACES$KIND_MCP",
     subtitle: "MCP$PAGE_DESCRIPTION",
     keywords: ["mcp", "server", "tool", "เซิร์ฟเวอร์", "เครื่องมือ"],
@@ -97,6 +109,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
   {
     icon: <Puzzle className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/skills",
+    group: "every-bot",
     text: "SKILLS_MODAL$TITLE",
     subtitle: "SKILLS_MODAL$SECTION_PROJECT",
     keywords: ["skill", "plugin", "ทักษะ", "ส่วนเสริม"],
@@ -108,49 +121,15 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     // profile-resolved agent, ACP included.
     icon: <Brain className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/agent-context",
+    group: "every-bot",
     text: "SETTINGS$NAV_AGENT_CONTEXT",
     subtitle: "SETTINGS$PAGE_AGENT_CONTEXT_SUBLINE",
     keywords: ["memory", "note", "recall", "ความจำ", "บันทึก", "จดจำ"],
   },
   {
-    icon: <MemoryIcon width={16} height={16} />,
-    to: "/settings/condenser",
-    text: "SETTINGS$NAV_CONDENSER",
-    subtitle: "SETTINGS$PAGE_CONDENSER_SUBLINE",
-    keywords: [
-      "condenser",
-      "summarize",
-      "history",
-      "context window",
-      "สรุป",
-      "ประวัติ",
-    ],
-  },
-  {
-    icon: <Gauge className="size-4" strokeWidth={2} aria-hidden />,
-    to: "/settings/conversation-limits",
-    text: "SETTINGS$NAV_CONVERSATION_LIMITS",
-    subtitle: "SETTINGS$PAGE_CONVERSATION_LIMITS_SUBLINE",
-    keywords: ["limits", "tokens", "timeout", "steps", "จำกัด", "โทเคน", "เวลา"],
-  },
-  {
-    icon: <Container className="size-4" strokeWidth={2} aria-hidden />,
-    to: "/settings/runtime",
-    text: "SETTINGS$NAV_RUNTIME",
-    subtitle: "SETTINGS$PAGE_RUNTIME_SUBLINE",
-    keywords: [
-      "docker",
-      "container",
-      "cpus",
-      "memory",
-      "runtime",
-      "คอนเทนเนอร์",
-      "ทรัพยากร",
-    ],
-  },
-  {
     icon: <Shield className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/verification",
+    group: "every-bot",
     text: "SETTINGS$NAV_VERIFICATION",
     subtitle: "SETTINGS$PAGE_VERIFICATION_SUBLINE",
     keywords: [
@@ -164,18 +143,19 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     ],
   },
   {
-    // Experimental features the user turns on or off, listed by the agent server.
-    icon: <FlaskConical className="size-4" strokeWidth={2} aria-hidden />,
-    to: "/settings/experimental",
-    text: "SETTINGS$NAV_EXPERIMENTAL",
-    subtitle: "SETTINGS$PAGE_EXPERIMENTAL_SUBLINE",
+    icon: <Container className="size-4" strokeWidth={2} aria-hidden />,
+    to: "/settings/runtime",
+    group: "every-bot",
+    text: "SETTINGS$NAV_RUNTIME",
+    subtitle: "SETTINGS$PAGE_RUNTIME_SUBLINE",
     keywords: [
-      "experimental",
-      "beta",
-      "labs",
-      "feature flag",
-      "ทดลอง",
-      "ฟีเจอร์",
+      "docker",
+      "container",
+      "cpus",
+      "memory",
+      "runtime",
+      "คอนเทนเนอร์",
+      "ทรัพยากร",
     ],
   },
   {
@@ -183,6 +163,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     // values, so it doubles as the place to check a theme before shipping.
     icon: <Palette className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/design",
+    group: "panu",
     text: "SETTINGS$NAV_DESIGN",
     subtitle: "SETTINGS$PAGE_DESIGN_SUBLINE",
     keywords: [
@@ -215,21 +196,20 @@ export const LOCKED_CLOUD_SETTINGS_NAV_PATH = "/settings/app";
  * Every settings page now renders as a section of `/settings/app`. The rail,
  * the command menu and the route loader all resolve a legacy page path through
  * this map so a page has one address in the product.
+ *
+ * Pages dropped from the rail keep their section: an existing link or a
+ * bookmark still lands somewhere real, it is just no longer advertised.
  */
 const CONSOLIDATED_SECTION_HASH: Record<string, string> = {
   "/settings/app": "application",
   "/settings/agent": "agent-profiles",
   "/settings/llm": "llm",
-  "/settings/meta-llm": "meta-llm",
   "/settings/secrets": "secrets",
   "/settings/mcp": "mcp",
   "/settings/skills": "skills",
   "/settings/agent-context": "agent-context",
-  "/settings/condenser": "condenser",
-  "/settings/conversation-limits": "conversation-limits",
   "/settings/runtime": "runtime",
   "/settings/verification": "verification",
-  "/settings/experimental": "experimental",
   "/settings/design": "design",
 };
 

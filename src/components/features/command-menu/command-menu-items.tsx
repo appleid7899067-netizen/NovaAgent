@@ -43,16 +43,10 @@ export const COMMAND_MENU_ROUTE = {
   automations: automationListPath(),
   settings: "/settings",
   agentSettings: "/agents",
-  metaLlmSettings: consolidatedSettingsPath("/settings/meta-llm"),
-  condenserSettings: consolidatedSettingsPath("/settings/condenser"),
   agentContextSettings: consolidatedSettingsPath("/settings/agent-context"),
   verificationSettings: consolidatedSettingsPath("/settings/verification"),
-  conversationLimitsSettings: consolidatedSettingsPath(
-    "/settings/conversation-limits",
-  ),
   runtimeSettings: consolidatedSettingsPath("/settings/runtime"),
   appSettings: "/settings/app",
-  experimentalSettings: consolidatedSettingsPath("/settings/experimental"),
   designSettings: consolidatedSettingsPath("/settings/design"),
 } as const;
 
@@ -63,14 +57,10 @@ export type CommandMenuItemId =
   | "automations"
   | "settings"
   | "agent-settings"
-  | "meta-llm-settings"
-  | "condenser-settings"
   | "agent-context-settings"
   | "verification-settings"
-  | "conversation-limits-settings"
   | "runtime-settings"
   | "app-settings"
-  | "experimental-settings"
   | "design-settings"
   | "toggle-sidebar"
   | "turn-into-project";
@@ -203,24 +193,6 @@ export const createCommandMenuItems = ({
       to: COMMAND_MENU_ROUTE.agentSettings,
     },
     {
-      id: "meta-llm-settings",
-      group: "settings",
-      titleKey: I18nKey.SETTINGS$NAV_META_LLM,
-      descriptionKey: I18nKey.SETTINGS$PAGE_META_LLM_SUBLINE,
-      keywordsKey: I18nKey.COMMAND_MENU$META_LLM_SETTINGS_KEYWORDS,
-      icon: <Route size={ICON_SIZE} />,
-      to: COMMAND_MENU_ROUTE.metaLlmSettings,
-    },
-    {
-      id: "condenser-settings",
-      group: "settings",
-      titleKey: I18nKey.COMMAND_MENU$CONDENSER_SETTINGS_TITLE,
-      descriptionKey: I18nKey.COMMAND_MENU$CONDENSER_SETTINGS_DESCRIPTION,
-      keywordsKey: I18nKey.COMMAND_MENU$CONDENSER_SETTINGS_KEYWORDS,
-      icon: <ListTodo size={ICON_SIZE} />,
-      to: COMMAND_MENU_ROUTE.condenserSettings,
-    },
-    {
       id: "agent-context-settings",
       group: "settings",
       titleKey: I18nKey.SETTINGS$NAV_AGENT_CONTEXT,
@@ -239,15 +211,6 @@ export const createCommandMenuItems = ({
       to: COMMAND_MENU_ROUTE.verificationSettings,
     },
     {
-      id: "conversation-limits-settings",
-      group: "settings",
-      titleKey: I18nKey.SETTINGS$NAV_CONVERSATION_LIMITS,
-      descriptionKey: I18nKey.SETTINGS$PAGE_CONVERSATION_LIMITS_SUBLINE,
-      keywordsKey: I18nKey.COMMAND_MENU$CONVERSATION_LIMITS_SETTINGS_KEYWORDS,
-      icon: <Gauge size={ICON_SIZE} />,
-      to: COMMAND_MENU_ROUTE.conversationLimitsSettings,
-    },
-    {
       id: "runtime-settings",
       group: "settings",
       titleKey: I18nKey.SETTINGS$NAV_RUNTIME,
@@ -264,15 +227,6 @@ export const createCommandMenuItems = ({
       keywordsKey: I18nKey.COMMAND_MENU$APP_SETTINGS_KEYWORDS,
       icon: <PanelsTopLeft size={ICON_SIZE} />,
       to: COMMAND_MENU_ROUTE.appSettings,
-    },
-    {
-      id: "experimental-settings",
-      group: "settings",
-      titleKey: I18nKey.SETTINGS$NAV_EXPERIMENTAL,
-      descriptionKey: I18nKey.SETTINGS$PAGE_EXPERIMENTAL_SUBLINE,
-      keywordsKey: I18nKey.COMMAND_MENU$EXPERIMENTAL_SETTINGS_KEYWORDS,
-      icon: <FlaskConical size={ICON_SIZE} />,
-      to: COMMAND_MENU_ROUTE.experimentalSettings,
     },
     {
       id: "design-settings",
@@ -305,18 +259,10 @@ export const createCommandMenuItems = ({
   // Locked-to-Cloud (SaaS / self-hosted OHE) lists only the Application page;
   // the OHE settings shell owns the rest (OHE-3168).
   const isLockedToCloud = getLockedCloudHost() !== null;
-  // Locally each agent profile has its own condenser.
-  const isCloud = backendKind === "cloud";
-
   return items.filter(
     (item) =>
-      (isCloud ||
-        (item.to !== COMMAND_MENU_ROUTE.condenserSettings &&
-          item.to !== COMMAND_MENU_ROUTE.metaLlmSettings)) &&
       (agentProfilesAvailable ||
         item.to !== COMMAND_MENU_ROUTE.agentSettings) &&
-      // Experimental features live on a local agent server.
-      (!isCloud || item.to !== COMMAND_MENU_ROUTE.experimentalSettings) &&
       (!isLockedToCloud ||
         item.group !== "settings" ||
         item.to === COMMAND_MENU_ROUTE.settings ||

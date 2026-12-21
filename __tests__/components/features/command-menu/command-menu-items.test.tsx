@@ -68,11 +68,9 @@ describe("the command menu settings group", () => {
       "agent-settings",
       "agent-context-settings",
       "verification-settings",
-      "conversation-limits-settings",
-      "runtime-settings",
+        "runtime-settings",
       "app-settings",
-      "experimental-settings",
-      "design-settings",
+        "design-settings",
     ]);
   });
 

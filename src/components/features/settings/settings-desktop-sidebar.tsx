@@ -11,6 +11,8 @@ import { BackendSyncedSettingsBadge } from "#/components/features/settings/backe
 import { CloudSettingsLink } from "#/components/features/settings/cloud-settings-link";
 import { IntegrationsSettingsLink } from "#/components/features/settings/integrations-settings-link";
 import { SettingsNavLink } from "./settings-nav-link";
+import { SettingsNavHeader } from "./settings-nav-header";
+import { SettingsNavDivider } from "./settings-nav-divider";
 import { SettingsSearchInput } from "./settings-search";
 
 interface SettingsDesktopSidebarProps {
@@ -71,13 +73,29 @@ function SettingsNavigationLinks({
         }}
         className="mb-1.5"
       />
-      {desktopNavItems.map((renderedItem) => (
-        <SettingsNavLink
-          key={renderedItem.item.to}
-          item={renderedItem.item}
-          testId={`sidebar-settings-${renderedItem.item.to}`}
-        />
-      ))}
+      {visibleItems.map((renderedItem, index) => {
+        if (renderedItem.type === "header") {
+          return (
+            <SettingsNavHeader
+              key={`header-${renderedItem.text}`}
+              text={renderedItem.text}
+              className={index === 0 ? "pb-1" : "pt-3 pb-1"}
+            />
+          );
+        }
+
+        if (renderedItem.type === "divider") {
+          return <SettingsNavDivider key={`divider-${index}`} />;
+        }
+
+        return (
+          <SettingsNavLink
+            key={renderedItem.item.to}
+            item={renderedItem.item}
+            testId={`sidebar-settings-${renderedItem.item.to}`}
+          />
+        );
+      })}
       {isSearching ? (
         desktopNavItems.length === 0 ? (
           <p className="px-2.5 py-2 text-sm text-muted">
