@@ -10,6 +10,7 @@ import { SettingsDropdownInput } from "#/components/features/settings/settings-d
 import { OpenAISubscriptionAuthCard } from "#/components/features/settings/llm-settings/openai-subscription-auth-card";
 import { HelpLink } from "#/ui/help-link";
 import { KeyStatusIcon } from "#/components/features/settings/key-status-icon";
+import { BrandButton } from "#/components/features/settings/brand-button";
 import {
   SdkSectionHeaderProps,
   SdkSectionPage,
@@ -18,6 +19,10 @@ import {
 import { I18nKey } from "#/i18n/declaration";
 import { Settings, SettingsSchema, SettingsScope } from "#/types/settings";
 import { extractModelAndProvider } from "#/utils/extract-model-and-provider";
+import {
+  testLlmConnection,
+  type TestLlmConnectionResult,
+} from "#/utils/test-llm-connection";
 import {
   inferInitialView,
   type SettingsFormValues,
@@ -180,6 +185,10 @@ export function LlmSettingsScreen({
   const { data: subscriptionModels } = useOpenAISubscriptionModels({
     enabled: enableSubscriptionModels,
   });
+  const [connectionTest, setConnectionTest] = React.useState<{
+    isRunning: boolean;
+    result: TestLlmConnectionResult | null;
+  }>({ isRunning: false, result: null });
   const lastApiKeyModelRef = React.useRef<string | null>(null);
   const lastSubscriptionModelRef = React.useRef<string | null>(null);
 
@@ -355,6 +364,98 @@ export function LlmSettingsScreen({
         </>
       );
 
+      const testConnectionReasonText = (result: TestLlmConnectionResult) => {
+        switch (result.reason) {
+          case "ok":
+            return t(I18nKey.SETTINGS$TEST_CONNECTION_OK);
+          case "invalid-key":
+            return t(I18nKey.SETTINGS$TEST_CONNECTION_INVALID_KEY);
+          case "not-found":
+            return t(I18nKey.SETTINGS$TEST_CONNECTION_NOT_FOUND);
+          case "rate-limited":
+            return t(I18nKey.SETTINGS$TEST_CONNECTION_RATE_LIMITED);
+          case "timeout":
+            return t(I18nKey.SETTINGS$TEST_CONNECTION_TIMEOUT);
+          case "network":
+            return t(I18nKey.SETTINGS$TEST_CONNECTION_NETWORK);
+          case "missing-base-url":
+            return t(I18nKey.SETTINGS$TEST_CONNECTION_MISSING_BASE_URL);
+          case "missing-model":
+            return t(I18nKey.SETTINGS$TEST_CONNECTION_MISSING_MODEL);
+          default:
+            return t(I18nKey.SETTINGS$TEST_CONNECTION_FAILED);
+        }
+      };
+
+      const handleTestConnection = async () => {
+        if (isDisabled || connectionTest.isRunning || !modelValue.trim()) return;
+        setConnectionTest({ isRunning: true, result: null });
+        try {
+          const result = await testLlmConnection({
+            model: modelValue,
+            apiKey: apiKeyValue,
+            baseUrl: baseUrlValue,
+          });
+          setConnectionTest({ isRunning: false, result });
+        } catch {
+          setConnectionTest({ isRunning: false, result: null });
+        }
+      };
+
+      const renderTestConnection = () => {
+        const result = connectionTest.result;
+        const statusAndDetail = [
+          result?.status ? String(result.status) : "",
+          result?.detail ?? "",
+        ]
+          .filter(Boolean)
+          .join(" · ");
+        const summary = result
+          ? [
+              testConnectionReasonText(result),
+              `${result.latencyMs} ms`,
+              result.reply ? `“${result.reply}”` : "",
+              statusAndDetail,
+            ]
+              .filter(Boolean)
+              .join(" · ")
+          : "";
+        return (
+          <div className="flex flex-col gap-2">
+            <BrandButton
+              testId="llm-test-connection-button"
+              variant="secondary"
+              type="button"
+              className="w-fit"
+              isDisabled={
+                isDisabled || connectionTest.isRunning || !modelValue.trim()
+              }
+              aria-busy={connectionTest.isRunning}
+              onClick={() => void handleTestConnection()}
+            >
+              {connectionTest.isRunning
+                ? t(I18nKey.SETTINGS$TESTING_MODEL_CONNECTION)
+                : t(I18nKey.SETTINGS$TEST_MODEL_CONNECTION)}
+            </BrandButton>
+            {result ? (
+              <p
+                data-testid="llm-test-connection-result"
+                role="status"
+                className={
+                  result.ok
+                    ? "text-xs text-feedback-success"
+                    : "text-xs text-feedback-error"
+                }
+              >
+                {/* eslint-disable-next-line i18next/no-literal-string -- status glyph, not translatable */}
+                {result.ok ? "✅ " : "❌ "}
+                {summary}
+              </p>
+            ) : null}
+          </div>
+        );
+      };
+
       const handleAuthTypeChange = (selectedKey: React.Key | null) => {
         if (selectedKey == null) return;
         const nextAuthType =
@@ -475,6 +576,10 @@ export function LlmSettingsScreen({
                         // eslint-disable-next-line i18next/no-literal-string -- DOM id, not user-facing
                         "openhands-api-key-help",
                       )}
+
+                  {isLinkedToConnection || hideInlineCredentials
+                    ? null
+                    : renderTestConnection()}
                 </>
               )}
             </div>
@@ -534,6 +639,10 @@ export function LlmSettingsScreen({
                         // eslint-disable-next-line i18next/no-literal-string -- DOM id, not user-facing
                         "openhands-api-key-help-2",
                       )}
+
+                  {isLinkedToConnection || hideInlineCredentials
+                    ? null
+                    : renderTestConnection()}
                 </>
               )}
             </div>
@@ -550,6 +659,7 @@ export function LlmSettingsScreen({
       freeModels,
       settings?.llm_api_key_set,
       subscriptionModels,
+      connectionTest,
       t,
     ],
   );
