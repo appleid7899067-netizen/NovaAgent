@@ -13,8 +13,8 @@ import {
   resolveAppearance,
 } from "./appearance";
 
-const STORAGE_KEY = "openhands-color-theme";
-const THEME_BY_APPEARANCE_STORAGE_PREFIX = "openhands-color-theme.";
+export const COLOR_THEME_STORAGE_KEY = "openhands-color-theme";
+export const THEME_BY_APPEARANCE_STORAGE_PREFIX = "openhands-color-theme.";
 let activeColorTheme: ColorThemeKey | null = null;
 let activeAppearanceMode: AppearanceMode | null = null;
 const colorThemeListeners = new Set<() => void>();
@@ -24,7 +24,7 @@ const appearanceListeners = new Set<() => void>();
 export function readPersistedColorTheme(): ColorThemeKey {
   if (typeof window === "undefined") return DEFAULT_COLOR_THEME;
   try {
-    const stored = window.localStorage.getItem(STORAGE_KEY);
+    const stored = window.localStorage.getItem(COLOR_THEME_STORAGE_KEY);
     if (stored && Object.hasOwn(COLOR_THEMES, stored))
       return stored as ColorThemeKey;
   } catch {
@@ -36,7 +36,7 @@ export function readPersistedColorTheme(): ColorThemeKey {
 /** Persist the theme key to localStorage. */
 export function persistColorTheme(key: ColorThemeKey): void {
   try {
-    window.localStorage.setItem(STORAGE_KEY, key);
+    window.localStorage.setItem(COLOR_THEME_STORAGE_KEY, key);
   } catch {
     // ignore
   }
@@ -192,7 +192,7 @@ export const COLOR_THEME_BOOTSTRAP_SCRIPT = `(() => {
   const read = (key) => { try { return localStorage.getItem(key); } catch { return null; } };
   const storedMode = read(appearanceKey);
   const validMode = storedMode === "dark" || storedMode === "light" || storedMode === "system";
-  const legacy = read(${JSON.stringify(STORAGE_KEY)});
+  const legacy = read(${JSON.stringify(COLOR_THEME_STORAGE_KEY)});
   const legacyAppearance = legacy && themes[legacy] ? themes[legacy].appearance : null;
   const prefersLight = !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches);
   const mode = validMode ? storedMode : (legacyAppearance || ${JSON.stringify(DEFAULT_APPEARANCE_MODE)});

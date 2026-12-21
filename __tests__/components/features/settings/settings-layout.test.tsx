@@ -351,7 +351,7 @@ describe("settings-navigation", () => {
   ];
 
   const baseItems: SettingsNavRenderedItem[] = [
-    { type: "header", text: "SETTINGS$TITLE" as never },
+    { type: "header", text: "SETTINGS$GROUP_AGENT_SETUP" as never },
     { type: "item", item: appItem },
     { type: "divider" },
     { type: "item", item: condenserItem },
@@ -486,7 +486,7 @@ describe("settings-navigation", () => {
   // disabled/tooltip wiring). These cover each extracted component's distinct
   // contract that the composite does not assert.
   describe("SettingsDesktopSidebar", () => {
-    it("renders a navigation link for each item entry and excludes headers and dividers", () => {
+    it("renders group headers, dividers, and a link for each item entry", () => {
       // Arrange + Act: baseItems holds one header, two items, and one divider.
       renderSettingsNavigation(
         <SettingsDesktopSidebar navigationItems={baseItems} />,
@@ -499,6 +499,9 @@ describe("settings-navigation", () => {
 
       expect(links).toHaveLength(2);
       expect(
+        within(desktopNav).getByText("SETTINGS$GROUP_AGENT_SETUP"),
+      ).toBeInTheDocument();
+      expect(
         within(desktopNav).getByTestId("sidebar-settings-/settings/app"),
       ).toBeInTheDocument();
       expect(
@@ -508,6 +511,18 @@ describe("settings-navigation", () => {
   });
 
   describe("SettingsMobileHub", () => {
+    it("renders group headings in the mobile settings hub", () => {
+      renderSettingsNavigation(
+        <SettingsMobileHub navigationItems={baseItems} />,
+      );
+
+      expect(
+        within(screen.getByTestId("settings-mobile-hub")).getByText(
+          "SETTINGS$GROUP_AGENT_SETUP",
+        ),
+      ).toBeInTheDocument();
+    });
+
     it("keeps ACP-accessible settings clickable in the mobile settings hub", () => {
       renderSettingsNavigation(
         <SettingsMobileHub navigationItems={acpAccessibleItems} />,

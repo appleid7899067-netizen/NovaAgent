@@ -6,6 +6,7 @@ import {
 } from "#/constants/settings-nav";
 import { useSettingsNavItems } from "#/hooks/use-settings-nav-items";
 import { WebClientConfig } from "#/api/option-service/option.types";
+import { I18nKey } from "#/i18n/declaration";
 
 const useConfigMock = vi.fn();
 const useSettingsMock = vi.fn();
@@ -101,14 +102,28 @@ describe("useSettingsNavItems", () => {
     });
 
     const { result } = renderHook(() => useSettingsNavItems());
-    expect(result.current).toEqual(
-      OSS_NAV_ITEMS.filter((item) => item.to !== "/settings/experimental").map(
-        (item) => ({
-          type: "item",
-          item: { ...item, to: consolidatedSettingsPath(item.to) },
-        }),
-      ),
+    const expectedItems = OSS_NAV_ITEMS.filter(
+      (item) => item.to !== "/settings/experimental",
     );
+    expect(
+      result.current
+        .filter((item) => item.type === "item")
+        .map((item) => (item.type === "item" ? item.item : null)),
+    ).toEqual(
+      expectedItems.map((item) => ({
+        ...item,
+        to: consolidatedSettingsPath(item.to),
+      })),
+    );
+    expect(
+      result.current
+        .filter((item) => item.type === "header")
+        .map((item) => (item.type === "header" ? item.text : null)),
+    ).toEqual([
+      I18nKey.SETTINGS$GROUP_WORKSPACE,
+      I18nKey.SETTINGS$GROUP_AGENT_SETUP,
+      I18nKey.SETTINGS$GROUP_AGENT_BEHAVIOR,
+    ]);
   });
 
   it("does not list the standalone Agent route on either backend", () => {
