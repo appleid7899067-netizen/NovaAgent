@@ -43,11 +43,27 @@ npm run dev        # ต่อกับเอเจนต์เซิร์ฟ�
 
 ## รันด้วย Docker
 
-อิมเมจที่พร้อมใช้คืออิมเมจต้นทางของ OpenHands Agent Canvas เวอร์ชันที่ปักไว้:
+อิมเมจเดียวจบ: หน้าจอ + agent server + automation + editor อยู่หลังพอร์ต 8000
+ภายใต้พาธ `/canvas`
 
 ```bash
-docker run --rm -p 3000:3000 ghcr.io/openhands/agent-canvas:1.54.0
+node scripts/docker-build.mjs --tag panuphan-ai:1.55.0
+docker run -d --name panuphan-ai -p 8000:8000 \
+  -e LOCAL_BACKEND_API_KEY="$(openssl rand -hex 32)" \
+  -e AGENT_CANVAS_ALLOW_LAN_SESSION_KEY=true \
+  -v panuphan-state:/home/openhands/.openhands \
+  panuphan-ai:1.55.0
 ```
+
+เปิด http://localhost:8000/canvas/ ได้เลย แอปจะต่อแบ็กเอนด์ของตัวเองให้อัตโนมัติ
+(ครั้งแรกจะมีหน้าเลือก agent แล้วเลือกโมเดล)
+
+`AGENT_CANVAS_ALLOW_LAN_SESSION_KEY=true` ฝังคีย์ลงในหน้าที่เสิร์ฟ เพื่อให้เชื่อมได้
+โดยไม่ต้องคัดลอกคีย์ — ใช้เฉพาะตอนพอร์ตอยู่ในเครื่องหรือเครือข่ายที่ไว้ใจได้
+ถ้าเปิดสู่อินเทอร์เน็ต ให้ปิดค่านี้แล้วคัดลอกคีย์ (`LOCAL_BACKEND_API_KEY`)
+ไปวางในหน้า "Add a backend" แทน
+
+หรือใช้ compose: `LOCAL_BACKEND_API_KEY=$(openssl rand -hex 32) docker compose -f docker/compose.yaml up -d --build`
 
 ## แอป Android (APK)
 
