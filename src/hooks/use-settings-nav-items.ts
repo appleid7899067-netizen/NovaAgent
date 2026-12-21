@@ -34,14 +34,17 @@ export function useSettingsNavItems(): SettingsNavRenderedItem[] {
   // the OHE settings shell behind "All Cloud Settings" owns the rest (OHE-3168).
   const isLockedToCloud = getLockedCloudHost() !== null;
 
-  return OSS_NAV_ITEMS.filter(
+  const visibleItems = OSS_NAV_ITEMS.filter(
     (item) =>
       !isSettingsPageHidden(item.to, featureFlags) &&
       (!isLockedToCloud || item.to === LOCKED_CLOUD_SETTINGS_NAV_PATH) &&
       (backend.kind === "cloud" ||
         !PROFILE_OWNED_SETTINGS_PATHS.has(item.to)) &&
       (backend.kind === "local" || !LOCAL_ONLY_SETTINGS_PATHS.has(item.to)),
-  ).map((item) => {
+  );
+  let currentGroup: I18nKey | null = null;
+
+  return visibleItems.flatMap((item) => {
     const renamedItem =
       item.to === "/settings"
         ? {
@@ -57,9 +60,15 @@ export function useSettingsNavItems(): SettingsNavRenderedItem[] {
           }
         : item;
 
-    return {
+    const renderedItems: SettingsNavRenderedItem[] = [];
+    if (item.group !== currentGroup) {
+      currentGroup = item.group;
+      renderedItems.push({ type: "header", text: item.group });
+    }
+    renderedItems.push({
       type: "item",
       item: { ...renamedItem, to: consolidatedSettingsPath(renamedItem.to) },
-    };
+    });
+    return renderedItems;
   });
 }

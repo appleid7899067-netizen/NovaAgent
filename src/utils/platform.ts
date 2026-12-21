@@ -13,3 +13,20 @@ export function isNativeMobileApp(): boolean {
 
   return bridge?.isNativePlatform?.() === true;
 }
+
+export function isAndroidApp(): boolean {
+  if (typeof window === "undefined") return false;
+  const bridge = (
+    window as Window & {
+      Capacitor?: {
+        isNativePlatform?: () => boolean;
+        getPlatform?: () => string;
+      };
+    }
+  ).Capacitor;
+
+  return (
+    bridge?.isNativePlatform?.() === true &&
+    bridge.getPlatform?.() === "android"
+  );
+}

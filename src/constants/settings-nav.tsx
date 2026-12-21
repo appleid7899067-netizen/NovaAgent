@@ -13,11 +13,13 @@ import {
   Wrench,
 } from "lucide-react";
 import MemoryIcon from "#/icons/memory_icon.svg?react";
+import { I18nKey } from "#/i18n/declaration";
 
 export interface SettingsNavItem {
   icon: React.ReactElement;
   to: string;
   text: string;
+  group: I18nKey;
   /** Short grey subline under the page title (`settings.tsx`). */
   subtitle: string;
   /** Extra search terms — the words users type that the label does not carry. */
@@ -26,11 +28,11 @@ export interface SettingsNavItem {
 
 export const OSS_NAV_ITEMS: SettingsNavItem[] = [
   {
-    // Everyday preferences (language, theme, font, wallpaper) come first; the
-    // rest are advanced knobs most users never need to touch.
+    // Keep personal workspace preferences separate from agent configuration.
     icon: <AppWindow className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/app",
     text: "SETTINGS$NAV_APPLICATION",
+    group: I18nKey.SETTINGS$GROUP_WORKSPACE,
     subtitle: "SETTINGS$PAGE_APPLICATION_SUBLINE",
     keywords: [
       "theme",
@@ -51,9 +53,32 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     ],
   },
   {
+    // This page previews the tokens and appearance used across the app.
+    icon: <Palette className="size-4" strokeWidth={2} aria-hidden />,
+    to: "/settings/design",
+    text: "SETTINGS$NAV_DESIGN",
+    group: I18nKey.SETTINGS$GROUP_WORKSPACE,
+    subtitle: "SETTINGS$PAGE_DESIGN_SUBLINE",
+    keywords: [
+      "design",
+      "design system",
+      "tokens",
+      "colour",
+      "color",
+      "typography",
+      "spacing",
+      "radius",
+      "ดีไซน์",
+      "สี",
+      "ตัวอักษร",
+      "ระยะห่าง",
+    ],
+  },
+  {
     icon: <Users className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/agent",
     text: "SETTINGS$NAV_AGENT",
+    group: I18nKey.SETTINGS$GROUP_AGENT_SETUP,
     subtitle: "SETTINGS$PAGE_AGENT_SUBLINE",
     keywords: ["agent", "profile", "เอเจนต์", "โปรไฟล์"],
   },
@@ -61,6 +86,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     icon: <RouteIcon className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/llm",
     text: "SETTINGS$NAV_LLM",
+    group: I18nKey.SETTINGS$GROUP_AGENT_SETUP,
     subtitle: "SETTINGS$PAGE_LLM_PROFILES_SUBLINE",
     keywords: ["llm", "model", "provider", "api key", "โมเดล", "ผู้ให้บริการ"],
   },
@@ -68,6 +94,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     icon: <RouteIcon className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/meta-llm",
     text: "SETTINGS$NAV_META_LLM",
+    group: I18nKey.SETTINGS$GROUP_AGENT_SETUP,
     subtitle: "SETTINGS$PAGE_META_LLM_SUBLINE",
     keywords: [
       "model",
@@ -84,6 +111,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     icon: <KeyRound className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/secrets",
     text: "SETTINGS$NAV_SECRETS",
+    group: I18nKey.SETTINGS$GROUP_AGENT_SETUP,
     subtitle: "SECRETS$DESCRIPTION",
     keywords: ["secret", "api key", "credential", "ลับ", "รหัส", "คีย์"],
   },
@@ -91,6 +119,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     icon: <Wrench className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/mcp",
     text: "MARKETPLACES$KIND_MCP",
+    group: I18nKey.SETTINGS$GROUP_AGENT_SETUP,
     subtitle: "MCP$PAGE_DESCRIPTION",
     keywords: ["mcp", "server", "tool", "เซิร์ฟเวอร์", "เครื่องมือ"],
   },
@@ -98,6 +127,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     icon: <Puzzle className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/skills",
     text: "SKILLS_MODAL$TITLE",
+    group: I18nKey.SETTINGS$GROUP_AGENT_SETUP,
     subtitle: "SKILLS_MODAL$SECTION_PROJECT",
     keywords: ["skill", "plugin", "ทักษะ", "ส่วนเสริม"],
   },
@@ -109,6 +139,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     icon: <Brain className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/agent-context",
     text: "SETTINGS$NAV_AGENT_CONTEXT",
+    group: I18nKey.SETTINGS$GROUP_AGENT_BEHAVIOR,
     subtitle: "SETTINGS$PAGE_AGENT_CONTEXT_SUBLINE",
     keywords: ["memory", "note", "recall", "ความจำ", "บันทึก", "จดจำ"],
   },
@@ -116,6 +147,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     icon: <MemoryIcon width={16} height={16} />,
     to: "/settings/condenser",
     text: "SETTINGS$NAV_CONDENSER",
+    group: I18nKey.SETTINGS$GROUP_AGENT_BEHAVIOR,
     subtitle: "SETTINGS$PAGE_CONDENSER_SUBLINE",
     keywords: [
       "condenser",
@@ -130,6 +162,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     icon: <Gauge className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/conversation-limits",
     text: "SETTINGS$NAV_CONVERSATION_LIMITS",
+    group: I18nKey.SETTINGS$GROUP_AGENT_BEHAVIOR,
     subtitle: "SETTINGS$PAGE_CONVERSATION_LIMITS_SUBLINE",
     keywords: ["limits", "tokens", "timeout", "steps", "จำกัด", "โทเคน", "เวลา"],
   },
@@ -137,6 +170,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     icon: <Container className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/runtime",
     text: "SETTINGS$NAV_RUNTIME",
+    group: I18nKey.SETTINGS$GROUP_AGENT_BEHAVIOR,
     subtitle: "SETTINGS$PAGE_RUNTIME_SUBLINE",
     keywords: [
       "docker",
@@ -152,6 +186,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     icon: <Shield className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/verification",
     text: "SETTINGS$NAV_VERIFICATION",
+    group: I18nKey.SETTINGS$GROUP_AGENT_BEHAVIOR,
     subtitle: "SETTINGS$PAGE_VERIFICATION_SUBLINE",
     keywords: [
       "critic",
@@ -168,6 +203,7 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
     icon: <FlaskConical className="size-4" strokeWidth={2} aria-hidden />,
     to: "/settings/experimental",
     text: "SETTINGS$NAV_EXPERIMENTAL",
+    group: I18nKey.SETTINGS$GROUP_AGENT_BEHAVIOR,
     subtitle: "SETTINGS$PAGE_EXPERIMENTAL_SUBLINE",
     keywords: [
       "experimental",
@@ -176,28 +212,6 @@ export const OSS_NAV_ITEMS: SettingsNavItem[] = [
       "feature flag",
       "ทดลอง",
       "ฟีเจอร์",
-    ],
-  },
-  {
-    // The reference for the tokens every page draws from; it renders the live
-    // values, so it doubles as the place to check a theme before shipping.
-    icon: <Palette className="size-4" strokeWidth={2} aria-hidden />,
-    to: "/settings/design",
-    text: "SETTINGS$NAV_DESIGN",
-    subtitle: "SETTINGS$PAGE_DESIGN_SUBLINE",
-    keywords: [
-      "design",
-      "design system",
-      "tokens",
-      "colour",
-      "color",
-      "typography",
-      "spacing",
-      "radius",
-      "ดีไซน์",
-      "สี",
-      "ตัวอักษร",
-      "ระยะห่าง",
     ],
   },
 ];

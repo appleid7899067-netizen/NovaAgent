@@ -10,6 +10,8 @@ import { AgentCanvasUpdateCard } from "#/components/features/settings/agent-canv
 import { BackendSyncedSettingsBadge } from "#/components/features/settings/backend-synced-settings-badge";
 import { CloudSettingsLink } from "#/components/features/settings/cloud-settings-link";
 import { IntegrationsSettingsLink } from "#/components/features/settings/integrations-settings-link";
+import { SettingsNavDivider } from "./settings-nav-divider";
+import { SettingsNavHeader } from "./settings-nav-header";
 import { SettingsNavLink } from "./settings-nav-link";
 import { SettingsSearchInput } from "./settings-search";
 
@@ -71,13 +73,27 @@ function SettingsNavigationLinks({
         }}
         className="mb-1.5"
       />
-      {desktopNavItems.map((renderedItem) => (
-        <SettingsNavLink
-          key={renderedItem.item.to}
-          item={renderedItem.item}
-          testId={`sidebar-settings-${renderedItem.item.to}`}
-        />
-      ))}
+      {visibleItems.map((renderedItem, index) => {
+        if (renderedItem.type === "header") {
+          return (
+            <SettingsNavHeader
+              key={`header-${renderedItem.text}`}
+              text={renderedItem.text}
+              className="px-2.5 pt-3 pb-1 first:pt-0"
+            />
+          );
+        }
+        if (renderedItem.type === "divider") {
+          return <SettingsNavDivider key={`divider-${index}`} />;
+        }
+        return (
+          <SettingsNavLink
+            key={renderedItem.item.to}
+            item={renderedItem.item}
+            testId={`sidebar-settings-${renderedItem.item.to}`}
+          />
+        );
+      })}
       {isSearching ? (
         desktopNavItems.length === 0 ? (
           <p className="px-2.5 py-2 text-sm text-muted">

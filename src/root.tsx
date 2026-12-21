@@ -54,6 +54,8 @@ import { TelemetryConsentBanner } from "#/components/features/analytics/telemetr
 import { BootSplash } from "#/components/features/boot/boot-splash";
 import { buildAgentCanvasPath } from "#/utils/base-path";
 import { applyAppearance } from "#/utils/appearance";
+import { resetAndroidLocalSettings } from "#/utils/android-settings-migration";
+import { isAndroidApp } from "#/utils/platform";
 import { useOnboardingCompletion } from "#/components/features/onboarding/use-onboarding-completion";
 import {
   NavigationProvider,
@@ -70,6 +72,7 @@ import {
 /** Applies the persisted palette before paint; useEffect lands a frame late. */
 function ColorThemeApplier() {
   React.useLayoutEffect(() => {
+    resetAndroidLocalSettings(isAndroidApp());
     setAppearanceMode(readPersistedAppearanceMode());
     return startAppearanceSync();
   }, []);
