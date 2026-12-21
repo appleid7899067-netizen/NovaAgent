@@ -7,6 +7,7 @@ import {
   Puzzle,
   Route as RouteIcon,
   Shield,
+  UserRound,
   Users,
   Wrench,
 } from "lucide-react";
@@ -48,6 +49,29 @@ export interface SettingsNavItem {
 }
 
 export const OSS_NAV_ITEMS: SettingsNavItem[] = [
+  {
+    // Who the person is comes before what the app looks like: the name here is
+    // what every other screen greets them by.
+    icon: <UserRound className="size-4" strokeWidth={2} aria-hidden />,
+    to: "/settings/profile",
+    group: "you",
+    text: "SETTINGS$NAV_PROFILE",
+    subtitle: "SETTINGS$PAGE_PROFILE_SUBLINE",
+    keywords: [
+      "profile",
+      "account",
+      "name",
+      "email",
+      "avatar",
+      "sign in",
+      "login",
+      "โปรไฟล์",
+      "บัญชี",
+      "ชื่อ",
+      "อีเมล",
+      "ล็อกอิน",
+    ],
+  },
   {
     // Everyday preferences (language, theme, font, wallpaper) come first; the
     // rest are advanced knobs most users never need to touch.
@@ -202,6 +226,7 @@ export const LOCKED_CLOUD_SETTINGS_NAV_PATH = "/settings/app";
  */
 const CONSOLIDATED_SECTION_HASH: Record<string, string> = {
   "/settings/app": "application",
+  "/settings/profile": "profile",
   "/settings/agent": "agent-profiles",
   "/settings/llm": "llm",
   "/settings/secrets": "secrets",

@@ -1,5 +1,6 @@
 import * as React from "react";
 import AppSettingsScreen from "./app-settings";
+import { ProfileSettingsScreen } from "./profile-settings";
 import AgentContextSettingsScreen from "./agent-context-settings";
 import DesignSystemPage from "./design-system-settings";
 import RuntimeSettingsScreen from "./runtime-settings";
@@ -100,6 +101,14 @@ export default function ConsolidatedSettingsScreen() {
 
   return (
     <div className="flex flex-col gap-8">
+      <SettingsSection
+        id="profile"
+        title={t(I18nKey.SETTINGS$NAV_PROFILE)}
+        subtitle={t(I18nKey.SETTINGS$PAGE_PROFILE_SUBLINE)}
+      >
+        <ProfileSettingsScreen />
+      </SettingsSection>
+
       <SettingsSection
         id="application"
         title={t(I18nKey.SETTINGS$NAV_APPLICATION)}

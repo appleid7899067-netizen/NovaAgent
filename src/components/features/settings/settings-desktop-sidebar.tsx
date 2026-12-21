@@ -14,6 +14,7 @@ import { SettingsNavLink } from "./settings-nav-link";
 import { SettingsNavHeader } from "./settings-nav-header";
 import { SettingsNavDivider } from "./settings-nav-divider";
 import { SettingsSearchInput } from "./settings-search";
+import { ProfileChip } from "./profile-chip";
 
 interface SettingsDesktopSidebarProps {
   navigationItems: SettingsNavRenderedItem[];
@@ -37,6 +38,7 @@ export function SettingsDesktopSidebar({
         "lg:sticky lg:top-8 lg:self-start lg:pl-8",
       )}
     >
+      <ProfileChip />
       <Typography.Text className="px-2.5 text-base font-semibold leading-6 text-contrast">
         {t(I18nKey.SETTINGS$TITLE)}
       </Typography.Text>
