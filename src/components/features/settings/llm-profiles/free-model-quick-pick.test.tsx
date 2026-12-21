@@ -9,6 +9,16 @@ vi.mock("#/hooks/query/use-provider-models", () => ({
   useProviderModels: vi.fn(),
 }));
 
+// The chip lists draw from two query hooks of their own; the OpenHands half is
+// what these cases assert, so the other two stay empty and provider-free.
+vi.mock("#/hooks/query/use-search-providers", () => ({
+  useSearchProviders: () => ({ data: [] }),
+}));
+
+vi.mock("#/hooks/query/use-openrouter-free-models", () => ({
+  useOpenRouterFreeModels: () => ({ data: [] }),
+}));
+
 const useTranslationMock = vi.hoisted(() => () => ({
   t: (k: string) => k,
 }));
@@ -52,7 +62,7 @@ describe("FreeModelQuickPick", () => {
 
     render(<FreeModelQuickPick onSelect={vi.fn()} />);
 
-    expect(chipNames()).toEqual(["glm-5.2"]);
+    expect(chipNames()).toEqual(["openhands/glm-5.2"]);
   });
 
   it("puts the default free model first", () => {
@@ -63,7 +73,7 @@ describe("FreeModelQuickPick", () => {
 
     render(<FreeModelQuickPick onSelect={vi.fn()} />);
 
-    expect(chipNames()).toEqual(["zzz-model", "aaa-model"]);
+    expect(chipNames()).toEqual(["openhands/zzz-model", "openhands/aaa-model"]);
   });
 
   it("falls back to shipped ids only when the server lists them", () => {
@@ -71,7 +81,7 @@ describe("FreeModelQuickPick", () => {
 
     render(<FreeModelQuickPick onSelect={vi.fn()} />);
 
-    expect(chipNames()).toEqual(["qwen3-coder"]);
+    expect(chipNames()).toEqual(["openhands/qwen3-coder"]);
   });
 
   it("renders nothing when no free model is known", () => {
@@ -89,7 +99,9 @@ describe("FreeModelQuickPick", () => {
     mockModels([model("glm-5.2", { free: true })]);
 
     render(<FreeModelQuickPick onSelect={onSelect} />);
-    await userEvent.click(screen.getByTestId("free-model-chip-glm-5.2"));
+    await userEvent.click(
+      screen.getByTestId("free-model-chip-openhands/glm-5.2"),
+    );
 
     expect(onSelect).toHaveBeenCalledWith("openhands/glm-5.2");
   });
@@ -103,7 +115,7 @@ describe("FreeModelQuickPick", () => {
       />,
     );
 
-    const chip = screen.getByTestId("free-model-chip-glm-5.2");
+    const chip = screen.getByTestId("free-model-chip-openhands/glm-5.2");
     expect(chip).toHaveAttribute("aria-pressed", "true");
     expect(chip).toBeEnabled();
 
@@ -115,6 +127,8 @@ describe("FreeModelQuickPick", () => {
       />,
     );
 
-    expect(screen.getByTestId("free-model-chip-glm-5.2")).toBeDisabled();
+    expect(
+      screen.getByTestId("free-model-chip-openhands/glm-5.2"),
+    ).toBeDisabled();
   });
 });
