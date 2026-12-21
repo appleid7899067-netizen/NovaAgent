@@ -225,6 +225,7 @@ describe("settings-nav-link", () => {
     icon: <span data-testid="test-icon">Icon</span>,
     text: I18nKey.SETTINGS$NAV_SECRETS,
     subtitle: I18nKey.SETTINGS$PAGE_LLM_SUBLINE,
+    group: I18nKey.SETTINGS$GROUP_AGENT_SETUP,
   };
 
   const renderSettingsNavLink = (
@@ -321,6 +322,7 @@ describe("settings-nav-link", () => {
         icon: <span>Icon</span>,
         text: I18nKey.SETTINGS$NAV_SECRETS,
         subtitle: I18nKey.SETTINGS$PAGE_SECRETS_SUBLINE,
+        group: I18nKey.SETTINGS$GROUP_AGENT_SETUP,
       };
 
       // Act
