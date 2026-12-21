@@ -1,0 +1,33 @@
+# One-command base for PANUPHAN AI: the frontend, the agent server and the
+# automation backend in a single container behind one port.
+#
+#   LOCAL_BACKEND_API_KEY=$(openssl rand -hex 32) \
+#     docker compose -f docker/compose.yaml up -d --build
+#
+# Then open http://localhost:8000/canvas/.
+services:
+  canvas:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      args:
+        AGENT_SERVER_IMAGE: ghcr.io/openhands/agent-server
+        AGENT_SERVER_VERSION: "1.69.0"
+        AUTOMATION_VERSION: "1.40.0"
+    image: panuphan-ai:local
+    ports:
+      - "${CANVAS_PORT:-8000}:8000"
+    environment:
+      # Authenticates every browser /api call; the same key is what the
+      # "Add a backend" screen asks for when the embed below is off.
+      LOCAL_BACKEND_API_KEY: ${LOCAL_BACKEND_API_KEY:?set LOCAL_BACKEND_API_KEY first}
+      # Embeds that key in the served page so the app connects on first run.
+      # Keep this off once the port is reachable from an untrusted network.
+      AGENT_CANVAS_ALLOW_LAN_SESSION_KEY: ${ALLOW_LAN_SESSION_KEY:-false}
+    volumes:
+      # Settings, conversations and workspaces survive a container rebuild.
+      - canvas-state:/home/openhands/.openhands
+    restart: unless-stopped
+
+volumes:
+  canvas-state:

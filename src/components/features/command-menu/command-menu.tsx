@@ -4,7 +4,6 @@ import { Search, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { I18nKey } from "#/i18n/declaration";
 import { useNavigation } from "#/context/navigation-context";
-import { useActiveBackend } from "#/contexts/active-backend-context";
 import { useCloseOnEscape } from "#/hooks/use-close-on-escape";
 import { useModalFocus } from "#/components/shared/modals/use-modal-focus";
 import {
@@ -99,7 +98,6 @@ export function CommandMenu() {
 function CommandMenuDialog() {
   const { t } = useTranslation("openhands");
   const { navigate } = useNavigation();
-  const { backend } = useActiveBackend();
   const close = useCommandMenuStore((state) => state.close);
   const [query, setQuery] = React.useState(EMPTY_QUERY);
   const [activeIndex, setActiveIndex] = React.useState(0);
@@ -128,17 +126,11 @@ function CommandMenuDialog() {
     () =>
       createCommandMenuItems({
         toggleSidebar: () => useSidebarStore.getState().toggleCollapsed(),
-        backendKind: backend.kind,
         includeDesktopSidebarToggle: !isSidebarRailHidden,
         turnIntoProject,
         agentProfilesAvailable,
       }),
-    [
-      agentProfilesAvailable,
-      backend.kind,
-      isSidebarRailHidden,
-      turnIntoProject,
-    ],
+    [agentProfilesAvailable, isSidebarRailHidden, turnIntoProject],
   );
 
   const filteredItems = React.useMemo(

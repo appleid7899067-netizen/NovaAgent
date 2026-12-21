@@ -2,6 +2,8 @@ import { renderHook } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   OSS_NAV_ITEMS,
+  SETTINGS_GROUPS,
+  SettingsNavItem,
   consolidatedSettingsPath,
 } from "#/constants/settings-nav";
 import { useSettingsNavItems } from "#/hooks/use-settings-nav-items";
@@ -61,6 +63,21 @@ const navItem = (to: string) => {
   };
 };
 
+/** The rail as the hook builds it: a header per non-empty group, then its rows. */
+const grouped = (items: SettingsNavItem[]) =>
+  SETTINGS_GROUPS.flatMap((group) => {
+    const rows = items.filter((item) => item.group === group.id);
+    return rows.length === 0
+      ? []
+      : [
+          { type: "header" as const, text: group.label },
+          ...rows.map((item) => ({
+            type: "item" as const,
+            item: { ...item, to: consolidatedSettingsPath(item.to) },
+          })),
+        ];
+  });
+
 const openHandsSettings = {
   agent_settings: { agent_kind: "openhands" },
 };
@@ -90,7 +107,9 @@ describe("useSettingsNavItems", () => {
       }),
     );
     expect(result.current).toContainEqual(navItem("/settings/app"));
-    expect(result.current).not.toContainEqual(navItem("/settings/meta-llm"));
+    expect(
+      result.current.map((item) => (item.type === "item" ? item.item.to : null)),
+    ).not.toContain("/settings/app#meta-llm");
   });
 
   it("keeps the remaining Settings entries on cloud backends", () => {
@@ -102,13 +121,22 @@ describe("useSettingsNavItems", () => {
 
     const { result } = renderHook(() => useSettingsNavItems());
     expect(result.current).toEqual(
-      OSS_NAV_ITEMS.filter((item) => item.to !== "/settings/experimental").map(
-        (item) => ({
-          type: "item",
-          item: { ...item, to: consolidatedSettingsPath(item.to) },
-        }),
-      ),
+      grouped(OSS_NAV_ITEMS.filter((item) => !item.hidden)),
     );
+  });
+
+  it("opens with the three group headers, in order", () => {
+    useConfigMock.mockReturnValue({ data: createConfig() });
+
+    const headers = renderHook(() => useSettingsNavItems())
+      .result.current.filter((item) => item.type === "header")
+      .map((item) => (item.type === "header" ? item.text : null));
+
+    expect(headers).toEqual([
+      "SETTINGS$GROUP_YOU",
+      "SETTINGS$GROUP_EVERY_BOT",
+      "SETTINGS$GROUP_PANU",
+    ]);
   });
 
   it("does not list the standalone Agent route on either backend", () => {
@@ -182,20 +210,27 @@ describe("useSettingsNavItems", () => {
     }
   });
 
-  it("lists the Condenser page only on cloud backends", () => {
+  it("leaves the dropped pages out of the rail on either backend", () => {
     useConfigMock.mockReturnValue({ data: createConfig() });
     const paths = () =>
       renderHook(() => useSettingsNavItems()).result.current.map((item) =>
         item.type === "item" ? item.item.to : null,
       );
 
-    expect(paths()).not.toContain("/settings/app#condenser");
-
-    useActiveBackendMock.mockReturnValue({
-      backend: { kind: "cloud" },
-      orgId: null,
-    });
-    expect(paths()).toContain("/settings/app#condenser");
+    for (const kind of ["local", "cloud"] as const) {
+      useActiveBackendMock.mockReturnValue({
+        backend: { kind },
+        orgId: kind === "cloud" ? "org-123" : null,
+      });
+      for (const dropped of [
+        "/settings/app#condenser",
+        "/settings/app#conversation-limits",
+        "/settings/app#experimental",
+        "/settings/app#meta-llm",
+      ]) {
+        expect(paths()).not.toContain(dropped);
+      }
+    }
   });
 
   it("lists only the Application page when the canvas is locked to a Cloud host", () => {

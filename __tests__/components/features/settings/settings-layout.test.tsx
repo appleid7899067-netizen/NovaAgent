@@ -9,7 +9,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { MemoryRouter } from "react-router";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { SettingsLayout } from "#/components/features/settings/settings-layout";
-import { OSS_NAV_ITEMS } from "#/constants/settings-nav";
+import { OSS_NAV_ITEMS, SettingsNavItem } from "#/constants/settings-nav";
 import { SettingsNavRenderedItem } from "#/hooks/use-settings-nav-items";
 import { ActiveBackendProvider } from "#/contexts/active-backend-context";
 
@@ -220,8 +220,9 @@ describe("SettingsNavHeader", () => {
 });
 
 describe("settings-nav-link", () => {
-  const mockNavItem = {
+  const mockNavItem: SettingsNavItem = {
     to: "/settings/test",
+    group: "every-bot",
     icon: <span data-testid="test-icon">Icon</span>,
     text: I18nKey.SETTINGS$NAV_SECRETS,
     subtitle: I18nKey.SETTINGS$PAGE_LLM_SUBLINE,
@@ -318,6 +319,7 @@ describe("settings-nav-link", () => {
       // Arrange
       const customItem = {
         to: "/settings/secrets",
+        group: "you" as const,
         icon: <span>Icon</span>,
         text: I18nKey.SETTINGS$NAV_SECRETS,
         subtitle: I18nKey.SETTINGS$PAGE_SECRETS_SUBLINE,
@@ -338,15 +340,13 @@ describe("settings-nav-link", () => {
 
 describe("settings-navigation", () => {
   const appItem = OSS_NAV_ITEMS.find((item) => item.to === "/settings/app")!;
-  const condenserItem = OSS_NAV_ITEMS.find(
-    (item) => item.to === "/settings/condenser",
-  )!;
+  const mcpItem = OSS_NAV_ITEMS.find((item) => item.to === "/settings/mcp")!;
   const verificationItem = OSS_NAV_ITEMS.find(
     (item) => item.to === "/settings/verification",
   )!;
   const acpAccessibleItems: SettingsNavRenderedItem[] = [
     { type: "item", item: appItem },
-    { type: "item", item: condenserItem },
+    { type: "item", item: mcpItem },
     { type: "item", item: verificationItem },
   ];
 
@@ -354,7 +354,7 @@ describe("settings-navigation", () => {
     { type: "header", text: "SETTINGS$TITLE" as never },
     { type: "item", item: appItem },
     { type: "divider" },
-    { type: "item", item: condenserItem },
+    { type: "item", item: mcpItem },
   ];
 
   function renderSettingsNavigation(ui: ReactNode) {
@@ -387,7 +387,7 @@ describe("settings-navigation", () => {
         screen.getAllByText("SETTINGS$NAV_APPLICATION").length,
       ).toBeGreaterThan(0);
       expect(
-        screen.getAllByText("SETTINGS$NAV_CONDENSER").length,
+        screen.getAllByText("MARKETPLACES$KIND_MCP").length,
       ).toBeGreaterThan(0);
     });
 
@@ -470,7 +470,7 @@ describe("settings-navigation", () => {
         />,
       );
       const desktopNav = screen.getByTestId("settings-navbar-desktop");
-      for (const item of [appItem, condenserItem, verificationItem]) {
+      for (const item of [appItem, mcpItem, verificationItem]) {
         const link = within(desktopNav).getByTestId(
           `sidebar-settings-${item.to}`,
         );
@@ -486,23 +486,26 @@ describe("settings-navigation", () => {
   // disabled/tooltip wiring). These cover each extracted component's distinct
   // contract that the composite does not assert.
   describe("SettingsDesktopSidebar", () => {
-    it("renders a navigation link for each item entry and excludes headers and dividers", () => {
+    it("renders a link per item entry, and the group header and divider above them", () => {
       // Arrange + Act: baseItems holds one header, two items, and one divider.
       renderSettingsNavigation(
         <SettingsDesktopSidebar navigationItems={baseItems} />,
       );
 
-      // Assert: only the two ``item`` entries become links — the header and
-      // divider are filtered out of the desktop rail.
+      // Assert: the rail draws every entry it is given, so the section
+      // headings OpenBot-style groups rely on survive on desktop too.
       const desktopNav = screen.getByTestId("settings-navbar-desktop");
       const links = within(desktopNav).getAllByTestId(/^sidebar-settings-/);
 
       expect(links).toHaveLength(2);
       expect(
+        within(desktopNav).getAllByText("SETTINGS$TITLE").length,
+      ).toBeGreaterThan(0);
+      expect(
         within(desktopNav).getByTestId("sidebar-settings-/settings/app"),
       ).toBeInTheDocument();
       expect(
-        within(desktopNav).getByTestId("sidebar-settings-/settings/condenser"),
+        within(desktopNav).getByTestId("sidebar-settings-/settings/mcp"),
       ).toBeInTheDocument();
     });
   });
@@ -514,7 +517,7 @@ describe("settings-navigation", () => {
       );
 
       const mobileNav = screen.getByTestId("settings-mobile-hub");
-      for (const item of [appItem, condenserItem, verificationItem]) {
+      for (const item of [appItem, mcpItem, verificationItem]) {
         const link = within(mobileNav).getByRole("link", {
           name: item.text,
         });

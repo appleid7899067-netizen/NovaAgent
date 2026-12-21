@@ -23,7 +23,6 @@ import { cn } from "#/utils/utils";
 import { modalTitleLgClassName } from "#/utils/modal-classes";
 import { BackendFormModal } from "./backend-form-modal";
 import { CowConnectModal } from "./cow-connect-modal";
-import { CowConnectModal } from "./cow-connect-modal";
 import { BackendRow } from "./backend-row";
 import { DeviceFlowAuth } from "./device-flow-auth";
 import { ManagedAgentsView } from "./managed-agents/managed-agents-view";
