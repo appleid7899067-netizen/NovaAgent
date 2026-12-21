@@ -3,15 +3,11 @@ import {
   Bot,
   Brain,
   Container,
-  Gauge,
   FolderKanban,
   Home,
   Keyboard,
-  ListTodo,
-  FlaskConical,
   Palette,
   PanelsTopLeft,
-  Route,
   Settings,
   ShieldCheck,
   Sparkles,
@@ -24,7 +20,6 @@ import {
   hasAutomationInterface,
 } from "#/manifests/automation-interface";
 import { getLockedCloudHost } from "#/api/agent-server-config";
-import type { BackendKind } from "#/api/backend-registry/types";
 import {
   LOCKED_CLOUD_SETTINGS_NAV_PATH,
   consolidatedSettingsPath,
@@ -118,13 +113,11 @@ export const COMMAND_MENU_GROUP_ORDER: CommandMenuGroupId[] = [
 
 export const createCommandMenuItems = ({
   toggleSidebar,
-  backendKind,
   includeDesktopSidebarToggle,
   turnIntoProject,
   agentProfilesAvailable,
 }: {
   toggleSidebar: () => void;
-  backendKind: BackendKind;
   includeDesktopSidebarToggle: boolean;
   agentProfilesAvailable: boolean;
   /** The open conversation's Turn into project command, while Projects is on. */

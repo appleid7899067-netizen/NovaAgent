@@ -17,7 +17,6 @@ function createLocalCommandMenuItems({
 } = {}) {
   return createCommandMenuItems({
     toggleSidebar,
-    backendKind: "local",
     includeDesktopSidebarToggle,
     agentProfilesAvailable,
   });
