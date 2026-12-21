@@ -55,6 +55,16 @@ docker run -d --name panuphan-ai -p 8000:8000 \
   panuphan-ai:1.55.0
 ```
 
+ขี้เกียจ build? ใช้อิมเมจที่เผยแพร่แล้วแทนได้ (โค้ดชุดเดียวกับที่ปักเวอร์ชันไว้):
+
+```bash
+docker run -d --name panuphan-ai -p 8000:8000 \
+  -e LOCAL_BACKEND_API_KEY="$(openssl rand -hex 32)" \
+  -e AGENT_CANVAS_ALLOW_LAN_SESSION_KEY=true \
+  -v panuphan-state:/home/openhands/.openhands \
+  ghcr.io/openhands/agent-canvas:1.54.0
+```
+
 เปิด http://localhost:8000/canvas/ ได้เลย แอปจะต่อแบ็กเอนด์ของตัวเองให้อัตโนมัติ
 (ครั้งแรกจะมีหน้าเลือก agent แล้วเลือกโมเดล)
 
