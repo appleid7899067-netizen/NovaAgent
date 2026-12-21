@@ -14,7 +14,7 @@ import { I18nKey } from "#/i18n/declaration";
 
 /**
  * The rail's three sections, in the order OpenBot lists them: what belongs to
- * the person, what is set once for every agent, and what belongs to PANU AI
+ * the person, what is set once for every agent, and what belongs to PANUPHAN AI
  * itself. A section with nothing visible in it is not drawn at all.
  */
 export type SettingsGroupId = "you" | "every-bot" | "panu";
@@ -36,7 +36,7 @@ export interface SettingsNavItem {
   group: SettingsGroupId;
   /**
    * Kept routable but off the rail. OpenBot lists no counterpart for these, so
-   * PANU AI stops advertising them; a bookmark or an old link still lands on
+   * PANUPHAN AI stops advertising them; a bookmark or an old link still lands on
    * the section, which is why the entry — and its title — stays here.
    */
   hidden?: boolean;

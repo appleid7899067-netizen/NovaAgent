@@ -8,8 +8,8 @@ const catalog = JSON.parse(
 ) as Record<string, Record<string, string>>;
 
 describe("MAIN_BOT", () => {
-  it("is PANU AI, never the retired working title", () => {
-    expect(MAIN_BOT.name).toBe("PANU AI");
+  it("is PANUPHAN AI, never the retired working title", () => {
+    expect(MAIN_BOT.name).toBe("PANUPHAN AI");
     expect(MAIN_BOT.name).not.toMatch(/Nova|Agent Canvas/);
   });
 
@@ -18,10 +18,10 @@ describe("MAIN_BOT", () => {
 
     expect(Object.keys(greeting)).toHaveLength(17);
     expect(greeting.th).toBe(
-      "สวัสดีครับ ผม PANU AI ผู้ช่วยหลักของ PANUPHAN AI — พร้อมลงมือสร้างผลงานที่ยิ่งใหญ่ให้คุณ",
+      "สวัสดีครับ ผม PANUPHAN AI ผู้ช่วยหลักของคุณ — พร้อมลงมือสร้างผลงานที่ยิ่งใหญ่ให้คุณ",
     );
     expect(greeting.en).toBe(
-      "Hi, I'm PANU AI, your main assistant at PANUPHAN AI — ready to build something great with you.",
+      "Hi, I'm PANUPHAN AI — your main assistant, ready to build something great with you.",
     );
 
     for (const [locale, text] of Object.entries(greeting)) {
