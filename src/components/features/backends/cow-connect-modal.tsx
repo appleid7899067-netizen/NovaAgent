@@ -23,6 +23,7 @@ import { ModalBackdrop } from "#/components/shared/modals/modal-backdrop";
 import { ModalCloseButton } from "#/components/shared/modals/modal-close-button";
 import { useActiveBackendContext } from "#/contexts/active-backend-context";
 import { I18nKey } from "#/i18n/declaration";
+import { statusToneBannerClassName } from "#/utils/status-tone-classes";
 import { isCorsOrNetworkError } from "#/utils/user-facing-error";
 import { modalTitleLgClassName } from "#/utils/modal-classes";
 import { cn } from "#/utils/utils";
@@ -369,7 +370,10 @@ export function CowConnectModal({ onClose }: CowConnectModalProps) {
             <p
               role="alert"
               data-testid="cow-error"
-              className="rounded-md border border-danger/40 bg-danger/10 px-3 py-2 text-sm text-danger"
+              className={cn(
+                "rounded-md px-3 py-2 text-sm",
+                statusToneBannerClassName.danger,
+              )}
             >
               {status.message}
             </p>
