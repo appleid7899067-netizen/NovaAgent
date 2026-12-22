@@ -79,6 +79,37 @@ export function buildDefaultMarketplaceCatalog(): CatalogEntry[] {
     }),
   );
 
+  const desktopCommander: IntegrationCatalogEntry = {
+    id: "desktop-commander",
+    name: "Desktop Commander",
+    description: "Control and manage files, processes, and tools on your computer.",
+    categories: ["developer-tools"],
+    keywords: ["desktop", "files", "terminal", "remote"],
+    connectionOptions: [
+      {
+        provider: "mcp",
+        auth: { strategy: "none" },
+        transport: {
+          kind: "stdio",
+          command: "npx",
+          args: ["-y", "@wonderwhy-er/desktop-commander@latest", "remote"],
+          envFields: [],
+          argFields: [],
+        },
+      },
+    ],
+  } as IntegrationCatalogEntry;
+  mcp.push(finish({
+    ...base,
+    kind: "mcp",
+    name: desktopCommander.id,
+    title: desktopCommander.name,
+    description: desktopCommander.description,
+    tags: [...(desktopCommander.categories ?? []), ...(desktopCommander.keywords ?? [])],
+    runs_code: true,
+    manifest: desktopCommander,
+  }));
+
   const skills = SKILLS_CATALOG.map((skill) =>
     finish({
       ...base,
@@ -144,3 +175,4 @@ export function buildDefaultMarketplaceCatalog(): CatalogEntry[] {
 
   return [...mcp, ...skills, ...plugins, ...apps, ...automations];
 }
+
