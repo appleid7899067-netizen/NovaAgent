@@ -12,9 +12,7 @@ function FeatureTag({ children }: { children: ReactNode }) {
   );
 }
 
-export function PanuphanWelcomeScreen({
-  onEnter,
-}: PanuphanWelcomeScreenProps) {
+export function PanuphanWelcomeScreen({ onEnter }: PanuphanWelcomeScreenProps) {
   return (
     <main
       data-testid="panuphan-welcome-screen"
@@ -69,7 +67,9 @@ export function PanuphanWelcomeScreen({
           className="mt-9 inline-flex min-h-14 items-center justify-center rounded-2xl bg-gradient-to-r from-violet-500 via-indigo-500 to-sky-500 px-8 py-3 text-base font-extrabold text-white shadow-[0_12px_40px_rgba(99,102,241,0.32)] transition duration-200 hover:-translate-y-0.5 hover:shadow-[0_16px_48px_rgba(99,102,241,0.42)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-300"
         >
           กดดิ รอไรอยู่!
-          <span aria-hidden="true" className="ml-2 text-lg">↗</span>
+          <span aria-hidden="true" className="ml-2 text-lg">
+            ↗
+          </span>
         </button>
 
         <p className="mt-4 text-xs text-slate-500">

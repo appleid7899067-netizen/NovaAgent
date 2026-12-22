@@ -25,9 +25,7 @@ function HomeScreen() {
 
   if (!hasEnteredWorkspace && !isPreview) {
     return (
-      <PanuphanWelcomeScreen
-        onEnter={() => setHasEnteredWorkspace(true)}
-      />
+      <PanuphanWelcomeScreen onEnter={() => setHasEnteredWorkspace(true)} />
     );
   }
 
