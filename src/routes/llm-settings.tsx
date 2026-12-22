@@ -388,7 +388,8 @@ export function LlmSettingsScreen({
       };
 
       const handleTestConnection = async () => {
-        if (isDisabled || connectionTest.isRunning || !modelValue.trim()) return;
+        if (isDisabled || connectionTest.isRunning || !modelValue.trim())
+          return;
         setConnectionTest({ isRunning: true, result: null });
         try {
           const result = await testLlmConnection({
@@ -539,10 +540,20 @@ export function LlmSettingsScreen({
               className="flex flex-col gap-6"
               data-testid="llm-settings-form-basic"
             >
-              {renderAuthTypeInput()}
-
               {isSubscriptionAuth ? (
-                renderSubscriptionSettings()
+                <details
+                  data-testid="llm-advanced-options"
+                  open
+                  className="rounded-xl border border-white/10 px-4 py-3"
+                >
+                  <summary className="cursor-pointer text-sm font-semibold">
+                    {t(I18nKey.SETTINGS$LLM_MORE_OPTIONS)}
+                  </summary>
+                  <div className="mt-5 flex flex-col gap-6">
+                    {renderAuthTypeInput()}
+                    {renderSubscriptionSettings()}
+                  </div>
+                </details>
               ) : (
                 <>
                   <FreeModelQuickPick
@@ -551,35 +562,50 @@ export function LlmSettingsScreen({
                     onSelect={(model) => onChange("llm.model", model)}
                   />
 
-                  <ModelSelector
-                    currentModel={modelValue || undefined}
-                    onChange={(provider, model) => {
-                      const nextModel = buildModelId(provider, model);
-                      if (nextModel) {
-                        onChange("llm.model", nextModel);
-                        focusApiKeyInput(nextModel);
-                      }
-                    }}
-                    wrapperClassName="!flex-col !gap-6"
-                    isDisabled={isDisabled}
-                  />
+                  <details
+                    data-testid="llm-advanced-options"
+                    open={!isFreeOpenHandsModel(modelValue, freeModels)}
+                    className="rounded-xl border border-white/10 px-4 py-3"
+                  >
+                    <summary className="cursor-pointer text-sm font-semibold">
+                      {t(I18nKey.SETTINGS$LLM_MORE_OPTIONS)}
+                    </summary>
+                    <div className="mt-5 flex flex-col gap-6">
+                      {renderAuthTypeInput()}
 
-                  {showConnectionSelector ? renderConnectionSelector() : null}
+                      <ModelSelector
+                        currentModel={modelValue || undefined}
+                        onChange={(provider, model) => {
+                          const nextModel = buildModelId(provider, model);
+                          if (nextModel) {
+                            onChange("llm.model", nextModel);
+                            focusApiKeyInput(nextModel);
+                          }
+                        }}
+                        wrapperClassName="!flex-col !gap-6"
+                        isDisabled={isDisabled}
+                      />
 
-                  {isLinkedToConnection || hideInlineCredentials
-                    ? null
-                    : renderApiKeyInput(
-                        // eslint-disable-next-line i18next/no-literal-string -- DOM id, not user-facing
-                        "llm-api-key-input",
-                        // eslint-disable-next-line i18next/no-literal-string -- DOM id, not user-facing
-                        "llm-api-key-help-anchor",
-                        // eslint-disable-next-line i18next/no-literal-string -- DOM id, not user-facing
-                        "openhands-api-key-help",
-                      )}
+                      {showConnectionSelector
+                        ? renderConnectionSelector()
+                        : null}
 
-                  {isLinkedToConnection || hideInlineCredentials
-                    ? null
-                    : renderTestConnection()}
+                      {isLinkedToConnection || hideInlineCredentials
+                        ? null
+                        : renderApiKeyInput(
+                            // eslint-disable-next-line i18next/no-literal-string -- DOM id, not user-facing
+                            "llm-api-key-input",
+                            // eslint-disable-next-line i18next/no-literal-string -- DOM id, not user-facing
+                            "llm-api-key-help-anchor",
+                            // eslint-disable-next-line i18next/no-literal-string -- DOM id, not user-facing
+                            "openhands-api-key-help",
+                          )}
+
+                      {isLinkedToConnection || hideInlineCredentials
+                        ? null
+                        : renderTestConnection()}
+                    </div>
+                  </details>
                 </>
               )}
             </div>
@@ -730,7 +756,7 @@ export function LlmSettingsScreen({
       buildPayload={buildPayload}
       getInitialView={getInitialView}
       forceShowAdvancedView
-      allowAllView
+      allowAllView={embedded}
       onSaveSuccess={onSaveSuccess}
       initialValueOverrides={initialValueOverrides}
       markInitialOverridesDirty={markInitialOverridesDirty}

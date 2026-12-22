@@ -179,13 +179,9 @@ describe("LlmSettingsScreen", () => {
     renderLlmSettingsScreen();
 
     await screen.findByTestId("llm-settings-screen");
-    const allToggle = screen.getByTestId("sdk-section-all-toggle");
-    fireEvent.click(allToggle);
-
-    expect(allToggle).toHaveAttribute("aria-selected", "true");
     expect(
-      screen.getByTestId("sdk-settings-llm.temperature"),
-    ).toBeInTheDocument();
+      screen.queryByTestId("sdk-section-all-toggle"),
+    ).not.toBeInTheDocument();
     expect(
       screen.queryByTestId("sdk-settings-llm.stream"),
     ).not.toBeInTheDocument();

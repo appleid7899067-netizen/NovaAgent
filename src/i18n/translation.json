@@ -29544,6 +29544,25 @@
     "id": "Model wajib diisi",
     "th": "จำเป็นต้องระบุโมเดล"
   },
+  "SETTINGS$LLM_MORE_OPTIONS": {
+    "en": "Use another provider or API key",
+    "ja": "他のプロバイダーまたは API キーを使用",
+    "zh-CN": "使用其他服务提供商或 API 密钥",
+    "zh-TW": "使用其他服務提供者或 API 金鑰",
+    "ko-KR": "다른 제공업체 또는 API 키 사용",
+    "no": "Bruk en annen leverandør eller API-nøkkel",
+    "it": "Usa un altro provider o una chiave API",
+    "pt": "Usar outro provedor ou chave de API",
+    "es": "Usar otro proveedor o clave de API",
+    "ar": "استخدام مزود آخر أو مفتاح API",
+    "fr": "Utiliser un autre fournisseur ou une clé API",
+    "tr": "Başka bir sağlayıcı veya API anahtarı kullan",
+    "de": "Anderen Anbieter oder API-Schlüssel verwenden",
+    "uk": "Використати іншого постачальника або ключ API",
+    "ca": "Utilitza un altre proveïdor o una clau API",
+    "id": "Gunakan penyedia lain atau kunci API",
+    "th": "ใช้ผู้ให้บริการอื่นหรือ API Key"
+  },
   "SETTINGS$LLM_AUTH_TYPE": {
     "en": "Authentication",
     "ja": "認証",
