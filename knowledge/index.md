@@ -16,4 +16,4 @@ _(none yet)_
 
 ## sources
 
-_(none yet)_
+- [CowAgent Production (Railway)](sources/cowagent-production-00b02af9.md) — public console for CowAgent; exposes health, version, OpenAI-compatible /v1/…, QR+IP connection UI, CORS enabled
