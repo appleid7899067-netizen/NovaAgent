@@ -60,11 +60,7 @@ describe("Settings compact section navigation", () => {
     window.innerWidth = originalInnerWidth;
   });
 
-  function renderCompact(
-    currentPath: string,
-    items = navigationItems,
-    currentHash?: string,
-  ) {
+  function renderCompact(currentPath: string, items = navigationItems) {
     const navigate = vi.fn();
     const view = render(
       <QueryClientProvider
@@ -76,7 +72,6 @@ describe("Settings compact section navigation", () => {
           <NavigationProvider
             value={{
               currentPath,
-              currentHash,
               navigate,
               isNavigating: false,
               conversationId: null,
@@ -117,30 +112,6 @@ describe("Settings compact section navigation", () => {
     window.innerWidth = 820;
     renderCompact("/settings");
     expect(screen.queryByRole("button")).not.toBeInTheDocument();
-  });
-
-  it("selects the compact navigation item matching the consolidated URL hash", async () => {
-    window.innerWidth = 820;
-    const applicationItem = OSS_NAV_ITEMS.find(
-      (item) => item.to === "/settings/app",
-    )!;
-    const runtimeItem = OSS_NAV_ITEMS.find(
-      (item) => item.to === "/settings/runtime",
-    )!;
-    const items: SettingsNavRenderedItem[] = [
-      {
-        type: "item",
-        item: { ...applicationItem, to: "/settings/app#application" },
-      },
-      { type: "item", item: { ...runtimeItem, to: "/settings/app#runtime" } },
-    ];
-    renderCompact("/settings/app", items, "#runtime");
-
-    expect(
-      screen.getByRole("button", {
-        name: "SETTINGS$TITLE: SETTINGS$NAV_RUNTIME",
-      }),
-    ).toBeInTheDocument();
   });
 
   it.each(["/settings/verification/", "/settings/verification/profile"])(
@@ -225,7 +196,6 @@ describe("settings-nav-link", () => {
     icon: <span data-testid="test-icon">Icon</span>,
     text: I18nKey.SETTINGS$NAV_SECRETS,
     subtitle: I18nKey.SETTINGS$PAGE_LLM_SUBLINE,
-    group: I18nKey.SETTINGS$GROUP_AGENT_SETUP,
   };
 
   const renderSettingsNavLink = (
@@ -276,45 +246,6 @@ describe("settings-nav-link", () => {
       expect(screen.getByRole("link")).toHaveAttribute("aria-current", "page");
     });
 
-    it("marks only the consolidated section whose hash matches the URL", () => {
-      renderWithProviders(
-        <SettingsNavLink item={{ ...mockNavItem, to: "/settings/app#llm" }} />,
-        {
-          navigation: {
-            currentPath: "/settings/app",
-            currentHash: "#llm",
-          },
-        },
-      );
-
-      expect(screen.getByRole("link")).toHaveAttribute("aria-current", "page");
-    });
-
-    it("does not mark a consolidated section whose hash differs", () => {
-      renderWithProviders(
-        <SettingsNavLink item={{ ...mockNavItem, to: "/settings/app#llm" }} />,
-        {
-          navigation: {
-            currentPath: "/settings/app",
-            currentHash: "#runtime",
-          },
-        },
-      );
-
-      expect(screen.getByRole("link")).not.toHaveAttribute("aria-current");
-    });
-
-    it("marks the application section when the URL has no hash yet", () => {
-      renderWithProviders(
-        <SettingsNavLink
-          item={{ ...mockNavItem, to: "/settings/app#application" }}
-        />,
-        { navigation: { currentPath: "/settings/app" } },
-      );
-
-      expect(screen.getByRole("link")).toHaveAttribute("aria-current", "page");
-    });
-
     it("should render different text based on item prop", () => {
       // Arrange
       const customItem = {
@@ -322,7 +253,6 @@ describe("settings-nav-link", () => {
         icon: <span>Icon</span>,
         text: I18nKey.SETTINGS$NAV_SECRETS,
         subtitle: I18nKey.SETTINGS$PAGE_SECRETS_SUBLINE,
-        group: I18nKey.SETTINGS$GROUP_AGENT_SETUP,
       };
 
       // Act
@@ -353,7 +283,7 @@ describe("settings-navigation", () => {
   ];
 
   const baseItems: SettingsNavRenderedItem[] = [
-    { type: "header", text: "SETTINGS$GROUP_AGENT_SETUP" as never },
+    { type: "header", text: "SETTINGS$TITLE" as never },
     { type: "item", item: appItem },
     { type: "divider" },
     { type: "item", item: condenserItem },
@@ -488,7 +418,7 @@ describe("settings-navigation", () => {
   // disabled/tooltip wiring). These cover each extracted component's distinct
   // contract that the composite does not assert.
   describe("SettingsDesktopSidebar", () => {
-    it("renders group headers, dividers, and a link for each item entry", () => {
+    it("renders a navigation link for each item entry and excludes headers and dividers", () => {
       // Arrange + Act: baseItems holds one header, two items, and one divider.
       renderSettingsNavigation(
         <SettingsDesktopSidebar navigationItems={baseItems} />,
@@ -501,9 +431,6 @@ describe("settings-navigation", () => {
 
       expect(links).toHaveLength(2);
       expect(
-        within(desktopNav).getByText("SETTINGS$GROUP_AGENT_SETUP"),
-      ).toBeInTheDocument();
-      expect(
         within(desktopNav).getByTestId("sidebar-settings-/settings/app"),
       ).toBeInTheDocument();
       expect(
@@ -513,18 +440,6 @@ describe("settings-navigation", () => {
   });
 
   describe("SettingsMobileHub", () => {
-    it("renders group headings in the mobile settings hub", () => {
-      renderSettingsNavigation(
-        <SettingsMobileHub navigationItems={baseItems} />,
-      );
-
-      expect(
-        within(screen.getByTestId("settings-mobile-hub")).getByText(
-          "SETTINGS$GROUP_AGENT_SETUP",
-        ),
-      ).toBeInTheDocument();
-    });
-
     it("keeps ACP-accessible settings clickable in the mobile settings hub", () => {
       renderSettingsNavigation(
         <SettingsMobileHub navigationItems={acpAccessibleItems} />,

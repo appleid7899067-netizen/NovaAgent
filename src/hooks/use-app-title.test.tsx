@@ -4,7 +4,6 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MemoryRouter, useParams } from "react-router";
 import { useUserConversation } from "./query/use-user-conversation";
 import { useAppTitle } from "./use-app-title";
-import { BRAND } from "#/constants/brand";
 import { useConversationStateStore } from "#/stores/conversation-state-store";
 import { ExecutionStatus } from "#/types/agent-server/core/base/common";
 
@@ -40,7 +39,7 @@ describe("useAppTitle", () => {
   it("returns the OSS app title outside conversations", async () => {
     const { result } = renderAppTitleHook();
 
-    await waitFor(() => expect(result.current).toBe(BRAND.name));
+    await waitFor(() => expect(result.current).toBe("OpenHands"));
   });
 
   it("returns the conversation title with the OSS app name", async () => {
@@ -53,7 +52,7 @@ describe("useAppTitle", () => {
     const { result } = renderAppTitleHook();
 
     await waitFor(() =>
-      expect(result.current).toBe(`My Conversation | ${BRAND.name}`),
+      expect(result.current).toBe("My Conversation | OpenHands"),
     );
   });
 
@@ -64,7 +63,7 @@ describe("useAppTitle", () => {
 
     const { result } = renderAppTitleHook();
 
-    await waitFor(() => expect(result.current).toBe(BRAND.name));
+    await waitFor(() => expect(result.current).toBe("OpenHands"));
   });
 
   it.each([
@@ -88,7 +87,7 @@ describe("useAppTitle", () => {
       const { result } = renderAppTitleHook();
 
       await waitFor(() =>
-        expect(result.current).toBe(`${emoji} My Conversation | ${BRAND.name}`),
+        expect(result.current).toBe(`${emoji} My Conversation | OpenHands`),
       );
     },
   );
@@ -106,7 +105,7 @@ describe("useAppTitle", () => {
     const { result } = renderAppTitleHook();
 
     await waitFor(() =>
-      expect(result.current).toBe(`🟢 My Conversation | ${BRAND.name}`),
+      expect(result.current).toBe("🟢 My Conversation | OpenHands"),
     );
   });
 
@@ -120,7 +119,7 @@ describe("useAppTitle", () => {
     const { result } = renderAppTitleHook();
 
     await waitFor(() =>
-      expect(result.current).toBe(`My Conversation | ${BRAND.name}`),
+      expect(result.current).toBe("My Conversation | OpenHands"),
     );
   });
 });

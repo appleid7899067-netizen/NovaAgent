@@ -9,7 +9,7 @@ import type { PluggableList } from "unified";
 import { code } from "./code";
 import { ul, ol, li } from "./list";
 import { paragraph } from "./paragraph";
-import { anchor } from "./anchor";
+import { anchor, inPageAnchor } from "./anchor";
 import {
   markdownUrlTransform,
   withConversationMentions,
@@ -21,6 +21,7 @@ import { hr } from "./horizontal-rule";
 import { remarkGithubAlerts } from "./remark-github-alerts";
 import { advanceStableMarkdownBoundary } from "#/utils/split-stable-markdown";
 import { RevealClock, rehypeFadeInWords } from "./rehype-fade-in-words";
+import { rehypeHeadingIds } from "./rehype-heading-ids";
 
 // Build a sanitize schema that extends rehype-sanitize's defaults with a
 // few markdown-friendly additions. The defaults strip `<script>`, event
@@ -131,6 +132,13 @@ interface MarkdownRendererProps {
    */
   allowHtml?: boolean;
   /**
+   * Make `#fragment` links work, for a document with a table of contents.
+   * Headings get GitHub's ids, so `[Setup](#setup)` scrolls to `## Setup`;
+   * an `<a id="x"></a>` is a target for `#x`; and these links scroll in place
+   * and do not open a tab. Needs `includeHeadings`. Defaults to false.
+   */
+  inPageLinks?: boolean;
+  /**
    * The content is still being appended to (a streamed reply). Finished
    * blocks are then parsed once and only the tail is re-parsed per update,
    * so a long reply does not cost a full parse every frame. Newly revealed
@@ -165,6 +173,7 @@ const urlTransform = (url: string) =>
 
 // Conversation mentions open in place whichever link renderer is in use.
 const standardLink = withConversationMentions(anchor);
+const inPageLink = withConversationMentions(inPageAnchor);
 const plainLink = withConversationMentions();
 
 function MarkdownBlockComponent({
@@ -263,6 +272,7 @@ function MarkdownRendererComponent({
   includeStandard = false,
   includeHeadings = false,
   allowHtml = true,
+  inPageLinks = false,
   streaming = false,
   revealWords = true,
 }: MarkdownRendererProps) {
@@ -279,7 +289,7 @@ function MarkdownRendererComponent({
       th,
       td,
       blockquote,
-      a: includeStandard ? standardLink : plainLink,
+      a: inPageLinks ? inPageLink : includeStandard ? standardLink : plainLink,
       ...(includeStandard && {
         p: paragraph,
       }),
@@ -297,7 +307,7 @@ function MarkdownRendererComponent({
         a: withConversationMentions(customComponents.a),
       }),
     }),
-    [customComponents, includeStandard, includeHeadings],
+    [customComponents, includeStandard, includeHeadings, inPageLinks],
   );
 
   const { blocks, clock } = useStreamedMarkdownBlocks(
@@ -305,7 +315,8 @@ function MarkdownRendererComponent({
     streaming,
     revealWords,
   );
-  const rehypePlugins = allowHtml ? htmlRehypePlugins : undefined;
+  let rehypePlugins = allowHtml ? htmlRehypePlugins : undefined;
+  if (inPageLinks) rehypePlugins = [...(rehypePlugins ?? []), rehypeHeadingIds];
 
   // Blocks render as siblings in one wrapper, joined by the newline the
   // parser puts between top-level blocks, so the DOM (and `first:` / `last:`

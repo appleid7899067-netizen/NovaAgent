@@ -1,11 +1,5 @@
 import type { ReactNode } from "react";
-import {
-  configure,
-  render,
-  screen,
-  waitFor,
-  within,
-} from "@testing-library/react";
+import { render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { http, HttpResponse } from "msw";
 import { server } from "#/mocks/node";
@@ -19,10 +13,6 @@ import {
 } from "#/api/backend-registry/active-store";
 import type { Backend } from "#/api/backend-registry/types";
 import { ExtensionsMobileHub } from "#/components/features/skills/extensions-mobile-hub";
-
-// The cloud config arrives over the mocked network; a loaded CI runner can take
-// longer than Testing Library's 1s default to resolve it.
-configure({ asyncUtilTimeout: 5000 });
 
 const marketplace = vi.hoisted(() => ({ isEnabled: true }));
 
@@ -99,14 +89,26 @@ describe("ExtensionsMobileHub", () => {
     );
   });
 
-  it("keeps main's Cloud MCP and Skills links when unified Agent Profiles are off", () => {
+  it("keeps Cloud MCP and Skills links on self-hosted instances when unified Agent Profiles are off", async () => {
     setRegisteredBackends([cloudBackend]);
     setActiveSelection({ backendId: cloudBackend.id });
+    server.use(
+      http.get("*/api/v1/web-client/config", () =>
+        HttpResponse.json({
+          providers_configured: [],
+          feature_flags: {
+            deployment_mode: "self_hosted",
+            enable_agent_profiles_page: false,
+          },
+        }),
+      ),
+    );
     renderMobileHub(<ExtensionsMobileHub />);
     const hub = screen.getByTestId("extensions-mobile-hub");
-    expect(within(hub).getByTestId("sidebar-extensions-/mcp")).toHaveAttribute(
-      "href",
-      "/mcp",
+    await waitFor(() =>
+      expect(
+        within(hub).getByTestId("sidebar-extensions-/mcp"),
+      ).toHaveAttribute("href", "/mcp"),
     );
     expect(
       within(hub).getByTestId("sidebar-extensions-/skills"),
@@ -146,10 +148,22 @@ describe("ExtensionsMobileHub", () => {
     });
 
     it("shows the Apps item on an instance that serves organization-approved Apps", async () => {
+      const unhandledApps = vi.fn();
+      const observeUnhandledApps = ({ request }: { request: Request }) => {
+        if (
+          new URL(request.url).pathname.endsWith("/canvas-extensions/installed")
+        ) {
+          unhandledApps();
+        }
+      };
+      server.events.on("request:unhandled", observeUnhandledApps);
       // Arrange
       setRegisteredBackends([cloudBackend]);
       setActiveSelection({ backendId: cloudBackend.id, orgId: "org-1" });
       server.use(
+        http.get("*/api/organizations/org-1/canvas-extensions/installed", () =>
+          HttpResponse.json({ canvas_extensions: [] }),
+        ),
         http.get("*/api/v1/web-client/config", () =>
           HttpResponse.json({
             providers_configured: [],
@@ -161,17 +175,22 @@ describe("ExtensionsMobileHub", () => {
         ),
       );
 
-      // Act
-      renderMobileHub(<ExtensionsMobileHub />);
+      try {
+        // Act
+        renderMobileHub(<ExtensionsMobileHub />);
 
-      // Assert
-      const hub = screen.getByTestId("extensions-mobile-hub");
-      expect(
-        await within(hub).findByTestId("sidebar-extensions-/apps"),
-      ).toHaveAttribute("href", "/apps");
-      expect(
-        within(hub).queryByTestId("sidebar-extensions-/plugins"),
-      ).not.toBeInTheDocument();
+        // Assert
+        const hub = screen.getByTestId("extensions-mobile-hub");
+        expect(
+          await within(hub).findByTestId("sidebar-extensions-/apps"),
+        ).toHaveAttribute("href", "/apps");
+        expect(
+          within(hub).queryByTestId("sidebar-extensions-/plugins"),
+        ).not.toBeInTheDocument();
+        expect(unhandledApps).not.toHaveBeenCalled();
+      } finally {
+        server.events.removeListener("request:unhandled", observeUnhandledApps);
+      }
     });
   });
 });

@@ -52,9 +52,11 @@ const linear = INTEGRATION_CATALOG.find((entry) => entry.id === "linear")!;
 const withSetup = AUTOMATION_CATALOG.find((automation) =>
   SETUP_REGISTRY.findById(automation.id),
 )!;
-const withoutSetup = AUTOMATION_CATALOG.find(
-  (automation) => !SETUP_REGISTRY.findById(automation.id),
-)!;
+
+const withoutSetup = {
+  id: "unregistered-automation",
+  name: "Unregistered automation",
+};
 
 function source(overrides: Partial<MarketplaceSource>): MarketplaceSource {
   return {
@@ -508,20 +510,12 @@ describe("MarketplaceScreen: loading", () => {
   });
 
   it.each([
-    {
-      failure: new HttpError(409, "Conflict", {}, "Settings file is corrupted"),
-      // The empty body carries no server message, so the panel falls back to
-      // the generic text instead of echoing the transport error.
-      message: "ERROR$GENERIC",
-    },
-    {
-      failure: new HttpError(500, "Error", {}, "HTTP request failed (500)"),
-      message: "ERROR$GENERIC",
-    },
-    { failure: new Error("Failed to fetch"), message: "Failed to fetch" },
+    new HttpError(409, "Conflict", {}, "Settings file is corrupted"),
+    new HttpError(500, "Error", {}, "HTTP request failed (500)"),
+    new Error("Failed to fetch"),
   ])(
-    "says when the marketplaces cannot be listed ($failure) and offers a retry",
-    async ({ failure, message }) => {
+    "says when the marketplaces cannot be listed ($message) and offers a retry",
+    async (failure) => {
       const list = vi
         .spyOn(MarketplacesService, "list")
         .mockRejectedValueOnce(failure);
@@ -529,7 +523,7 @@ describe("MarketplaceScreen: loading", () => {
       renderScreen();
 
       const error = await screen.findByTestId("marketplace-sources-load-error");
-      expect(error).toHaveTextContent(message);
+      expect(error).toHaveTextContent(failure.message);
       expect(screen.queryByTestId(BUNDLED_ONLY_ENTRY)).toBeNull();
       await user.click(within(error).getByRole("button"));
 

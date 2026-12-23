@@ -132,7 +132,7 @@ describe("ModelSelector — OpenHands provider display", () => {
     );
   });
 
-  it("lists the recommended providers first, then the rest by their shown name", async () => {
+  it("lists each section's providers by their shown name, OpenHands first", async () => {
     // Arrange: neither the backend order nor the provider ids follow the
     // names the picker shows (e.g. "bedrock" is shown as "AWS Bedrock").
     server.use(
@@ -158,8 +158,8 @@ describe("ModelSelector — OpenHands provider display", () => {
       ).toEqual([
         "OpenHands",
         "Anthropic",
-        "OpenAI",
         "deepseek",
+        "OpenAI",
         "AWS Bedrock",
         "Azure",
         "Mistral AI",

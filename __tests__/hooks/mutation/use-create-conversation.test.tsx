@@ -21,12 +21,6 @@ vi.mock("#/hooks/use-tracking", () => ({
   }),
 }));
 
-// The enabled-installed merge is covered in use-create-conversation-metadata;
-// here the snapshot should hold only what the caller attached.
-vi.mock("#/api/plugins-management-service", () => ({
-  default: { listInstalledPlugins: vi.fn().mockResolvedValue([]) },
-}));
-
 // The default→agent_settings downgrade is local-only (#1571 review); default
 // to local so the existing (pre-review) assertions below are unaffected, and
 // override per-test to exercise the cloud path.

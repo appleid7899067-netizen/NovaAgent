@@ -32,6 +32,8 @@ import { parseProjectMessageHeader } from "#/utils/project-message-header";
 import { ProjectMessageHeaderLine } from "../../../features/chat/project-message-header-line";
 import { useProjectsEnabled } from "#/hooks/query/use-projects";
 import { useUserConversation } from "#/hooks/query/use-user-conversation";
+import { useAllHandsAuthor } from "#/components/features/all-hands/all-hands-authors-context";
+import { AllHandsAuthor } from "#/components/features/all-hands/all-hands-author";
 import { useIsMutating } from "@tanstack/react-query";
 
 interface UserAssistantEventMessageProps {
@@ -104,6 +106,10 @@ function UserAssistantEventMessageComponent({
         )
       : null;
   const displayMessage = projectHeader ? projectHeader.body : message;
+  // Who sent it, in a conversation org members follow up on (All Hands Mode).
+  const allHandsAuthor = useAllHandsAuthor(
+    event.source === "user" ? event.id : undefined,
+  );
   // The finished message replaces its streaming slot outright, so reasoning the
   // model streamed must render from the message itself or it vanishes on
   // finalize (and never shows after a reload).
@@ -184,6 +190,7 @@ function UserAssistantEventMessageComponent({
           <ProjectMessageHeaderLine header={projectHeader} />
         </div>
       )}
+      {allHandsAuthor && <AllHandsAuthor author={allHandsAuthor} />}
       <ChatMessage
         type={event.source}
         message={displayMessage}
