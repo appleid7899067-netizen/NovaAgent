@@ -1,25 +1,25 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 import { createCommandMenuItems } from "#/components/features/command-menu/command-menu-items";
-import {
-  OSS_NAV_ITEMS,
-  consolidatedSettingsPath,
-} from "#/constants/settings-nav";
+import { OSS_NAV_ITEMS } from "#/constants/settings-nav";
 
 function createLocalCommandMenuItems({
   includeDesktopSidebarToggle = true,
   toggleSidebar = vi.fn(),
   agentProfilesAvailable = true,
+  providerConnectionsAvailable = true,
 }: {
   includeDesktopSidebarToggle?: boolean;
   toggleSidebar?: () => void;
   agentProfilesAvailable?: boolean;
+  providerConnectionsAvailable?: boolean;
 } = {}) {
   return createCommandMenuItems({
     toggleSidebar,
     backendKind: "local",
     includeDesktopSidebarToggle,
     agentProfilesAvailable,
+    providerConnectionsAvailable,
   });
 }
 
@@ -66,33 +66,45 @@ describe("the command menu settings group", () => {
     expect(settingsItemIds(items)).toEqual([
       "settings",
       "agent-settings",
+      "provider-connections-settings",
       "agent-context-settings",
       "verification-settings",
       "conversation-limits-settings",
       "runtime-settings",
       "app-settings",
       "experimental-settings",
-      "design-settings",
     ]);
   });
 
-  it("points every settings entry at a page that exists", () => {
+  it("offers an entry for every page the settings nav lists", () => {
     // Act
-    const routes = createLocalCommandMenuItems()
-      .filter((item) => item.group === "settings")
-      .map((item) => item.to);
+    const routes = createLocalCommandMenuItems().map((item) => item.to);
 
-    // Assert — the hub, the standalone Agents page, and the consolidated
-    // sections of the settings rail are the only settings addresses.
-    const knownDestinations = new Set([
-      "/settings",
-      "/settings/app",
-      "/agents",
-      ...OSS_NAV_ITEMS.map((navItem) => consolidatedSettingsPath(navItem.to)),
-    ]);
-    for (const route of routes) {
-      expect(knownDestinations).toContain(route);
-    }
+    // Assert — Condenser is per agent profile on the default local backend.
+    expect(routes).toEqual(
+      expect.arrayContaining(
+        OSS_NAV_ITEMS.map((navItem) => navItem.to).filter(
+          (to) => to !== "/settings/condenser" && to !== "/settings/meta-llm",
+        ),
+      ),
+    );
+  });
+
+  it("offers provider connections from the page where Settings → Agent lists them", () => {
+    // Act
+    const items = createLocalCommandMenuItems();
+    const providerConnections = items.find(
+      (item) => item.id === "provider-connections-settings",
+    );
+    // The translated keyword list is exercised end to end by the CommandMenu
+    // search test; here only the route and copy wiring matter.
+    const keywords = providerConnections?.keywordsKey;
+
+    // Assert
+    expect(providerConnections?.to).toBe("/agents");
+    expect(keywords).toBe(
+      "COMMAND_MENU$PROVIDER_CONNECTIONS_SETTINGS_KEYWORDS",
+    );
   });
 
   it("keeps only Settings and Application when locked to a Cloud host", () => {
@@ -146,5 +158,20 @@ describe("the command menu sidebar action", () => {
     // Assert
     expect(toggleItem).toBeDefined();
     expect(toggleSidebar).toHaveBeenCalledOnce();
+  });
+});
+
+describe("provider connections command visibility", () => {
+  it("hides the command when the Agent page cannot show its controls", () => {
+    // Act
+    const items = createLocalCommandMenuItems({
+      providerConnectionsAvailable: false,
+    });
+
+    // Assert
+    expect(
+      items.some((item) => item.id === "provider-connections-settings"),
+    ).toBe(false);
+    expect(items.some((item) => item.id === "agent-settings")).toBe(true);
   });
 });

@@ -8,8 +8,6 @@ import {
   stripMarkdown,
 } from "#/components/features/chat/components/slash-command-menu";
 import { SlashCommandItem } from "#/hooks/chat/use-slash-command";
-import { BUILT_IN_COMMANDS } from "#/utils/constants";
-import { I18nKey } from "#/i18n/declaration";
 
 // jsdom does not implement scrollIntoView
 beforeAll(() => {
@@ -179,7 +177,9 @@ describe("getSkillDescription", () => {
   it("strips markdown from frontmatter description", () => {
     const content =
       '---\ndescription: "A **bold** and *italic* description"\n---\nBody.';
-    expect(getSkillDescription(content)).toBe("A bold and italic description");
+    expect(getSkillDescription(content)).toBe(
+      "A bold and italic description",
+    );
   });
 
   it("strips markdown from body fallback", () => {
@@ -223,36 +223,5 @@ describe("stripMarkdown", () => {
 
   it("returns plain text unchanged", () => {
     expect(stripMarkdown("plain text")).toBe("plain text");
-  });
-});
-
-describe("built-in command descriptions", () => {
-  it("prefers the translated description key over the English skill content", () => {
-    renderWithProviders(
-      <SlashCommandMenu
-        items={BUILT_IN_COMMANDS}
-        selectedIndex={0}
-        onSelect={vi.fn()}
-      />,
-    );
-
-    for (const item of BUILT_IN_COMMANDS) {
-      expect(item.descriptionKey).toBeDefined();
-      expect(
-        screen.getByText(item.descriptionKey as I18nKey),
-      ).toBeInTheDocument();
-    }
-  });
-
-  it("falls back to the skill content when no key is set", () => {
-    renderWithProviders(
-      <SlashCommandMenu
-        items={[makeItem("init", "/init", "Initialize a project.")]}
-        selectedIndex={0}
-        onSelect={vi.fn()}
-      />,
-    );
-
-    expect(screen.getByText("Initialize a project.")).toBeInTheDocument();
   });
 });

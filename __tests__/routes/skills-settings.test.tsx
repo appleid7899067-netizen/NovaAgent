@@ -148,7 +148,7 @@ describe("SkillsSettingsScreen", () => {
       screen.queryByTestId("sidebar-extensions-/skills"),
     ).not.toBeInTheDocument();
     expect(screen.getByTestId("sidebar-extensions-/plugins")).toHaveTextContent(
-      "MARKETPLACES$KIND_PLUGIN",
+      "Plugins",
     );
     expect(
       screen.queryByTestId("sidebar-extensions-/mcp"),

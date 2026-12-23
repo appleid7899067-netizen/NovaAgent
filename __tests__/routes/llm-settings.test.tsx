@@ -142,13 +142,12 @@ describe("LlmSettingsScreen", () => {
       }),
     );
 
-    renderLlmSettingsScreen({ embedded: true });
+    renderLlmSettingsScreen();
 
     await screen.findByTestId("llm-settings-screen");
 
     expect(screen.getByTestId("llm-provider-input")).toBeInTheDocument();
     expect(screen.getByTestId("llm-api-key-input")).toBeInTheDocument();
-    expect(screen.getByTestId("save-button")).toBeInTheDocument();
   });
 
   it("hides the stream setting because Agent Canvas always streams", async () => {

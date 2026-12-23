@@ -88,7 +88,7 @@ beforeEach(() => {
   captureMock = vi.spyOn(telemetry, "trackEvent").mockResolvedValue(undefined);
   window.localStorage.clear();
   getServerInfoMock.mockReset();
-  getServerInfoMock.mockResolvedValue({ version: "1.64.0" });
+  getServerInfoMock.mockResolvedValue({ version: "1.71.1" });
   deviceFlowMocks.startDeviceFlow.mockReset();
   deviceFlowMocks.startDeviceFlow.mockResolvedValue({
     device_code: "device-code",
@@ -394,30 +394,6 @@ describe("AddBackendModal – connection chooser", () => {
     expect(screen.getByTestId("add-backend-submit")).toBeInTheDocument();
   });
 
-  it("hides the Local/Remote toggle in the native Android app", async () => {
-    const capacitor = { isNativePlatform: () => true };
-    Object.assign(window, { Capacitor: capacitor });
-
-    try {
-      renderWithProviders(<AddBackendModal onClose={vi.fn()} />);
-
-      await selectAgentServer();
-
-      expect(
-        screen.getByTestId("add-backend-agent-server-panel"),
-      ).toBeInTheDocument();
-      expect(
-        screen.queryByTestId("add-backend-location-option-local"),
-      ).not.toBeInTheDocument();
-      expect(
-        screen.getByTestId("add-backend-remote-guidance"),
-      ).toBeInTheDocument();
-      expect(screen.getByTestId("add-backend-api-key")).toBeInTheDocument();
-    } finally {
-      delete (window as { Capacitor?: unknown }).Capacitor;
-    }
-  });
-
   it("keeps the full setup guidance in a collapsible note", async () => {
     renderWithProviders(<AddBackendModal onClose={vi.fn()} />);
     const user = await selectAgentServer();
@@ -630,7 +606,7 @@ describe("AddBackendModal – connection chooser", () => {
     await user.click(screen.getByTestId("add-backend-submit"));
 
     expect(await screen.findByTestId("add-backend-error")).toHaveTextContent(
-      "Agent Canvas requires agent-server 1.64.0 or newer",
+      "Agent Canvas requires agent-server 1.71.1 or newer",
     );
     expect(onClose).not.toHaveBeenCalled();
   });

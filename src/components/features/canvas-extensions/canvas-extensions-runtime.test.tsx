@@ -1,16 +1,18 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { render, screen, waitFor } from "@testing-library/react";
+import { act, render, screen, waitFor } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router";
 import CanvasExtensionPage from "#/routes/canvas-extension-page";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { useAppTitle } from "#/hooks/use-app-title";
-import { BRAND } from "#/constants/brand";
 import CanvasExtensionsService from "#/api/canvas-extensions-service";
 import {
   setActiveSelection,
   setRegisteredBackends,
 } from "#/api/backend-registry/active-store";
 import type { Backend } from "#/api/backend-registry/types";
+import AgentServerConversationService from "#/api/conversation-service/agent-server-conversation-service.api";
+import type { AppConversation } from "#/api/conversation-service/agent-server-conversation-service.types";
+import { NavigationProvider } from "#/context/navigation-context";
 import { ActiveBackendProvider } from "#/contexts/active-backend-context";
 import type {
   CanvasExtensionHost,
@@ -115,6 +117,7 @@ describe("CanvasExtensionsRuntimeProvider", () => {
       CanvasExtensionsService,
       "createAppBackendViewClient",
     ).mockResolvedValue(null);
+    vi.spyOn(CanvasExtensionsService, "createAppStorage");
   });
 
   afterEach(() => {
@@ -150,16 +153,13 @@ describe("CanvasExtensionsRuntimeProvider", () => {
   });
 
   it.each([
-    ["/extensions/demo-extension/dashboard", `Dashboard | ${BRAND.name}`],
-    [
-      "/extensions/demo-extension/dashboard/nested",
-      `Dashboard | ${BRAND.name}`,
-    ],
-    ["/extensions/demo-extension/dashboard-other", BRAND.name],
-    ["/extensions/demo-extension/DASHBOARD", BRAND.name],
-    ["/extensions/demo-extension/%64ashboard", `Dashboard | ${BRAND.name}`],
-    ["/extensions/other/dashboard", BRAND.name],
-    ["/", BRAND.name],
+    ["/extensions/demo-extension/dashboard", "Dashboard | OpenHands"],
+    ["/extensions/demo-extension/dashboard/nested", "Dashboard | OpenHands"],
+    ["/extensions/demo-extension/dashboard-other", "OpenHands"],
+    ["/extensions/demo-extension/DASHBOARD", "OpenHands"],
+    ["/extensions/demo-extension/%64ashboard", "Dashboard | OpenHands"],
+    ["/extensions/other/dashboard", "OpenHands"],
+    ["/", "OpenHands"],
   ])("sets the browser title for %s", async (path, expectedTitle) => {
     renderRuntime(
       async () => ({
@@ -176,7 +176,7 @@ describe("CanvasExtensionsRuntimeProvider", () => {
       expect(screen.getByTestId("page-count")).toHaveTextContent("1"),
     );
     expect(screen.getByTestId("app-title").textContent).toBe(expectedTitle);
-    if (expectedTitle === `Dashboard | ${BRAND.name}`) {
+    if (expectedTitle === "Dashboard | OpenHands") {
       expect(await screen.findByText("Dashboard mounted")).toBeInTheDocument();
     } else {
       expect(screen.queryByText("Dashboard mounted")).not.toBeInTheDocument();
@@ -224,6 +224,26 @@ describe("CanvasExtensionsRuntimeProvider", () => {
       await screen.findByText("SETTINGS$APPS_PAGE_UNAVAILABLE"),
     ).toBeInTheDocument();
     expect(screen.queryByText("Dashboard mounted")).not.toBeInTheDocument();
+  });
+
+  it("gives each App storage bound to the backend and organization it was activated on", async () => {
+    // Arrange
+    let activeHost: CanvasExtensionHost | undefined;
+
+    // Act
+    renderRuntime(async () => ({
+      activate: (host: CanvasExtensionHost) => {
+        activeHost = host;
+      },
+    }));
+
+    // Assert
+    await waitFor(() => expect(activeHost?.storage).toBeDefined());
+    expect(CanvasExtensionsService.createAppStorage).toHaveBeenCalledWith(
+      extension.name,
+      expect.objectContaining({ id: backend.id }),
+      null,
+    );
   });
 
   it("rejects registrations that were not declared in the manifest", async () => {
@@ -341,5 +361,69 @@ describe("CanvasExtensionsRuntimeProvider", () => {
 
     rendered.unmount();
     expect(disposeSecond).toHaveBeenCalledTimes(1);
+  });
+
+  it("leaves the open conversation's page when an App deletes that conversation", async () => {
+    // Arrange
+    vi.spyOn(
+      AgentServerConversationService,
+      "batchGetAppConversations",
+    ).mockImplementation(async ([id]) => [{ id } as AppConversation]);
+    vi.spyOn(
+      AgentServerConversationService,
+      "deleteConversation",
+    ).mockResolvedValue();
+    let activeHost: CanvasExtensionHost | undefined;
+    const queryClient = new QueryClient({
+      defaultOptions: { queries: { retry: false } },
+    });
+    render(
+      <QueryClientProvider client={queryClient}>
+        <ActiveBackendProvider>
+          <MemoryRouter initialEntries={["/conversations/conv-open"]}>
+            <NavigationProvider
+              value={{
+                currentPath: "/conversations/conv-open",
+                conversationId: "conv-open",
+                isNavigating: false,
+                navigate: () => undefined,
+              }}
+            >
+              <CanvasExtensionsRuntimeProvider
+                moduleLoader={async () => ({
+                  activate: (host: CanvasExtensionHost) => {
+                    activeHost = host;
+                  },
+                })}
+              >
+                <Routes>
+                  <Route
+                    path="/conversations/:conversationId"
+                    element={<span>Open conversation</span>}
+                  />
+                  <Route
+                    path="/conversations"
+                    element={<span>Conversation list</span>}
+                  />
+                </Routes>
+              </CanvasExtensionsRuntimeProvider>
+            </NavigationProvider>
+          </MemoryRouter>
+        </ActiveBackendProvider>
+      </QueryClientProvider>,
+    );
+    await waitFor(() => expect(activeHost).toBeDefined());
+
+    // Act
+    await act(() => activeHost!.conversation.delete!("conv-other"));
+
+    // Assert
+    expect(screen.getByText("Open conversation")).toBeInTheDocument();
+
+    // Act
+    await act(() => activeHost!.conversation.delete!("conv-open"));
+
+    // Assert
+    expect(screen.getByText("Conversation list")).toBeInTheDocument();
   });
 });

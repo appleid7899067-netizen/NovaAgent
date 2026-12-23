@@ -63,7 +63,7 @@ vi.mock(
 );
 
 vi.mock("#/hooks/use-app-title", () => ({
-  useAppTitle: () => "novaagent",
+  useAppTitle: () => "OpenHands",
 }));
 
 vi.mock("#/components/features/sidebar/sidebar", () => ({
@@ -294,7 +294,7 @@ describe("root layout", () => {
     expect(telemetryIdentityMock).toHaveBeenCalledOnce();
     expect(ensureActiveProfileMock).toHaveBeenCalledOnce();
     expect(syncDocumentLanguageMock).toHaveBeenCalledOnce();
-    expect(document.title).toBe("novaagent");
+    expect(document.title).toBe("OpenHands");
     expect(
       await screen.findByTestId("environment-switch-overlay"),
     ).toBeInTheDocument();

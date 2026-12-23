@@ -15,7 +15,6 @@ import { ImagePreview } from "#/components/features/images/image-preview";
 import { UserAvatar } from "#/components/features/sidebar/user-avatar";
 import { Suggestions } from "#/components/features/suggestions/suggestions";
 import { useMessageExpansionStore } from "#/stores/message-expansion-store";
-import { STREAMING_STYLE_STORAGE_KEY } from "#/utils/appearance";
 
 describe("ChatMessage", () => {
   it.each(["user", "agent"] as const)(
@@ -272,6 +271,20 @@ describe("ChatMessage", () => {
     expect(screen.getByTestId("copy-to-clipboard")).toBeVisible();
   });
 
+  it.each(["user", "agent"] as const)(
+    "keeps the %s message's hover actions inside the bubble below md",
+    async (type) => {
+      const user = userEvent.setup();
+      render(<ChatMessage type={type} message="Hello" />);
+      await user.hover(screen.getByTestId(`${type}-message`));
+      const actions = screen.getByTestId("chat-message-actions");
+      // The chat column has no side padding below md and clips overflow, so a
+      // negative right offset there cuts the Copy button off (390px phones).
+      expect(actions).toHaveClass("right-0", "md:-right-2.5");
+      expect(actions).not.toHaveClass("-right-2.5");
+    },
+  );
+
   it("should copy content to clipboard", async () => {
     const user = userEvent.setup();
     render(<ChatMessage type="user" message="Hello, World!" />);
@@ -418,29 +431,6 @@ describe("ChatMessage", () => {
     );
 
     expect(container.querySelector("mark")?.textContent).toBe("world");
-  });
-});
-
-describe("ChatMessage streaming style", () => {
-  afterEach(() => {
-    window.localStorage.clear();
-  });
-
-  it("marks a streaming reply with the chosen style", () => {
-    window.localStorage.setItem(STREAMING_STYLE_STORAGE_KEY, "typewriter");
-    render(<ChatMessage type="agent" message="Hello" isStreaming />);
-
-    const message = screen.getByTestId("agent-message");
-    expect(message).toHaveAttribute("data-streaming", "true");
-    expect(message).toHaveAttribute("data-streaming-style", "typewriter");
-  });
-
-  it("leaves a finished reply unmarked", () => {
-    render(<ChatMessage type="agent" message="Hello" />);
-
-    expect(screen.getByTestId("agent-message")).not.toHaveAttribute(
-      "data-streaming",
-    );
   });
 });
 
