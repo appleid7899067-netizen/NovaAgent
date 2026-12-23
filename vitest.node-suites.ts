@@ -16,6 +16,7 @@ export const NODE_TEST_SUITES = [
   "__tests__/api/mars-sandbox-setup.test.ts",
   "__tests__/api/agent-profiles-service/profile-field-support.test.ts",
   "__tests__/api/backend-registry/url-selection.test.ts",
+  "__tests__/api/cloud-gateway/completion-executor.test.ts",
   "__tests__/api/mcp-health/mcp-health-store.test.ts",
   "__tests__/api/mcp-health/probe-mcp-server-health.test.ts",
   "__tests__/api/mcp-service/mcp-service.api.test.ts",

@@ -1,4 +1,5 @@
 import { getProviderDefinition, type ProviderId } from "./provider-registry";
+import { normalizeProviderBaseUrl } from "./provider-url";
 
 export interface ProviderModel {
   id: string;
@@ -13,27 +14,6 @@ export interface ListProviderModelsOptions {
   apiKey?: string;
   baseUrl?: string;
   fetchImpl?: typeof fetch;
-}
-
-function normalizeBaseUrl(input: string): URL {
-  let url: URL;
-  try {
-    url = new URL(input);
-  } catch {
-    throw new Error("Provider base URL must be a valid absolute URL.");
-  }
-  const local = ["localhost", "127.0.0.1", "::1"].includes(url.hostname);
-  if (url.protocol !== "https:" && !(local && url.protocol === "http:")) {
-    throw new Error(
-      "Provider endpoints must use HTTPS, except localhost HTTP endpoints.",
-    );
-  }
-  if (url.username || url.password)
-    throw new Error("Credentials must not be embedded in provider URLs.");
-  url.hash = "";
-  url.search = "";
-  url.pathname = url.pathname.replace(/\/+$/, "");
-  return url;
 }
 
 function asRecord(value: unknown): Record<string, unknown> {
@@ -90,7 +70,7 @@ export async function listProviderModels(
     throw new Error(
       `${definition.name} does not expose model listing through this adapter.`,
     );
-  const base = normalizeBaseUrl(
+  const base = normalizeProviderBaseUrl(
     options.baseUrl ?? definition.defaultBaseUrl ?? "",
   );
   const headers = new Headers({ Accept: "application/json" });
