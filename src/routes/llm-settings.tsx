@@ -388,11 +388,7 @@ export function LlmSettingsScreen({
       };
 
       const handleTestConnection = async () => {
-        if (
-          isDisabled ||
-          connectionTest.isRunning ||
-          !modelValue.trim()
-        ) {
+        if (isDisabled || connectionTest.isRunning || !modelValue.trim()) {
           return;
         }
         setConnectionTest({ isRunning: true, result: null });
