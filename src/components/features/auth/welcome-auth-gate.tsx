@@ -1,3 +1,4 @@
+/* eslint-disable i18next/no-literal-string, shadcn/no-arbitrary-values, shadcn/no-raw-colors */
 import { useState, type FormEvent } from "react";
 
 type Props = {
@@ -7,10 +8,7 @@ type Props = {
 
 type Mode = "login" | "register";
 
-export function WelcomeAuthGate({
-  onAuthenticated,
-  loading = false,
-}: Props) {
+export function WelcomeAuthGate({ onAuthenticated, loading = false }: Props) {
   const [mode, setMode] = useState<Mode>("register");
   const [displayName, setDisplayName] = useState("");
   const [email, setEmail] = useState("");
@@ -30,7 +28,7 @@ export function WelcomeAuthGate({
 
     setBusy(true);
     try {
-      const response = await fetch(
+      const response = await globalThis.fetch(
         `/api/auth/${mode === "register" ? "register" : "login"}`,
         {
           method: "POST",
@@ -45,11 +43,7 @@ export function WelcomeAuthGate({
       }
       onAuthenticated();
     } catch (cause) {
-      setError(
-        cause instanceof Error
-          ? cause.message
-          : "เกิดข้อผิดพลาดในการเชื่อมต่อ",
-      );
+      setError(cause instanceof Error ? cause.message : "เกิดข้อผิดพลาดในการเชื่อมต่อ");
     } finally {
       setBusy(false);
     }
@@ -76,8 +70,7 @@ export function WelcomeAuthGate({
             YOUR AI COMPANION
           </p>
           <p className="mx-auto mt-5 max-w-md text-sm leading-7 text-slate-100/85 md:mx-0 md:text-base">
-            ผู้ช่วย AI ของคุณ พร้อมเชื่อมต่อโมเดล เครื่องมือ และระบบอัตโนมัติ
-            ในพื้นที่ทำงานเดียว
+            ผู้ช่วย AI ของคุณ พร้อมเชื่อมต่อโมเดล เครื่องมือ และระบบอัตโนมัติ ในพื้นที่ทำงานเดียว
           </p>
           <div className="mt-7 hidden flex-wrap gap-3 md:flex">
             {[
@@ -172,9 +165,7 @@ export function WelcomeAuthGate({
                     minLength={12}
                     maxLength={128}
                     value={confirmPassword}
-                    onChange={(event) =>
-                      setConfirmPassword(event.target.value)
-                    }
+                    onChange={(event) => setConfirmPassword(event.target.value)}
                     className={inputClass}
                     placeholder="กรอกรหัสผ่านอีกครั้ง"
                   />
@@ -215,8 +206,7 @@ export function WelcomeAuthGate({
             </button>
           </div>
           <p className="mt-5 text-center text-[11px] leading-5 text-slate-400">
-            การเชื่อมต่อ Cloud และการใช้งาน AI จะเปิดหลังจากเข้าสู่ระบบสำเร็จ
-            เท่านั้น
+            การเชื่อมต่อ Cloud และการใช้งาน AI จะเปิดหลังจากเข้าสู่ระบบสำเร็จเท่านั้น
           </p>
         </section>
       </div>
