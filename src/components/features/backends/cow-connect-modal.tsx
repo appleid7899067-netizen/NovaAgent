@@ -227,7 +227,8 @@ export function CowConnectModal({ onClose }: CowConnectModalProps) {
                   </div>
                 ) : null}
               </div>
-              <p className="text-xs text-tertiary">{t(I18nKey.COW$SCAN_POINT)}
+              <p className="text-xs text-tertiary">
+                {t(I18nKey.COW$SCAN_POINT)}
               </p>
               <div className="flex flex-wrap gap-2">
                 {status.kind === "scanning" ? (
