@@ -30,7 +30,19 @@ export default async function handler(req: IncomingMessage, res: ServerResponse)
   }
   if (req.headers["x-forwarded-for"]) headers.set("x-forwarded-for", String(req.headers["x-forwarded-for"]).split(",")[0].trim());
   try {
-    const upstream = await fetch(upstreamUrl, { method: req.method, headers, body: await readBody(req), redirect: "manual" });
+    const requestBytes = await readBody(req);
+    const requestBody = requestBytes
+      ? (requestBytes.buffer.slice(
+          requestBytes.byteOffset,
+          requestBytes.byteOffset + requestBytes.byteLength,
+        ) as ArrayBuffer)
+      : undefined;
+    const upstream = await fetch(upstreamUrl, {
+      method: req.method,
+      headers,
+      body: requestBody,
+      redirect: "manual",
+    });
     res.statusCode = upstream.status;
     upstream.headers.forEach((value, name) => {
       if (!["transfer-encoding","connection","content-encoding"].includes(name.toLowerCase()) && name.toLowerCase() !== "set-cookie") res.setHeader(name, value);
