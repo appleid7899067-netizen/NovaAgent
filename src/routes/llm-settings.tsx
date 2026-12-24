@@ -447,8 +447,7 @@ export function LlmSettingsScreen({
                     : "text-xs text-feedback-error"
                 }
               >
-                {/* eslint-disable-next-line i18next/no-literal-string -- status glyph, not translatable */}
-                {result.ok ? "✅ " : "❌ "}
+                        {result.ok ? "✅ " : "❌ "}
                 {summary}
               </p>
             ) : null}
