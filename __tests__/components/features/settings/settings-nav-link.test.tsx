@@ -3,6 +3,7 @@ import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import { NavigationProvider } from "#/context/navigation-context";
 import { SettingsNavLink } from "#/components/features/settings/settings-nav-link";
+import { I18nKey } from "#/i18n/declaration";
 
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({ t: () => "Application settings" }),
@@ -27,6 +28,7 @@ describe("SettingsNavLink", () => {
           item={{
             to: "/settings",
             text: "SETTINGS$NAV_APPLICATION",
+            group: I18nKey.SETTINGS$GROUP_WORKSPACE,
             subtitle: "",
             icon: <svg aria-hidden />,
           }}
