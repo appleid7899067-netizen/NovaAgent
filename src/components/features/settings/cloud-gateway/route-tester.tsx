@@ -31,7 +31,6 @@ function optionValue(option: CloudGatewayChatModelOption): string {
   return `${option.provider}:${option.model}`;
 }
 
-
 /**
  * Sends one prompt through the gateway proxy. The chosen model is candidate
  * #1; other discovered chat models follow as bounded failover candidates, so
