@@ -160,7 +160,39 @@ function DocumentTitle() {
   return <title>{appTitle}</title>;
 }
 
-function MainAppContent() {\n  const [authState, setAuthState] = React.useState<"loading" | "authenticated" | "anonymous">("loading");\n\n  React.useEffect(() => {\n    let active = true;\n    fetch("/api/auth/session", { credentials: "same-origin" })\n      .then((response) => response.ok)\n      .catch(() => false)\n      .then((authenticated) => {\n        if (active) setAuthState(authenticated ? "authenticated" : "anonymous");\n      });\n    return () => { active = false; };\n  }, []);\n\n  if (authState !== "authenticated") {\n    return (\n      <WelcomeAuthGate\n        loading={authState === "loading"}\n        onAuthenticated={() => setAuthState("authenticated")}\n      />\n    );\n  }
+function MainAppContent() {
+  const [authState, setAuthState] = React.useState<
+    "loading" | "authenticated" | "anonymous"
+  >("loading");
+
+  React.useEffect(() => {
+    let active = true;
+    fetch("/api/auth/session", { credentials: "same-origin" })
+      .then((response) => response.ok)
+      .catch(() => false)
+      .then((authenticated) => {
+        if (active) {
+          setAuthState(authenticated ? "authenticated" : "anonymous");
+        }
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  if (authState !== "authenticated") {
+    return (
+      <WelcomeAuthGate
+        loading={authState === "loading"}
+        onAuthenticated={() => setAuthState("authenticated")}
+      />
+    );
+  }
+
+  return <AuthenticatedAppContent />;
+}
+
+function AuthenticatedAppContent() {
   const location = useLocation();
   const { data: settings } = useSettings();
   const config = useConfig();

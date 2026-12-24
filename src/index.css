@@ -545,3 +545,37 @@ html[data-nova-streaming="glow"]
 .design-token-preview-shape {
   border-radius: var(--token-preview-radius);
 }
+
+
+/* PANUPHAN member welcome and authentication surface */
+.panuphan-welcome {
+  position: relative;
+  isolation: isolate;
+  background: #020b25;
+}
+.panuphan-welcome__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(110deg, rgba(2, 8, 30, 0.82), rgba(3, 17, 54, 0.66)),
+    url("/panuphan-group-welcome.jpg") center 38% / cover no-repeat,
+    radial-gradient(ellipse at 50% 10%, #1649a8 0%, #07183d 48%, #020817 100%);
+}
+.panuphan-welcome__backdrop::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background:
+    linear-gradient(180deg, rgba(2, 8, 30, 0.06), rgba(2, 8, 30, 0.48)),
+    radial-gradient(ellipse at 50% 80%, transparent 0%, rgba(1, 7, 24, 0.48) 100%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .panuphan-welcome *,
+  .panuphan-welcome *::before,
+  .panuphan-welcome *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
