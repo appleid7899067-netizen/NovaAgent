@@ -1,5 +1,5 @@
 name = "panuphan-auth"
-main = "src/index.ts"
+main = "src/index.js"
 compatibility_date = "2026-12-24"
 
 [[d1_databases]]
