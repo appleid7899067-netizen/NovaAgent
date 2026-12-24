@@ -40,6 +40,7 @@ import { isMacDesktopShell } from "#/utils/desktop-shell";
 import { useDesktopFullScreen } from "#/hooks/use-desktop-full-screen";
 import { cn } from "#/utils/utils";
 import { NewProjectDialogHost } from "#/components/features/projects/new-project-dialog-host";
+import { WelcomeAuthGate } from "#/components/features/auth/welcome-auth-gate";
 
 const EnvironmentSwitchOverlay = React.lazy(
   () => import("#/components/features/backends/environment-switch-overlay"),
@@ -159,7 +160,7 @@ function DocumentTitle() {
   return <title>{appTitle}</title>;
 }
 
-function MainAppContent() {
+function MainAppContent() {\n  const [authState, setAuthState] = React.useState<"loading" | "authenticated" | "anonymous">("loading");\n\n  React.useEffect(() => {\n    let active = true;\n    fetch("/api/auth/session", { credentials: "same-origin" })\n      .then((response) => response.ok)\n      .catch(() => false)\n      .then((authenticated) => {\n        if (active) setAuthState(authenticated ? "authenticated" : "anonymous");\n      });\n    return () => { active = false; };\n  }, []);\n\n  if (authState !== "authenticated") {\n    return (\n      <WelcomeAuthGate\n        loading={authState === "loading"}\n        onAuthenticated={() => setAuthState("authenticated")}\n      />\n    );\n  }
   const location = useLocation();
   const { data: settings } = useSettings();
   const config = useConfig();
