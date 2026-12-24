@@ -163,7 +163,7 @@ function MainAppContent() {
 
   React.useEffect(() => {
     let active = true;
-    fetch("/api/auth/session", { credentials: "same-origin" })
+    globalThis.fetch("/api/auth/session", { credentials: "same-origin" })
       .then((response) => response.ok)
       .catch(() => false)
       .then((authenticated) => {
