@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Settings tab: consolidated page fix</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #0f1117;
+        --panel: #171a23;
+        --border: #2a2f3d;
+        --text: #e7e9ef;
+        --muted: #9aa1b1;
+        --accent: #8b7cf6;
+        --bad: #f87171;
+        --good: #4ade80;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 48px 24px 96px;
+        background: var(--bg);
+        color: var(--text);
+        font: 15px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      main { max-width: 960px; margin: 0 auto; }
+      h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+      h2 { font-size: 20px; margin: 44px 0 12px; }
+      h3 { font-size: 15px; margin: 24px 0 8px; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+      p, li { color: var(--text); }
+      .lede { color: var(--muted); font-size: 16px; margin: 0 0 8px; }
+      code {
+        font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+        background: #10131b;
+        border: 1px solid var(--border);
+        border-radius: 5px;
+        padding: 1px 5px;
+      }
+      pre {
+        background: #10131b;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 14px 16px;
+        overflow-x: auto;
+        font: 13px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace;
+      }
+      pre code { background: none; border: 0; padding: 0; }
+      table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+      th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+      th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; }
+      .card { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; margin: 14px 0; }
+      .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      @media (max-width: 760px) { .cols { grid-template-columns: 1fr; } }
+      .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; }
+      .tag.bad { color: #1b0b0b; background: var(--bad); }
+      .tag.good { color: #04170a; background: var(--good); }
+      figure { margin: 0; }
+      figure img { width: 100%; border: 1px solid var(--border); border-radius: 10px; display: block; }
+      figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; }
+      ul { padding-left: 20px; }
+      .note { color: var(--muted); font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Settings tab: one consolidated page that actually stays put</h1>
+      <p class="lede">Bug fix for <code>/settings/app</code> redirecting to <code>/agents</code>, plus hash-aware navigation and deep links.</p>
+
+      <h2>The failure</h2>
+      <div class="cols">
+        <figure>
+          <img src="./settings-tab/before.png" alt="Before: /settings/app lands on the Agent page" />
+          <figcaption><span class="tag bad">Before</span> <code>/settings/app</code> ends on the Agent page. The whole Settings tab is unreachable.</figcaption>
+        </figure>
+        <figure>
+          <img src="./settings-tab/after.png" alt="After: /settings/app renders the settings rail and sections" />
+          <figcaption><span class="tag good">After</span> The same URL renders the settings rail and all 12 sections.</figcaption>
+        </figure>
+      </div>
+
+      <h3>Root cause</h3>
+      <p>
+        The consolidated page rendered every section unconditionally, including
+        <code>CondenserSettingsScreen</code>. That screen is profile-owned: on a
+        non-Cloud backend it returns <code>&lt;Navigate to="/agents" replace /&gt;</code>.
+        One child route therefore navigated the whole page away, which also looked
+        like an error to the user. The sidebar already hides Condenser and Meta LLM
+        for non-Cloud backends, so the page and the rail disagreed.
+      </p>
+      <pre><code>// src/routes/condenser-settings.tsx
+// Locally each agent profile has its own condenser.
+if (backend.kind !== "cloud") {
+  return &lt;Navigate to="/agents" replace /&gt;;
+}</code></pre>
+
+      <h2>The change</h2>
+      <table>
+        <thead>
+          <tr><th>File</th><th>What changed</th><th>Why</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>routes/consolidated-settings.tsx</code></td>
+            <td>Condenser and Meta LLM sections render only when <code>useActiveBackend().isCloud</code>; duplicate H2s removed; new <code>useHashScrollSettle</code>.</td>
+            <td>Match the rail, and keep deep links on target while sections above them finish loading.</td>
+          </tr>
+          <tr>
+            <td><code>components/features/settings/settings-nav-link.tsx</code></td>
+            <td><code>isSettingsRowActive(to, pathname, hash)</code>: rows that share <code>/settings/app</code> compare their fragment, defaulting to <code>#application</code>.</td>
+            <td>Every row was lit at once because the router only compared pathnames.</td>
+          </tr>
+          <tr>
+            <td><code>components/shared/navigation-link.tsx</code></td>
+            <td>Optional <code>active</code> prop overriding the pathname-derived state.</td>
+            <td>Lets a hash-aware caller own the decision without forking the link.</td>
+          </tr>
+          <tr>
+            <td><code>context/navigation-context.tsx</code>, <code>routes/react-router-navigation-provider.tsx</code></td>
+            <td><code>currentHash</code> added to the navigation context value.</td>
+            <td>Settings rows read navigation through the app's context, not a router hook, so they keep working in tests and embedded hosts.</td>
+          </tr>
+          <tr>
+            <td><code>routes/settings.tsx</code></td>
+            <td><code>/settings/mcp</code> and <code>/settings/skills</code> map to <code>#mcp</code> and <code>#skills</code>.</td>
+            <td>Those deep links 404'd; they are now sections of the consolidated page.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Scroll settling</h2>
+      <p>
+        The router scrolls to <code>#section</code> once, before the sections above
+        it load their settings. When the LLM card finished loading, everything below
+        it shifted and the page was parked hundreds of pixels past the target.
+        The hook watches the target's container with a <code>ResizeObserver</code> for
+        2.5&nbsp;s and re-scrolls while it moves; a wheel, touch or key event cancels
+        it so the user is never fought.
+      </p>
+      <pre><code>const observer = new ResizeObserver(scrollToTarget);
+if (container) observer.observe(container);
+const stopObserving = window.setTimeout(() =&gt; observer?.disconnect(), 2500);
+window.addEventListener("wheel", cancel, { passive: true });</code></pre>
+
+      <figure>
+        <img src="./settings-tab/after-deeplink.png" alt="Deep link to /settings/app#runtime" />
+        <figcaption><span class="tag good">After</span> <code>/settings/app#runtime</code>: Runtime is at the top of the viewport (96&nbsp;px), and only the Runtime row is active.</figcaption>
+      </figure>
+
+      <h2>Verification</h2>
+      <ul>
+        <li>Playwright against the mocked stack: 13 deep links (<code>#application</code> … <code>#design</code>) each land with the target at 96&nbsp;px, one active rail row, 12 sections, zero page errors.</li>
+        <li><code>npx tsc --noEmit</code> and <code>eslint</code> on every changed file: clean.</li>
+        <li><code>__tests__/components/features/settings/settings-layout.test.tsx</code>: 25 tests pass, including 3 new hash cases; the other settings suites still pass.</li>
+      </ul>
+
+      <h2>Follow-ups, not in this PR</h2>
+      <ul>
+        <li>Application settings and agent-owned settings still live in two shells; grouping them is a design change of its own.</li>
+        <li>Mobile (<code>&lt;1024px</code>) uses the hub list; the hash state is not reflected in the hub yet.</li>
+      </ul>
+    </main>
+  </body>
+</html>

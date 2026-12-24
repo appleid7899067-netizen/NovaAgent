@@ -24,3 +24,15 @@
 - 🆕 `entities/tailremote.md` — ตรวจ TailRemote กับ GitHub API: ยืนยัน installer 0.49MB / tailrtc+tests / AGPL / workflow auto-close PR, แก้ digest (v1.2.2, language=C++, ดาว 528, downloads 105) + สรุปว่ายังใช้กับ stack เราไม่ได้ (ไม่มี Windows/macOS)
 - 🔬 `entities/tailremote.md` + **audit โค้ดจริง** (305 ไฟล์/3.9MB): no telemetry ✅, auto-update = updates.tailremote.com + sha256 + WinVerifyTrust/codesign 🚩WTD_REVOKE_NONE + ไม่มี spctl, driver hash-pinned, token→HttpOnly cookie.
 - 🆕 `analysis/unknowns-map.md` — เปลี่ยน "เรายังไม่รู้" เป็นโจทย์ที่วัดได้ 4 กลุ่ม + วิธีทดสอบ 0 บาท
+
+## 2026-12-20
+
+- Created `projects/nova-agent.md` (PANUPHAN AI repo shape, build commands, Cow QR/IP channel,
+  two defects caught by tests, 512 MB cgroup limits verification here) and
+  `concepts/thin-client-apk-size.md`; added both to `index.md`.
+- Fix: dropped a dangling cross-link to `entities/panuphan-ai.md`, which was never created
+  (index still shows entities empty). Rule reminder: link only to pages that exist.
+- Pushed the Cow QR/IP channel to `PANUPHAN-AI@main` (`2b7fae2`, `34e7120`) after fetching +
+  rebasing over the platform's own memory/knowledge commits; updated `projects/nova-agent.md`
+  with the final hashes. Lesson recorded in `MEMORY.md`: `main` moves while I work, so
+  fetch + rebase is mandatory before any push.

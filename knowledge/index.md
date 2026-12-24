@@ -26,3 +26,23 @@
 
 ## analysis/
 - [Unknowns Map — สิ่งที่เรายังไม่รู้](analysis/unknowns-map.md) = โจทย์วัดได้ {วิธีทดสอบ·ต้นทุน·สัญญาณ} 4 กลุ่ม: TailRemote, quota ของ stack เราเอง, งานวิจัย agent-to-agent, และ 3 หลักคิดจากการไม่เชื่อคำเคลม
+
+# Knowledge index
+
+_One line per page: `title — summary`. Grouped by category._
+
+## projects
+
+- [NovaAgent / PANUPHAN AI](projects/nova-agent.md) — thin Android/web client for OpenHands agents; Capacitor APK, Cow QR+IP connection channel, 512 MB cgroup blocks `npm ci` here
+
+## concepts
+
+- [Thin-client APK size](concepts/thin-client-apk-size.md) — where APK weight actually comes from, measured dep costs, and platform APIs that beat npm packages on Android
+
+## entities
+
+_(none yet)_
+
+## sources
+
+- [CowAgent Production (Railway)](sources/cowagent-production-00b02af9.md) — public console for CowAgent; exposes health, version, OpenAI-compatible /v1/…, QR+IP connection UI, CORS enabled

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="nova-mark-gradient" x1="5" y1="1" x2="43" y2="47" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff4dd8" />
+      <stop offset="0.46" stop-color="#8b5cf6" />
+      <stop offset="1" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+  <g fill="url(#nova-mark-gradient)">
+    <path d="M24 6.5 25.9 22.1 41.5 24 25.9 25.9 24 41.5 22.1 25.9 6.5 24 22.1 22.1Z" opacity="0.72" transform="rotate(45 24 24)" />
+    <path d="M24 1 27.3 20.7 47 24 27.3 27.3 24 47 20.7 27.3 1 24 20.7 20.7Z" />
+  </g>
+</svg>

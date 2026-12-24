@@ -1,0 +1,501 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+@import "./themes/color-theme/definitions/paper/newsreader.css";
+
+:root {
+  --oh-bg-dark: var(--cool-grey-950);
+  --oh-bg-light: var(--cool-grey-900);
+  --oh-bg-input: var(--cool-grey-800);
+  --oh-bg-workspace: var(--cool-grey-925);
+  --oh-text-editor-base: var(--cool-grey-400);
+  --oh-text-editor-active: var(--cool-grey-300);
+  --oh-bg-editor-sidebar: var(--cool-grey-925);
+  --oh-bg-editor-active: var(--cool-grey-900);
+  --oh-border-editor-sidebar: var(--cool-grey-800);
+  --oh-bg-neutral-muted: color-mix(
+    in srgb,
+    var(--cool-grey-300) 20%,
+    transparent
+  );
+  --bg-dark: var(--oh-bg-dark);
+  --bg-light: var(--oh-bg-light);
+  --bg-input: var(--oh-bg-input);
+  --bg-workspace: var(--oh-bg-workspace);
+  --text-editor-base: var(--oh-text-editor-base);
+  --text-editor-active: var(--oh-text-editor-active);
+  --bg-editor-sidebar: var(--oh-bg-editor-sidebar);
+  --bg-editor-active: var(--oh-bg-editor-active);
+  --border-editor-sidebar: var(--oh-border-editor-sidebar);
+  --bg-neutral-muted: var(--oh-bg-neutral-muted);
+  background-color: var(--oh-color-base) !important;
+
+  /* ── Cool Grey Scale (13 shades + 2 pure anchors: white / black) ──────── */
+  --cool-grey-50: #f7f9fc;
+  --cool-grey-100: #eef2f7;
+  --cool-grey-200: #dce3ee;
+  --cool-grey-300: #c3cddc;
+  --cool-grey-400: #a3b0c4;
+  --cool-grey-500: #7e8a9e;
+  --cool-grey-600: #626d82;
+  --cool-grey-700: #4b5468;
+  --cool-grey-725: #414a5c;
+  --cool-grey-800: #383f50;
+  --cool-grey-900: #2c313f;
+  --cool-grey-925: #21252f;
+  --cool-grey-950: #0b0e14; /* intentional override: preserves original app-shell depth */
+  --cool-grey-975: #05070a;
+  /* ─────────────────────────────────────────────────────────────────────── */
+}
+
+.app-shell-safe-area {
+  padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px)
+    env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+}
+
+.mobile-sidebar-drawer-safe-area {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 0.5rem);
+  padding-left: calc(env(safe-area-inset-left, 0px) + 0.625rem);
+}
+
+.app-shell-titlebar-inset {
+  padding-top: calc(env(safe-area-inset-top, 0px) + 1.75rem);
+}
+
+body {
+  margin: 0;
+  background-color: var(--oh-color-base);
+  font-family:
+    -apple-system, "SF Pro", BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+.markdown-body code {
+  padding: 0.2em 0.4em;
+  margin: 0;
+  font-size: 85%;
+  white-space: break-spaces;
+  background-color: var(--cool-grey-900);
+  border-radius: 4px;
+  color: var(--cool-grey-100);
+  border: 1px solid var(--cool-grey-900);
+  letter-spacing: -0.2px;
+}
+
+.markdown-body pre code {
+  padding: 0;
+  background-color: inherit;
+}
+
+.markdown-body {
+  white-space: pre-wrap; /* Handles line breaks */
+}
+
+.markdown-body th {
+  text-align: left;
+}
+
+.markdown-body th,
+.markdown-body td {
+  padding: 0.1rem 1rem;
+}
+
+/* Fast smooth scrolling for chat interface */
+.fast-smooth-scroll {
+  scroll-behavior: smooth;
+  scroll-timeline: 100ms;
+}
+
+/* Words of a streamed reply fade in as they are revealed. The duration must
+   match STREAM_WORD_FADE_MS in rehype-fade-in-words.ts. */
+@keyframes stream-word-fade {
+  from {
+    opacity: 0.15;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.stream-word-fade {
+  animation: stream-word-fade 280ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stream-word-fade {
+    animation: none;
+  }
+}
+
+@keyframes environment-switch-content-refresh {
+  0% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 0;
+  }
+  70% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+:host[data-environment-switching="true"] [data-testid="root-layout"] {
+  animation: environment-switch-content-refresh 980ms ease-in-out forwards;
+}
+
+@keyframes environment-switch-overlay-fade {
+  0% {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  15% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  85% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+}
+
+.environment-switch-overlay > div {
+  animation: environment-switch-overlay-fade 980ms ease-in-out forwards;
+}
+
+/* ── novaagent appearance: font family & wallpaper ────────────────────── */
+/* Selectors already contain the [data-agent-server-ui] scope (body) so the
+   postcss-prefix-selector pass leaves them untouched. */
+html[data-nova-font] body[data-agent-server-ui] {
+  font-family: var(--nova-font-ui);
+}
+
+html[data-nova-font]
+  [data-agent-server-ui]
+  :not(code, pre, kbd, samp, [class*="font-mono"]) {
+  font-family: var(--nova-font-ui) !important;
+}
+
+html[data-nova-wallpaper] body[data-agent-server-ui] {
+  background-image: var(--nova-wallpaper);
+  background-color: var(--nova-wallpaper-color, transparent) !important;
+  background-size: var(--nova-wallpaper-size, cover);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* The embedded root paints an opaque --oh-color-base backdrop that would hide
+   the wallpaper; only the direct child of <body> is the app shell root. */
+html[data-nova-wallpaper] body[data-agent-server-ui] > [data-agent-server-ui] {
+  background-color: transparent !important;
+}
+
+html[data-nova-wallpaper] [data-agent-server-ui] [data-testid="root-layout"] {
+  background-color: transparent;
+}
+
+html[data-nova-wallpaper] [data-agent-server-ui] aside[data-app-sidebar] {
+  background-color: color-mix(in srgb, var(--oh-color-base) 74%, transparent);
+  backdrop-filter: blur(16px);
+}
+
+/* The chat and tool panels paint an opaque surface over the wallpaper, so they
+   looked plain while the rest of the app showed the chosen background. Keep them
+   translucent (like the sidebar) so both read as one surface. */
+html[data-nova-wallpaper] [data-agent-server-ui] [data-nova-panel] {
+  background-color: color-mix(in srgb, var(--oh-color-base) 76%, transparent);
+  backdrop-filter: blur(18px);
+}
+
+/* ── novaagent streaming styles ───────────────────────────────────────── */
+/* The chat marks a reply still being written with data-streaming="true" and
+   the chosen animation lives on <html data-nova-streaming>. Styles only add
+   motion on top of the text, so a reply renders the same either way. */
+@keyframes nova-streaming-caret {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes nova-streaming-sweep {
+  from {
+    background-position: 130% 50%;
+  }
+  to {
+    background-position: -130% 50%;
+  }
+}
+
+@keyframes nova-streaming-glow {
+  0%,
+  100% {
+    text-shadow: 0 0 0 transparent;
+  }
+  50% {
+    text-shadow: 0 0 14px color-mix(in srgb, currentColor 45%, transparent);
+  }
+}
+
+html[data-nova-streaming="caret"]
+  [data-agent-server-ui]
+  [data-streaming="true"]
+  [data-testid="markdown-renderer"]
+  > :last-child::after,
+html[data-nova-streaming="typewriter"]
+  [data-agent-server-ui]
+  [data-streaming="true"]
+  [data-testid="markdown-renderer"]
+  > :last-child::after {
+  content: "";
+  display: inline-block;
+  width: 0.5ch;
+  height: 1.05em;
+  margin-left: 0.15ch;
+  vertical-align: text-bottom;
+  border-radius: 1px;
+  background-color: currentColor;
+  animation: nova-streaming-caret 1s steps(1, end) infinite;
+}
+
+/* The glyph fill is made transparent instead of `color`, so `currentColor`
+   in the gradient still resolves to the inherited text colour. */
+html[data-nova-streaming="shimmer"]
+  [data-agent-server-ui]
+  [data-streaming="true"]
+  [data-testid="markdown-renderer"] {
+  background-image: linear-gradient(
+    100deg,
+    currentColor 0%,
+    currentColor 38%,
+    color-mix(in srgb, currentColor 30%, transparent) 50%,
+    currentColor 62%,
+    currentColor 100%
+  );
+  background-size: 250% 100%;
+  background-repeat: no-repeat;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: nova-streaming-sweep 2.2s linear infinite;
+}
+
+/* Links and code keep their own colours inside the swept container. */
+html[data-nova-streaming="shimmer"]
+  [data-agent-server-ui]
+  [data-streaming="true"]
+  [data-testid="markdown-renderer"]
+  :is(a, code, kbd, samp, pre *) {
+  -webkit-text-fill-color: currentColor;
+}
+
+html[data-nova-streaming="glow"]
+  [data-agent-server-ui]
+  [data-streaming="true"]
+  [data-testid="markdown-renderer"] {
+  animation: nova-streaming-glow 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-nova-streaming]
+    [data-agent-server-ui]
+    [data-streaming="true"]
+    [data-testid="markdown-renderer"] {
+    animation: none;
+    background-image: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
+  }
+
+  html[data-nova-streaming]
+    [data-agent-server-ui]
+    [data-streaming="true"]
+    [data-testid="markdown-renderer"]
+    > :last-child::after {
+    display: none;
+  }
+}
+
+/* ── novaagent: the chat room is painted from the colour theme ─────────── */
+/* --nova-accent is referenced by the focus ring but was never defined; it now
+   follows the accent of whichever colour theme is active. :root is rewritten
+   to [data-agent-server-ui], so the value is resolved per element against the
+   theme's own override. */
+:root {
+  --nova-accent: var(--oh-accent, #c9b974);
+}
+
+/* Inside the transcript the neutral surfaces are mixed from the accent, so
+   switching the colour theme repaints the bubbles, tool cards and dividers
+   with it. The scroll-fade utility reads --oh-color-tertiary, so wide tables
+   keep blending into the bubble they sit in. */
+[data-agent-server-ui] [data-testid="chat-interface"] {
+  --oh-color-tertiary: color-mix(
+    in srgb,
+    var(--nova-accent) 14%,
+    var(--oh-color-base-secondary)
+  );
+}
+
+/* A wash of the accent behind the transcript so the room reads as part of the
+   theme instead of a flat panel. */
+[data-agent-server-ui] [data-testid="chat-scroll-container"] {
+  background-image: radial-gradient(
+    120% 55% at 50% 0%,
+    color-mix(in srgb, var(--nova-accent) 7%, transparent),
+    transparent 72%
+  );
+}
+
+/* Follow-up chips pick up the same accent on hover. */
+[data-agent-server-ui] [data-testid="chat-follow-ups"] button:hover {
+  border-color: color-mix(in srgb, var(--nova-accent) 45%, transparent);
+}
+
+/* ── novaagent polish: softer surfaces, quieter chrome ────────────────── */
+:root {
+  --oh-radius: 12px;
+  --oh-field-radius: 10px;
+  --radius-composer: 18px;
+  --nova-hairline: color-mix(in srgb, var(--oh-color-content) 9%, transparent);
+}
+
+[data-agent-server-ui] aside[data-app-sidebar] {
+  background-color: color-mix(in srgb, var(--oh-color-base) 84%, transparent);
+  backdrop-filter: blur(18px) saturate(140%);
+  border-right: 1px solid var(--nova-hairline);
+}
+
+/* Headline fades out towards the bottom instead of sitting flat. */
+[data-agent-server-ui] h1.text-title {
+  background-image: linear-gradient(
+    180deg,
+    currentColor 35%,
+    color-mix(in srgb, currentColor 58%, transparent)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+[data-agent-server-ui] ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+[data-agent-server-ui] ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+[data-agent-server-ui] ::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background-clip: content-box;
+  background-color: color-mix(
+    in srgb,
+    var(--oh-color-content) 16%,
+    transparent
+  );
+}
+
+[data-agent-server-ui] ::-webkit-scrollbar-thumb:hover {
+  background-color: color-mix(
+    in srgb,
+    var(--oh-color-content) 28%,
+    transparent
+  );
+}
+
+/* ── novaagent: calm, modern interaction states ───────────────────────── */
+[data-agent-server-ui] aside a[href] {
+  border-radius: 10px;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+[data-agent-server-ui] aside a[href]:hover {
+  background-color: color-mix(in srgb, var(--oh-color-content) 6%, transparent);
+}
+
+[data-agent-server-ui] aside a[href][aria-current="page"],
+[data-agent-server-ui] aside a[href][data-active="true"] {
+  background-color: color-mix(
+    in srgb,
+    var(--oh-color-content) 10%,
+    transparent
+  );
+}
+
+[data-agent-server-ui] [data-testid^="recommended-automation-rail-card-"] {
+  border: 1px solid var(--nova-hairline);
+  border-radius: 16px;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease;
+}
+
+[data-agent-server-ui]
+  [data-testid^="recommended-automation-rail-card-"]:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--oh-color-content) 22%, transparent);
+}
+
+[data-agent-server-ui]
+  :is(
+    button,
+    a,
+    [role="button"],
+    input,
+    textarea,
+    [role="combobox"]
+  ):focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--nova-accent) 65%, transparent);
+  outline-offset: 2px;
+}
+
+/* Section headings stay small and evenly spaced so long settings pages scan
+   as a list of groups instead of a wall of large titles. */
+[data-agent-server-ui] h3.text-lg {
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+[data-agent-server-ui] h3.text-lg:first-child {
+  margin-top: 0;
+}
+
+/* A rail that keeps scrolling off-screen reads as broken without a hint; the
+   mask fades the cut edge so it is obvious there is more to the right. */
+[data-agent-server-ui] [data-testid="recommended-automations-rail-scroll"] {
+  mask-image: linear-gradient(
+    to right,
+    #000 0,
+    #000 calc(100% - 64px),
+    transparent 100%
+  );
+}
