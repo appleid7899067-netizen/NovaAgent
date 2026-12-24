@@ -77,6 +77,7 @@ export const FORK_TEST_SUITES = [
   "__tests__/scripts/mars-session.test.ts",
   "__tests__/scripts/mars-tunnel-bridge.test.ts",
   "__tests__/scripts/mars-web-bridge.test.ts",
+  "__tests__/scripts/cloud-gateway-proxy.test.ts",
   "__tests__/scripts/restyle-lint.test.ts",
   "__tests__/scripts/runtime-services-info.test.ts",
   "__tests__/scripts/stryker-diff.test.ts",

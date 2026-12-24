@@ -17,6 +17,7 @@ import {
   transformAgentServerUISelector,
 } from "./src/styles/agent-server-ui-style-scope";
 import { resolveFeaturePolicy } from "./scripts/feature-policy.mjs";
+import { createCloudGatewayProxy } from "./scripts/cloud-gateway/proxy.mjs";
 import { resolvePackageVersion } from "./scripts/resolve-package-version.mjs";
 
 const LIB_ENTRY = fileURLToPath(new URL("./src/index.ts", import.meta.url));
@@ -108,6 +109,9 @@ const appBuildConfig = {
 };
 
 export default defineConfig(({ command, mode }) => {
+  // Prefix "" loads every key, not just VITE_*: the Cloud Gateway proxy reads
+  // CLOUD_GATEWAY_* from the same .env files during `vite dev`.
+  const loadedEnv = loadEnv(mode, process.cwd(), "");
   const {
     VITE_BACKEND_HOST = "127.0.0.1:8000",
     VITE_USE_TLS = "false",
@@ -117,7 +121,7 @@ export default defineConfig(({ command, mode }) => {
     VITE_BASE_PATH,
     VITE_VSCODE_BASE_PATH,
     VITE_VSCODE_TARGET,
-  } = loadEnv(mode, process.cwd());
+  } = loadedEnv;
 
   const isLibraryBuild = process.env.BUILD_LIB === "true";
   const USE_TLS = VITE_USE_TLS === "true";
@@ -171,6 +175,27 @@ export default defineConfig(({ command, mode }) => {
               ),
               "utf8",
             ),
+          });
+        },
+      },
+      {
+        // Same-origin Cloud Gateway proxy for local development. Production
+        // mounts the same handler in scripts/static-server.mjs and the Vercel
+        // function (api/cloud-gateway/[...path].ts).
+        name: "cloud-gateway-proxy",
+        apply: "serve",
+        configureServer(server) {
+          if (process.env.VITEST) return;
+          const gateway = createCloudGatewayProxy({
+            env: { ...loadedEnv, ...process.env },
+            allowAnonymous: !(
+              loadedEnv.CLOUD_GATEWAY_ACCESS_TOKEN ??
+              process.env.CLOUD_GATEWAY_ACCESS_TOKEN
+            )?.trim(),
+          });
+          server.middlewares.use((req, res, next) => {
+            if (gateway.handleHttp(req, res)) return;
+            next();
           });
         },
       },
