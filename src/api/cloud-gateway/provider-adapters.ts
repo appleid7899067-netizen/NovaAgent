@@ -22,7 +22,9 @@ function normalizeBaseUrl(input: string): URL {
   } catch {
     throw new Error("Provider base URL must be a valid absolute URL.");
   }
-  const local = ["localhost", "127.0.0.1", "::1"].includes(url.hostname);
+  // WHATWG URL keeps the brackets on IPv6 hostnames (`[::1]`).
+  const hostname = url.hostname.replace(/^\[|\]$/g, "");
+  const local = ["localhost", "127.0.0.1", "::1"].includes(hostname);
   if (url.protocol !== "https:" && !(local && url.protocol === "http:")) {
     throw new Error(
       "Provider endpoints must use HTTPS, except localhost HTTP endpoints.",
@@ -46,6 +48,40 @@ function text(value: unknown): string | undefined {
   return typeof value === "string" && value.length > 0 ? value : undefined;
 }
 
+/** Google reports generation methods; map them onto the shared vocabulary. */
+const GOOGLE_METHOD_CAPABILITIES: Record<string, string> = {
+  generateContent: "chat",
+  generateText: "chat",
+  embedContent: "embedding",
+  batchEmbedContents: "embedding",
+  embedText: "embedding",
+};
+
+/**
+ * Capabilities in one vocabulary across providers, or undefined when the
+ * provider's model list does not report any (undeclared is not "none" — the
+ * router treats it as unknown rather than incompatible).
+ */
+function parseCapabilities(
+  provider: ProviderId,
+  item: Record<string, unknown>,
+): string[] | undefined {
+  let raw: string[] = [];
+  if (provider === "google" && Array.isArray(item.supportedGenerationMethods)) {
+    raw = item.supportedGenerationMethods.flatMap((method) => {
+      if (typeof method !== "string") return [];
+      const capability = GOOGLE_METHOD_CAPABILITIES[method];
+      return capability ? [capability] : [];
+    });
+  } else if (Array.isArray(item.capabilities)) {
+    raw = item.capabilities.filter(
+      (entry): entry is string => typeof entry === "string",
+    );
+  }
+  const unique = [...new Set(raw)];
+  return unique.length > 0 ? unique : undefined;
+}
+
 function parseModels(provider: ProviderId, payload: unknown): ProviderModel[] {
   const root = asRecord(payload);
   const rows = provider === "google" ? root.models : root.data;
@@ -65,11 +101,7 @@ function parseModels(provider: ProviderId, payload: unknown): ProviderModel[] {
       rawId;
     const contextLength =
       typeof item.context_length === "number" ? item.context_length : undefined;
-    const capabilities = Array.isArray(item.supportedGenerationMethods)
-      ? item.supportedGenerationMethods.filter(
-          (entry): entry is string => typeof entry === "string",
-        )
-      : undefined;
+    const capabilities = parseCapabilities(provider, item);
     return [
       {
         id: rawId,
@@ -94,13 +126,17 @@ export async function listProviderModels(
     options.baseUrl ?? definition.defaultBaseUrl ?? "",
   );
   const headers = new Headers({ Accept: "application/json" });
-  const url = new URL(`${base.toString()}/models`);
+  // Build the path instead of string-concatenating: an origin-only base URL
+  // normalises its pathname to "/", which would produce "//models".
+  const url = new URL(base);
+  url.pathname = `${base.pathname.replace(/\/+$/, "")}/models`;
   if (options.apiKey) {
     if (options.provider === "anthropic") {
       headers.set("x-api-key", options.apiKey);
       headers.set("anthropic-version", "2023-06-01");
     } else if (options.provider === "google") {
-      url.searchParams.set("key", options.apiKey);
+      // A header keeps the key out of URLs, proxy logs and browser history.
+      headers.set("x-goog-api-key", options.apiKey);
     } else {
       headers.set("Authorization", `Bearer ${options.apiKey}`);
     }

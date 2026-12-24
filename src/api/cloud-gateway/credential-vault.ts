@@ -1,5 +1,9 @@
 import { SecretsService } from "../secrets-service";
-import { getProviderDefinition, type ProviderId } from "./provider-registry";
+import {
+  getProviderDefinition,
+  listProviders,
+  type ProviderId,
+} from "./provider-registry";
 
 export interface ProviderCredentialMetadata {
   provider: ProviderId;
@@ -14,27 +18,18 @@ function secretName(provider: ProviderId): string {
 
 export class CredentialVault {
   static async save(provider: ProviderId, value: string): Promise<void> {
-    if (!value.trim()) throw new Error("Credential value cannot be empty.");
+    const normalized = value.trim();
+    if (!normalized) throw new Error("Credential value cannot be empty.");
     await SecretsService.createSecret(
       secretName(provider),
-      value,
+      normalized,
       `PANUPHAN cloud credential for ${provider}`,
     );
   }
 
   static async list(): Promise<ProviderCredentialMetadata[]> {
     const secrets = await SecretsService.getSecretsOrThrow();
-    return (
-      [
-        "openai",
-        "anthropic",
-        "google",
-        "openrouter",
-        "openai-compatible",
-        "openhands",
-        "cow",
-      ] as ProviderId[]
-    ).map((provider) => {
+    return listProviders().map(({ id: provider }) => {
       const name = secretName(provider);
       const match = secrets.find((secret) => secret.name === name);
       return {

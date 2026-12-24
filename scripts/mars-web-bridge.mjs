@@ -612,8 +612,20 @@ export function createMarsWebBridge({
     return "deny";
   }
 
-  function cookieHeader() {
-    return `${AUTH_COOKIE}=${cookieToken}; HttpOnly; SameSite=Strict; Path=${MARS_WEB_PREFIX}`;
+  function isSecureRequest(req) {
+    if (req.socket?.encrypted) return true;
+    const forwarded = req.headers["x-forwarded-proto"];
+    return (
+      typeof forwarded === "string" &&
+      forwarded.split(",")[0].trim().toLowerCase() === "https"
+    );
+  }
+
+  function cookieHeader(req) {
+    // Plain-http loopback development must still be able to set the cookie;
+    // behind a TLS tunnel or proxy it is marked Secure.
+    const secure = isSecureRequest(req) ? "; Secure" : "";
+    return `${AUTH_COOKIE}=${cookieToken}; HttpOnly; SameSite=Strict; Path=${MARS_WEB_PREFIX}${secure}`;
   }
 
   if (env.MARS_TOKEN) {
@@ -738,7 +750,7 @@ export function createMarsWebBridge({
       return;
     }
     pairings.delete(hash);
-    res.setHeader("Set-Cookie", cookieHeader());
+    res.setHeader("Set-Cookie", cookieHeader(req));
     writeJson(res, 200, { result: { sessionApiKey: key } });
   }
 
@@ -961,7 +973,7 @@ export function createMarsWebBridge({
         writeJson(res, 401, { error: { message: "session key required" } });
         return true;
       }
-      if (auth === "issue") res.setHeader("Set-Cookie", cookieHeader());
+      if (auth === "issue") res.setHeader("Set-Cookie", cookieHeader(req));
       if (pathOnly.startsWith(RPC_PREFIX)) {
         void handleRpc(req, res, pathOnly.slice(RPC_PREFIX.length));
         return true;
