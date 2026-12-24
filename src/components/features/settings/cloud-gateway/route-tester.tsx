@@ -31,16 +31,6 @@ function optionValue(option: CloudGatewayChatModelOption): string {
   return `${option.provider}:${option.model}`;
 }
 
-function parseOptionValue(
-  value: string,
-): { provider: ProviderId; model: string } | null {
-  const separator = value.indexOf(":");
-  if (separator <= 0) return null;
-  return {
-    provider: value.slice(0, separator) as ProviderId,
-    model: value.slice(separator + 1),
-  };
-}
 
 /**
  * Sends one prompt through the gateway proxy. The chosen model is candidate
