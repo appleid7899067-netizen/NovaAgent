@@ -148,11 +148,7 @@ export function ErrorBoundary() {
 }
 
 export default function MainApp() {
-  return (
-    <CloudOrganizationBoundary>
-      <MainAppContent />
-    </CloudOrganizationBoundary>
-  );
+  return <MainAppContent />;
 }
 
 function DocumentTitle() {
@@ -189,7 +185,7 @@ function MainAppContent() {
     );
   }
 
-  return <AuthenticatedAppContent />;
+  return (\n    <CloudOrganizationBoundary>\n      <AuthenticatedAppContent />\n    </CloudOrganizationBoundary>\n  );
 }
 
 function AuthenticatedAppContent() {
