@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router";
@@ -60,7 +61,7 @@ function ConversationRow({ conversation }: { conversation: AppConversation }) {
             conversation.execution_status === ExecutionStatus.RUNNING
               ? "var(--oh-status-success)"
               : "var(--oh-text-subtle)",
-        } as React.CSSProperties}
+        } as CSSProperties}
       />
       <span className="truncate">{conversation.title || conversation.id}</span>
       <time
