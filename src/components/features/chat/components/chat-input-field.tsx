@@ -64,6 +64,7 @@ export function ChatInputField({
           )}
           aria-disabled={disabled || undefined}
           aria-label={inputPlaceholder}
+          aria-placeholder={inputPlaceholder}
           aria-multiline="true"
           contentEditable={!disabled}
           data-placeholder={inputPlaceholder}
