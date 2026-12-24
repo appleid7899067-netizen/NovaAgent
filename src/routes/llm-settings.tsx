@@ -447,7 +447,7 @@ export function LlmSettingsScreen({
                     : "text-xs text-feedback-error"
                 }
               >
-                        {result.ok ? "✅ " : "❌ "}
+                {result.ok ? "✅ " : "❌ "}
                 {summary}
               </p>
             ) : null}
