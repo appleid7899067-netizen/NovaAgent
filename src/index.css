@@ -499,3 +499,27 @@ html[data-nova-streaming="glow"]
     transparent 100%
   );
 }
+
+/* PANUPHAN AI interaction baseline: visible keyboard focus and predictable touch input. */
+:where(
+  button,
+  [role="button"],
+  a[href],
+  input:not([type="hidden"]),
+  textarea,
+  select,
+  [tabindex]:not([tabindex="-1"])
+):focus-visible {
+  outline: 2px solid var(--oh-focus, var(--nova-accent, #a78bfa));
+  outline-offset: 2px;
+}
+
+:where(button, [role="button"], a[href]) {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(*, *::before, *::after) {
+    scroll-behavior: auto !important;
+  }
+}
