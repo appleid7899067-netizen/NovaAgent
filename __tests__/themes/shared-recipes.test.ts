@@ -325,6 +325,7 @@ describe("Body Typography consumer CSS contracts", () => {
           item: {
             to: "/settings",
             text: I18nKey.SETTINGS$NAV_APPLICATION,
+            group: I18nKey.SETTINGS$GROUP_WORKSPACE,
             subtitle: "",
             icon: createElement("svg"),
           },

@@ -195,6 +195,7 @@ describe("settings-nav-link", () => {
     to: "/settings/test",
     icon: <span data-testid="test-icon">Icon</span>,
     text: I18nKey.SETTINGS$NAV_SECRETS,
+    group: I18nKey.SETTINGS$GROUP_WORKSPACE,
     subtitle: I18nKey.SETTINGS$PAGE_LLM_SUBLINE,
   };
 
@@ -252,6 +253,7 @@ describe("settings-nav-link", () => {
         to: "/settings/secrets",
         icon: <span>Icon</span>,
         text: I18nKey.SETTINGS$NAV_SECRETS,
+        group: I18nKey.SETTINGS$GROUP_WORKSPACE,
         subtitle: I18nKey.SETTINGS$PAGE_SECRETS_SUBLINE,
       };
 

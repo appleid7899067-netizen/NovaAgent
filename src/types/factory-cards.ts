@@ -13,7 +13,7 @@ export type CardSize = "small" | "tall" | "large" | "full";
 
 export type OutcomeKind = "flow" | "level";
 export type OutcomeReporting = "events" | "periods";
-export type OutcomeGrain = "hour" | "day";
+export type OutcomeGrain = "hour" | "day" | "week" | "month";
 
 export interface OutcomeKeyRef {
   name: string;
@@ -175,12 +175,15 @@ export type MetricCardReadResult = MetricResult | TableMetricResult;
 
 export interface MetricCardReadSuccess {
   cardId: string;
+  /** Tells two placements of one card apart. */
+  placementId: string;
   asOf: string;
   result: MetricCardReadResult;
 }
 
 export interface MetricCardReadFailure {
   cardId: string;
+  placementId: string;
   asOf: string;
   error: MetricCardError;
 }
@@ -190,15 +193,22 @@ export type MetricCardRead = MetricCardReadSuccess | MetricCardReadFailure;
 
 export interface ScalarMetricCardReadRequest {
   cardId: string;
+  /** Tells two placements of one card apart. */
+  placementId: string;
   key: OutcomeKeyRef;
   operation: MetricOperation;
   window: MetricWindow;
   bucket: MetricBucket | null;
   headline: MetricHeadline;
+  /** A window this placement chose over its declaration's, saved or not yet. */
+  previewWindow?: MetricWindow;
+  /** The buckets this placement reads when its chart or bucket differs from its declaration's; `none` reads one total. */
+  previewGroupBy?: MetricBucket | "none";
 }
 
 export interface TableMetricCardReadRequest {
   cardId: string;
+  placementId: string;
   window: MetricWindow;
 }
 
