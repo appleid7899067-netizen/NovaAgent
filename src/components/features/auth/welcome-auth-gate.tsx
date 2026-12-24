@@ -43,7 +43,11 @@ export function WelcomeAuthGate({ onAuthenticated, loading = false }: Props) {
       }
       onAuthenticated();
     } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "เกิดข้อผิดพลาดในการเชื่อมต่อ");
+      setError(
+        cause instanceof Error
+          ? cause.message
+          : "เกิดข้อผิดพลาดในการเชื่อมต่อ",
+      );
     } finally {
       setBusy(false);
     }
