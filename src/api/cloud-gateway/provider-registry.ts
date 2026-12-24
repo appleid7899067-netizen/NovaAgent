@@ -1,3 +1,10 @@
+import {
+  PROVIDER_REGISTRY as SHARED_PROVIDER_REGISTRY,
+  getProviderDefinition as findProviderDefinition,
+  isProviderId as isSharedProviderId,
+  listProviders as listSharedProviders,
+} from "../../../scripts/cloud-gateway/providers.mjs";
+
 export type ProviderId =
   | "openai"
   | "anthropic"
@@ -7,83 +14,38 @@ export type ProviderId =
   | "openhands"
   | "cow";
 
+export type ProviderCategory = "hosted" | "gateway" | "compatible" | "runtime";
+
+export type ProviderProtocol = "openai" | "anthropic" | "google";
+
 export interface ProviderDefinition {
   id: ProviderId;
   name: string;
-  category: "hosted" | "gateway" | "compatible" | "runtime";
+  category: ProviderCategory;
   supportsModelListing: boolean;
   defaultBaseUrl?: string;
   credentialPrefix: string;
+  /** Prefix for the server proxy's `<prefix>_API_KEY` / `<prefix>_BASE_URL`. */
+  envPrefix: string;
+  /** Generic operator env vars accepted when the prefixed key is unset. */
+  fallbackEnvKeys: readonly string[];
+  /** Wire protocol the proxy speaks for this provider; null for runtimes. */
+  protocol: ProviderProtocol | null;
 }
 
-export const PROVIDER_REGISTRY: readonly ProviderDefinition[] = [
-  {
-    id: "openai",
-    name: "OpenAI",
-    category: "hosted",
-    supportsModelListing: true,
-    defaultBaseUrl: "https://api.openai.com/v1",
-    credentialPrefix: "PANUPHAN_CLOUD_OPENAI",
-  },
-  {
-    id: "anthropic",
-    name: "Anthropic",
-    category: "hosted",
-    supportsModelListing: true,
-    defaultBaseUrl: "https://api.anthropic.com/v1",
-    credentialPrefix: "PANUPHAN_CLOUD_ANTHROPIC",
-  },
-  {
-    id: "google",
-    name: "Google Gemini",
-    category: "hosted",
-    supportsModelListing: true,
-    defaultBaseUrl: "https://generativelanguage.googleapis.com/v1beta",
-    credentialPrefix: "PANUPHAN_CLOUD_GOOGLE",
-  },
-  {
-    id: "openrouter",
-    name: "OpenRouter",
-    category: "gateway",
-    supportsModelListing: true,
-    defaultBaseUrl: "https://openrouter.ai/api/v1",
-    credentialPrefix: "PANUPHAN_CLOUD_OPENROUTER",
-  },
-  {
-    id: "openai-compatible",
-    name: "OpenAI-compatible",
-    category: "compatible",
-    supportsModelListing: true,
-    credentialPrefix: "PANUPHAN_CLOUD_OPENAI_COMPATIBLE",
-  },
-  {
-    id: "openhands",
-    name: "OpenHands",
-    category: "runtime",
-    supportsModelListing: false,
-    credentialPrefix: "PANUPHAN_CLOUD_OPENHANDS",
-  },
-  {
-    id: "cow",
-    name: "CowAgent",
-    category: "runtime",
-    supportsModelListing: false,
-    credentialPrefix: "PANUPHAN_CLOUD_COW",
-  },
-] as const;
+export const PROVIDER_REGISTRY =
+  SHARED_PROVIDER_REGISTRY as unknown as readonly ProviderDefinition[];
 
 export function getProviderDefinition(
   provider: ProviderId,
 ): ProviderDefinition {
-  const definition = PROVIDER_REGISTRY.find((item) => item.id === provider);
-  if (!definition) throw new Error(`Unsupported provider: ${provider}`);
-  return definition;
+  return findProviderDefinition(provider) as ProviderDefinition;
 }
 
 export function isProviderId(value: string): value is ProviderId {
-  return PROVIDER_REGISTRY.some((provider) => provider.id === value);
+  return isSharedProviderId(value);
 }
 
 export function listProviders(): readonly ProviderDefinition[] {
-  return PROVIDER_REGISTRY;
+  return listSharedProviders() as readonly ProviderDefinition[];
 }

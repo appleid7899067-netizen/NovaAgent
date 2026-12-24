@@ -38,7 +38,9 @@ import {
   applySessionKeyPolicy,
   DEFAULT_BIND_HOST,
   isForeignLoopbackRequest,
+  isLoopbackBind,
 } from "./bind-host.mjs";
+import { createCloudGatewayProxy } from "./cloud-gateway/proxy.mjs";
 import { resolveFeaturePolicy } from "./feature-policy.mjs";
 import { mountMarsWebBridge } from "./mars-web-bridge.mjs";
 import {
@@ -739,6 +741,13 @@ export function startStaticServer(config) {
     sessionApiKey: config.sessionApiKey || null,
     basePath,
   });
+  // Cloud Gateway provider proxy (/cloud-gateway/*). Credentials come from
+  // CLOUD_GATEWAY_* env vars, never from the browser; without a token it only
+  // serves a loopback bind, so a LAN/public bind fails closed.
+  const cloudGateway = createCloudGatewayProxy({
+    sessionApiKey: config.sessionApiKey || null,
+    allowAnonymous: !config.sessionApiKey && isLoopbackBind(host),
+  });
 
   const server = createServer((req, res) => {
     if (isForeignLoopbackRequest(req, host)) {
@@ -747,6 +756,7 @@ export function startStaticServer(config) {
       return;
     }
     const url = req.url ?? "/";
+    if (cloudGateway.handleHttp(req, res)) return;
     if (marsWeb?.handleHttp(req, res)) return;
     const backend = route(url);
     if (backend) {

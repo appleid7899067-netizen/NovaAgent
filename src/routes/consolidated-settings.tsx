@@ -9,6 +9,7 @@ import RuntimeSettingsScreen from "./runtime-settings";
 import VerificationSettingsRoute from "./verification-settings";
 import MCPPage from "./mcp-settings";
 import { LlmSettingsScreen } from "./llm-settings";
+import { CloudGatewaySettings } from "#/components/features/settings/cloud-gateway";
 import { MetaLlmSettingsView } from "#/components/features/settings/meta-llm-profiles";
 import { AgentProfilesLocalView } from "#/components/features/settings/agent-profiles";
 import { SecretsSettingsScreen } from "./secrets-settings";
@@ -126,6 +127,14 @@ export default function ConsolidatedSettingsScreen() {
 
       <SettingsSection id="llm" title={t(I18nKey.SETTINGS$NAV_LLM)}>
         <LlmSettingsScreen embedded />
+      </SettingsSection>
+
+      <SettingsSection
+        id="cloud-gateway"
+        title={t(I18nKey.CLOUD_GATEWAY$NAV_LABEL)}
+        subtitle={t(I18nKey.CLOUD_GATEWAY$NAV_SUBLINE)}
+      >
+        <CloudGatewaySettings />
       </SettingsSection>
 
       {isCloud && (

@@ -29,6 +29,7 @@ export default [
     route("settings", "routes/settings.tsx", [
       index("routes/settings-index.tsx"),
       route("llm", "routes/llm-settings.tsx"),
+      route("cloud-gateway", "routes/cloud-gateway-settings.tsx"),
       route("meta-llm", "routes/meta-llm-settings.tsx"),
       route("agent", "routes/agent-settings.tsx"),
       route("agents", "routes/agent-profiles-redirect.tsx"),

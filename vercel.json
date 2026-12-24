@@ -1,6 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "installCommand": "bash scripts/vercel-install.sh",
+  "rewrites": [
+    {
+      "source": "/cloud-gateway/:path*",
+      "destination": "/api/cloud-gateway/:path*"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
