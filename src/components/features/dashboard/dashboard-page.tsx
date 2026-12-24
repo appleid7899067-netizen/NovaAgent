@@ -54,13 +54,13 @@ function ConversationRow({ conversation }: { conversation: AppConversation }) {
     >
       <span
         aria-hidden
-        className="size-2 shrink-0 rounded-full"
+        className="conversation-status-indicator size-2 shrink-0 rounded-full"
         style={{
-          backgroundColor:
+          "--conversation-status-color":
             conversation.execution_status === ExecutionStatus.RUNNING
               ? "var(--oh-status-success)"
               : "var(--oh-text-subtle)",
-        }}
+        } as React.CSSProperties}
       />
       <span className="truncate">{conversation.title || conversation.id}</span>
       <time
