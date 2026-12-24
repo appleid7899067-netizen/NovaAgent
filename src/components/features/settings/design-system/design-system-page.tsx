@@ -69,8 +69,8 @@ export function DesignSystemPage() {
       title: I18nKey.DESIGN$COLOUR_TOKENS,
       render: (name) => (
         <div
-          className="h-10 w-full rounded-md border border-border-subtle"
-          style={{ backgroundColor: `var(${name})` }}
+          className="design-token-preview-color h-10 w-full rounded-md border border-border-subtle"
+          style={{ "--token-preview-color": `var(${name})` } as React.CSSProperties}
         />
       ),
     },
@@ -79,8 +79,8 @@ export function DesignSystemPage() {
       title: I18nKey.DESIGN$TYPOGRAPHY_TOKENS,
       render: (name) => (
         <div
-          className="text-lg text-content"
-          style={{ fontFamily: `var(${name})` }}
+          className="design-token-preview-font text-lg text-content"
+          style={{ "--token-preview-font": `var(${name})` } as React.CSSProperties}
         >
           {t(I18nKey.BRANDING$NOVAAGENT_NAME)}
         </div>
@@ -91,8 +91,8 @@ export function DesignSystemPage() {
       title: I18nKey.DESIGN$SHAPE_TOKENS,
       render: (name) => (
         <div
-          className="h-10 w-full border border-border-subtle bg-surface-raised"
-          style={{ borderRadius: `var(${name})` }}
+          className="design-token-preview-shape h-10 w-full border border-border-subtle bg-surface-raised"
+          style={{ "--token-preview-radius": `var(${name})` } as React.CSSProperties}
         />
       ),
     },
