@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { useEffect, useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { I18nKey } from "#/i18n/declaration";
@@ -70,7 +71,7 @@ export function DesignSystemPage() {
       render: (name) => (
         <div
           className="design-token-preview-color h-10 w-full rounded-md border border-border-subtle"
-          style={{ "--token-preview-color": `var(${name})` } as React.CSSProperties}
+          style={{ "--token-preview-color": `var(${name})` } as CSSProperties}
         />
       ),
     },
@@ -80,7 +81,7 @@ export function DesignSystemPage() {
       render: (name) => (
         <div
           className="design-token-preview-font text-lg text-content"
-          style={{ "--token-preview-font": `var(${name})` } as React.CSSProperties}
+          style={{ "--token-preview-font": `var(${name})` } as CSSProperties}
         >
           {t(I18nKey.BRANDING$NOVAAGENT_NAME)}
         </div>
@@ -92,7 +93,7 @@ export function DesignSystemPage() {
       render: (name) => (
         <div
           className="design-token-preview-shape h-10 w-full border border-border-subtle bg-surface-raised"
-          style={{ "--token-preview-radius": `var(${name})` } as React.CSSProperties}
+          style={{ "--token-preview-radius": `var(${name})` } as CSSProperties}
         />
       ),
     },
