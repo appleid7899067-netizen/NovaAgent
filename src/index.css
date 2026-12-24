@@ -526,8 +526,22 @@ html[data-nova-streaming="glow"]
 
 
 /* Dynamic previews use CSS variables so inline styles do not restyle components. */
-.cow-camera-frame { aspect-ratio: 4 / 3; }
-.conversation-status-indicator { background-color: var(--conversation-status-color); }
-.design-token-preview-color { background-color: var(--token-preview-color); }
-.design-token-preview-font { font-family: var(--token-preview-font); }
-.design-token-preview-shape { border-radius: var(--token-preview-radius); }
+.cow-camera-frame {
+  aspect-ratio: 4 / 3;
+}
+
+.conversation-status-indicator {
+  background-color: var(--conversation-status-color);
+}
+
+.design-token-preview-color {
+  background-color: var(--token-preview-color);
+}
+
+.design-token-preview-font {
+  font-family: var(--token-preview-font);
+}
+
+.design-token-preview-shape {
+  border-radius: var(--token-preview-radius);
+}
