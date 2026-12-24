@@ -185,7 +185,11 @@ function MainAppContent() {
     );
   }
 
-  return (\n    <CloudOrganizationBoundary>\n      <AuthenticatedAppContent />\n    </CloudOrganizationBoundary>\n  );
+  return (
+    <CloudOrganizationBoundary>
+      <AuthenticatedAppContent />
+    </CloudOrganizationBoundary>
+  );
 }
 
 function AuthenticatedAppContent() {
