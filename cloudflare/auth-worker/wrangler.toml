@@ -1,0 +1,8 @@
+name = "panuphan-auth"
+main = "src/index.js"
+compatibility_date = "2026-12-24"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "panuphan-auth"
+database_id = "43402391-83b0-48f2-939c-3869e3620f1a"

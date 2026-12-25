@@ -40,6 +40,7 @@ import { isMacDesktopShell } from "#/utils/desktop-shell";
 import { useDesktopFullScreen } from "#/hooks/use-desktop-full-screen";
 import { cn } from "#/utils/utils";
 import { NewProjectDialogHost } from "#/components/features/projects/new-project-dialog-host";
+import { WelcomeAuthGate } from "#/components/features/auth/welcome-auth-gate";
 
 const EnvironmentSwitchOverlay = React.lazy(
   () => import("#/components/features/backends/environment-switch-overlay"),
@@ -147,11 +148,7 @@ export function ErrorBoundary() {
 }
 
 export default function MainApp() {
-  return (
-    <CloudOrganizationBoundary>
-      <MainAppContent />
-    </CloudOrganizationBoundary>
-  );
+  return <MainAppContent />;
 }
 
 function DocumentTitle() {
@@ -160,6 +157,44 @@ function DocumentTitle() {
 }
 
 function MainAppContent() {
+  const [authState, setAuthState] = React.useState<
+    "loading" | "authenticated" | "anonymous"
+  >("loading");
+
+  React.useEffect(() => {
+    let active = true;
+    globalThis.fetch("/api/auth/session", {
+      credentials: "same-origin",
+    })
+      .then((response) => response.ok)
+      .catch(() => false)
+      .then((authenticated) => {
+        if (active) {
+          setAuthState(authenticated ? "authenticated" : "anonymous");
+        }
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  if (authState !== "authenticated") {
+    return (
+      <WelcomeAuthGate
+        loading={authState === "loading"}
+        onAuthenticated={() => setAuthState("authenticated")}
+      />
+    );
+  }
+
+  return (
+    <CloudOrganizationBoundary>
+      <AuthenticatedAppContent />
+    </CloudOrganizationBoundary>
+  );
+}
+
+function AuthenticatedAppContent() {
   const location = useLocation();
   const { data: settings } = useSettings();
   const config = useConfig();

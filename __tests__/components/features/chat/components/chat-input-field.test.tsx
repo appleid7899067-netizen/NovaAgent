@@ -105,6 +105,7 @@ describe("ChatInputField accessibility semantics", () => {
 
     const input = screen.getByRole("textbox", { name: "Custom placeholder" });
 
+    expect(input).toHaveAttribute("aria-placeholder", "Custom placeholder");
     expect(input).toHaveAttribute("aria-multiline", "true");
     expect(input).toHaveAttribute("contenteditable", "true");
     expect(input).toHaveAttribute("tabindex", "0");

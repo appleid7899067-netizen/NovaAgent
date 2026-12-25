@@ -24,7 +24,7 @@ export function HomeHeaderTitle() {
       >
         {t(I18nKey.BOT$PANU_AI_GREETING)}
       </p>
-      <Typography.H1 className="w-full text-center leading-normal">
+      <Typography.H1 className="w-full text-center">
         {t(I18nKey.HOME$WHAT_TO_WORK_ON)}
       </Typography.H1>
       <p

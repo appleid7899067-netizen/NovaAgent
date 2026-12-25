@@ -499,3 +499,83 @@ html[data-nova-streaming="glow"]
     transparent 100%
   );
 }
+
+/* PANUPHAN AI interaction baseline: visible keyboard focus and predictable touch input. */
+:where(
+  button,
+  [role="button"],
+  a[href],
+  input:not([type="hidden"]),
+  textarea,
+  select,
+  [tabindex]:not([tabindex="-1"])
+):focus-visible {
+  outline: 2px solid var(--oh-focus, var(--nova-accent, #a78bfa));
+  outline-offset: 2px;
+}
+
+:where(button, [role="button"], a[href]) {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(*, *::before, *::after) {
+    scroll-behavior: auto !important;
+  }
+}
+
+
+/* Dynamic previews use CSS variables so inline styles do not restyle components. */
+.cow-camera-frame {
+  aspect-ratio: 4 / 3;
+}
+
+.conversation-status-indicator {
+  background-color: var(--conversation-status-color);
+}
+
+.design-token-preview-color {
+  background-color: var(--token-preview-color);
+}
+
+.design-token-preview-font {
+  font-family: var(--token-preview-font);
+}
+
+.design-token-preview-shape {
+  border-radius: var(--token-preview-radius);
+}
+
+
+/* PANUPHAN member welcome and authentication surface */
+.panuphan-welcome {
+  position: relative;
+  isolation: isolate;
+  background: #020b25;
+}
+.panuphan-welcome__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(110deg, rgba(2, 8, 30, 0.82), rgba(3, 17, 54, 0.66)),
+    url("/panuphan-group-welcome.jpg") center 38% / cover no-repeat,
+    radial-gradient(ellipse at 50% 10%, #1649a8 0%, #07183d 48%, #020817 100%);
+}
+.panuphan-welcome__backdrop::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background:
+    linear-gradient(180deg, rgba(2, 8, 30, 0.06), rgba(2, 8, 30, 0.48)),
+    radial-gradient(ellipse at 50% 80%, transparent 0%, rgba(1, 7, 24, 0.48) 100%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .panuphan-welcome *,
+  .panuphan-welcome *::before,
+  .panuphan-welcome *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

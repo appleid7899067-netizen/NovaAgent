@@ -25,7 +25,6 @@ type BarcodeDetectorCtor = new (options?: {
 }) => BarcodeDetectorLike;
 
 declare global {
-  // eslint-disable-next-line no-var
   var BarcodeDetector: BarcodeDetectorCtor | undefined;
 }
 
@@ -112,12 +111,17 @@ export async function startQrCamera(
   if (!navigator.mediaDevices?.getUserMedia) {
     throw new Error("camera-unsupported");
   }
+  const videoElement = video;
   const stream = await navigator.mediaDevices.getUserMedia({
-    video: { facingMode: "environment", width: { ideal: 1280 }, height: { ideal: 720 } },
+    video: {
+      facingMode: "environment",
+      width: { ideal: 1280 },
+      height: { ideal: 720 },
+    },
     audio: false,
   });
-  video.srcObject = stream;
-  await video.play();
+  videoElement.srcObject = stream;
+  await videoElement.play();
   return stream;
 }
 
@@ -126,5 +130,6 @@ export function stopQrCamera(
   stream: MediaStream | null,
 ): void {
   stream?.getTracks().forEach((track) => track.stop());
-  if (video) video.srcObject = null;
+  const videoElement = video;
+  if (videoElement) videoElement.srcObject = null;
 }
