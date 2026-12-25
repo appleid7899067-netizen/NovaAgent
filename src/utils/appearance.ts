@@ -9,7 +9,14 @@ export type FontKey =
   | "jetbrains-mono";
 
 export type WallpaperKey =
-  "none" | "nova" | "aurora" | "nebula" | "grid" | "glow" | "custom";
+  | "none"
+  | "nova"
+  | "companion"
+  | "aurora"
+  | "nebula"
+  | "grid"
+  | "glow"
+  | "custom";
 
 export interface FontOption {
   key: FontKey;
@@ -27,7 +34,12 @@ export interface WallpaperOption {
 }
 
 export type StreamingStyleKey =
-  "fade" | "caret" | "typewriter" | "shimmer" | "glow" | "none";
+  | "fade"
+  | "caret"
+  | "typewriter"
+  | "shimmer"
+  | "glow"
+  | "none";
 
 export interface StreamingStyleOption {
   key: StreamingStyleKey;
@@ -87,10 +99,18 @@ export const AVAILABLE_WALLPAPERS: readonly WallpaperOption[] = [
   { key: "none", label: "None", background: "none" },
   {
     key: "nova",
-    label: "PANUPHAN AI (default)",
+    label: "PANUPHAN AI",
     background:
       "radial-gradient(900px 560px at 12% -10%, rgba(139, 92, 246, 0.22), transparent 62%), radial-gradient(820px 520px at 88% 4%, rgba(34, 211, 238, 0.16), transparent 64%)",
     color: "#08090d",
+  },
+  {
+    key: "companion",
+    label: "PANUPHAN AI Companion (default)",
+    background:
+      'linear-gradient(rgba(6, 8, 12, 0.55), rgba(6, 8, 12, 0.72)), url("/splash-bg.jpg")',
+    color: "#0b0b0f",
+    size: "cover",
   },
   {
     key: "aurora",
@@ -177,7 +197,7 @@ export function readPersistedWallpaper(): WallpaperKey {
   const stored = readStorage(WALLPAPER_STORAGE_KEY);
   return AVAILABLE_WALLPAPERS.some((wallpaper) => wallpaper.key === stored)
     ? (stored as WallpaperKey)
-    : "nova";
+    : "companion";
 }
 
 export function readPersistedWallpaperUrl(): string {
@@ -204,8 +224,6 @@ export function setStreamingStyle(key: StreamingStyleKey) {
   writeStorage(STREAMING_STYLE_STORAGE_KEY, key);
   applyAppearance();
   if (!isBrowser()) return;
-  // The chat is already mounted and reads the style from this event, so the
-  // change lands without a reload.
   window.dispatchEvent(new Event(STREAMING_STYLE_EVENT));
 }
 
@@ -233,7 +251,6 @@ export function resolveWallpaperBackground(
   if (key === "custom") {
     if (!isSafeImageUrl(customUrl)) return { background: "none" };
     const image = `url("${customUrl.trim().replace(/"/g, "%22")}")`;
-    // Photos have arbitrary brightness; a fixed scrim keeps UI text legible.
     return {
       background: `linear-gradient(rgba(6, 8, 12, 0.45), rgba(6, 8, 12, 0.65)), ${image}`,
       color: "transparent",
@@ -242,8 +259,6 @@ export function resolveWallpaperBackground(
   const preset = AVAILABLE_WALLPAPERS.find((item) => item.key === key);
   return {
     background: preset?.background ?? "none",
-    // The presets carry a dark base colour; under a light palette that would
-    // leave the shell dark, so let the palette paint the base instead.
     color: appearance === "light" ? "var(--oh-color-base)" : preset?.color,
     size: preset?.size,
   };
