@@ -43,9 +43,8 @@ interface SettingsInputProps {
   /** Renders a red asterisk next to the label to mark the field as required. */
   showRequiredTag?: boolean;
   /**
-   * Short guidance rendered next to the label, above the input. It sits inside
-   * the `<label>`, so it is announced as part of the field's accessible name —
-   * keep it to a phrase that reads well after the label text.
+   * Short guidance rendered under the label, above the input. Kept on its own
+   * line so long helper text does not collide with the label on narrow screens.
    */
   hint?: string;
   onBlur?: () => void;
@@ -90,19 +89,21 @@ export const SettingsInput = forwardRef<HTMLInputElement, SettingsInputProps>(
     const errorId = error && testId ? `${testId}-error` : undefined;
     return (
       <label className={cn("flex flex-col gap-2.5 w-full min-w-0", className)}>
-        <div className="flex items-center gap-2">
-          {startContent}
-          <span className={cn("text-sm", labelClassName)}>{label}</span>
-          {showRequiredTag && (
-            <span className="text-danger text-sm leading-none" aria-hidden>
-              *
-            </span>
-          )}
-          {showOptionalTag && <OptionalTag />}
+        <div className="flex flex-col gap-1 min-w-0">
+          <div className="flex items-center gap-2 min-w-0 flex-wrap">
+            {startContent}
+            <span className={cn("text-sm shrink-0", labelClassName)}>{label}</span>
+            {showRequiredTag && (
+              <span className="text-danger text-sm leading-none" aria-hidden>
+                *
+              </span>
+            )}
+            {showOptionalTag && <OptionalTag />}
+          </div>
           {hint && (
             <span
               data-testid={testId ? `${testId}-hint` : undefined}
-              className="min-w-0 text-xs text-muted"
+              className="min-w-0 text-xs text-muted leading-snug"
             >
               {hint}
             </span>
