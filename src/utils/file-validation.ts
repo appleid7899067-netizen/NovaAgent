@@ -1,5 +1,9 @@
-const MAX_FILE_SIZE = 3 * 1024 * 1024; // 3MB maximum file size
-const MAX_TOTAL_SIZE = 3 * 1024 * 1024; // 3MB maximum total size for all files combined
+const MEBIBYTE = 1024 * 1024;
+
+/** Per-file and combined attachment ceiling for the composer. */
+export const MAX_ATTACHMENT_BYTES = 100 * MEBIBYTE;
+export const MAX_TOTAL_ATTACHMENT_BYTES = MAX_ATTACHMENT_BYTES;
+export const MAX_ATTACHMENT_LABEL = `${MAX_ATTACHMENT_BYTES / MEBIBYTE}MB`;
 
 export interface FileValidationResult {
   isValid: boolean;
@@ -13,13 +17,15 @@ export interface FileValidationResult {
 export function validateIndividualFileSizes(
   files: File[],
 ): FileValidationResult {
-  const oversizedFiles = files.filter((file) => file.size > MAX_FILE_SIZE);
+  const oversizedFiles = files.filter(
+    (file) => file.size > MAX_ATTACHMENT_BYTES,
+  );
 
   if (oversizedFiles.length > 0) {
     const fileNames = oversizedFiles.map((f) => f.name);
     return {
       isValid: false,
-      errorMessage: `Files exceeding 3MB are not allowed: ${fileNames.join(", ")}`,
+      errorMessage: `Files exceeding ${MAX_ATTACHMENT_LABEL} are not allowed: ${fileNames.join(", ")}`,
       oversizedFiles: fileNames,
     };
   }
@@ -41,11 +47,11 @@ export function validateTotalFileSize(
   const newFilesSize = newFiles.reduce((sum, file) => sum + file.size, 0);
   const totalSize = currentTotalSize + newFilesSize;
 
-  if (totalSize > MAX_TOTAL_SIZE) {
-    const totalSizeMB = (totalSize / (1024 * 1024)).toFixed(1);
+  if (totalSize > MAX_TOTAL_ATTACHMENT_BYTES) {
+    const totalSizeMB = (totalSize / MEBIBYTE).toFixed(1);
     return {
       isValid: false,
-      errorMessage: `Total file size would be ${totalSizeMB}MB, exceeding the 3MB limit. Please select fewer or smaller files.`,
+      errorMessage: `Total file size would be ${totalSizeMB}MB, exceeding the ${MAX_ATTACHMENT_LABEL} limit. Please select fewer or smaller files.`,
     };
   }
 
